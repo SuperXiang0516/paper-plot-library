@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -201262,6 +201262,671 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-86fa4af484173a00",
+      "doi": "10.1371/journal.pone.0363553",
+      "paper": "Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.",
+      "journal": "PloS one",
+      "date": "2026-11-25",
+      "year": "2026",
+      "pmcid": "PMC13803888",
+      "pmid": "43084516",
+      "paperURL": "https://doi.org/10.1371/journal.pone.0363553",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1932-6203",
+      "eissn": "1932-6203",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "omics"
+        ],
+        "topicMatches": [
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "f15fa6d95ef5c26da64377e2bf92f2004b90ecaae81568165155236cca8c7ce9"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/PMC13803888.1.xml?md5=694cb4c991fbabf236d28b04f0870c02",
+        "figures": [
+          {
+            "id": "pone.0363553.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Study design and multi-omic analytical workflow.Data resources include bulk RNA sequencing, single-nucleus RNA sequencing, spatial transcriptomics, and proteomics. The main evidence chain begins with genome-wide pathway discovery and reduction of 29 peroxisome-associated DEGs to 11 high-effect candidates. It then proceeds through selection of the Crot-Acot5 bulk signature, external bulk comparisons, single-nucleus comparison, PTS3 in silico Crot knockout, and spatial and proteomic comparisons. Animal-level spatial analyses in GSE200115/GSE233512 and patient-level GSE210622 analysis extend the original workflow. Immune/inflammatory analysis and molecular subtyping/WGCNA form contextual branches after external bulk validation. The GSE139107 localization, pseudobulk, trajectory, and model inputs reuse the same animals. Solid arrows denote the main evidence chain, and dashed arrows denote exploratory relationships.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g001.webp?md5=8702714d4d445e4e642032382160736f",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0363553.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Differential expression and suppression of peroxisomal programs in acute IRI.A, Dataset-adjusted genome-wide volcano plot for IRI (n = 24) versus control (n = 11), using FDR < 0.05 and |log2FC| > 1. B, Differential-expression heatmap and sample expression distributions. Rows are the 50 most significant up- and 50 most significant down-regulated DEGs; gene names are omitted for legibility and can be identified from the genome-wide results in S1 Data. C, Lipid-, fatty-acid-, and peroxisome-related terms extracted from the complete GO over-representation results; point size denotes gene count and color denotes adjusted significance. D, GSEA curve for the fixed peroxisome set; FDR is adjusted across seven prespecified sets. E, Within-cohort sample-level scores for the user-defined peroxisome gene set; group differences were tested with limma and Benjamini-Hochberg correction. Complete pathway-score comparisons are retained in S17 Fig.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g002.webp?md5=71c04a8e4d91935cadedd7e3a9144e8f",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0363553.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Peroxisome-associated candidates and multi-model prioritization.A, Intersection of DEGs with the 206-gene peroxisome set and the 29-to-11 effect-size filtering step. B, Standardized expression heatmap of the 11 candidates across 35 discovery samples. C, Candidate expression distributions in control and IRI kidneys. D, Selection frequencies for support from at least two methods across 100 stratified 80% training-only subsamples. E, Method-specific screening/selection frequencies (left) and retention in 50 outer nested L1 fits (right). Screening and selectors were repeated inside training samples; Crot was retained in 40 outer fits and Acot5 in none. Stability and nested performance are distinct analyses (S5 and S6 Figs).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g003.webp?md5=50cedcb0eb02cf6105a278251ebf2479",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0363553.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Dataset-aware effects and external bulk validation.A, Within-dataset and dataset-adjusted combined effects for Crot and Acot5 in GSE267650 and GSE98622; points denote log2FC and lines denote 95% CIs. B, Three background-aware Crot comparisons in GSE294969 and the matched WT NX + IRI versus WT NX comparison for Acot5; points denote edgeR quasi-likelihood log2FC values and lines denote approximate 95% CIs. C, Sample-level standardized expression distributions of Crot and Acot5 in GSE294969 and GSE298469. D, Directional concordance across the dataset-adjusted discovery analysis, matched GSE294969 comparison, and 24-h GSE298469 comparison; GSE298469 FDR values were adjusted across 15,702 tested genes. E, Separate empirical ROC curves for fixed -Crot, Acot5, and Acot5-Crot TMM log-CPM scores, without newly fitted external logistic weights. GSE294969 contains six NX + IRI and three NX samples; GSE298469 contains six vehicle-IRI and six sham samples. Conditional CIs use 10,000 stratified resamples; 1−1 intervals reflect complete observed small-sample separation. Nested and cohort-holdout analyses are in S6 Fig.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g004.webp?md5=d54656fb5d4273b5be96d5ff4d655d40",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0363553.g005",
+            "label": "Fig 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Immune and inflammatory context of the core genes.A, CIBERSORT estimates for 22 immune-cell fractions using ortholog-mapped mouse signatures. B, Dataset- and condition-adjusted rank correlations of Crot and Acot5 with CIBERSORT fractions. C, MCP-counter estimates of immune and stromal abundance using ortholog-mapped mouse signatures. D, Dataset- and condition-adjusted rank correlations with MCP-counter scores. E, Adjusted rank-correlation matrix linking the core genes with inflammatory, injury, and lipid-metabolism genes. Correlations were calculated from the same 35-sample bulk matrix and describe exploratory covariation. FDR families are specified in the source tables; pooled and adjusted results are retained in S16 Fig.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g005.webp?md5=12e363f3108b3663704433c9349f22b7",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0363553.g006",
+            "label": "Fig 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Molecular subtyping, WGCNA, and functional enrichment.A, Consensus matrix for k = 2 among 24 IRI samples. B, Candidate-gene principal-component analysis of both subtypes. C, WGCNA gene dendrogram and module colors. D, Correlations of module eigengenes with IRI status, peroxisome GSVA/ssGSEA scores, Crot, and Acot5; associations with IRI adjust for dataset, and other associations adjust for dataset and condition. Cells show correlation coefficients and BH FDR across 30 tests. E, Absolute module memberships of Crot and Acot5, with color indicating their expression directions in IRI. F, GO circle plot for the relevant module. G, Selected terms related to Crot, peroxisomes, fatty-acid metabolism, and tissue remodeling. The original k = 2 labels and unsigned 5,000-gene network (35 kidneys; power 5) were retained as exploratory structures (S9 and S10 Figs).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g006.webp?md5=d0be604cf2b035e6d4178f46819045d7",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "assets/pmc13803888-fcec80d4dc12dc9d.webp",
+            "sha256": "fcec80d4dc12dc9dc5a18a122bd90e5ad7aea8fd834937bba6c40a9b6dafccc4",
+            "width": 1600,
+            "height": 1871,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "fcec80d4dc12dc9dc5a18a122bd90e5ad7aea8fd834937bba6c40a9b6dafccc4",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "pone.0363553.g007",
+            "label": "Fig 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Single-nucleus RNA-sequencing atlas of acute IRI.A, Annotated UMAP of 76,374 nuclei. B, UMAPs split by control, IRI 4 h, 12 h, and 2 d, with three mice per time point. Twelve key renal cell types are colored; other nuclei are shown in gray. C, Animal-level proportions of selected cell types across 12 mice; b1/b2 libraries from the same mouse were merged before uncertainty was calculated from biological replicates. D, Observed-to-expected ratios across four time points; values above 1 denote relative enrichment and values below 1 denote relative depletion. The pooled ratios summarize relative cell-state representation. Historical QC and annotation review are in S8 Fig.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g007.webp?md5=1e94622a604ccbab3da602b47becfcb6",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0363553.g008",
+            "label": "Fig 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Proximal-tubule localization, animal-level pseudobulk effects, and pseudotime dynamics of Crot.A, Comparison of Crot and Acot5 across PTS1, PTS2, PTS3, NewPT1, and NewPT2 using positive fractions, mean expression, and PTS3 time directions. B, Animal-level raw-count pseudobulk edgeR quasi-likelihood log2FC values for Crot at each time point in PTS2, PTS3, NewPT1, and NewPT2. There are three mice per time point before state-specific coverage filtering; lower-coverage NewPT2 comparisons may retain fewer controls. Points denote log2FC, lines denote approximate 95% CIs, and FDR values were adjusted across all genes tested within each cell-group/contrast. C, Monocle 2 trajectory of 5,860 balanced PT/NewPT nuclei, with tested program genes excluded from ordering features. D, Smoothed Crot expression along pseudotime. E, Full and Crot-excluded peroxisome scores along pseudotime. F, Injury and mature-proximal-tubule scores along pseudotime. Coverage, composition adjustment, and leave-one-animal-out results are in S2 and S14 Figs.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g008.webp?md5=ac9ca13feac33f8173158a6e8d42fb98",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0363553.g009",
+            "label": "Fig 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "In silico Crot knockout in a PTS3-specific expression-constrained metabolic model.A, Maximal C8-carnitine output of the knockout model as a percentage of matched normal output when exogenous octanoate uptake was allowed or closed. B, Maximal normal and knockout output under the primary octanoate-closed condition; percentages indicate reductions from the normal model. C, Flux distributed through the CROT route and CPT1-associated alternative route at maximal output; CROT-route flux was zero after knockout. D, Feasible MAR03034 flux ranges while normal models retained at least 90% of maximal output; diamonds denote parsimonious solutions. Values denote model-derived capacities or fluxes. The 64 paired nutrient, GPR, and expression-constraint sensitivity settings are provided in S4 Fig and the source tables.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g009.webp?md5=75f933b97acbb5fc0eb88d38af4a19c8",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0363553.g010",
+            "label": "Fig 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Spatial localization and animal-level assessment of Crot-associated peroxisomal changes.(A) Crot expression at native tissue coordinates in GSE269622, comprising sham, 4 h, 12 h, and 2 d captures. (B) Original section-average signals standardized within each feature across the four captures. Values are row z-scores. The original resource contains one reported animal/capture per time point; sham tissue was collected 14 d after surgery. (C,D) Native-coordinate Crot expression and peroxisome scores excluding Crot (noCrot) in the four publicly deposited GSE233512 samples: two normal controls and two 24-h IRI animals. Spots passed the fixed primary thresholds of at least 500 UMIs and 200 detected genes. Spot expression was library-normalized to 10,000 and log1p-transformed; noCrot is the mean log1p expression of the fixed peroxisomal gene set after removing Crot. Colors are shared across samples within each cohort/feature. Panel A retains the original pooled positive-expression 98th-percentile limit and power normalization (gamma 0.70). Panels C,D use pooled 99th-percentile upper limits, with display values above the limit saturated. H&E backgrounds are uniformly lightened for spatial context. (E) Animal-level Crot log2 fold changes for 24-h IRI versus uninjured reference in GSE200115 (three animals per group) and GSE233512 (two animals per group), separately for all passing spots and PT-rich spots. PT-rich denotes the highest quartile of a fixed 10-gene PT score within each sample. Raw UMIs were summed by animal and analyzed by edgeR TMM normalization and robust quasi-likelihood testing. Intervals are approximate 95% QL-F-derived intervals; FDR is Benjamini–Hochberg adjusted across all tested genes in each comparison. An open point denotes FDR ≥ 0.05. (F) Animal-average noCrot scores in GSE233512. Each point is one animal, horizontal marks denote group means, and point shapes retain sample identity across all-spot and PT-rich summaries. These two scopes reuse the same four animals. Animal-level score differences are −0.196 (all spots) and −0.093 (PT-rich), with five-endpoint Welch BH FDRs of 0.024 and 0.028. With two animals per group, the exact two-sided label-permutation P is 0.333 for both comparisons; an alternative pseudobulk log-CPM score gives FDRs of 0.083 and 0.058. Animal-level results, QC, and sensitivity analyses are provided in S4 Data.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g010.webp?md5=baf420e11b199bd607245578825fb605",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "assets/pmc13803888-5fe1fdb006754e14.webp",
+            "sha256": "5fe1fdb006754e1499a67a5a7db13f668975ddb65b26dc9010b3a9f242a92e1c",
+            "width": 1600,
+            "height": 1869,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "5fe1fdb006754e1499a67a5a7db13f668975ddb65b26dc9010b3a9f242a92e1c",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "pone.0363553.g011",
+            "label": "Fig 11",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "11",
+              "panel": ""
+            },
+            "caption": "Proteomic analysis in PXD059615.A, CROT LFQ abundance in sham (n = 3), IRI-2d (n = 5), and IRI-28d (n = 5); points denote reported LFQ samples/runs, not verified individual animals. Mean differences summarize the observed LFQ runs. B, Full and CROT-excluded peroxisome protein scores using 71 and 70 completely observed proteins, respectively. C, Effect-ranked enrichment for IRI-2d versus sham. D, Mean log2 differences of selected peroxisomal proteins, with CROT highlighted. E, Concordance of bulk RNA and protein log2FC values across 4,436 shared genes, with CROT labeled. Non-positive LFQ values were missing and were not imputed (S12 and S13 Figs).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g011.webp?md5=a104876c4b19a95d30b5458bd5cf1430",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0363553.g012",
+            "label": "Fig 12",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "12",
+              "panel": ""
+            },
+            "caption": "Patient-level GSE210622 proximal-tubule findings and cross-species transcriptomic context.(A) CROT log-CPM in eight AKI patients and four controls, after merging 14 libraries into 12 patients. Colored points represent patients; distribution and group-summary marks describe these same observations. The annotated CROT FDR is genome-wide. (B) AKI-minus-control differences in four patient-level scores: peroxisome, noCROT peroxisome, mature PT, and injury. Points and horizontal lines indicate mean differences and 95% Welch confidence intervals. (C) Heatmap of RNA log2 fold changes in mouse PTS3 at 4 h, 12 h, and 2 d and human PT. The 16 displayed genes were selected by mouse-only mean absolute effects, with CROT included. All four columns represent transcriptomic effects. Display colors are capped at −3 and +3; gray indicates an unavailable estimate. (D) Descriptive Spearman correlations of mouse PTS3 and human PT RNA effects across available one-to-one peroxisomal orthologs: 0.293, 0.431, and 0.139 for 4 h, 12 h, and 2 d, with 129, 119, and 121 ortholog pairs. The full-set estimates are displayed; Crot-excluded sensitivity summaries remain in the source tables. Intervals were obtained by resampling genes. Patient-level source sensitivity is reported in S3 Fig.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.g012.webp?md5=5d5b7ecaf19e5ccbf948ad100db35a83",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0363553",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou. Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury.. DOI: 10.1371/journal.pone.0363553. Copyright holder: Yang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pone.0363553.s001",
+            "label": "S1 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s001.pdf?md5=b3e9d0c9ad27cdc00f43d5a835a8e89d",
+            "license": "CC BY",
+            "sha256": "1de53919f309180a7cb0cbc18ea75246302d8b322167ca187c52a5accc9d7c7d",
+            "status": "downloaded_private_identity_unconfirmed",
+            "bytes": 424090,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "identity_unconfirmed",
+              "page_count": 1,
+              "identityEvidence": "PDF 可解析；前3页未找到论文/补充材料身份标志，需人工核查"
+            }
+          },
+          {
+            "id": "pone.0363553.s002",
+            "label": "S2 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s002.pdf?md5=f4a33ff31ed009434ea8321af5014eaf",
+            "license": "CC BY",
+            "sha256": "579887c90344afdf5f593495bf68459cb6be901f28790d479d5d958164248976",
+            "status": "downloaded_private_identity_unconfirmed",
+            "bytes": 320784,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "identity_unconfirmed",
+              "page_count": 1,
+              "identityEvidence": "PDF 可解析；前3页未找到论文/补充材料身份标志，需人工核查"
+            }
+          },
+          {
+            "id": "pone.0363553.s003",
+            "label": "S3 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s003.pdf?md5=9d36cbb9a515cbaec5cc2771438a2f5c",
+            "license": "CC BY",
+            "sha256": "38816011c0eae5b7a55e9ffaa6ddc9c9091461fbe1948aab5248166b979f916b",
+            "status": "downloaded_private_identity_unconfirmed",
+            "bytes": 53082,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "identity_unconfirmed",
+              "page_count": 1,
+              "identityEvidence": "PDF 可解析；前3页未找到论文/补充材料身份标志，需人工核查"
+            }
+          },
+          {
+            "id": "pone.0363553.s004",
+            "label": "S4 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s004.pdf?md5=90cc354f2fd147e9e76f048f6b63e327",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s005",
+            "label": "S5 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s005.pdf?md5=91802b5ae5e4c21e20ac95608b18e175",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s006",
+            "label": "S6 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s006.pdf?md5=bfb9c10c828efd1b34a4252b134c8bbe",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s007",
+            "label": "S7 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s007.pdf?md5=60ea5b47625f7f5d48e4ca87e818ac18",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s008",
+            "label": "S8 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s008.pdf?md5=75cbdcf6dbf4b071ee670dc725ac883e",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s009",
+            "label": "S9 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s009.pdf?md5=ecf4c9c64ae04e25d4c3fa87881c6d8c",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s010",
+            "label": "S10 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s010.pdf?md5=025aaab7a58e8a4ab3e84d710a662708",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s011",
+            "label": "S11 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s011.pdf?md5=6b0572f4dfb51e536d13f86964dd7286",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s012",
+            "label": "S12 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s012.pdf?md5=808287ed0582d232e005c12d4d9a2b24",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s013",
+            "label": "S13 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s013.pdf?md5=16ec4a15ffa355a62b118dc73b763eb8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s014",
+            "label": "S14 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s014.pdf?md5=dd7a1e3d7ba4dfa90021778c9ff30c43",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s015",
+            "label": "S15 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s015.pdf?md5=49ba0588a3246b0d8474ea4a590d1432",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s016",
+            "label": "S16 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s016.pdf?md5=d260e377329ca8644a8db7043ec34b6a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s017",
+            "label": "S17 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s017.pdf?md5=759918c8fa33af63e261c54be6618198",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s018",
+            "label": "S18 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s018.pdf?md5=8ef7e7d61ad29f57a56186b7c8183b15",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s019",
+            "label": "S1 Data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s019.xlsx?md5=77f561d5095fedc74e4010abc9f1c3fd",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0363553.s020",
+            "label": "S2 Data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13803888.1/pone.0363553.s020.xlsx?md5=7b142eddfdc03bf2a14a0742f4fba8fc",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-11-30T10:42:45.703575+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Yuan Yang; Yi Chen; Pin Lan; Kechun Zhou"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "2.8",
+        "jcr": "Q2",
+        "cas": "综合性期刊3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-11-30T10:42:49Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-11-30T10:42:49Z",
+        "url": "https://openalex.org/W7239818638",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-11-30T10:42:49Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-11-30T10:42:49Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-01T10:42:49Z"
+        }
+      },
+      "selectionScore": {
+        "total": 45,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-11-30T10:44:05Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -269356,6 +270021,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-86fa4af484173a00": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -270974,7 +271645,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-11-29T09:37:31Z",
+  "generatedAt": "2026-11-30T10:44:06Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -271208,18 +271879,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-11-30T10:38:27Z",
-    "updatedAt": "2026-11-30T10:38:36Z",
+    "updatedAt": "2026-11-30T10:44:17Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 34,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 1,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
