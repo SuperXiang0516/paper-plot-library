@@ -202299,6 +202299,1375 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-9b703fa470413238",
+      "doi": "10.1038/s41586-026-10522-7",
+      "paper": "Human haematopoietic stem cells remember inflammatory stress.",
+      "journal": "Nature",
+      "date": "2026-05-27",
+      "year": "2026",
+      "pmcid": "PMC13345971",
+      "pmid": "42203882",
+      "paperURL": "https://doi.org/10.1038/s41586-026-10522-7",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "0028-0836",
+      "eissn": "1476-4687",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "multiomics",
+          "method_tool"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "44d667bcd748cd40c1cb99e0d2411a40da210eb2193e6a117a880b78199d60ae"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/PMC13345971.1.xml?md5=47876734d51501aa969fb15de0690296",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Modelling inflammatory response and recovery in human LT-HSC.a, CB LT-HSCs were subjected to scRNA-seq. Consensus NMF (cNMF) was performed on 3,381 cells. b–e, Projection of a cNMF transcriptional program of quiescence (NMF1; b) or inflammation (NMF2; d), as defined by GSEA enrichment (c,e, respectively). aHSC, activated HSC; FDR, false discovery rate; MyMegEry, myeloid-megakaryocyte-erythroid lineage potential; NES, normalized enrichment score; qHSC, quiescent HSC; UMAP, uniform manifold approximation and projection. f–j, NSG mice xenografted with CB-derived CD34+CD38− cells were challenged with TNF or LPS at either 6 weeks (g,h; n = 14 for the PBS and n = 15 for the TNF and LPS groups across 3 independent pools) or 20 weeks (i,j; n = 10 for the PBS and n = 12 for the TNF and LPS groups across 2 independent pools) post-transplant. Total human engraftment (g,i) and progenitors (h,j) 16 h after inflammatory challenge or vehicle were measured. IF, injected femur. k, Schematic of the inflammation–recovery xenograft models. l,m, Human engraftment (l) and progenitor composition (m) 18 weeks after a single challenge (n = 15 mice per group across 3 independent CB pools). n,o, Human engraftment (n) and progenitor composition (o) 10 weeks after repeated challenge (n = 13 mice in PBS and LPS groups, and n = 15 in the TNF group across 3 independent CB pools). p, Schematic of the secondary transplantation with limiting dilution of human leukocytes from repeat-challenged xenografts. BM, bone marrow; FACS, fluorescence-activated cell sorting; −Ms, mouse depletion. q,r, Stem cell frequency (f-Stem) estimates for p. Dashed lines and shaded regions show 95% confidence intervals for each group. s, Human engraftment from p transplanted with 300,000 hCD45+ cells (n = 12 for PBS and TNF groups and n = 11 for the LPS group across 3 independent pools). Engraftment data are presented as boxplots: quartiles indicate a line at the median; the whiskers show the range; individual points are per mouse; and the symbols reflect independent CB pools. Engraftment data were compared with pairwise two-sided Mann–Whitney tests, whereas chi-squared tests were used for stem cell frequencies; P < 0.1 is shown numerically, whereas P > 0.1 is not shown.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig1_HTML.jpg?md5=06736a6007d7e85d477aee4cef2ed832",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Identification of a human HSC subset with durable memory of inflammation after recovery in a xenograft model.a, Schematic outlining scMultiome profiling of HSPCs from inflammatory–recovery xenografts. b, UMAP of 27,492 HSPCs based on integrated RNA + ATAC embeddings from weighted nearest-neighbour (WNN) analysis. CLP, common lymphoid progenitor; EBMP, erythroid-basophil-megakaryocyte-biased progenitor; EryP, erythroid progenitor; MEP, megakaryocyte–erythroid progenitor; MkP, megakaryocyte progenitor; MPP-MyLy, myeloid-lymphoid-primed multipotent progenitors; pDC, plasmacytoid dendritic cells. c–f, Normalized enrichment (AUCell) scores of LT-HSC-specific gene (c) or chromatin (d) signatures, quiescent versus activated HSC signature (e) and a hallmark TNF-via-NF-κB signalling gene set (f) overlaid on the WNN UMAP and also depicted as boxplots (quartiles with median are indicated by a line, and whiskers show the range) for the indicated populations (n = 3,830 for HSC-I; n = 2,146 for HSC-II; n = 5,148 for LMPP-I; n = 539 for LMPP-II; n = 2,779 for MPP MyLy; and n = 2,317 for MPP-II). Statistical comparisons were made with two-sided Wilcoxon rank-sum tests. g, WNN UMAPs of HSPCs separated by treatment condition: PBS (n = 9,756), TNF (n = 8,785) or LPS (n = 8,951). h, Separability of HSC-I and HSC-II within each experimental condition using Augur. Each point represents the area under curve (AUC) of a random forest classifier trained to predict HSC-I versus HSC-II status from 150 subsamples of the data, summarized as a boxplot (the interquartile range with a line at the median and whiskers showing the range). A maximum AUC of 1, shown with a dashed horizontal line, indicates near-perfect separability. Distributions were compared using two-sided Wilcoxon rank-sum tests. LSI, latent semantic indexing. i–k, Differential transcription factor activity (SCENIC+) between TNF challenge versus PBS control, stratified by HSC subset. The coloured points in the volcano plots (i) have significance at FDR < 0.05 and 0.4 > AUC > 0.6. Transcription factors that met this criteria by both RNA and ATAC are coloured in red; the ‘(+)’ notation indicates positive correlation between chromatin accessibility and target expression. The mean scores for differentially enriched transcription factors by chromatin accessibility (j) or gene expression (k) are depicted for each condition and each HSC subset. NS, not significant. l–n, Differential transcription factor activity between LPS challenge versus PBS control, presented as in i–k.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig2_HTML.jpg?md5=f288bd752245019e5b3afac1ffd2ff03",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "assets/pmc13345971-2a798a5d942a6583.jpg",
+            "sha256": "2a798a5d942a65831fc7ae64ea9087e6f27803b394d98ff0b7b712c6f94c1f20",
+            "width": 721,
+            "height": 624,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "2a798a5d942a65831fc7ae64ea9087e6f27803b394d98ff0b7b712c6f94c1f20",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "HSC inflammatory memory is induced by severe infection and is upregulated with age and SCD.a, Experimental setup of scMultiome profiling of HSPCs from donors 2–4 months after severe COVID-19 infection, as well as ICU recovery controls and healthy donors50. b,c, Enrichment of the HSC-iM program within human HSCs (n = 490, n = 747 and n = 812 for healthy, ICU-control and ICU-COVID groups, respectively) from donors in a, scored on the basis of chromatin accessibility (b) and gene expression (c). The boxplots depict the interquartile range with a line at the median, and the whiskers show the range; data are compared using two-sided Wilcoxon rank-sum tests. d, Mean normalized expression of 20 DEGs comprising a post-COVID HSC signature upregulated in HSCs from ICU-COVID donors compared with healthy controls and ICU-controls at FDR < 0.05. e, Projection of the post-COVID HSC signature onto the xenograft scMultiome. The area under the receiver-operator curve (AUROC) score for discriminatory power between HSC-I and HSC-iM is also shown. f, GSEA results depicting HSC-iM gene expression program enrichment in differential expression results between five separate comparisons of older-age (60–90 years) or middle-aged (40–60 years) versus young adult (aged 18–40 years) human HSCs. g, GSEA results depicting enrichment of individual aged HSC signatures from datasets in f in xenograft HSC-iM versus HSC-I. The y axis is as in f. h, Human HSC ageing datasets from f were integrated to derive a 37-gene aged HSC-specific meta-signature, which was scored in the xenograft scMultiome. The AUROC score for discriminatory power between HSC-I and HSC-iM is indicated. i, GSEA results depicting enrichment of HSC-I and HSC-iM signatures in patients with SCD versus healthy donors.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig3_HTML.jpg?md5=c063ed4f90d2b3b5f0df1d08553dd8eb",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "assets/pmc13345971-1780cd5eec799b42.jpg",
+            "sha256": "1780cd5eec799b426ec87592551a6eb7b45e36587adb4d9d135011250eae4bfa",
+            "width": 722,
+            "height": 376,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "1780cd5eec799b426ec87592551a6eb7b45e36587adb4d9d135011250eae4bfa",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "CH mutations preferentially affect HSC-iM to promote differentiation.a, TARGET-seq+ dataset of bone marrow HSPCs. b, UMAP of 8,059 HSPCs from donors in a. c,d, Xenograft HSC-I and HSC-iM program enrichment in bone marrow HSPCs (c) and vice versa (d). The AUROC score between populations is shown. e, Volcano plot of common DEGs between xenograft (HSC-iM versus HSC-I) and bone marrow (HSC2 versus HSC1) datasets. For each gene, the average log2-transformed fold change and the least significant FDR-corrected P value was used. Discordant DEGs were not plotted. f, Pearson correlation between HSC-iM program enrichment within HSCs and age (n = 13 donors); P values were derived from a two-sided t-distribution. g, HSC-I and HSC-iM program enrichment by GSEA between control, CH-WT and CH-mutant HSC–MPPs, after adjusting for multiple covariates. h, Pearson correlation between HSC-iM program enrichment and mutant cell fraction in mononuclear cells (MNCs); P values were derived from a two-sided t-distribution. i,j Differential expression analysis between CH-mutant and CH-WT cells within HSC1/HSC-I or HSC2/HSC-iM populations (i); significant (FDR < 0.05; the cut-off is shown as a horizontal dashed line) DEGs (j) are coloured. k, Proportion of HSC2/HSC-iM versus HSC1/HSC-I within each bone marrow sample. l, Relative abundance of HSPC populations among WT cells from HSC-I-dominant and HSC-iM-dominant hierarchies (n = 6 and n = 4 samples, respectively), normalized to HSC–MPP abundance. Data are presented as mean ± s.e.m. Data were compared using a two-sided Wilcoxon rank-sum test. m, Effect of DNMT3A and TET2 mutations on lineage commitment within HSC-I-dominant and HSC-iM-dominant hierarchies. Pseudotime distributions are shown for each population along myeloid differentiation, and for CH-WT and CH-mutant cells from HSC-I-dominant (n = 1,576 WT, n = 125 DNMT3A mutant and n = 61 TET2 mutant) and HSC-iM-dominant (n = 596 WT, n = 202 DNMT3A mutant and n = 290 TET2 mutant) hierarchies. The boxplots display the median and interquartile range. Holm–Bonferroni-adjusted P values were calculated by likelihood ratio tests of a linear mixed model accounting for sample effects.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig4_HTML.jpg?md5=00526819954cbc1d319e5cfcf88d6c04",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Transmission of inflammatory memory programs from HSC-iM to downstream progeny.a, Schematic outlining differential expression (DE) analysis between HSC-I-dominant and HSC-iM-dominant hierarchies within cell types at various stages of differentiation. Schematic created in BioRender; Zeng, A. https://biorender.com/rdr5wvf (2026). b, Number of DEGs between HSC-I-dominant and HSC-iM-dominant hierarchies within each cell type. c, GSEA results depicting enrichment of HSC and hallmark signatures in HSC-iM-dominant versus HSC-I-dominant hierarchies within each cell type along myeloid differentiation. Positive enrichment scores indicate enrichment in cells from HSC-iM-dominant hierarchies. d, Schematic depicting sorting of committed progenitor and myeloid compartments from the xenograft model for scRNA-seq. e,f, UMAPs of CD34+CD38+ progenitors (e) and CD33+ myeloid cells (f). ASDC, AXL+SIGLEC6+ dendritic cells; cDC, conventional dendritic cells; DCP, dendritic cell progenitors; EoBasoMast, eosinophils, basophils and/or mast cells; MkEP, megakaryocyte–erythrocyte progenitors; MkP, megakaryocyte progenitors; MLP, multi-lymphoid progenitors; MP, myeloid progenitors; Mono, monocytes; pDCP, plasmacytoid dendritic cell progenitors; ProMono, promonocytes. g, UMAPs of HSPC, progenitor and myeloid cells depicting distribution of HSC-iM-dominant and HSC-I-dominant genetic clades. h, GSEA results depicting enrichment of HSC and hallmark signatures in differential expression results between HSC-iM-dominant genetic clades versus HSC-I-dominant genetic clades within HSPCs, downstream progenitors and myeloid populations. Positive enrichment scores indicate enrichment in HSC-iM-dominant genetic clades. i, Schematic depicting the calculation of the modified IRS using six blood parameters and the stratification scheme of the Ontario Health Study scRNA-seq cohort by age and IRS. MCHC, mean corpuscular haemoglobin concentration; MCV, mean corpuscular volume; RDWCV, red cell distribution width-coefficient of variation; WBC, white blood cells. j, Prediction of low or high IRS using HSC-I and HSC-iM program scores in mature cell pseudobulks using generalized linear models, corrected for batch, sex and age. NK, natural killer.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig5_HTML.jpg?md5=826c204436007cb7e0c7e6cbe369fdf4",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Extended Data Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Validation and characterization of inflammatory programs from CB HSPCs.a,b, Density plot of cells mapped onto BoneMarrowMap. c, Enrichment of cNMF programs on a UMAP embedding of CB HSC/MPPs, spanning NMF1: Quiescence, NMF2: Cycle Priming, NMF3: MPP-MyLy, NMF4: MPP-MkEry, NMF5: Inflammation, and NMF6: Unknown. d,e, CB HSC/MPP annotations pertaining to cell type (d) and donor (e). f, Key pathways significant in cNMF programs defined on the CB scMultiome HSC/MPPs and LT- HSC scRNA-seq. g,h, GSEA pathway enrichment for CB scMultiome NMF signatures NMF1: Quiescence (g) and NMF5: Inflammation (h). i, Schematic outlining TF motif enrichment analysis among differentially accessible regions specific to cells that pass a threshold for the CB scMultiome NMF5: Inflammation program. j, Top motifs in cells enriched with the NMF5: Inflammation program in the CB scMultiome. k, Two candidate motifs from the AP-1 and NFkB family. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig6_ESM.jpg?md5=845b327c2721f4e89ea5a65c1ff26153",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Extended Data Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Recovery and lineage distribution in human HSC grafts after acute and repeated inflammatory challenges.a, Effect of acute inflammatory challenge in xenografts 6 weeks post-transplant on human CD45+ cells and CD34+ progenitors in non-injected bone marrow (BM) 16 h after administration (n = 14 for the PBS group and n = 15 for the hTNF and LPS groups across 3 independent CB pools). b, Effect of acute inflammatory challenge of xenografts 20 weeks post-transplant on human cells and progenitors in non-injected BM 16 h after administration (n = 10 for the PBS group and n = 12 for the hTNF and LPS groups across 2 independent CB pools). c, Proportion of human B cell (CD19+) versus myeloid (CD33+) composition in injected or non-injected BM of mice in (a). d, Proportion of human B cell versus myeloid composition in injected or non-injected BM of mice in (b). e,f, Blood plasma from xenografted mice (n = 5 mice per group transplanted with 1 CB pool) was sampled 6 weeks post-transplant before and after an acute challenge with LPS or PBS control, and a panel of human (23) and mouse (18) cytokines was measured using a multiplex assay. Data for a subset of human cytokines in individual mice is shown as individual dots with lines connecting levels from matching mice in (e); the dashed horizontal line shows the lower detection limit. Data for the full panel is shown as a heatmap in (f). g, Human engraftment and progenitor composition in non-injected BM 18 weeks after a single inflammatory challenge (n = 15 mice per group across 3 independent CB pools). h, Proportion of human B cell versus myeloid versus T/NK cell (CD3+ and CD56+, respectively) composition in injected or non-injected BM of mice from (g). i, Experimental schematic for secondary transplantation of single-challenged xenografts with limiting dilution. j, Stem cell frequency estimates calculated for secondary transplants in (i). No significant differences were found by chi-squared tests. k, Proportion of engrafted human cells in cohorts from (i) transplanted with 300,000 hCD45+ cells (n = 11 for the PBS group and n = 12 for the TNF and LPS groups across 3 independent CB pools). l, Human engraftment and progenitor composition in non-injected BM 10 weeks after repeated inflammatory challenge (n = 13 mice in PBS and LPS groups, and n = 15 in the TNF group across 3 independent CB pools). m, Proportion of human B cell versus myeloid versus T cell composition in injected or non-injected BM of mice from (l). n, T cells from repeated challenge and 10w recovery xenografts were expanded in culture and T cell receptor (TCR) repertoire was evaluated by CapTCR-seq. o,p, Live cell counts (o) were determined via trypan blue exclusion at the indicated time points. Shannon’s diversity index (p) was calculated for the unique sequences obtained for the three indicated TCR genes. Each point/symbol reflects data obtained from pooled T cells (n = 3 pools) from a group of mice engrafted with different CB pools. q, Schematic for xenograft model of recovery from repeated (2 weeks and 10 weeks) acute inflammatory challenge in NSGW41 mice. r, Engraftment of total human cells - calculated by combining CD45+ and GlyA+ proportions - in injected and non-injected BM from repeat-challenged NSGW41 xenografts (n = 11, n = 14 and n = 15 mice in the PBS, TNF and LPS groups, respectively, across 3 independent CB pools). s,t, Proportion of CD34 + CD19 − CD33− progenitors (s), or lineage composition by myeloid (CD33+), B (CD19+), NK (CD56+) and T (CD3+) cells (t), in injected and non-injected BM from xenografts in (r). All engraftment data is presented as box plots with a line at the median, boxes showing quartiles and error bars showing range. Individual points show data for each animal used in the study, and different symbols reflect different CB pools. Stacked bar plots for B/T/NK/Myeloid proportions represent median composition from the same experiments, and error bars reflect interquartile range. All xenograft data were compared using pairwise two-sided Mann-Whitney tests. Data for cytokines pre- and post-challenge with LPS were compared using two-sided paired-ratio t tests; *** p < 0.001, ** p < 0.01, * p < 0.05 and p > 0.05 is not shown. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig7_ESM.jpg?md5=aeeac5affa16f9ec702f8a2c98d2a16c",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Extended Data Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Cell type characterization of repeated challenge CB xenograft scMultiome profiles.a, Projection results of snRNA-seq from CD45 + CD34 + CD38 − CD45RA− cells profiled by scMultiome, sorted from 20-week cord blood xenografts in the setting of repeated inflammatory challenge and recovery. b, 7,507 CB xenograft cells identified as HSCs by reference map projection (a) of xenografted cells. c, UMAP embedding for xenografted HSPCs based on gene expression. d, Normalized expression of marker genes specific to HSC or LMPP. e,f, Value of gene expression principal component 1 (PC1) overlaid on the WNN UMAP embedding (e) and depicted as boxplots (interquartile range with a line at the median and whiskers show minimum and maximum values) for HSC (n = 3,830), MPP (n = 2,779), LMPP (n = 5,148), and HSC-II (n = 2,146), MPP-II (n = 2,317), LMPP-II (n = 539) populations (f). Statistical comparisons are made with two-sided Wilcoxon rank sum tests. g,h, Normalized enrichment score (AUCell) of a signature of multipotent human HSC compared to myelo-lymphoid lineage restricted human HSC. Enrichment is shown on the WNN UMAP embedding (g) and depicted as boxplots (h), displayed and compared as in (f). i, Confusion matrix depicting the final cell types assigned by focused RNA + ATAC-based clustering (columns) with projected cell types based on reference gene expression profiles from BoneMarrowMap (rows); proportions are normalized by column. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig8_ESM.jpg?md5=21afa7c4ef64351f032d3cf20def65b1",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Extended Data Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Epigenetic and transcriptional characterization of HSC-I and HSC-II.a,b, Differentially expressed (DE) genes between HSC-II and HSC-I, identified through pseudo-bulk analysis. c, Normalized expression of top HSC-I and HSC-II markers within HSC, MPP, LMPP subsets. d,e, Normalized enrichment score of the TGF-β signaling pathway across HSC (HSC-I n = 3,830; HSC-II n = 2,146), MPP (MPP-MyLy n = 2,779; MPP-II n = 2,317), and LMPP (LMPP-I n = 5,148; LMPP-II n = 539) subsets (d) and on the WNN UMAP embedding (e). Boxplots show interquartile range with a line at the median and whiskers show minimum and maximum values; statistical comparisons were made with two-sided Wilcoxon rank sum tests. f-i, Enrichment of transcription factor (TF) activity in HSC-I or HSC-II based on target chromatin accessibility and gene expression inferred using SCENIC+. TFs in rows are matched in both heatmaps (f). Top regulators for each HSC state are also indicated. TF regulatory networks (g) specific to either HSC-I or HSC-II are shown; colored boxes indicate TFs with significant enrichment by both target gene expression and target chromatin accessibility. Regulation strength between TFs is represented by edge width. TF activity, namely TF RNA expression and chromatin- and gene-based eRegulon scores for NFKB1, JUNB, FOSL2 and MAFF (h) are overlaid on xenograft WNN UMAPs. AUROC scores for discriminatory power between HSC-I and HSC-II are also shown for each TF activity. Examples of chromatin regions along select HSC-iM marker genes for which cis-regulatory relationships could be inferred are shown (i). The expression of these genes in HSC-I and HSC-iM are shown as violin plots on the right-hand side. Chromatin accessibility in the vicinity of each gene is visualized for the HSC-I and HSC-iM populations. Differentially accessible peaks at FDR < 0.01 are highlighted with yellow bands. Peaks containing AP1 motifs are also indicated in each plot. Finally, Peak-to-Gene linkages from Signac are shown, which infer cis-regulatory relationships between chromatin peaks and target gene expression. j, Human and mouse cytokines were measured using a multiplex assay in blood plasma from a subset (n = 9 mice in PBS and LPS groups, and n = 10 in the TNF group across 2 independent CB pools) of the xenografted mice that recovered from TNF, LPS or PBS control repeat challenge. Results are summarized as a heatmap showing fold-changes compared to the PBS group. Data were compared using pairwise two-sided Mann-Whitney tests, *** p < 0.001, ** p < 0.01, * p < 0.05 and p > 0.05 is not marked. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig9_ESM.jpg?md5=ec86180ddbd53defe0d51452884de526",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig10",
+            "label": "Extended Data Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Shared features between inflammatory memory in HSC-iM and immune memory in T-cells.a,b, Enrichment of HSC-iM (a) vs HSC-I (b) programs in mouse HSCs (LSK + CD150 +) treated with intravenous BCG vaccine or PBS (n = 4 mice/group). Enrichment scores were calculated in bulk RNA-seq data by GSVA. Human marker gene names were converted to mouse orthologs using the babelgene R package. Boxplots show interquartile range with a line at the median and whiskers showing range. Statistical comparisons were made with two-sided Wilcoxon rank sum tests. c,d, Enrichment of HSC-iM (c) vs HSC-I (d) programs within HSC/MPPs (CD34 + CD38 − CD45RA−) from human volunteers receiving either a BCG vaccine (n = 15 participants) or placebo (n = 5 participants). Samples were collected pre-vaccination and day 90 post-vaccination. Enrichment scores were calculated in bulk RNA-seq data by GSVA. Data are shown and compared as in (a,b). e,f, Enrichment of a mouse HSC BCG signature consisting of 490 genes, converted to human orthologs using the babelgene R package (e), and of a human HSC/MPP BCG vaccination signature consisting of 206 genes (f) is projected onto the xenograft scMultiome dataset. Enrichment scores were calculated in scRNA-seq data by AUCell. AUROC for separability between HSC-I and HSC-iM is shown. g, Pearson correlation of TF motif enrichment among differentially accessible regions (DARs) specific to memory T cells from Akondy et al.47 vs in HSC-iM; p-value is derived from a two-sided t-distribution. h,i, Enrichment of chromatin accessibility-based (h) or transcript-based (i) programs specific to HSC-iM (vs HSC-I) was evaluated within human T cell subsets; n = 12, n = 8 and n = 3 donors were subjected to ATACseq, shown in (h), and n = 6, n = 3 and n = 5 to RNAseq, shown in (i) for Naïve, Effector and memory T, respectively. Data are shown and compared as in (a,b). j, Scoring of a CD8 long-term T cell memory signature in xenograft scMultiome data. AUROC score for discriminatory power between HSC-I and HSC-iM is also shown. k,l, Enrichment scores of a TNF-specific (vs PBS) program (23 genes) (k) or LPS-specific program (177 genes) (l) from HSC-iM in functionally-defined CD8 T cell subsets, quantified by GSVA. Data are presented and compared as in (a,b), and number of donors are as in (i). m, Integrated UMAP embedding of human PBMC CITE-seq from Hao et al.49, incorporating gene expression and immunophenotype. Only Naïve, Central Memory T (TCM), and Effector Memory T (TEM) CD4 and CD8 T cells are shown. n, HSC-iM program enrichment in human T cell data, represented by the scaled AUCell enrichment score. o, HSC-iM program enrichment in human T cell subsets at the level of individual donors (n = 8). Scaled AUCell enrichment scores were averaged across cells in each subset within each human donor; subsets from each donor are connected by a line. Boxplots are as in (a,b); data were compared using two-sided paired Student’s t-tests. p, GSEA results depicting HSC program enrichment in differential expression results between memory and Naïve T cells, utilizing pseudo-bulk profiles and adjusting for donor ID as a covariate. Positive scores indicate enrichment in memory T cell subsets compared to Naïve. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig10_ESM.jpg?md5=60d5e2ff2d1eabcb3ad69439edd0898c",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Extended Data Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Identification of HSC-iM within HSCs following severe COVID-19 illness, across ageing, and in sickle cell patients.a, GSEA results depicting enrichment of HSC-I- and HSC-iM-specific gene expression programs in HSCs from Healthy Controls, ICU Controls, and Severe COVID-19 Recovery. b, Benchmarking of GSEA results from HSC-iM and HSC-I programs against signatures from MSigDB, totaling 8,314 gene sets. The enrichment rank of the HSC-iM program is depicted in the top right corner of each comparison. c, GSEA results depicting HSC-I gene expression program enrichment in differential expression results between five separate comparisons of older aged (OA) and middle aged (MA) vs young adult (YA) human HSC. d,e, ChromVAR enrichment scores of accessible chromatin peaks specific to HSC-iM (d) and HSC-I (e) subsets in scATAC-seq from YA (n = 2,531 cells), MA (n = 1,273 cells), and OA (n = 2,828 cells) HSCs within the in-house BM scMultiome dataset. Boxplots depict interquartile range with a line at the median and whiskers show range; data are compared using two-sided Wilcoxon rank-sum tests. f, GSEA enrichment of HSC programs and hallmark pathways in ageing HSCs compared to HSCs from young adults. g, Benchmarking of GSEA results comparing HSC-iM and HSC-I program enrichment against signatures from MSigDB, totaling 8,314 gene sets. The enrichment rank of the HSC-iM program is depicted in the top right corner of each comparison. h, Expression profile of 37 shared genes commonly upregulated in aged HSCs through meta-analysis of independent HSC ageing datasets. Each column is a pseudo-bulk profile of HSCs within an individual donor from each ageing study. i, Expression of 37 shared HSC ageing genes within HSC-I and HSC-iM in each treatment condition. j, Enrichment scores of the 37-gene HSC ageing meta-signature between HSC-I and HSC-iM, stratified by treatment condition. k,l, Density plots depicting HSC-iM (k) or HSC-I (l) program enrichment scored by AUCell in healthy donors and patients with sickle cell disease. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig11_ESM.jpg?md5=233e9e491f1db9bf257f3b2ea647f173",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Extended Data Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Identification of HSC-iM within human bone marrow samples with clonal hematopoiesis.a, Enrichment of the HSC-iM program within the HSC1 (n = 1,701 cells) and HSC2 (n = 2,150 cells) populations identified in the TARGET-seq+ dataset of CH and non-CH donors. Boxplots display the median and interquartile range. Statistical comparisons were made using two-sided Wilcoxon rank sum tests. b,c Benchmarking of GSEA results from differential expression comparisons of HSC/MPPs between CH-WT versus Control (b) and CH-mutant versus Control (c) after adjusting for multiple covariates. Enrichment scores for HSC-iM and HSC-I programs were compared against signatures from MSigDB, totaling 8,314 gene sets. The enrichment rank of the HSC-iM program is depicted in the top right corner of each comparison. Results are faceted by CH mutation type. d, Differential expression of regulons (with FDR < 0.1) between CH-WT HSCs and HSCs from non-CH donors, performed by linear mixed model adjusting for donor ID, donor age, donor sex, and FACS sort batch. Each column represents a pseudo-bulk from one donor. Donors are annotated with their CH status, driver mutation, the clone size in bulk BM sequencing and their age. e, Differentially expressed genes (DEGs) between CH-WT HSCs from 9 donors and control HSCs from 4 non-CH donors, performed by ‘dream’ linear mixed model adjusting for donor ID, donor age, donor sex, and FACS sort batch. Significant genes were called with FDR < 0.05 and log2FC > 0.5. DEGs in the HSC-iM program are labeled. f, Enrichment of the CH-WT HSC versus Control HSC signature from (e) within the xenograft scMultiome dataset. Enrichment scores were calculated in scRNA-seq data by AUCell. g, GSEA of HSC-iM in acute myeloid leukemia samples (n = 91) stratified by subtype compared to healthy controls (n = 16). h, Number of differentially expressed genes between CH-mutant and CH-WT cells within the HSC1 and HSC2 clusters. Significant genes were called with FDR < 0.05. i, Number of differentially expressed regulons between CH-mutant and CH-WT cells within the HSC1 and HSC2 clusters. TF activity was inferred by SCENIC. j, Ratio of HSC2/HSC-iM to HSC1/HSC-I cells in donors with (n = 9) or without (n = 4) CH. Boxplots display the median and interquartile range and whiskers show range. Statistical comparison was made using a two-sided Student’s t-test. k, GSEA results depicting enrichment of HSC programs and hallmark signatures in each cell type between HSC2/HSC-iM-dominant hierarchies vs HSC1/HSC-I-dominant hierarchies. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig12_ESM.jpg?md5=ec51c3d3822c5f4a5b6d19cf8a50f9eb",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig13",
+            "label": "Extended Data Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Hematopoietic output from human bone marrow HSPCs in an inflammation recovery model.a, Schematic for modeling inflammatory challenge with TNF in the NSG-SGM3 mouse model. b, Human engraftment from a single CB donor (80,000 cells injected/mouse) is decreased following repeated TNF challenge (n = 5 mice) compared to PBS controls (n = 3 mice) at 12w post-transplant. Bars depict median and error bars show interquartile range; data were compared with a two-sided Mann-Whitney test. c, Human engraftment after CD34+ HSPCs from bone marrow of 5 individuals with and without CH mutations at 12w post-transplant where the HSC-I and HSC-iM composition was known (NOC072: 77,500 cells/mouse, n = 3 mice/group; NOC108: 55,800 cells injected/mouse, n = 3 mice/group; NOC131: 90,600 cells/mouse, n = 4 mice/group; NOC031: 80,600 cells/mouse, n = 4 mice/group; NOC117: 55,800 cells/mouse, n = 3 mice/group). Bars depict median and error bars show interquartile range. Data were compared using a Kruskal-Wallis test with donor-wise treatment pairs preselected for posthoc comparison using an uncorrected Dunn’s test; p < 0.1 is shown. d, Strategy for integrating the 8,301 cells (CD34+ HSPCs and CD33+ myeloid cells) isolated from xenografts in (c) with 13,944 primary HSPCs from the original TARGET-seq+ dataset to allow inference of HSC-I vs HSC-iM origin (See Supplementary Note 3 for the complete methods and QC). e, UMAP plots generated using HSC-I vs HSC-iM trajectory genes showing enrichment of the HSC-I and HSC-iM gene programs. f, UMAP showing cell type annotations of HSPCs and monocytic lineage cells used for subclustering with HSC-I vs HSC-iM trajectory genes. g, UMAP showing annotation of the inferred HSC origin of cells from primary BM and xenograft BM. h, Proportion of HSC-I vs HSC-iM-derived cells within the HSCs at homeostasis and within the CD34+ HSPCs isolated from xenograft recipients treated with PBS or TNF. i, Abundance of monocytic cells (Late GMP, ProMono, and Monocytes) relative to early HSPC populations among HSC-I vs HSC-iM-derived cells, calculated as shown in the schematic, in the xenograft BM samples treated with either PBS or TNF. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig13_ESM.jpg?md5=bd8487d1028543d7009a62b6c12a1592",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig14",
+            "label": "Extended Data Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Identification of polymorphism-based genetic clades within human cells from xenografts.a,b Barplots depicting the proportion of cells derived from HSC-iM or HSC-I (a), or mice treated with PBS, TNF, and LPS (b) in each genetic clade. c, Density plot of predicted pseudotime within HSC-I and HSC-iM derived progeny. Shaded area indicates 95% confidence interval. d-f, Stacked barplots depicting the proportions of cell types in HSC-iM-dominant, HSC-I-dominant, and non-specific genetic clades within CD34 + CD38 − CD45RA − HSPC (d), CD34 + CD38+ Progenitors (e), and CD33+ (f) datasets. g-i, Proportion of each indicated cell type in HSC-I-dominant, non-specified and HSC-iM-dominant clades for HSPCs (g), Progenitors (h) and myeloid (i) subpopulations. Simple linear regression was used to evaluate differences in proportions within genetic clades, with p-values derived from a two-sided uncorrected Student’s t-test with unequal sample size. Boxes represent the interquartile range, center lines indicate median, whiskers extend to 1.5x interquartile range. Points denote proportions from individual clades (n = 9 HSC-I- and n = 3 HSC-iM-dominant, and n = 3 non-specified) within individual conditions (PBS, TNF, LPS) shown with different symbols; total points equally distributed across conditions are n = 27 for HSC-I-dominant, n = 9 for HSC-iM-dominant, and n = 9 for non-specified in HSC/MPP, MLP, MPs, Small Pre-B and cDC2. Some clades do not have enough cells in certain conditions, so proportions were computed with variable numbers of HSC-I-dominant clades (n = 27 for DCPs, n = 26 for LMPP, GMP, Cycling Progenitors, Early ProMono, n = 25 for Large Pre-B, Late ProMono, n = 24 for CD14 Mono, cDC1, and n = 21 for CLP), HSC-iM-dominant clades (n = 9 for LMPP, Large Pre-B, Early ProMono, Late ProMono, n = 7 for DCPs, n = 6 for GMP, n = 5 for Cycling Progenitors, n = 4 for CD14 Mono, cDC1, and n = 3 for CLP), and non-specified clades (n = 9 for all cell types). Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig14_ESM.jpg?md5=9c01ed4cc74735b55d3447bc7dee9ee5",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig15",
+            "label": "Extended Data Fig. 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Transmission of HSC-iM programs to monocytes.a, GSEA of HSC-iM and HSC-I programs alongside other inflammatory signaling pathways in CD14+ monocytes following severe COVID infection (ICU-COVID) in comparison to healthy controls and ICU-recovery controls. b, Schematic for relating HSC-iM program strength in HSCs with transcriptional features of downstream monocytes. Genes were ranked by test statistic from differential expression using HSC-iM program enrichment among HSCs as a continuous variable. Schematic created in BioRender; Zeng, A. https://biorender.com/rdr5wvf (2026). c, GSEA of signatures and pathways along monocyte transcriptomes from the analysis of the association between HSC-iM program strength in HSCs with transcriptional features of downstream monocytes across donors from BoneMarrowMap (n = 32 donors) and mtDNA-defined clones (n = 213 clones from n = 13 donors). Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_Fig15_ESM.jpg?md5=8936a379b54e155ef39aedb0f4e714f2",
+            "articleURL": "https://doi.org/10.1038/s41586-026-10522-7",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al.. Human haematopoietic stem cells remember inflammatory stress.. DOI: 10.1038/s41586-026-10522-7. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM1_ESM.pdf?md5=3fc4fc16145e86dc66604aec63cb277b",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM2_ESM.pdf?md5=c18ae2a821a1de5b372584a382197c21",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "ValueError"
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM3_ESM.xlsx?md5=4b502a3f5220075bf094df254d4607fe",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM4_ESM.pdf?md5=30408fb9aef8f5b77c05bc12eeec072b",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM5_ESM.xlsx?md5=9614a01366cd84c1b7efcdedc7676cd1",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM6_ESM.xlsx?md5=1a2995cc6e859f84769451af6b8555aa",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM7_ESM.xlsx?md5=009f3b0edc0a67040b0a907a0b304b80",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM8",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM8_ESM.xlsx?md5=31874b6c4f093bfb32ec0114cc0d01b1",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM9",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM9_ESM.xlsx?md5=90699370fe429b30fd7673fa66d5e9cd",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM10",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM10_ESM.xlsx?md5=15f2df8bacd8e1ebec68ab8b4f26ffcd",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM11",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM11_ESM.xlsx?md5=edecac65bb806726d00590c31715ef7d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM12",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM12_ESM.xlsx?md5=4b5389a656079f8c66d1d4eff7c330a8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM13",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM13_ESM.xlsx?md5=0a7e8d456f10c62db5180e3e41756444",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM14",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM14_ESM.xlsx?md5=0f635653c434708501c2c5a516fd97a8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM15",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM15_ESM.xlsx?md5=b0b92c371f3c874155cc7d02bf422b75",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM16",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM16_ESM.xlsx?md5=35c4981fafe07a859dad834db9e50a0a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM17",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM17_ESM.xlsx?md5=9b366f82a652e3b66b4d6a41ee9f67ee",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM18",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM18_ESM.xlsx?md5=46357a1bedaafb78b61d2a157d444eaf",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM19",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13345971.1/41586_2026_10522_MOESM19_ESM.xlsx?md5=5d252a2c49e3b288933d7bbc8a1d0b25",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-11-30T10:49:55.500727+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Andy G. X. Zeng; Murtaza S. Nagree; Niels Asger Jakobsen; Sayyam Shah; Angelica Varesi; Jasmine Ryu Won Kang; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "56.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-11-30T10:49:59Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-11-30T10:49:59Z",
+        "url": "https://openalex.org/W7162495308",
+        "cited_by_count": 52,
+        "fwci": 91.4542,
+        "citation_normalized_percentile": 0.99973894,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "differential",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-11-30T10:49:59Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-11-30T10:49:59Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-01T10:49:59Z"
+        }
+      },
+      "selectionScore": {
+        "total": 66.9986947,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 4.9986947,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-11-30T10:52:06Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-8c3af84107a6c10f",
+      "paper": "Cross-Cohort Transcriptomic Assessment of &lt;i&gt;PRSS33&lt;/i&gt; in Age-Related Macular Degeneration with Exploratory Chromatin-Accessibility Evidence.",
+      "doi": "10.3390/genes17111475",
+      "journal": "Genes",
+      "date": "2026-11-20",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.3390/genes17111475",
+      "pmcid": "PMC13802961",
+      "pmid": "43089470",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2073-4425",
+      "eissn": "2073-4425",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-11-30",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "omics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "c23e4e3464c41f4882305d9f37ce6d3b6bfb4d27a9c144acf1a9b7fe011c34df"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13802961.1/PMC13802961.1.xml?md5=5034b91883e0815055ccf23dbdfdce20",
+        "figures": [
+          {
+            "id": "genes-17-01475-f001",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Study overview and candidate discovery. (A) Discovery in GSE135092, external expression assessment in GSE29801, and sensitivity and internal modeling analyses. (B) PCA of the 131 discovery samples. (C) Volcano plot based on the discovery thresholds; the dashed vertical line indicates log2 fold change = 0. (D) Original overlap of DEGs and three machine-learning selection methods, yielding 17 candidates.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13802961.1/genes-17-01475-g001.webp?md5=b72ef3dd4e09288ad67589c20025b917",
+            "articleURL": "https://doi.org/10.3390/genes17111475",
+            "asset": "assets/pmc13802961-7a6c332217d460c9.webp",
+            "sha256": "7a6c332217d460c907a99c8ca8a1f8b896182f21b4cc4ab7c3ead4c65c5c54c3",
+            "width": 1599,
+            "height": 864,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaotong Xu; Nianen Liu; Weihong Yu. Cross-Cohort Transcriptomic Assessment of &lt;i&gt;PRSS33&lt;/i&gt; in Age-Related Macular Degeneration with Exploratory Chromatin-Accessibility Evidence.. DOI: 10.3390/genes17111475. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "7a6c332217d460c907a99c8ca8a1f8b896182f21b4cc4ab7c3ead4c65c5c54c3",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "genes-17-01475-f002",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "External expression assessment, internal model evaluation and sensitivity analyses. (A) Probe coverage of the 17 candidate genes in GSE29801: ten are evaluable; seven are not evaluable. (B) GSE29801 single-gene ROC curves, with AUC 0.641 for CHIT1 and 0.653 for PRSS33 (rounded in the panel). No ROC p values or confidence intervals were available in the recorded results. The dashed diagonal line represents the reference line for random classification (AUC = 0.5). (C) Mean ROC-AUC and SD across ten outer-repeat estimates from the 5 × 10 nested cross-validation in GSE135092; these are internal sample-level results. (D) Selected BH-FDR results for PRSS33 and CHIT1 across discovery and sensitivity subsets.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13802961.1/genes-17-01475-g002.webp?md5=148d56a8c0b1130e52a0477a28a90ea4",
+            "articleURL": "https://doi.org/10.3390/genes17111475",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaotong Xu; Nianen Liu; Weihong Yu. Cross-Cohort Transcriptomic Assessment of &lt;i&gt;PRSS33&lt;/i&gt; in Age-Related Macular Degeneration with Exploratory Chromatin-Accessibility Evidence.. DOI: 10.3390/genes17111475. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "genes-17-01475-f003",
+            "label": "Figure 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Coexpression, pathways and descriptive single-cell detection. (A) Coexpression counts after target-wise BH adjustment: PRSS33, 474 positive and 39 negative associations (total of 513); CHIT1, three positive and no negative associations (total of three). (B) Representative-gene expression heatmap. (C) Pathway-enrichment summary. (D) UMAP showing 39,326 cells classified using marker-gene scores. (E) Feature plots showing all-cell detection fractions of approximately 0.19% for CHIT1 and 0.29% for PRSS33. In the marker-score-inferred RPE group (n = 21,229), the corresponding detection fractions were 0.160% and 0.528%. Cell categories were inferred using marker-gene scores, and all-cell and inferred RPE detection fractions were calculated using different denominators.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13802961.1/genes-17-01475-g003.webp?md5=19779ebe01ca51fea67388e634e7c9db",
+            "articleURL": "https://doi.org/10.3390/genes17111475",
+            "asset": "assets/pmc13802961-dc631f93e9f3134d.webp",
+            "sha256": "dc631f93e9f3134d3fadea5121333f5325c953d66bf750dc92e1739fb68aebfd",
+            "width": 1600,
+            "height": 920,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaotong Xu; Nianen Liu; Weihong Yu. Cross-Cohort Transcriptomic Assessment of &lt;i&gt;PRSS33&lt;/i&gt; in Age-Related Macular Degeneration with Exploratory Chromatin-Accessibility Evidence.. DOI: 10.3390/genes17111475. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "dc631f93e9f3134d3fadea5121333f5325c953d66bf750dc92e1739fb68aebfd",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "genes-17-01475-f004",
+            "label": "Figure 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "PRSS33-proximal ATAC-seq differential accessibility. (A) Schematic GRCh38 positions of the negative-strand PRSS33 TSS (chr16:2,787,560), E62 (chr16:2,776,781–2,778,234; nearest-edge distance 9326 bp) and E100 (chr16:3,234,687–3,235,620; nearest-edge distance 447,127 bp). E62 is downstream and E100 upstream in the transcriptional orientation. (B) Sorted negative disease-stage coefficients from 112 PRSS33-window peaks selected from the complete 49,217-peak table; 89 reached FDR < 0.05. (C) E62 and E100 were negative FDR-significant DARs.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13802961.1/genes-17-01475-g004.webp?md5=5ee2b639a346bbc0fb2917079860913e",
+            "articleURL": "https://doi.org/10.3390/genes17111475",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaotong Xu; Nianen Liu; Weihong Yu. Cross-Cohort Transcriptomic Assessment of &lt;i&gt;PRSS33&lt;/i&gt; in Age-Related Macular Degeneration with Exploratory Chromatin-Accessibility Evidence.. DOI: 10.3390/genes17111475. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "genes-17-01475-f005",
+            "label": "Figure 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Descriptive promoter-centered HiChIP contacts near PRSS33. (A) GRCh38 promoter and candidate-interval positions, with distances calculated to the verified negative-strand TSS. (B) E100 KR-normalized observed contact (2.5567155) against nine distance-matched bins, all recorded as zero in the sparse single-matrix extraction. (C) E62 observed contact (2.4256423) against six comparison bins; one background value (4.3715391) exceeded E62. (D) Source and comparison summary. This descriptive comparison used a single pooled matrix without biological replicates or observed/expected normalization. No statistical contact-enrichment test was performed.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13802961.1/genes-17-01475-g005.webp?md5=f33bc1e6db25ac1a70da3cfaf2275bee",
+            "articleURL": "https://doi.org/10.3390/genes17111475",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaotong Xu; Nianen Liu; Weihong Yu. Cross-Cohort Transcriptomic Assessment of &lt;i&gt;PRSS33&lt;/i&gt; in Age-Related Macular Degeneration with Exploratory Chromatin-Accessibility Evidence.. DOI: 10.3390/genes17111475. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-11-30T10:50:35.256614+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Xiaotong Xu; Nianen Liu; Weihong Yu"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "3.1",
+        "jcr": "Q2",
+        "cas": "生物学3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-11-30T10:50:38Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-11-30T10:50:38Z",
+        "url": "https://openalex.org/W7236998072",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-11-30T10:50:38Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-11-30T10:50:38Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-01T10:50:38Z"
+        }
+      },
+      "selectionScore": {
+        "total": 57,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-11-30T10:52:08Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-460c89df5795ac99",
+      "paper": "Spatial Transcriptomics Reveals the Macroscale Signatures of Cortical Cell Types on Anatomic Magnetic Resonance Imaging.",
+      "doi": "10.1007/s12021-026-09828-8",
+      "journal": "Neuroinformatics",
+      "date": "2026-11-21",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1007/s12021-026-09828-8",
+      "pmcid": "PMC13788992",
+      "pmid": "43066834",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1539-2791",
+      "eissn": "1559-0089",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-11-30",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "349ba29b5a192ca24ada05442ce0d937d6bb279a3f02aa50898ca993d48f0374"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/PMC13788992.1.xml?md5=5fb66e984ff14a88b5ac7103f8cde7db",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Workflow for preprocessing transcriptomic data, computing mean GWC ( C) across healthy cohorts, evaluating enrichment of C for cell types at both whole-cortex and lobar scales, and estimating C from relative cell abundances. Blue ovals signify unprocessed inputs. Green rhombi signify data sets. Red boxes signify processes applied to data. Pink hexagons define models for evaluating enrichment",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_Fig1_HTML.webp?md5=13e22913ef7c563dad8e02147df74621",
+            "articleURL": "https://doi.org/10.1007/s12021-026-09828-8",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Nahian F. Chowdhury; Tamara Jafar; Andrei Irimia. Spatial Transcriptomics Reveals the Macroscale Signatures of Cortical Cell Types on Anatomic Magnetic Resonance Imaging.. DOI: 10.1007/s12021-026-09828-8. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Estimated probability density distributions for the spatial correlation coefficient r between each cohort’s mean GWC ( C) and each cell type’s set of marker gene expression maps. r is computed across the entire cortex. Distributions are normalized such that the area under each curve is equivalent. Both x- and y-axis labels and scales are identical across all distributions",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_Fig2_HTML.webp?md5=04d7839f51bdca4a35daaa2b304588db",
+            "articleURL": "https://doi.org/10.1007/s12021-026-09828-8",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Nahian F. Chowdhury; Tamara Jafar; Andrei Irimia. Spatial Transcriptomics Reveals the Macroscale Signatures of Cortical Cell Types on Anatomic Magnetic Resonance Imaging.. DOI: 10.1007/s12021-026-09828-8. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. ​3",
+            "labelStatus": "source_declared",
+            "reference": null,
+            "caption": "Cortical overlays of (left) \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\:{C}_{H}$$\\end{document}, i.e., GWC averaged across HCP subjects ( N = 577), and (right) the relative astrocyte abundance \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\:{A}_{ast}$$\\end{document}. Units are arbitrary",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_Fig3_HTML.webp?md5=db4f20ecaef9ad7def04ee878486e6a0",
+            "articleURL": "https://doi.org/10.1007/s12021-026-09828-8",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Nahian F. Chowdhury; Tamara Jafar; Andrei Irimia. Spatial Transcriptomics Reveals the Macroscale Signatures of Cortical Cell Types on Anatomic Magnetic Resonance Imaging.. DOI: 10.1007/s12021-026-09828-8. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Within-region correlation coefficients r between relative astrocyte abundance \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\:{A}_{ast}$$\\end{document} and the subject-averaged map of C for each cohort (left to right: HCP, UKBB, NACC). Each cortical region displays the correlation coefficient r between C and \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\:{A}_{ast}$$\\end{document} only for vertices within that region",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_Fig4_HTML.webp?md5=1fd4dadd55f7a5d5b8f59a0241ae2047",
+            "articleURL": "https://doi.org/10.1007/s12021-026-09828-8",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Nahian F. Chowdhury; Tamara Jafar; Andrei Irimia. Spatial Transcriptomics Reveals the Macroscale Signatures of Cortical Cell Types on Anatomic Magnetic Resonance Imaging.. DOI: 10.1007/s12021-026-09828-8. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Lobar enrichment. (A) Across all cohorts, parietal and occipital lobes are enriched for astrocytes (blue) while the frontal lobe is enriched for oligodendrocytes (orange). (B) Estimated probability density distributions for the spatial correlation coefficient r between marker gene expression maps of enriched cell types (blue, astrocytes; orange, oligodendrocytes) and mean GWC across the HCP subjects. r is computed across the indicated cortical lobe. Distributions are normalized such that the area under each curve is equivalent. Enrichment of the frontal lobe for astrocytes, not pictured, is observed at 70th and 80th, but not at 50th or 60th percentile differential stability thresholds",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_Fig5_HTML.webp?md5=b1bca78e4b101ed4eed4aa7040296bc1",
+            "articleURL": "https://doi.org/10.1007/s12021-026-09828-8",
+            "asset": "assets/pmc13788992-1b0cb21c0da34bfa.webp",
+            "sha256": "1b0cb21c0da34bfa87e44d4516e6bf46fc51d8ea262c4a3035028014385397a9",
+            "width": 1524,
+            "height": 1131,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Nahian F. Chowdhury; Tamara Jafar; Andrei Irimia. Spatial Transcriptomics Reveals the Macroscale Signatures of Cortical Cell Types on Anatomic Magnetic Resonance Imaging.. DOI: 10.1007/s12021-026-09828-8. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "1b0cb21c0da34bfa87e44d4516e6bf46fc51d8ea262c4a3035028014385397a9",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Multiple linear regression analysis. (A) The linear combination of cell type abundance maps that maximizes correlation with mean GWC over HCP subjects. (B, top) Optimized weights (coefficients) for the linear combination of cell type abundance maps indicate strong contributions from endothelial cells and excitatory neurons, and weak contributions from astrocytes. (B, middle) Mean normalized Shapley values for each cell abundance map. Weights and Shapley values (top and middle plots) were computed separately with each cohort’s C map as the response variable. (B, bottom) Cumulative variance explained by each cell type relative abundance map in each cohort of healthy controls",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_Fig6_HTML.webp?md5=3600aa0bb3b97128c53ba99446315fd0",
+            "articleURL": "https://doi.org/10.1007/s12021-026-09828-8",
+            "asset": "assets/pmc13788992-c20999fe0a7a3ef4.webp",
+            "sha256": "c20999fe0a7a3ef4ed4e3fa32bc2921067d19c1870e772e506c04ab8c5193507",
+            "width": 1524,
+            "height": 1150,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Nahian F. Chowdhury; Tamara Jafar; Andrei Irimia. Spatial Transcriptomics Reveals the Macroscale Signatures of Cortical Cell Types on Anatomic Magnetic Resonance Imaging.. DOI: 10.1007/s12021-026-09828-8. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "c20999fe0a7a3ef4ed4e3fa32bc2921067d19c1870e772e506c04ab8c5193507",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Correlation coefficients between transcription of specific iron- and myelin-related genes and three datasets: mean GWC across HCP subjects ( C, green), astrocyte marker genes (blue), and oligodendrocyte marker genes (orange). For astrocyte and oligodendrocyte marker genes, the median correlation coefficient is plotted. Correlations were computed across the whole cortex (top row) and within the frontal lobe (bottom row). The legend in the bottom right applies to all four bar plots",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_Fig7_HTML.webp?md5=92042083b12284f534cbc0cdffc5ae53",
+            "articleURL": "https://doi.org/10.1007/s12021-026-09828-8",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Nahian F. Chowdhury; Tamara Jafar; Andrei Irimia. Spatial Transcriptomics Reveals the Macroscale Signatures of Cortical Cell Types on Anatomic Magnetic Resonance Imaging.. DOI: 10.1007/s12021-026-09828-8. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "3-way Venn diagram displaying the number of genes whose expression was significantly correlated with mean GWC in each subject cohort. Sectors of overlap indicate the number of significant spatial gene correlations shared between cohorts. Diagram not plotted to scale",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_Fig8_HTML.webp?md5=69a467b1844c805115bf59c7a3b9e805",
+            "articleURL": "https://doi.org/10.1007/s12021-026-09828-8",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Nahian F. Chowdhury; Tamara Jafar; Andrei Irimia. Spatial Transcriptomics Reveals the Macroscale Signatures of Cortical Cell Types on Anatomic Magnetic Resonance Imaging.. DOI: 10.1007/s12021-026-09828-8. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_MOESM1_ESM.pdf?md5=8211370cea016db94edd5443df96b4da",
+            "license": "CC BY",
+            "sha256": "fb21bb19f4371c74a0fb189762f97eea485f76a5713c0d1da0a802ac03653b67",
+            "status": "downloaded_private",
+            "bytes": 458126,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 6,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_MOESM2_ESM.xlsx?md5=80309e27a61a6741f1abaabb7ff71758",
+            "license": "CC BY",
+            "sha256": "ea628b36bff232da093a5c2174059f5f68e691da67d890fceef76526e6b55dcd",
+            "status": "downloaded_private",
+            "bytes": 19528,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13788992.1/12021_2026_9828_MOESM3_ESM.xlsx?md5=a12856852075b6a62bc45d8f8a449069",
+            "license": "CC BY",
+            "sha256": "8de162eb498eddd47a3acbf4056ceb77f6a50546d029efa1852a9b27817ed071",
+            "status": "downloaded_private",
+            "bytes": 29237,
+            "format": "xlsx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-11-30T10:50:00.767723+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Nahian F. Chowdhury; Tamara Jafar; Andrei Irimia"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "2.9",
+        "jcr": "Q3",
+        "cas": "医学4区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-11-30T10:50:04Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-11-30T10:50:04Z",
+        "url": "https://openalex.org/W7237365572",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-11-30T10:50:04Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-11-30T10:50:04Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-01T10:50:04Z"
+        }
+      },
+      "selectionScore": {
+        "total": 49,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 12,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-11-30T10:52:09Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -270405,6 +271774,24 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-9b703fa470413238": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-8c3af84107a6c10f": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-460c89df5795ac99": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -272023,7 +273410,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-11-30T10:47:34Z",
+  "generatedAt": "2026-11-30T10:52:10Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -272257,18 +273644,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-11-30T10:38:27Z",
-    "updatedAt": "2026-11-30T10:47:57Z",
+    "updatedAt": "2026-11-30T10:52:21Z",
     "batchCount": 3,
-    "requests": 63,
+    "requests": 106,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 2,
+    "dailyNewCount": 5,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
