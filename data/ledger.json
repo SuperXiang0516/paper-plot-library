@@ -10748,10 +10748,10 @@
   },
   "dailyCollectionSession": {
     "maxRequests": 1800,
-    "batchCount": 2,
+    "batchCount": 3,
     "dailyNewCount": 2,
     "date": "2026-11-30",
-    "elapsedSeconds": 558,
+    "elapsedSeconds": 571,
     "requests": 63,
     "uncertainAiAttempts": 0,
     "endReason": "",
@@ -10761,8 +10761,13 @@
     "maxBatches": 36,
     "version": 1,
     "startedAt": "2026-11-30T10:38:27Z",
-    "updatedAt": "2026-11-30T10:47:44Z",
+    "updatedAt": "2026-11-30T10:47:57Z",
     "maxSeconds": 2700,
-    "status": "active"
+    "status": "active",
+    "inFlight": {
+      "startedAt": "2026-11-30T10:47:57Z",
+      "reservedRequests": 150,
+      "reservedAiAttempts": 15
+    }
   }
 }
