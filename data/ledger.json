@@ -412,12 +412,44 @@
     "2026-12-02": {
       "newDOIs": [
         "10.1002/jcsm.70420",
+        "10.1002/tpg2.70345",
         "10.1016/j.stemcr.2026.102959",
-        "10.1111/acel.70855"
+        "10.1111/acel.70855",
+        "10.4142/jvs.26058"
       ]
     }
   },
   "candidates": {
+    "10.1002/tpg2.70345": {
+      "checkedAt": "2026-12-02T05:11:01Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "作者代码声明和可读脚本已定位"
+    },
+    "10.1002/jcsm.70414": {
+      "checkedAt": "2026-12-02T05:10:51Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.2147/jhc.s641006": {
+      "checkedAt": "2026-12-02T05:09:31Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1126/sciadv.aeg2088": {
+      "checkedAt": "2026-12-02T05:09:29Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.4142/jvs.26058": {
+      "checkedAt": "2026-12-02T05:09:27Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
     "10.1002/tpg2.70338": {
       "checkedAt": "2026-12-02T05:07:15Z",
       "status": "pending",
@@ -589,18 +621,6 @@
     },
     "10.1016/j.cell.2026.09.014": {
       "checkedAt": "2026-11-30T10:44:04Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.2147/jhc.s641006": {
-      "checkedAt": "2026-11-30T10:43:37Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1126/sciadv.aeg2088": {
-      "checkedAt": "2026-11-30T10:43:35Z",
       "status": "pending",
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
@@ -3131,49 +3151,6 @@
       "status": "pending",
       "retryClass": "transient",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.4142/jvs.26058": {
-      "checkedAt": "2026-10-22T06:49:09Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.4142/jvs.26058",
-        "metadataHash": "4668ac4fe007be86015ead708389089e1236b5199455e61f1b513cdf6901d1ed",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13454800.1/PMC13454800.1.xml?md5=e726e74b5ccef4cddbd5f0748c6f1b35",
-          "license": "CC BY",
-          "figures": [
-            {
-              "width": 765,
-              "sha256": "cfdd51696456a3ba3d0c8fe993a56bf04d4d47f328fddef45915b734c3c517e0",
-              "label": "Fig. 1",
-              "height": 523,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13454800.1/jvs-27-e43-g001.jpg?md5=a3de714b34b514267736c5054af02c9f",
-              "asset": "assets/pmc13454800-cfdd51696456a3ba.jpg",
-              "license": "CC BY",
-              "assetSHA256": "cfdd51696456a3ba3d0c8fe993a56bf04d4d47f328fddef45915b734c3c517e0",
-              "id": "F1",
-              "captionHash": "ecb9faa39b3bc32e60954f42f4a01f6f0d3c8202cb0f97ddd2e5ac191ea3d3d7"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-fe044803f0f97242",
-          "doi": "10.4142/jvs.26058",
-          "paper": "East Asian &lt;i&gt;Mycobacterium avium&lt;/i&gt; subsp. &lt;i&gt;paratuberculosis&lt;/i&gt;: molecular typing and population structure.",
-          "journal": "Journal of veterinary science",
-          "date": "2026-07-01",
-          "year": "2026",
-          "pmcid": "PMC13454800",
-          "pmid": "42551980",
-          "paperURL": "https://doi.org/10.4142/jvs.26058"
-        },
-        "updatedAt": "2026-10-22T06:49:07Z"
-      }
     },
     "10.1038/s41467-026-74104-x": {
       "checkedAt": "2026-10-22T06:49:05Z",
@@ -10526,7 +10503,7 @@
     }
   },
   "dailyCollectionSession": {
-    "requests": 48,
+    "requests": 88,
     "maxBatches": 36,
     "maxSeconds": 2700,
     "status": "active",
@@ -10534,19 +10511,14 @@
     "version": 1,
     "uncertainRequests": 0,
     "maxAiAttempts": 165,
-    "aiAttempts": 0,
-    "elapsedSeconds": 449,
+    "aiAttempts": 1,
+    "elapsedSeconds": 666,
     "uncertainAiAttempts": 0,
-    "dailyNewCount": 3,
+    "dailyNewCount": 5,
     "maxRequests": 1800,
     "startedAt": "2026-12-02T05:00:11Z",
     "endReason": "",
-    "updatedAt": "2026-12-02T05:07:39Z",
-    "batchCount": 2,
-    "inFlight": {
-      "startedAt": "2026-12-02T05:07:39Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "updatedAt": "2026-12-02T05:11:16Z",
+    "batchCount": 2
   }
 }
