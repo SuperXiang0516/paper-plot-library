@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -206163,6 +206163,1058 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-ee9f3ed54bd30f3d",
+      "doi": "10.1016/j.stemcr.2026.102959",
+      "paper": "Multiome-based identification of molecular markers for prospective identification of platelet-biased HSCs.",
+      "journal": "Stem cell reports",
+      "date": "2026-06-11",
+      "year": "2026",
+      "pmcid": "PMC13385442",
+      "pmid": "42276065",
+      "paperURL": "https://doi.org/10.1016/j.stemcr.2026.102959",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2213-6711",
+      "eissn": "2213-6711",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "epigenetic_profile",
+          "single_cell_profile",
+          "method_tool"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "c13406aec2e255d368657da70255d2190eb3d43632b0cfff143961ed5e1a9e48"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/PMC13385442.1.xml?md5=74da9efb3a2e8c9a50662d4846703f18",
+        "figures": [
+          {
+            "id": "fig1",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Development of the CITE-seq antibody panel(A) Experimental workflow for profiling lineage-restricted HSC subtypes. Single HSCs (LSKCD150+CD48−CD34−Vwf+) were transplanted into lethally irradiated recipient mice along 200,000 competitor bone marrow cells. Serial peripheral blood analysis identified lineage-restricted donor cells. Clonal HSC populations were re-isolated for bulk RNA-seq and ATAC-seq. The differential gene expression and accessible chromatin signatures were utilized for scoring molecular lineage bias of individual HSCs. The differentially expressed genes from RNA-seq analysis were used to identify candidate subtype-specific cell-surface markers for CITE-seq.(B) Mean transcripts per million (TPM) values of CITE-seq candidate genes across clonally amplified HSC subtypes from (A). Number of independent single-HSC-derived clones: PLT-HSCs, N = 3; PEM HSCs, N = 6; MUL-HSCs, N = 4.(C) PE antibody staining intensity of the proteins encoded by CITE-seq candidate genes from (B) on mouse HSCs.(D) Candidate markers with high staining intensities in (C) were titrated with their unconjugated forms to standardize staining levels across the panel. These titration ratios shown were used in the final CITE-seq antibody panel to ensure balanced detection of antigens.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/gr1.jpg?md5=8d7b546f9dafa1b70ab3830c5eff49df",
+            "articleURL": "https://doi.org/10.1016/j.stemcr.2026.102959",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Bowen Zhang; Yiran Meng; Esther Rodríguez Correa; Xiying Ren; Alexandre Fagnan; Michael D. Milsom; et al.. Multiome-based identification of molecular markers for prospective identification of platelet-biased HSCs.. DOI: 10.1016/j.stemcr.2026.102959. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig2",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Identification of CITE-seq markers(A) Weighted nearest neighbor (WNN) uniform manifold approximation and projection (UMAP) projection of HSCs from 8-week-old mice. Clusters were annotated by their HSC subtype signature scores and cell cycling status.(B) Per-cell HSC subtype signature scores derived from ATAC-seq signatures in the non-cycling clusters from (A).(C) Heatmap of average accessibility scores (ChromVAR) of transcription factor motifs specific for the indicated HSC subtypes in HSC clusters from (B). INT and MUL clusters have been combined.(D) Expression of CITE-seq markers in clusters from (B). Color intensity indicates scaled expression; dot size represents the fraction of expressing cells.(E) Importance scores of CITE-seq markers for distinguishing PLT and MUL clusters, determined by recursive feature elimination (RFE).(F) In silico gating simulation of HSCs from (A) using the top five RFE-ranked markers from (E). The proportion of total, PLT- and MUL-gated cells belonging to each cluster from (A) is shown, including (left) and excluding (right) the cycling clusters.(G) HSC labels from (F) were grouped into PLT, INT (INT-1 and INT-2 combined), and MUL (MUL-1 and MUL-2 combined) populations.Statistical comparisons performed using chi-squared tests for in silico gating; ∗∗∗p < 0.001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/gr2.jpg?md5=2f4f17e762c4a8ba98f07008f7dc76b0",
+            "articleURL": "https://doi.org/10.1016/j.stemcr.2026.102959",
+            "asset": "assets/pmc13385442-008ac50db8b88959.jpg",
+            "sha256": "008ac50db8b8895919928d17c081cdff981b1163f641dc228cadd692ca533eab",
+            "width": 748,
+            "height": 1180,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Bowen Zhang; Yiran Meng; Esther Rodríguez Correa; Xiying Ren; Alexandre Fagnan; Michael D. Milsom; et al.. Multiome-based identification of molecular markers for prospective identification of platelet-biased HSCs.. DOI: 10.1016/j.stemcr.2026.102959. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "008ac50db8b8895919928d17c081cdff981b1163f641dc228cadd692ca533eab",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "fig3",
+            "label": "Figure 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "FACS isolation using new markers enriches lineage-biased HSCs(A) Flow cytometry gating strategy for identifying PLT- (LSKCD150+CD48−CD34−CD61hiCD274hiCD357loCD27lo) and MUL-HSCs (LSKCD150+CD48−CD34−CD61loCD274loCD357hiCD27hi) from Vwf-EGFP transgenic mice. The percentage of Vwf-EGFP-positive cells in the PLT- and MUL-HSC populations is shown.(B) Volcano plot of genes differentially expressed (p < 0.05) between clonal PLT and MUL-HSC populations from Figure 1B.(C) Heatmap of gene expression in single PLT- and MUL-HSCs sorted as in (A) and profiled using microfluidics-based RT-qPCR of the indicated subtype-specific genes. Cells were hierarchically clustered using the normalized gene expression values. Mouse number: N = 4.(D) Plot of the PLT- and MUL-HSCs from (C) using the first two components from principal-component (PCA) analysis of their gene expression. Note the efficient separation of HSC subtypes.(E) Experimental workflow for single-cell transplantation of purified PLT-HSCs. Single PLT-HSCs were isolated from 8- to 12-week-old Gata1-EGFP mice (CD45.1 allotype) and transplanted into lethally irradiated CD45.2 recipient mice along 200,000 CD45.2 competitor bone marrow cells. Lineage output from single HSCs was assessed by serial peripheral blood analysis.(F) Examples of peripheral blood reconstitution patterns of MUL-, PEM-, and PLT-HSC clones from single HSC transplanted as shown in (E).(G) Distribution of lineage reconstitution patterns in PLT (CD61hiCD274hiCD357loCD27lo), Vwf+, and total HSCs.(H) HSCs from (G) were grouped into platelet-biased (P-bias, P; PE or PEM-restricted) and multi-lineage HSCs (multi-PEMB and PEMBT) HSC phenotypes.Number of transplant recipients: PLT-HSC, N = 27; Vwf+ HSC, N = 102; total HSC, N = 109. Statistical comparisons performed using DEseq2 Wald’s test for differential gene analysis, chi-squared test for transplanted HSCs; ∗∗∗p < 0.001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/gr3.jpg?md5=4455d7c9c87a1567d7a0ee49cc781d82",
+            "articleURL": "https://doi.org/10.1016/j.stemcr.2026.102959",
+            "asset": "assets/pmc13385442-828e73d36eb2b82a.jpg",
+            "sha256": "828e73d36eb2b82a7789be543f73a2336a9946be4168883fa67a28397cda1cd7",
+            "width": 748,
+            "height": 1038,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Bowen Zhang; Yiran Meng; Esther Rodríguez Correa; Xiying Ren; Alexandre Fagnan; Michael D. Milsom; et al.. Multiome-based identification of molecular markers for prospective identification of platelet-biased HSCs.. DOI: 10.1016/j.stemcr.2026.102959. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "828e73d36eb2b82a7789be543f73a2336a9946be4168883fa67a28397cda1cd7",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "fig4",
+            "label": "Figure 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "HSC subpopulation marker is conserved during aging(A) Weighted nearest neighbor (WNN) UMAP projection of HSCs from 24-month-old mice. Cells were annotated by anchor-based transferring of 8-week-old mice HSC labels from Figure 2A.(B) Expression levels of selected lineage potential signature genes in label-transferred clusters.(C) Importance scores of CITE-seq markers for separating the PLT and MUL clusters, calculated using recursive feature elimination (RFE).(D) In silico gating simulation of aged HSCs from (A) using the top four RFE-ranked markers from (B). The proportion of total, PLT- and MUL-gated cells belonging to each cluster from (A) is shown, including (left) and excluding (right) the cycling clusters.(E) Cluster identities from (D) were grouped into PLT, INT (INT-1 and INT-2 combined), and MUL (MUL-1 and MUL-2 combined) populations.Statistical comparisons performed using chi-squared tests for in silico gating; ∗∗p < 0.005, ∗∗∗p < 0.001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/gr4.jpg?md5=355aeeacc879df9840b68441e3bd4be8",
+            "articleURL": "https://doi.org/10.1016/j.stemcr.2026.102959",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Bowen Zhang; Yiran Meng; Esther Rodríguez Correa; Xiying Ren; Alexandre Fagnan; Michael D. Milsom; et al.. Multiome-based identification of molecular markers for prospective identification of platelet-biased HSCs.. DOI: 10.1016/j.stemcr.2026.102959. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig5",
+            "label": "Figure 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "FACS and qPCR panel discriminate HSC subtypes(A) HSC subtype flow cytometry of young (8 weeks) and aged (100 weeks) mouse HSCs.(B) Proportion of gated PLT (CD61hiCD274hiCD357loCD27lo), MUL (CD61loCD274loCD357hiCD27hi), and non-PLT/MUL-gated (other) HSCs in young and aged mice.(C) Proportion of gated PLT- and MUL-HSCs as in (A) in poly(I-C)-treated and control mice.(D) Proportion of gated PLT- and MUL-HSCs as in (A) in romiplostim-treated and control mice.(E) Lineage bias scores of the FACS-sorted PLT- and MUL-HSCs (Figure 2C), young, aged, poly(I-C) treated, and control HSCs. Scores were calculated by projecting individual cells onto a Slingshot trajectory connecting the PLT- and MUL-HSC populations using principal components derived from microfluidics RT-qPCR gene expression values (Figure 3C).Mouse number: young, N = 5; old, N = 4; romiplostim, N = 4; romiplostim control, N = 4; poly(I-C), N = 8; poly(I-C) control, N = 4. qPCR HSC number: MUL, N = 62; PLT, N = 63; old, N = 80; young, N = 85; romiplostim, N = 89; romiplostim control, N = 89; poly(I-C), N = 240; poly(I-C) control, N = 263. Statistical comparisons performed using multivariate analyses (MANOVA) for HSC subtype staining and unpaired two-tailed t tests for lineage bias scores; ∗p < 0.05, ∗∗p < 0.005, ∗∗∗p < 0.001. Data are presented as mean ± standard deviation.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/gr5.jpg?md5=6d8fd7b062ebec35084ff0b63bbaba06",
+            "articleURL": "https://doi.org/10.1016/j.stemcr.2026.102959",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Bowen Zhang; Yiran Meng; Esther Rodríguez Correa; Xiying Ren; Alexandre Fagnan; Michael D. Milsom; et al.. Multiome-based identification of molecular markers for prospective identification of platelet-biased HSCs.. DOI: 10.1016/j.stemcr.2026.102959. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig6",
+            "label": "Figure 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "PLT-HSCs are activated by acute platelet depletion(A) Peripheral blood platelet count following anti-CD42b treatment or control.(B) Cell cycle phase distribution of PLT- and MUL-HSCs in CD42b antibody-treated and control mice.(C) Proportion of gated PLT (CD61hiCD274hiCD357loCD27lo), MUL (CD61loCD274loCD357hiCD27hi), and non-PLT/MUL-gated (other) HSCs after platelet depletion.Mouse number: CD42b treated, N = 6; control: N = 4. Statistical comparisons performed using unpaired two-tailed t tests for platelet count, multivariate analyses (MANOVA) for cell cycle analysis and FACS gating, ∗p < 0.05, ∗∗p < 0.005, ∗∗∗p < 0.001. Data are presented as mean ± standard deviation.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/gr6.jpg?md5=d54a7376c163bcdd521cd27298ebc020",
+            "articleURL": "https://doi.org/10.1016/j.stemcr.2026.102959",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Bowen Zhang; Yiran Meng; Esther Rodríguez Correa; Xiying Ren; Alexandre Fagnan; Michael D. Milsom; et al.. Multiome-based identification of molecular markers for prospective identification of platelet-biased HSCs.. DOI: 10.1016/j.stemcr.2026.102959. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "mmc1",
+            "label": "Document S1. Figures S1–S7",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/mmc1.pdf?md5=385b22f071224bd646dda8803510fb73",
+            "license": "CC BY",
+            "sha256": "f828a159b209e6a4730a094655ba209658d5d42c0f85fb8465c67871e29d0f7c",
+            "status": "downloaded_private",
+            "bytes": 1006689,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 11,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "mmc2",
+            "label": "Data S1. Tables S1–S7",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/mmc2.xlsx?md5=f0ed20314e5b879d4e92d1a70b4d1f1e",
+            "license": "CC BY",
+            "sha256": "b049b6073472f5b984aad62b368bbbad998b9472726e46eaaccfe383068c6c49",
+            "status": "downloaded_private",
+            "bytes": 344512,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc3",
+            "label": "Document S2. Article plus supplemental information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13385442.1/mmc3.pdf?md5=923dcde8a2a8b3df4e091efc1294af50",
+            "license": "CC BY",
+            "sha256": "88bb801353518cba1f159e11e36dc850e6bcd01124a9a03dcbd43426ce6f2523",
+            "status": "downloaded_private",
+            "bytes": 3433016,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 29,
+              "identityEvidence": "原文 DOI 出现在前3页"
+            }
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-02T05:04:03.255788+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+        "authorCredit": "Bowen Zhang; Yiran Meng; Esther Rodríguez Correa; Xiying Ren; Alexandre Fagnan; Michael D. Milsom; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "5.6",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-02T05:04:10Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-02T05:04:10Z",
+        "url": "https://openalex.org/W7164326208",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-02T05:04:10Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T05:04:10Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-03T05:04:10Z"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-02T05:07:15Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-60a82e424b96b307",
+      "paper": "Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.",
+      "doi": "10.1111/acel.70855",
+      "journal": "Aging cell",
+      "date": "2026-12-01",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1111/acel.70855",
+      "pmcid": "PMC13797020",
+      "pmid": "43079702",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1474-9718",
+      "eissn": "1474-9726",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-02",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "a521752afcd3a9d34db683ec7132d4fa852b4de7b3654169b68e142a11be0959"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/PMC13797020.1.xml?md5=12670e9f022603ce835fbc5e1ff57174",
+        "figures": [
+          {
+            "id": "acel70855-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Integrated multi‐omics analysis reveals activation of lysosome‐associated pathways and upregulation of CTSS in aged septic macrophages. (A) Schematic overview of the multi‐omics integration workflow. BMDMs, Bone marrow–derived macrophages; CLP, Cecal ligation and puncture; DEGs, Differentially expressed genes; LPS, Lipopolysaccharide; scRNA‐seq, Single‐cell RNA sequencing; (B) Sankey plot showing selected significantly enriched GO and KEGG terms and their contributing shared DEGs; (C) Volcano plot of shared DEGs identified from the integrated analysis. Only terms with adjusted p < 0.05 were included; (D) UMAP visualization of macrophage subpopulations; (E) Marker gene expression across macrophage subpopulations; (F) Bar plot showing the proportions of each macrophage subpopulation across groups; (G) Heatmap showing the expression of representative marker genes along the inferred pseudotime trajectory in aged CLP macrophages; (H) Expression dynamics of Ctss along pseudotime; (I) Volcano plot of differentially expressed genes in the AgPres subpopulation; (J) GSEA showing significant enrichment of lysosomal pathways in the AgPres subpopulation; (K) Heatmap showing the expression of lysosome‐associated genes in PBMCs from younger and older patients with sepsis; (L) Differential expression of lysosome‐associated genes between younger and older septic patients; (M) GSEA showing enrichment of lysosome‐related biological processes in older versus younger patients with sepsis.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-g010.webp?md5=fe28cdf9296bea90fbe4fa0a5ecf606a",
+            "articleURL": "https://doi.org/10.1111/acel.70855",
+            "asset": "assets/pmc13797020-360d1b2e4602a4a7.webp",
+            "sha256": "360d1b2e4602a4a7fde2ad78bfa258e6ca02cd44bb92e5a032afcab90a8d46e6",
+            "width": 1064,
+            "height": 1063,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al.. Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.. DOI: 10.1111/acel.70855. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "360d1b2e4602a4a7fde2ad78bfa258e6ca02cd44bb92e5a032afcab90a8d46e6",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "acel70855-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "CTSS expression and lysosomal alterations in aged sepsis. (A, C) Representative Western blot images; (B, D, E) Quantification of protein levels; (F) Time‐dependent fluorescence changes of the CTSS‐specific substrate Z‐VVR‐AMC in splenic tissues; (G) Quantification of CTSS enzymatic activity calculated from the slope (ΔRFU/min) of the linear portion of the fluorescence curves shown in (F). (H) Representative immunofluorescence images showing CTSS and F4/80 staining in the indicated groups, Scale bar = 20 μm; (I) Quantification of CTSS fluorescence intensity (MFI); (J) Quantification of CTSS and F4/80 colocalization; (K) Acridine Orange staining of young and aged BMDMs under control and LPS conditions, Scale bar = 20 μm. Data are presented as mean ± SEM (n = 3). ns, not significant; *p value < 0.05; **p value < 0.01; ***p value < 0.001; ****p value < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-g007.webp?md5=e26691414717434711e0629e4dc07a8d",
+            "articleURL": "https://doi.org/10.1111/acel.70855",
+            "asset": "assets/pmc13797020-a724327ed9bb7d2d.webp",
+            "sha256": "a724327ed9bb7d2dc3cbc7cda14b6fc0ef55982e5a6e77ffe7f1f3ef3ca803da",
+            "width": 1064,
+            "height": 1209,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al.. Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.. DOI: 10.1111/acel.70855. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "a724327ed9bb7d2dc3cbc7cda14b6fc0ef55982e5a6e77ffe7f1f3ef3ca803da",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "acel70855-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "CTSS knockdown remodels lysosome‐ and oxidative stress–related transcriptional programs in aged macrophages. (A) Volcano plot of differentially expressed genes following CTSS knockdown; (B, C) Gene Ontology (GO) enrichment analysis of upregulated (B) and downregulated (C) genes; (D) GSEA showing enrichment of lysosome‐related pathways; (E) GSEA showing enrichment of NADPH oxidase–related pathways; (F, G) Quantification of Hmox1 and Gclc expression. Data are presented as mean ± SEM (n = 3–5). ns, not significant; **p value < 0.01; ***p value < 0.001; ****p value < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-g001.webp?md5=32937b69915e305a518d7fbd254ce117",
+            "articleURL": "https://doi.org/10.1111/acel.70855",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al.. Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.. DOI: 10.1111/acel.70855. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70855-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "CTSS exhibits age‐dependent functional effects in macrophages. (A–D) Quantification of H2‐Ab1 and H2‐Eb1 expression under IFN‐γ stimulation; (E–H) Quantification of Il6 and Nos2 expression under LPS stimulation. (I) Representative Western blot images under indicated conditions; (J, K) Quantification of protein levels in young (J) and aged (K) BMDMs. Data are presented as mean ± SEM (n = 3–5). ns, not significant; **p value < 0.01; ***p value < 0.001; ****p value < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-g006.webp?md5=002237318e77057c4105a907b9272f90",
+            "articleURL": "https://doi.org/10.1111/acel.70855",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al.. Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.. DOI: 10.1111/acel.70855. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70855-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "CTSS knockdown restores lysosomal membrane integrity and reduces oxidative stress in aged macrophages. (A) Representative immunofluorescence images showing CTSS and LAMP1 staining in the indicated groups, Scale bar = 10 μm; (B, C) Intensity profiles of CTSS and LAMP1 colocalization; (D) Representative immunofluorescence images showing LGALS3 and LAMP1 staining in the indicated groups, Scale bar = 10 μm; (E) Acridine Orange staining, Scale bar = 20 μm; (F) Quantification of LGALS3/LAMP1 colocalization; (G, H) Representative fluorescence images and quantification of intracellular ROS; Scale bar = 20 μm; (I) Western blot images of NRF2 in nuclear and cytoplasmic fractions; (J) Quantification of NRF2 nuclear translocation; (K, L) Representative LysoTracker Red staining and quantification of fluorescence intensity. Scale bar = 20 μm. (M, N) Quantification of Il6, and Nos2 expression; The experiments shown in this figure were performed using siCTSS‐1. Data are presented as mean ± SEM (n = 3). ns, not significant; *p value < 0.05; **p value < 0.01; ***p value < 0.001; ****p value < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-g005.webp?md5=76f1e48c801644b7c6903db77335bbd7",
+            "articleURL": "https://doi.org/10.1111/acel.70855",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al.. Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.. DOI: 10.1111/acel.70855. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70855-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "CTSS overexpression induces lysosomal dysfunction and oxidative stress in young macrophages. (A) Representative immunofluorescence images showing LGALS3 and LAMP1 staining in the indicated groups, Scale bar = 10 μm; (B) Quantification of LGALS3/LAMP1 colocalization; (C) Quantification of CTSS enzymatic activity; (D) In vitro cleavage of recombinant mouse LAMP1 by CTSS. Recombinant LAMP1 was incubated alone or with activated CTSS (a‐CTSS) or heat‐inactivated CTSS (hi‐CTSS), followed by immunoblotting for LAMP1. (E) Representative TEM images showing lysosome‐related ultrastructure (Ly) in the indicated groups. Red arrows indicate apparent focal discontinuities in vesicle‐limiting membranes. Scale bar = 500 nm; (F) Representative immunofluorescence images of LGALS3, LAMP1, and 4‐HNE staining in the indicated groups. White arrows indicate regions with overlapping signals from all three markers. Scale bar = 10 μm. (G) Quantification of NRF2 nuclear translocation; (H) Western blot images of NRF2 in nuclear and cytoplasmic fractions; (I, J) Quantification of Hmox1 expression following 4 h (I) or 8 h (J) of LPS stimulation; (K, L) Quantification of Il6 (K), and Nos2 (L) expression; (M) Representative Western blot images; (N) Quantification of protein levels. Data are presented as mean ± SEM (n = 3). ns, not significant; *p value < 0.05; **p value < 0.01; ***p value < 0.001; ****p value < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-g008.webp?md5=c78608a02470fa120e09c4e1c2d14246",
+            "articleURL": "https://doi.org/10.1111/acel.70855",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al.. Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.. DOI: 10.1111/acel.70855. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70855-fig-0007",
+            "label": "FIGURE 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Catalytic activity of CTSS links lysosomal injury to impaired NRF2 signaling and inflammatory amplification. (A) Representative immunofluorescence images showing LGALS3 and LAMP1 staining in the indicated groups, Scale bar = 10 μm; (B) Quantification of LGALS3/LAMP1 colocalization; (C) Quantification of CTSS enzymatic activity; (D) Quantification of intracellular ROS; (E) Representative fluorescence images of intracellular ROS, Scale bar = 20 μm; (F) Ratiometric assessment of lysosomal acidification using LysoSensor Yellow/Blue DND‐160. (G) Representative Western blot images; (H) Quantification of protein levels. Data are presented as mean ± SEM (n = 3); (I) Western blot images of NRF2 in nuclear and cytoplasmic fractions; (J) Quantification of NRF2 nuclear translocation; (K) Representative immunofluorescence images showing KEAP1 and LAMP1 staining in the indicated groups, Scale bar = 10 μm; (L‐N) Intensity profiles of KEAP1 and LAMP1 colocalization; (O, P) Quantification of Il6, and Nos2 expression. Data are presented as mean ± SEM (n = 3). ns, not significant; *p value < 0.05; **p value < 0.01; ***p value < 0.001; ****p value < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-g002.webp?md5=228142f16dc6305111b376a39a1c76f4",
+            "articleURL": "https://doi.org/10.1111/acel.70855",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al.. Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.. DOI: 10.1111/acel.70855. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70855-fig-0008",
+            "label": "FIGURE 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "CTSS inhibition activates NRF2/HMOX1 signaling and attenuates inflammation in vivo. (A) Representative Western blot images in liver and spleen tissues; (B) Quantification of protein levels; (C) Representative immunofluorescence images showing KEAP1 (green) and F4/80 (red) staining in the indicated groups. White arrows indicate KEAP1 signal within F4/80+ cells. Scale bar = 50 μm. (D) Western blot images of NRF2 in nuclear and cytoplasmic fractions; (E) Quantification of NRF2 nuclear translocation; (F) Representative immunohistochemical images of NRF2 staining in the liver and spleen. Red arrows indicate NRF2‐positive cells. Scale bar = 50 μm; (G, H) Quantification of NRF2‐positive signals in liver (G) and spleen (H); (I) H&E staining of liver and spleen tissues. Scale bar = 50 μm; (J, K) Quantification of serum TNF‐α and IL‐6 levels unless otherwise indicated; n = 3 biological replicates per group; n = 6 mice per group for serum cytokine measurements (J, K). ns, not significant; *p value < 0.05; **p value < 0.01; ****p value < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-g004.webp?md5=d89f4651e247ae59061bb26fd27f7d9a",
+            "articleURL": "https://doi.org/10.1111/acel.70855",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al.. Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.. DOI: 10.1111/acel.70855. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70855-fig-0009",
+            "label": "FIGURE 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Schematic overview of age‐associated lysosomal stress susceptibility and CTSS‐associated inflammatory amplification. CTSS, Cathepsin S; GCLC, Glutamate‐cysteine ligase catalytic subunit; HMOX1, Heme oxygenase 1; IL‐6, Interleukin 6; KEAP1, Kelch‐like ECH‐associated protein 1; LMP, Lysosomal membrane permeabilization; LPS, Lipopolysaccharide; NOS2, Nitric oxide synthase 2; NRF2, Nuclear factor erythroid 2–related factor 2; ROS, Reactive oxygen species; TNF‐α, Tumor necrosis factor alpha.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-g003.webp?md5=ac163264797dfb7638b8eba4e3496d80",
+            "articleURL": "https://doi.org/10.1111/acel.70855",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al.. Cathepsin S Links Age-Associated Lysosomal Vulnerability to Inflammatory Amplification in Sepsis.. DOI: 10.1111/acel.70855. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "acel70855-supitem-0001",
+            "label": "Figure S1: Pseudotime trajectory analysis of macrophage states. Figure S2: Ctss expression across independently annotated macrophage states. Figure S3",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-s001.docx?md5=7962272b862a238f0b1cd8a91e8e2c2b",
+            "license": "CC BY",
+            "sha256": "f0a5243daa164bd695ba395d700629e1deca9ed2b72bb70adec5875b22941d0f",
+            "status": "downloaded_private",
+            "bytes": 4299934,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "acel70855-supitem-0002",
+            "label": "Table S1: Primer sequences used for qRT‐PCR. Table S2: DEGs in A‐LPS vs. Y‐LPS (bulk RNA‐seq). Table S3: Macrophage DEGs in A‐CLP vs. Y‐CLP (scRNA‐seq",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13797020.1/ACEL-25-e70855-s002.xlsx?md5=0e4f82ae518db324022639331843d287",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-02T05:04:34.328971+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Yijia Lin; Mingkun Yang; Zhiying Zhou; Yingwei Wu; Kexin Shen; Jing Yan; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "7.7",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-02T05:04:39Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-02T05:04:39Z",
+        "url": "https://openalex.org/W7239822727",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "differential",
+        "integration"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-02T05:04:39Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T05:04:39Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-03T05:04:39Z"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-02T05:07:16Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-3406ef598f83d9bd",
+      "paper": "A Murinized Bimagrumab Analogue Increases Skeletal Muscle Mass and Improves Cardiometabolic Remodelling in Experimental Hypertrophic Cardiomyopathy.",
+      "doi": "10.1002/jcsm.70420",
+      "journal": "Journal of cachexia, sarcopenia and muscle",
+      "date": "2026-12-01",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/jcsm.70420",
+      "pmcid": "PMC13752875",
+      "pmid": "43012350",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2190-5991",
+      "eissn": "2190-6009",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-02",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "c2f17649826a2e73c41ec7639dc2790bcf77ec189190110b9dcb9488fe156a4c"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/PMC13752875.1.xml?md5=d181c0b8f24615a4c37cdac4a3189286",
+        "figures": [
+          {
+            "id": "jcsm70420-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Inhibition of myostatin/activin signalling with CDD866 increases skeletal muscle mass and improves glucose tolerance in R403Q mice with hypertrophic cardiomyopathy. A 4‐week CDD866 treatment induced skeletal muscle hypertrophy in R403Q mice, as evidenced by (A) EchoMRI showing increased body weight and lean mass with no change in fat mass, (B) micro‐CT showing increased lower hindlimb muscle volume and increased ex vivo weights of isolated skeletal muscles (pectoralis, triceps, quadriceps and gastrocnemius) and (C) quadriceps histology showing a shift towards larger myofibres with increased cross‐sectional area. (D) CDD866 increased forelimb grip strength and treadmill exercise tolerance, whereas resistance endurance was unchanged (Figures S5 and S6), suggesting that improved exercise tolerance is not explained solely by skeletal muscle endurance. (E) R403Q mice showed impaired glucose tolerance (oGTT), accompanied by nonsignificant increases in fasting insulin and HOMA‐IR, impaired oGTT was attenuated by CDD866. Data are mean ± SEM; n = 3–14. One‐way ANOVA with Bonferroni multiple comparisons tests (adjusted p value threshold of < 0.05) (oGTT: mixed‐effects model with Bonferroni multiple comparisons tests). *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001. Representative laminin immunofluorescence images are shown; scale bar, 100 μm.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/JCSM-17-e70420-g001.webp?md5=4e4b2b029c743be87dcd7efcf492adb1",
+            "articleURL": "https://doi.org/10.1002/jcsm.70420",
+            "asset": "assets/pmc13752875-fe90b13da5eab4bc.webp",
+            "sha256": "fe90b13da5eab4bc88b049cda039876a94f8bb41bcee963fb395cc8165d2ba86",
+            "width": 1064,
+            "height": 1186,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Tomas Baka; Sophia M. Mirrione; Fuzhong Qin; Adam C. Gower; Huamei He; Connor Haney; et al.. A Murinized Bimagrumab Analogue Increases Skeletal Muscle Mass and Improves Cardiometabolic Remodelling in Experimental Hypertrophic Cardiomyopathy.. DOI: 10.1002/jcsm.70420. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "fe90b13da5eab4bc88b049cda039876a94f8bb41bcee963fb395cc8165d2ba86",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "jcsm70420-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Inhibition of myostatin/activin signalling with CDD866 improves cardiac phenotype and metabolism in R403Q mice with hypertrophic cardiomyopathy. Twenty‐four‐week‐old R403Q mice exhibited established HCM prior to treatment (Figure S2), and these hallmarks persisted after 4 weeks of placebo. (A) Echocardiography demonstrating LV hypertrophy, hypercontractility (fractional shortening) and diastolic dysfunction (E/A ratio and Em) (see Figure S11 for LV geometry indices). (B) Cardiac histopathology showing increased cardiomyocyte cross‐sectional area and fibrosis; both were improved by CDD866. (C) Ex vivo 13C substrate oxidation demonstrating a pathological shift in R403Q hearts from fatty acid oxidation towards glucose utilization with increased lactate production; CDD866 normalized substrate utilization and lactate output. Data are mean ± SEM; n = 4–9. One‐way ANOVA with Bonferroni multiple comparisons tests (adjusted p value threshold of < 0.05). *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001. Representative images: haematoxylin–eosin (myocyte cross‐sectional area) and Masson's trichrome (fibrosis); scale bar, 50 μm.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/JCSM-17-e70420-g002.webp?md5=69dad680d9788c69f3585c374f80eb05",
+            "articleURL": "https://doi.org/10.1002/jcsm.70420",
+            "asset": "assets/pmc13752875-0e7874524671363f.webp",
+            "sha256": "0e7874524671363f42b1d5d0a45b98dcd5f5f2881c34c4b88f37702f59352e47",
+            "width": 1064,
+            "height": 923,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Tomas Baka; Sophia M. Mirrione; Fuzhong Qin; Adam C. Gower; Huamei He; Connor Haney; et al.. A Murinized Bimagrumab Analogue Increases Skeletal Muscle Mass and Improves Cardiometabolic Remodelling in Experimental Hypertrophic Cardiomyopathy.. DOI: 10.1002/jcsm.70420. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "0e7874524671363f42b1d5d0a45b98dcd5f5f2881c34c4b88f37702f59352e47",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "jcsm70420-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Inhibition of myostatin/activin signalling with CDD866 restores cardiac transcriptomics deregulations in R403Q mice with hypertrophic cardiomyopathy. PCA (PC1 vs. PC2) showing separation of WT‐placebo and R403Q‐placebo, with R403Q‐CDD866 positioned between them, consistent with partial normalization of the R403Q transcriptional signature. Heatmap shows the union of leading‐edge genes from six metabolic gene sets coordinately downregulated in R403Q‐placebo vs. WT‐placebo and restored by CDD866 (FDR q < 0.05 for both comparisons): FA β‐ox (WP143), BCAA catabolism (R‐HSA‐70895), pyruvate metabolism (R‐HSA‐70268), TCA cycle (R‐HSA‐71403), oxidative phosphorylation (Hallmark) and ATP synthesis (GO:0015986).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/JCSM-17-e70420-g004.webp?md5=c0f42590b21cdd1d16b8c9c3c6fe4fce",
+            "articleURL": "https://doi.org/10.1002/jcsm.70420",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Tomas Baka; Sophia M. Mirrione; Fuzhong Qin; Adam C. Gower; Huamei He; Connor Haney; et al.. A Murinized Bimagrumab Analogue Increases Skeletal Muscle Mass and Improves Cardiometabolic Remodelling in Experimental Hypertrophic Cardiomyopathy.. DOI: 10.1002/jcsm.70420. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "jcsm70420-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Integrated transcriptomic and proteomic analysis. Heatmap of ingenuity pathway analysis (IPA) activation z‐scores for eight selected upstream regulators with concordant treatment‐associated directions in cardiac RNA‐seq and SomaScan proteomics. Regulators were selected for biological relevance from the 88 entries meeting nominal overlap p < 0.05 in both disease and treatment comparisons in each omics layer (Table S9). Regulators are grouped by broad biological role. Disease denotes R403Q‐placebo versus WT‐placebo; CDD866 denotes R403Q‐CDD866 versus R403Q‐placebo. Blue and red indicate negative and positive z‐scores, respectively, on a shared linear scale from −6 to +6. Outlined cells with bold numbers indicate |z| ≥ 2; smaller absolute scores represent weaker directional predictions. A dagger identifies an IPA directional bias flag in the RNA treatment export. Overlap p values were not adjusted for multiple testing. The panel presents selected examples of shared treatment direction, not an exhaustive regulator list or uniform reversal of disease predictions. Regulator activity is inferred from downstream target patterns and was not directly measured. The proteomic component is exploratory because no individual proteins survived Benjamini–Hochberg false discovery rate (FDR) correction.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/JCSM-17-e70420-g005.webp?md5=e49439682d3a28ddd1984f3da7599799",
+            "articleURL": "https://doi.org/10.1002/jcsm.70420",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Tomas Baka; Sophia M. Mirrione; Fuzhong Qin; Adam C. Gower; Huamei He; Connor Haney; et al.. A Murinized Bimagrumab Analogue Increases Skeletal Muscle Mass and Improves Cardiometabolic Remodelling in Experimental Hypertrophic Cardiomyopathy.. DOI: 10.1002/jcsm.70420. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "jcsm70420-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Graphical summary. Activin type II receptors (ActRII) inhibition improves skeletal muscle and cardiac phenotypes in experimental HCM. Four weeks of treatment with CDD866, a murinized bimagrumab analogue targeting ActRIIA/ActRIIB, increased skeletal muscle mass and grip strength and improved exercise performance in male R403Q mice with established hypertrophic cardiomyopathy (HCM). Treatment was accompanied by reduced LV hypertrophy and fibrosis, improved diastolic function and myocardial substrate utilization and opposing disease‐ and treatment‐associated changes in oxidative metabolic gene programmes identified by cardiac RNA‐seq GSEA. Solid arrows summarize treatment‐associated findings; they do not establish that skeletal muscle hypertrophy mediates the cardiac effects. The dashed box identifies potential contributors, including muscle–heart metabolic signalling, direct cardiac effects and other systemic effects, whose relative contributions remain unresolved. Other systemic effects may include adipose/BAT, endocrine and inflammatory mechanisms. GSEA, gene set enrichment analysis; HCM, hypertrophic cardiomyopathy; LV, left ventricular; Anatomical illustrations were generated using OpenAI's image generation tool.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/JCSM-17-e70420-g003.webp?md5=52df4125029555413fe59fef306e41bd",
+            "articleURL": "https://doi.org/10.1002/jcsm.70420",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Tomas Baka; Sophia M. Mirrione; Fuzhong Qin; Adam C. Gower; Huamei He; Connor Haney; et al.. A Murinized Bimagrumab Analogue Increases Skeletal Muscle Mass and Improves Cardiometabolic Remodelling in Experimental Hypertrophic Cardiomyopathy.. DOI: 10.1002/jcsm.70420. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "jcsm70420-supitem-0001",
+            "label": "Figure S1: Study protocol. 24‐week‐old male mice harbouring R403Q mutation in cardiac myosin heavy chain or their wild‐type littermates were randomize",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/JCSM-17-e70420-s001.pdf?md5=4b18805fac68030808431f75bf2144d1",
+            "license": "CC BY",
+            "sha256": "38bedebac1153a7c60e2e2e32bb97ee53e5f568607d1e7b16ad3840f386c1188",
+            "status": "downloaded_private",
+            "bytes": 2484729,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 43,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "jcsm70420-supitem-0002",
+            "label": "Video S1: A representative 3D micro‐CT rendering of lower hindlimb muscle volume in WT‐placebo.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/JCSM-17-e70420-s003.mp4?md5=7545653a9cf26b159e5e3a7ac39f227a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unsupported_format_link_only",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "jcsm70420-supitem-0003",
+            "label": "Video S2: A representative 3D micro‐CT rendering of lower hindlimb muscle volume in R403Q‐placebo.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/JCSM-17-e70420-s002.mp4?md5=921f4a0a8efce4c5b5d980c693b7624f",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unsupported_format_link_only",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "jcsm70420-supitem-0004",
+            "label": "Video S3: A representative 3D micro‐CT rendering of lower hindlimb muscle volume in R403Q‐CDD866.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13752875.1/JCSM-17-e70420-s004.mp4?md5=f52095315b3883b4e6a65c0c6b2966f3",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-02T05:05:48.219499+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Tomas Baka; Sophia M. Mirrione; Fuzhong Qin; Adam C. Gower; Huamei He; Connor Haney; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "9.9",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-02T05:05:54Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-02T05:05:54Z",
+        "url": "https://openalex.org/W7225813188",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-02T05:05:54Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T05:05:54Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-03T05:05:54Z"
+        }
+      },
+      "selectionScore": {
+        "total": 30,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-02T05:07:17Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -274317,6 +275369,24 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-ee9f3ed54bd30f3d": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-60a82e424b96b307": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-3406ef598f83d9bd": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -275935,7 +277005,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-01T04:20:22Z",
+  "generatedAt": "2026-12-02T05:07:18Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -276169,18 +277239,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-02T05:00:11Z",
-    "updatedAt": "2026-12-02T05:00:18Z",
+    "updatedAt": "2026-12-02T05:07:26Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 48,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
