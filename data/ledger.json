@@ -10503,22 +10503,27 @@
     }
   },
   "dailyCollectionSession": {
-    "dailyNewCount": 5,
-    "maxSeconds": 2700,
-    "endReason": "target_reached",
-    "maxBatches": 36,
-    "requests": 88,
-    "uncertainRequests": 0,
-    "batchCount": 2,
-    "uncertainAiAttempts": 0,
+    "status": "active",
     "maxRequests": 1800,
-    "startedAt": "2026-12-02T05:00:11Z",
+    "uncertainAiAttempts": 0,
     "version": 1,
-    "date": "2026-12-02",
-    "elapsedSeconds": 694,
-    "status": "finished",
-    "updatedAt": "2026-12-02T23:24:06Z",
-    "aiAttempts": 1,
-    "maxAiAttempts": 165
+    "elapsedSeconds": 8,
+    "uncertainRequests": 0,
+    "endReason": "",
+    "updatedAt": "2026-12-03T09:27:36Z",
+    "maxBatches": 36,
+    "requests": 0,
+    "maxAiAttempts": 165,
+    "aiAttempts": 0,
+    "maxSeconds": 2700,
+    "dailyNewCount": 0,
+    "batchCount": 1,
+    "date": "2026-12-03",
+    "startedAt": "2026-12-03T09:27:29Z",
+    "inFlight": {
+      "startedAt": "2026-12-03T09:27:36Z",
+      "reservedRequests": 150,
+      "reservedAiAttempts": 15
+    }
   }
 }
