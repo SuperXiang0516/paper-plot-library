@@ -212410,6 +212410,523 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-f810b7b8cb87737a",
+      "doi": "10.1101/gr.281373.125",
+      "paper": "Telomere-driven replicative crisis is driven by large-scale changes in genomic architecture.",
+      "journal": "Genome research",
+      "date": "2026-08-03",
+      "year": "2026",
+      "pmcid": "PMC13431167",
+      "pmid": "42373302",
+      "paperURL": "https://doi.org/10.1101/gr.281373.125",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1088-9051",
+      "eissn": "1549-5469",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "long_read",
+          "sequencing",
+          "multiomics",
+          "omics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "d5c943364232325b545398ee18a7eb967ef2c90b3f9f3fbf09af6bdfeaa047d6"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13431167.1/PMC13431167.1.xml?md5=47bbae03a8b837a4f6b9e59003f94a9c",
+        "figures": [
+          {
+            "id": "GR281373LIDF1",
+            "label": "Figure 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Multiomic profiling of telomere-driven replicative crisis in human fibroblasts. (A) A schematic of the human MRC5 fibroblast model of telomere-driven replicative crisis and the high-throughput sequencing (HTS) data sets analyzed in this study. Untransformed and MRC5 transformed by retroviral transfer of human papillomavirus 16 (HPV) E6 and E7 (E6E7) oncogenes (Bond et al. 1999) were sampled for targeted capture sequencing, Circle-Seq (Møller 2020), Fusion-seq (Liddiard et al. 2016), Kas-seq (Lyu et al. 2022), and chromatin capture (Downes et al. 2022) sequencing as indicated. Transformed MRC5 (MRC5E6E7) were cultured through replicative crisis toward growth arrest with DNA extracted at Early (23 population doublings [PD]), Deep (PD47), and Late (PD57) time points after the appearance of telomere fusions. (B,i) The proportions of genomic intervals derived from key data sets analyzed in this study that overlap with genomic features of interest. (Genes) Coding sequence, (FRA) fragile sites, (CenSat) centromere satellites, and (R-loops) three-stranded nucleic acid structures. Samples include a simulated data set of 1 million random genomic loci (random), telomere fusions sequenced from MRC5E6E7 crisis cells (fusions), single-strand DNA (ssDNA) peaks determined by KAS-seq in Early (E) or Deep (D) crisis samples, chromatin capture (CC) data sets collected at Early (E) and Deep (D) time points using hybridization probes targeting the Chr17p (17pT) and ChrXpYp (XpT) telomere-adjacent sequence, and extrachromosomal circular DNA (eccDNA) from Untransformed (U) and MRC5E6E7 cells at Early (E) and Deep (D) crisis stages. (ii) A principal component analysis (PCA) plot (Galaxy Community 2024) of an extended range of data sets reveals the clustering of these samples based on the variance of these core parameters (indicated in the table below). Samples are encoded as in i, with the inclusion of ssDNA peaks common to both Early- and Deep-crisis samples (Shared [S]), CC data sets from Early (E) and Deep (D) crisis stages generated using the noncoding ChrXp genomic locus hybridization probe (XpG), and eccDNA data sets exclusive to Untransformed MRC5 (UO) or crisis MRC5E6E7 (E6E7) cells.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13431167.1/1529f01.jpg?md5=09326d0b464665cfd908f2a28b108dfe",
+            "articleURL": "https://doi.org/10.1101/gr.281373.125",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Kate Liddiard; Emmon Coral; Harsh Bhatt; Kez Cleal; Duncan M. Baird. Telomere-driven replicative crisis is driven by large-scale changes in genomic architecture.. DOI: 10.1101/gr.281373.125. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "GR281373LIDF2",
+            "label": "Figure 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Correspondence of single-strand DNA (ssDNA) peaks with transcription and telomere-interacting sites in replicative crisis. (A, i) UpSet plot (Lex et al. 2014) depicting the overlaps (intersections) between MRC5E6E7 KAS-seq data sets and coding sequence (Genes) or genes expressed by MRC5E6E7 during crisis (Expressed) (Liddiard et al. 2021). (Early, Deep) Crisis stages, (Shared) ssDNA peaks common to both stages. Connected dots indicate the data sets included in each intersection, with vertical bars showing the number of elements in that intersection, enumerated above the bars. Key intersections are boxed in red. The data set (Set) sizes in nucleotide base pairs are depicted as horizontal bars. (ii) The proportions of genomic intervals associated with the specified Kas-seq ssDNA data sets or 1 million random genomic loci that intersect with genomic features are displayed. (Early, Deep) Crisis stages, (Shared) ssDNA peaks common to both stages, (Genes) coding sequence, (Expressed) genes expressed by MRC5E6E7 during crisis (Liddiard et al. 2021), and (R-loops) three-stranded nucleic acid structures. Differences were evaluated using the N − 1 χ2 method (P-values indicated). (B) Pie charts representing the fractions of Early- and Deep-crisis genes with ssDNA enriched at 5′ or 3′ locations or detected at both 5′ and 3′ ends or throughout the entire gene body. (Undetermined) Negligible ssDNA signal. The results of N − 1 χ2 comparisons of the 5′ and 3′ ssDNA gene enrichments are denoted next to the Deep-crisis chart. (C) The 5 kb genomic sequence extending from the 3′ termini of genes with prevailing 3′ ssDNA signal was assessed for presence of putative non-B DNA repeat motifs (x-axis; defined by Advanced Biomedical Computational Science [ABCS]) (Cer et al. 2012). Incidence rates (number of motifs per kilobase of input DNA) were compared for Early- and Deep-crisis samples, and the P-value for the incidence rate ratio is indicated. (G4) G-quadruplex repeats.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13431167.1/1529f02.jpg?md5=38700a806db6b3f47707dd59e8d50f29",
+            "articleURL": "https://doi.org/10.1101/gr.281373.125",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Kate Liddiard; Emmon Coral; Harsh Bhatt; Kez Cleal; Duncan M. Baird. Telomere-driven replicative crisis is driven by large-scale changes in genomic architecture.. DOI: 10.1101/gr.281373.125. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "GR281373LIDF3",
+            "label": "Figure 3.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "The changing profiles of telomere interactions and fusions during crisis transition. (A) The proportions of mapped telomere fusion sequences generated from Early (PD23) MRC5E6E7 crisis cells in this study that were classified as “genomic” (telomere fused to internal genomic locus), “intra” (intrachromosomal; telomeres of the same chromosome fused together) or “inter” (interchromosomal; telomeres of different chromosome fused together) are presented alongside comparable data for PD45 and PD49 MRC5E6E7crisis cells detailed in our former study (Liddiard et al. 2021). The black triangle and darker colored bars indicate the progression of replicative crisis. Statistical analyses employed the N − 1 χ2 method. (B) Circos plots (Yu et al. 2018) depicting all MRC5E6E7 Early- and Deep-crisis chromatin interactions with Chr17p (17pT; i) or ChrXp (XpT; ii) telomere-adjacent probes (17pT) determined using Capture-C presented as concentric perimeter tracks. Track height indicates signal intensity. Fusions between the Chr17p (i; red) or ChrXp (ii; blue) telomeres and genomic sites span the circle centers. Peripheral black lines underneath the chromosome identities demarcate the centromere and pericentromeric (CenSat) repeats. (C) Cartoons depicting the sequence contexts and human T2T-CHM13/hs1 genomic reference (Nurk et al. 2022) coordinates of the Chr17p (17pT), ChrXp (XpT), and internal genomic control (XpG) probes used in the Capture-C experiments. L and R denote the positions of the dual oligonucleotide probes at each location (for details, see Supplemental Table S1). Adjacent DNA repeats are represented by colored blocks. (LTR) Long terminal repeat, (LINE) long interspersed repeat, (SINE) short interspersed repeat, and (DNA) DNA repeat.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13431167.1/1529f03.jpg?md5=7e7796daae44c4619a04f1c3b7360c7a",
+            "articleURL": "https://doi.org/10.1101/gr.281373.125",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Kate Liddiard; Emmon Coral; Harsh Bhatt; Kez Cleal; Duncan M. Baird. Telomere-driven replicative crisis is driven by large-scale changes in genomic architecture.. DOI: 10.1101/gr.281373.125. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "GR281373LIDF4",
+            "label": "Figure 4.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Crisis represents a transition in chromatin state and long-range chromosomal interactions. (A, i) Normalized read counts for all long-range trans compared with local cis chromatin Capture-C interactions determined by the Capcruncher pipeline. Triplicate samples of the Early- and Deep-crisis MRC5E6E7 sampling points using the Chr17p and ChrXp telomere-adjacent (17pT; XpT) and the ChrXp internal genomic (XpG) probes are displayed as means with 95% confidence intervals (CIs), analyzed using paired parametric t-tests. The mean sample percentages of interactions captured by the 17pT, XpT, and XpG probes in Early and Deep crisis that overlap with ALR/alpha satellite repeats (ii), are within 10 Mb of centromere (iii), or are within 10 Mb of telomere sequences (iv) are presented and compared using the N − 1 χ2 method. (B) The proportions of unique genes identified within crisis MRC5E6E7 telomere fusions sequenced in this and our former study (Liddiard et al. 2021) that overlap with genes captured by 17pT, XpT, or XpG probes in chromatin Capture-C experiments are shown and evaluated using the N − 1 χ2 method. (C) The proportions of genomic intervals associated with telomere fusion and chromatin Capture-C data sets that intersect with genes expressed in comparable crisis stage MRC5E6E7 samples (Liddiard et al. 2021) were computed using BEDTools intersect intervals (Quinlan and Hall 2010). Intersections with MRC5E6E7 telomere fusions were compared with intersections of each individual 17pT, XpT, or XpG probe Capture-C data set using the N − 1 χ2 method. (E) Early crisis, (D) Deep crisis. (D) The proportions of genomic intervals derived from chromatin Capture-C data sets (17pT, XpT, and XpG probes; Early- and Deep-crisis stages) that intersect with DNA repeats defined by RepeatMasker (x-axis) (Smit et al. 2013) are presented. The order of the data sets displayed corresponds to the adjacent key. (DNA) DNA repeat, (LINE) long interspersed repeat, (SINE) short interspersed repeat, and (LTR) long terminal repeat. Evaluation of differences employed the N − 1 χ2 method. (E) XpT chromatin Capture-C interactions were categorized according to the presence or absence of single-nucleotide variants (SNVs) characteristic of the long (A) or short (B) ChrXp telomere allele (Baird et al. 2003). The percentages of “all” and “intra”- or “inter”-chromosomal XpT interactions are compared for the Early- and Deep-crisis stages using the N − 1 χ2 method. (F) The proportions of genomic intervals associated with ChrXp A or B total allelic contacts that intersect with genes, expressed genes, and centromeric satellite (CenSat) repeats (i) or SINE and satellite DNA repeats (ii; delineated by RepeatMasker) (Smit et al. 2013) were analyzed using the same methodology. (G) The lengths of all genes (log10 scaling; means annotated within boxes below the x-axis) captured by the 17pT and XpT subtelomere probes at Early- and Deep-crisis stages (i) and the XpT A or B alleles at both crisis stages (ii). Means with 95% CI were compared using unpaired nonparametric Mann–Whitney U tests.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13431167.1/1529f04.jpg?md5=597142b59d3a65f9b2c8ba70ceda9f3a",
+            "articleURL": "https://doi.org/10.1101/gr.281373.125",
+            "asset": "assets/pmc13431167-ed58b64d60d5147b.jpg",
+            "sha256": "ed58b64d60d5147b8137efd4d13193f8e52e6d89996c629b3a35a37b0ff12096",
+            "width": 739,
+            "height": 1030,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Kate Liddiard; Emmon Coral; Harsh Bhatt; Kez Cleal; Duncan M. Baird. Telomere-driven replicative crisis is driven by large-scale changes in genomic architecture.. DOI: 10.1101/gr.281373.125. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "ed58b64d60d5147b8137efd4d13193f8e52e6d89996c629b3a35a37b0ff12096",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "GR281373LIDF5",
+            "label": "Figure 5.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Distinct quantities and characteristics of extrachromosomal circular DNA are detected in untransformed and crisis MRC5 cells. (A) The quantities of all sequenced eccDNA junctions amplified from Untransformed MRC5 (U; six replicas) and Early (nine replicas) and Deep (six replicas) crisis MRC5E6E7 cells are displayed by chromosome. (B) Bar chart displaying mean sizes in base pairs with 95% CI for Illumina short-read sequenced (i) or Pacific Biosciences (PacBio) long-read sequenced (ii) simple eccDNA. Mean values × 105 bp are displayed in colored boxes below the bars. Statistical evaluation was by Mann–Whitney unpaired nonparametric U tests. (C) Stacked chart displaying the relative proportions of distinct structural variants (SVs) called from the PacBio long-read eccDNA sequencing data for Untransformed MRC5 and Early- and Deep-crisis MRC5E6E7 cells. (DEL) Deletions, (DUP) duplications, (INS) insertions, (INV) inversions, (TRA) translocations, and (BND) break-end rearrangements that cannot unambiguously be categorized as a single canonical SV. Vertical black lines connect data sets evaluated using the N − 1 χ2 method, with results displayed as (*) P < 0.05, (**) P < 0.01, (***) P < 0.001, (****) P < 0.0001. (D, i) Venn diagram showing the numbers of direct gene overlaps among the eccDNA derived from Untransformed MRC5 and Early- or Deep-crisis MRC5E6E7 cells. (ii) The lengths of genes (means annotated below the x-axis) uniquely identified within genomic intervals assigned to eccDNA from Untransformed (U only) or transformed (E6E7 only) MRC5 cells are displayed in a bar chart with means and 95% CI. Mean values × 105 bp are displayed in colored boxes below the bars. Differences were assessed by unpaired parametric t-tests with Welch's correction for unequal standard deviations (SD). (E, i) The proportions of eccDNA junctions amplified from Untransformed and Early- and Deep-crisis MRC5 samples that comprise DNA segments derived from the same strand (“Simple”) or opposing strands (“Template-switch”) or distant chromosome locations (“Translocation”) are depicted as a bar chart of means with 95% CI and compared using parametric unpaired t-tests with Welch's correction. A schematic depicting DNA orientation at the eccDNA junctions (ChrA, ChrB) is shown below the chart. (ii) Simple and template-switch junctions sequenced from all samples were examined for microhomology usage >1 bp (MH; pale gray) and inserted DNA sequences >1 bp (INS; black) or blunt joins (BLUNT; white). The proportions of junctions displaying each feature are presented in a bar chart and evaluated using unpaired nonparametric Mann–Whitney U tests. (F, i) Genomic intervals for eccDNA derived from Untransformed MRC5, Early- and Deep-crisis MRC5E6E7, or subsamples comprising Untransformed-only (U only) or transformed-only (E6E7 only) were intersected with the features indicated on the x-axis. (Genes) All coding sequence, (Expressed) genes expressed in crisis MRC5E6E7, (FRA) fragile sites, (CenSat) peri/centromeric repeats, and (R-loops) trinucleotide DNA structures. Pairwise comparisons were performed using the N − 1 χ2 method and results are displayed as (*) P < 0.05, (**) P < 0.01, (***) P < 0.001, (****) P < 0.0001. (ii) The same eccDNA sample (indicated on the x-axis) genomic intervals were intersected with DNA repeats (defined by RepeatMasker) (Smit et al. 2013), and the proportions of each repeat class (right-hand color key) are displayed in a stacked bar chart. The notable differences between the discrete Untransformed-only (U only) and transformed-only (E6E7 only) were evaluated with the N − 1 χ2 method, as in i. (RC) Rolling circle repeats, (RNA) grouped representation of all classes of RNA repeats: rRNA, tRNA, snRNA, scRNA, and srpRNA.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13431167.1/1529f05.jpg?md5=9304afef44753a6e524f2aa981ee3e61",
+            "articleURL": "https://doi.org/10.1101/gr.281373.125",
+            "asset": "assets/pmc13431167-f4b6175ee87cc0b7.jpg",
+            "sha256": "f4b6175ee87cc0b70e967df52d72aab5239c96bad8ff03260ed0524759da95ff",
+            "width": 678,
+            "height": 935,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Kate Liddiard; Emmon Coral; Harsh Bhatt; Kez Cleal; Duncan M. Baird. Telomere-driven replicative crisis is driven by large-scale changes in genomic architecture.. DOI: 10.1101/gr.281373.125. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "f4b6175ee87cc0b70e967df52d72aab5239c96bad8ff03260ed0524759da95ff",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "GR281373LIDF6",
+            "label": "Figure 6.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Mutational shifts with crisis progression. (A) The genomic distributions of 38 structural variants (SVs) called by Manta (Chen et al. 2016) from targeted capture sequence data for Untransformed (U; pale gray) and MRC5E6E7 undergoing replicative crisis depicted as Circos plot (Yu et al. 2018) links. (E) Early crisis, (D) Deep crisis, and (L) Late crisis. Colors are from mid-gray to black. Genes incorporated into the SVs are numbered and decoded in Supplemental Table S3. The chromosome identities, centromere positions (denoted by CenSat repeats), and locations of the genome instability probes featured on the targeted capture panel are indicated. (B) The percentages of all single-nucleotide variants (SNV) called using VarDict (Lai et al. 2016) for pairwise pseudo-tumor-normal (Early crisis vs. Untransformed, Deep vs. Early crisis, and Late vs. Deep crisis) comparisons of MRC5 samples sequenced following targeted capture are displayed. Transitions (purine–purine or pyrimidine–pyrimidine) are underscored in orange (left); transversions (purine ↔ pyrimidine), in green (right). Comparisons of SNV proportions in progressive samples were performed with the N − 1 χ2 method, and results are displayed as (*) P < 0.05, (**) P < 0.01, (***) P < 0.001, and (****) P < 0.0001. (C) The proportions of all SNV or specifically C > T transitions or C > A transversions identified in pairwise pseudo-tumor-normal MRC5 comparisons that coincide with coding sequence (Genes) or centromeric satellites (CenSat) are displayed in a bar chart and compared using the N − 1 χ2 method. (D) Overlaps between all SNVs called from progressive pseudo-tumor-normal MRC5 sample pairings and specific repeat elements (x-axis) are displayed as proportions of the total overlaps with repeats and evaluated in the same way (P-values recorded); (SINE) Short interspersed repeat, (LINE) long interspersed repeat. (E, i) A parallel plot displaying the proportions of specific DNA repeat elements (listed along the top) comprising the total repeats intersections with the altered copy number (CN) data sets indicated on the right (lower gains and upper losses for each pairwise sample comparison). (All) The genomic intervals common to all pairwise CN gains or CN losses. The upper and lower boundaries of the proportions are annotated at the top and bottom of the chart, respectively. (LTR) Long terminal repeat, (rRNA) ribosomal RNA repeats. (ii) A bar chart displaying the most salient differentials (evaluated using the N − 1 χ2 method) between the genomic intervals common to CN gains or CN losses with respect to DNA repeat associations. (F) The distance to the telomere on the same chromosome arm (i) or centromere (ii) of CN gains and losses common to all pairwise sample comparisons; statistical assessments by Mann–Whitney unpaired nonparametric U tests.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13431167.1/1529f06.jpg?md5=92809db5abf3c0dac61dc8165872032f",
+            "articleURL": "https://doi.org/10.1101/gr.281373.125",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Kate Liddiard; Emmon Coral; Harsh Bhatt; Kez Cleal; Duncan M. Baird. Telomere-driven replicative crisis is driven by large-scale changes in genomic architecture.. DOI: 10.1101/gr.281373.125. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "SD1",
+            "label": "Supplement 1",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13431167.1/Supplemental_Material.pdf?md5=88128dbf07df61793aa1e947eaf9f95b",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "SD2",
+            "label": "Supplement 2",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13431167.1/Supplemental_code.zip?md5=36f755f7322e554fe73725dfce52d90e",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-04T02:37:28.191686+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Kate Liddiard; Emmon Coral; Harsh Bhatt; Kez Cleal; Duncan M. Baird"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "not_applicable",
+        "if": "",
+        "jcr": "",
+        "cas": "",
+        "source": "preprint",
+        "retrieved_at": "2026-12-04T02:37:28Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-04T02:37:29Z",
+        "url": "https://openalex.org/W7166556317",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "not_applicable",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-04T02:37:29Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-04T02:37:29Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-05T02:37:29Z"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-04T02:38:00Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-f4d6fbecfcef420f",
+      "paper": "Nutrition for the ageing brain: Towards integration of dietary and lifestyle strategies.",
+      "doi": "10.1016/j.nsa.2026.107033",
+      "journal": "Neuroscience applied",
+      "date": "2026-11-06",
+      "year": "2027",
+      "paperURL": "https://doi.org/10.1016/j.nsa.2026.107033",
+      "pmcid": "PMC13815639",
+      "pmid": "43107077",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2772-4085",
+      "eissn": "2772-4085",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-04",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "multiomics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "00f52ef2f158bb4bb7ff70768bbffb4cd688db732f1a07624436f68306e3fd98"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815639.1/PMC13815639.1.xml?md5=286e740db437734edcd91d0c9241e66b",
+        "figures": [
+          {
+            "id": "fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Evidence-based strategies for maintaining brain health in ageing.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815639.1/gr1.webp?md5=e36340b8e60a40d9aa7ed1e52dca527c",
+            "articleURL": "https://doi.org/10.1016/j.nsa.2026.107033",
+            "asset": "assets/pmc13815639-27e4b00773d7dee9.webp",
+            "sha256": "27e4b00773d7dee981affabd73dcf2cf60c4629dadfff762bcb312f1eb704318",
+            "width": 1600,
+            "height": 620,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Jelena Helene Cvejić; Nathan Matusheski; Gene L. Bowman; Francesca Cirulli; Oren Contreras Rodriguez; George Chrousos; et al.. Nutrition for the ageing brain: Towards integration of dietary and lifestyle strategies.. DOI: 10.1016/j.nsa.2026.107033. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "27e4b00773d7dee981affabd73dcf2cf60c4629dadfff762bcb312f1eb704318",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815639.1/gr2.webp?md5=122314e0f234dcc9cefeedb255e8affc",
+            "articleURL": "https://doi.org/10.1016/j.nsa.2026.107033",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Jelena Helene Cvejić; Nathan Matusheski; Gene L. Bowman; Francesca Cirulli; Oren Contreras Rodriguez; George Chrousos; et al.. Nutrition for the ageing brain: Towards integration of dietary and lifestyle strategies.. DOI: 10.1016/j.nsa.2026.107033. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "link_only",
+            "downloadStatus": "not_permitted_or_unresolved",
+            "limitations": []
+          }
+        ],
+        "supplements": [],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-04T02:37:45.176012+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+        "authorCredit": "Jelena Helene Cvejić; Nathan Matusheski; Gene L. Bowman; Francesca Cirulli; Oren Contreras Rodriguez; George Chrousos; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "3.0",
+        "jcr": "",
+        "cas": "",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-04T02:37:49Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-04T02:37:49Z",
+        "url": "https://openalex.org/W7225332829",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-04T02:37:49Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-04T02:37:49Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-05T02:37:49Z"
+        }
+      },
+      "selectionScore": {
+        "total": 46,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 4,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-04T02:38:01Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -281949,6 +282466,18 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-f810b7b8cb87737a": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-f4d6fbecfcef420f": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -283567,7 +284096,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-04T02:36:02Z",
+  "generatedAt": "2026-12-04T02:38:02Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -283801,18 +284330,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-04T02:33:45Z",
-    "updatedAt": "2026-12-04T02:36:21Z",
+    "updatedAt": "2026-12-04T02:38:10Z",
     "batchCount": 2,
-    "requests": 49,
+    "requests": 91,
     "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 3,
+    "dailyNewCount": 5,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
