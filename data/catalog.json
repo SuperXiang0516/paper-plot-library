@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -210941,6 +210941,1475 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-6e969cc413c41688",
+      "paper": "Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.",
+      "doi": "10.1002/fsn3.72591",
+      "journal": "Food science & nutrition",
+      "date": "2026-12-01",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/fsn3.72591",
+      "pmcid": "PMC13821821",
+      "pmid": "43121915",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2048-7177",
+      "eissn": "2048-7177",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-04",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "56640445c1d53144a57ca6452bafa51e794c64ebde2beafc692cac4c70cb0c0e"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/PMC13821821.1.xml?md5=08ae306b5330d0f41f9e6b7ae97b8053",
+        "figures": [
+          {
+            "id": "fsn372591-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Potential target prediction and core target screening for Isoquercitrin (A) The target prediction process for isoquercitrin. Structural information was obtained from PubChem, and potential targets were screened using the TargetNet, SwissTargetPrediction, and SEA databases. (B) The PPI network of potential targets for isoquercitrin. (C) Candidate target genes for isoquercitrin after integration, deduplication, and standardization. (D) The top 10 core targets obtained through the CytoHubba MCC algorithm, including PRKCB, SRC, PTGS2, ESR1, TNF, TP53, PRKACA, MAOA, CA2, and CA4. (E) The GeneMANIA functional interaction network of core targets, indicating their major involvement in inflammatory responses, cell migration, peptide stimulation responses, and miRNA‐related regulatory processes.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/FSN3-14-e72591-g001.webp?md5=12131bf6476e2b4babf32bf09e6fe392",
+            "articleURL": "https://doi.org/10.1002/fsn3.72591",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaoqi Huang; Juan Pan; Xiaojian Cui; Zhoule Li; Bo Wang; Ting Pan; et al.. Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.. DOI: 10.1002/fsn3.72591. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fsn372591-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Screening of differentially expressed genes related to DKD and WGCNA analysis. (A) Volcano plot of differentially expressed genes between the DKD group and the control group, with red indicating upregulated genes and green indicating downregulated genes. (B) Heatmap of differentially expressed genes, showing distinct gene expression patterns between the DKD group and the control group. (C) Soft threshold selection for WGCNA, where β = 18 indicates that the network conforms to a scale‐free distribution characteristic. (D) Gene clustering tree and results of dynamic module identification. (E) Module–trait correlation analysis identifying the Midnightblue module as the module most strongly associated with DKD. (F) Correlation analysis between module membership in the Midnightblue module and the significance of DKD‐related genes.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/FSN3-14-e72591-g007.webp?md5=febf55419fd1be9acfd56e58054889bd",
+            "articleURL": "https://doi.org/10.1002/fsn3.72591",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaoqi Huang; Juan Pan; Xiaojian Cui; Zhoule Li; Bo Wang; Ting Pan; et al.. Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.. DOI: 10.1002/fsn3.72591. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fsn372591-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Hub gene screening and functional enrichment analysis. (A) Intersection analysis of DKD‐related DEGs and genes within the midnightblue WGCNA module, yielding 101 shared genes. (B) KEGG enrichment analysis of the intersecting genes, primarily involving cytokine‐receptor interactions, chemokine signaling pathways, and NF‐κB signaling pathways. (C) GO enrichment analysis of the intersecting genes, mainly enriched in processes such as immune response, cell activation, leukocyte activation, and T cell activation. (D) Intersection of the 101 DKD‐associated genes with predicted IQC‐related targets, identifying PRKCB as the only common candidate gene. (E) GSEA analysis based on PRKCB expression, showing significant enrichment of the p53 signaling pathway. (F) Predicted PRKCB‐centered transcription factor and miRNA regulatory networks constructed using NetworkAnalyst.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/FSN3-14-e72591-g005.webp?md5=912ce729a2254bfc4d09f78f2ed9fe41",
+            "articleURL": "https://doi.org/10.1002/fsn3.72591",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaoqi Huang; Juan Pan; Xiaojian Cui; Zhoule Li; Bo Wang; Ting Pan; et al.. Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.. DOI: 10.1002/fsn3.72591. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fsn372591-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Expression characteristics of PRKCB in DKD based on single‐cell sequencing analysis. (A) UMAP plots of kidney tissue cell subpopulations in the control group and the DKD group. (B) Statistical analysis of the number of cell subpopulations. (C) GO enrichment analysis of PRKCB‐related genes in the DKD group and the control group. (D) UMAP expression distribution of PRKCB in the control group and DKD group. (E) Bubble plot of PRKCB expression across different cell types and disease groups. (F) Pseudotime trajectory distribution of different cell types. (G) Analysis of the pseudotime process of cells. (H) Dynamic expression changes of PRKCB along the pseudotime trajectory.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/FSN3-14-e72591-g004.webp?md5=64e623d554ff54e18c6bb4d26c705190",
+            "articleURL": "https://doi.org/10.1002/fsn3.72591",
+            "asset": "assets/pmc13821821-1a685f977f82727f.webp",
+            "sha256": "1a685f977f82727fdd4499878320ecd805646319fd78b6315112301f005a8111",
+            "width": 1064,
+            "height": 1333,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaoqi Huang; Juan Pan; Xiaojian Cui; Zhoule Li; Bo Wang; Ting Pan; et al.. Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.. DOI: 10.1002/fsn3.72591. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "1a685f977f82727fdd4499878320ecd805646319fd78b6315112301f005a8111",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "fsn372591-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Molecular docking and molecular dynamics simulation analysis of Isoquercitrin and PRKCB. (A) Molecular docking conformation of Isoquercitrin with PRKCB and the 2D interaction map. (B) RMSD changes during the 100 ns molecular dynamics simulation process. (C) RMSF analysis of PRKCB residues. (D) Changes in the number of hydrogen bonds in the Isoquercitrin‐PRKCB complex. (E) Changes in the radius of gyration (Rg) of the Isoquercitrin‐PRKCB complex. (F) Three‐dimensional Gibbs free energy landscape of the Isoquercitrin‐PRKCB complex. (G) Two‐dimensional Gibbs free energy landscape of the Isoquercitrin‐PRKCB complex.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/FSN3-14-e72591-g002.webp?md5=1724423e117c8f878d1f80f3a3cbbb36",
+            "articleURL": "https://doi.org/10.1002/fsn3.72591",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaoqi Huang; Juan Pan; Xiaojian Cui; Zhoule Li; Bo Wang; Ting Pan; et al.. Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.. DOI: 10.1002/fsn3.72591. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fsn372591-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "IQC attenuates HG‐induced injury in HK‐2 cells. HK‐2 cells were exposed to HG (30 mM glucose) for 48 h, with or without IQC at 10, 50, or 100 μM. The treatment groups were G1, control; G2, HG; G3, HG + IQC‐L (10 μM); G4, HG + IQC‐M (50 μM); and G5, HG + IQC‐H (100 μM). (A) Cell viability measured using the CCK‐8 assay. (B) Representative DCFH‐DA fluorescence images. Scale bar, 100 μm. (C) Quantification of DCFH‐DA fluorescence intensity. (D) Representative EdU staining images. Scale bar, 100 μm. (E) Quantification of the proportion of EdU‐positive cells. (F) Representative Western blots of Bax, Bcl‐2, and cleaved caspase‐3. (G–I) Densitometric analysis of Bax, Bcl‐2, and cleaved caspase‐3 protein levels, respectively. β‐Tubulin was used as the loading control. (J) Representative Annexin V‐FITC/PI flow cytometry plots used to assess apoptosis. Data are presented as the mean ± SD. Statistical comparisons are indicated by the horizontal brackets. ns, not significant; *p < 0.05; **p < 0.01; ***p < 0.001; and ****p < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/FSN3-14-e72591-g006.webp?md5=f77690ecab9f56aae81b02de3fdba591",
+            "articleURL": "https://doi.org/10.1002/fsn3.72591",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaoqi Huang; Juan Pan; Xiaojian Cui; Zhoule Li; Bo Wang; Ting Pan; et al.. Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.. DOI: 10.1002/fsn3.72591. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fsn372591-fig-0007",
+            "label": "FIGURE 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "PRKCB/p53‐associated protein changes in HG‐treated HK‐2 cells exposed to IQC and pharmacological inhibitors. HG denotes 30 mM glucose. (A) Representative Western blots of PRKCB and p53 following treatment with different IQC concentrations. The groups were G1, control; G2, HG; G3, HG + IQC‐L (10 μM); G4, HG + IQC‐M (50 μM); and G5, HG + IQC‐H (100 μM). (B, C) Densitometric analysis of PRKCB and p53 protein levels, respectively. (D) Representative Western blots of PRKCB, p53, Bax, Bcl‐2, and cleaved caspase‐3 following treatment with IQC (100 μM), ruboxistaurin (100 nM), or their combination under HG conditions. (E–I) Densitometric analysis of PRKCB, p53, Bax, Bcl‐2, and cleaved caspase‐3 protein levels, respectively. (J) Representative Western blots following treatment with IQC (100 μM), Pifithrin‐α (10 μM), or their combination under HG conditions. (K–O) Densitometric analysis of PRKCB, p53, Bax, Bcl‐2, and cleaved caspase‐3 protein levels, respectively. For the inhibitor experiments, cells were pretreated with IQC and/or the indicated inhibitor for 2 h before HG exposure for a further 48 h. β‐Tubulin was used as the loading control. Data are presented as the mean ± SD, n = 3. Statistical comparisons are indicated by the horizontal brackets. ns, not significant; *p < 0.05; **p < 0.01; ***p < 0.001; and ****p < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/FSN3-14-e72591-g008.webp?md5=e9565963be6072500a431e23f2d4c885",
+            "articleURL": "https://doi.org/10.1002/fsn3.72591",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaoqi Huang; Juan Pan; Xiaojian Cui; Zhoule Li; Bo Wang; Ting Pan; et al.. Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.. DOI: 10.1002/fsn3.72591. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fsn372591-fig-0008",
+            "label": "FIGURE 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "IQC attenuates renal apoptosis and histopathological injury in db/db mice. (A) Representative TUNEL staining images showing apoptosis in renal tissues from each group of mice. (B) Statistical analysis of the proportion of TUNEL‐positive cells. (C) Representative PRKCB immunofluorescence staining images showing changes in PRKCB immunoreactivity in renal tissues from each group. (D) Representative p53 immunofluorescence staining images showing changes in p53 immunoreactivity in renal tissues from each group. (E, F) Statistical analysis of PRKCB and p53 fluorescence intensity. (G) HE staining showing pathological morphological changes in renal tissues from each group. (H) Masson staining was used to assess collagen deposition and the degree of fibrosis in renal tissues from each group. (I) PAS staining showing glycogen and matrix deposition in renal tissues from each group. db/m, normal control group; db/db, diabetic model group; db/db + IQC‐L, db/db + IQC‐M, and db/db + IQC‐H, low‐, medium‐, and high‐dose IQC intervention groups, respectively. Scale bars are shown in the images. Data are shown as mean ± SD, n = 5. ns, not significant; *p < 0.05, **p < 0.01, ***p < 0.001 ****p < 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/FSN3-14-e72591-g009.webp?md5=ac40b2d08a6ef596a85489b079fec2e9",
+            "articleURL": "https://doi.org/10.1002/fsn3.72591",
+            "asset": "assets/pmc13821821-dd1b2137528ce877.webp",
+            "sha256": "dd1b2137528ce87787aa13248d59c96887c450c822827c2afbe3e02b0e5263da",
+            "width": 1064,
+            "height": 1183,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiaoqi Huang; Juan Pan; Xiaojian Cui; Zhoule Li; Bo Wang; Ting Pan; et al.. Isoquercitrin, a Food-Derived Bioactive Flavonoid, Attenuates Diabetic Kidney Injury by Suppressing PRKCB/p53-Associated Apoptotic Signaling.. DOI: 10.1002/fsn3.72591. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "dd1b2137528ce87787aa13248d59c96887c450c822827c2afbe3e02b0e5263da",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          }
+        ],
+        "supplements": [
+          {
+            "id": "fsn372591-supitem-0001",
+            "label": "Supplementary Table S1: Normalized gene‐expression matrix for the GSE30528 dataset. Supplementary Table S2: Sample‐level group annotations for the GSE",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821821.1/FSN3-14-e72591-s001.xlsx?md5=518a3cd99588e2aa9933a525e165e248",
+            "license": "CC BY",
+            "sha256": "18b9759adcfe2226b207447ca32ec50a06605cac1590d589c568cb19729d5d63",
+            "status": "downloaded_private",
+            "bytes": 3096706,
+            "format": "xlsx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-04T02:35:47.580663+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Xiaoqi Huang; Juan Pan; Xiaojian Cui; Zhoule Li; Bo Wang; Ting Pan; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "missing_journal",
+        "if": "",
+        "jcr": "",
+        "cas": "",
+        "source": "EasyScholar",
+        "retrieved_at": "",
+        "metric_year": "unknown",
+        "error_reason": "missing_journal"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-04T02:35:48Z",
+        "url": "https://openalex.org/W7241975080",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "missing_journal",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-04T02:35:48Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-04T02:35:48Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-05T02:35:48Z"
+        }
+      },
+      "selectionScore": {
+        "total": 50,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-04T02:35:54Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-04a7a381cc420cc7",
+      "paper": "NPCAtlas: A Multi-Omics Data Resource and Bioinformatics Platform for Nasopharyngeal Carcinoma.",
+      "doi": "10.34133/csbj.0287",
+      "journal": "Computational and structural biotechnology journal",
+      "date": "2026-12-01",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.34133/csbj.0287",
+      "pmcid": "PMC13820757",
+      "pmid": "43121523",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2001-0370",
+      "eissn": "2001-0370",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-04",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "multiomics",
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "bbae97eaaed217d591229aee7ca310007ae970413429d7ba5f243bbb92d1d87a"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820757.1/PMC13820757.1.xml?md5=d6ec671db69b55b6e477c275e4fa7d76",
+        "figures": [
+          {
+            "id": "d69e334",
+            "label": "Unlabelled figure (JATS id: d69e334)",
+            "labelStatus": "unresolved",
+            "reference": null,
+            "caption": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820757.1/csbj.0287.toc.webp?md5=b93766eb348e168fac8076d45db2e527",
+            "articleURL": "https://doi.org/10.34133/csbj.0287",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Chenqing Huang; Meng Cao; Qiang Chen; Jiankai Xu; Nihui Zhang; Jiale Cai; et al.. NPCAtlas: A Multi-Omics Data Resource and Bioinformatics Platform for Nasopharyngeal Carcinoma.. DOI: 10.34133/csbj.0287. Copyright holder: Chenqing Huang et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "F1",
+            "label": "Fig. 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of NPCAtlas. (A) NPC multi-omics data collection across 6 biological layers. (B) Standardization and metadata description of the aggregated datasets. (C) Pipeline overview of data preprocessing and statistical analysis. (D) Web architecture deployment and database construction. (E) Interactive web tools of NPCAtlas, providing parallelized analysis and visualization across bulk and single-cell transcriptomics, epigenomics, proteomics, genomics, noncoding RNAs, and clinical survival through a unified web interface.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820757.1/csbj.0287.fig.001.webp?md5=a4077775d9066d83e30eb4008d237fe0",
+            "articleURL": "https://doi.org/10.34133/csbj.0287",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Chenqing Huang; Meng Cao; Qiang Chen; Jiankai Xu; Nihui Zhang; Jiale Cai; et al.. NPCAtlas: A Multi-Omics Data Resource and Bioinformatics Platform for Nasopharyngeal Carcinoma.. DOI: 10.34133/csbj.0287. Copyright holder: Chenqing Huang et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "F2",
+            "label": "Fig. 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Content and user interface of NPCAtlas. (A) The browse module provides an overview and detailed information of each omics database. (B) The search module retrieves datasets and gene expression levels under different search criteria. (C) The differential analysis module presents tables and visualizations of DEGs (e.g., NPC01: GSE12452; NPC, n = 31; Normal, n = 10). The left panel shows the volcano plot generated via limma-based moderated statistics with adjusted P values (adjusted P < 0.05, |logFC| ≥ 1). Red and blue represent up-regulated and down-regulated genes. The right panel shows a box plot of CXCL11 expression compared using the 2-sided Wilcoxon rank-sum test (***adjusted P < 0.001). Red indicates the NPC group; blue indicates the normal group. In boxplots, the center line = median, box limits = IQR (25th to 75th percentiles), whiskers = 1.5 × IQR, and points = individual samples. (D) The enrichment analysis module shows bar plots of enriched pathways derived from GO (upper panel) and KEGG (lower panel) analyses based on adjusted P values (adjusted P < 0.05). (E) The immune infiltration module includes bar plots of immune cell composition in each sample (upper panel) and box plots of estimated immune-cell proportions in NPC (n = 31) and normal (n = 10) samples using the 2-sided Wilcoxon rank-sum test (lower panel). (F) The GWAS module presents Manhattan plots and detailed data tables for locus-associated genes. (G) The mutation module shows waterfall plots of gene mutation profiles across multiple samples. (H) The noncoding RNA module provides differential expression tables, gene expression box plots, and predicted target/coexpression networks. Bar plots show the pathways enriched in Metascape. (I) The single-cell module displays UMAP plots, scatterplots, and violin plots. A heatmap shows the large-scale CNV profile of each cell cluster. Circle plots, heatmaps, and bubble plots are provided to illustrate cell–cell communication. (J) The survival module generates survival curves (e.g., PFS in NPC29: GSE102349, n = 88) based on high versus low gene expression levels (DUSP16). Statistical significance was assessed using 2-sided log-rank tests. HRs, 95% CIs, and P values were calculated using Cox hazard regression. (K) The download module supports downloading candidate biomarkers for each omics layer.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820757.1/csbj.0287.fig.002.webp?md5=a41c3c4c9762df3f10812029e7c854be",
+            "articleURL": "https://doi.org/10.34133/csbj.0287",
+            "asset": "assets/pmc13820757-bd9dab24841652ef.webp",
+            "sha256": "bd9dab24841652ef2711342382acfe946abc07554c0d391069ed038a348dda4d",
+            "width": 1600,
+            "height": 2634,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Chenqing Huang; Meng Cao; Qiang Chen; Jiankai Xu; Nihui Zhang; Jiale Cai; et al.. NPCAtlas: A Multi-Omics Data Resource and Bioinformatics Platform for Nasopharyngeal Carcinoma.. DOI: 10.34133/csbj.0287. Copyright holder: Chenqing Huang et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "bd9dab24841652ef2711342382acfe946abc07554c0d391069ed038a348dda4d",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "F3",
+            "label": "Fig. 3.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Case study of bulk transcriptomics. (A) Details of dataset NPC32 (GSE68799), containing 42 NPC tumor samples and 4 healthy control samples (n = 46 total). (B) Volcano plot of differential analysis for this dataset (adjusted P value cutoff = 0.05, |logFC| cutoff = 1). Red represents up-regulated genes, and blue represents down-regulated genes. (C) Bar plots of the top 10 pathways from GO (left panel) and KEGG (right panel) enrichment analyses based on hypergeometric tests with FDR correction (adjusted P < 0.05). (D) Immune infiltration analysis via CIBERSORT. Left panel: Bar plot of 22 immune cell compositions across individual samples in GSE68799 (x axis represents samples; y axis represents relative proportions). Right panel: Boxplots comparing immune cell composition between NPC (n = 42) and Normal (n = 4) samples evaluated using the 2-sided Wilcoxon rank-sum test with FDR correction. (E) Boxplots of expression levels of DUSP16 and MILIP between NPC and normal groups across validation datasets. DUSP16 was assessed in GSE68799 (NPC n = 42, Normal n = 4) and GSE227541 (NPC n = 7, Normal n = 7). MILIP was assessed in GSE68799 (NPC n = 42, Normal n = 4) and GSE118719 (NPC n = 7, Normal n = 4). Differences were evaluated using limma-voom with adjusted P values (*adjusted P < 0.05, **adjusted P < 0.01, ***adjusted P < 0.001). (F) Kaplan–Meier curves displaying PFS of NPC patients (GSE102349 cohort, n = 88) stratified into high and low expression groups for DUSP16 (upper) and MILIP (lower) based on median points. Statistical significance was calculated using the 2-sided log-rank test. (G) Upper panel: MILIP-mRNA coexpression network diagram based on Spearman correlation analysis (|r| > 0.5, adjusted P < 0.05), where orange nodes represent lncRNAs and purple nodes represent coexpressed mRNAs (n = 1,209). Lower panel: Bar plot of biological pathways enriched via Metascape (adjusted P < 0.05). (H) Boxplots of expression levels of DDR1 and KCNA3 between NPC and normal groups across validation datasets (GSE68799 and GSE118719). (I) Kaplan–Meier curves showing PFS of NPC patients (GSE102349) stratified by high versus low expression of DDR1 (upper) and KCNA3 (lower) based on median points. Statistical significance was determined using 2-sided log-rank tests.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820757.1/csbj.0287.fig.003.webp?md5=f47bfb2c07de5729086e027418c921c0",
+            "articleURL": "https://doi.org/10.34133/csbj.0287",
+            "asset": "assets/pmc13820757-7182eb67267c8871.webp",
+            "sha256": "7182eb67267c8871e00be507e4471c278d51c62d97e89b9c2deafcd03b8eae9e",
+            "width": 1600,
+            "height": 2339,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Chenqing Huang; Meng Cao; Qiang Chen; Jiankai Xu; Nihui Zhang; Jiale Cai; et al.. NPCAtlas: A Multi-Omics Data Resource and Bioinformatics Platform for Nasopharyngeal Carcinoma.. DOI: 10.34133/csbj.0287. Copyright holder: Chenqing Huang et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "7182eb67267c8871e00be507e4471c278d51c62d97e89b9c2deafcd03b8eae9e",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "F4",
+            "label": "Fig. 4.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Case study of single-cell transcriptomics. (A) Details of single-cell dataset NPC43 (GSE150825), including 11 NPC tumor samples and 3 healthy control samples (n = 14 total), comprising 68,795 cells. (B) UMAP plot showing clusters of B cells, epithelial cells, fibroblasts, myeloid cells, NK cells, plasma B cells, and T cells. Each dot represents a single cell, which is color-coded according to its original cluster. (C) UMAP plots (upper panel) and violin plots (lower panel) showing the distribution and expression levels of cell-type-specific marker genes (LYZ, COL1A1, KRT19, JCHAIN, CD3D, MS4A1, GNLY) across different cell subsets. (D) Heatmap displaying the inferCNV-derived CNV profiles across different cell clusters. Red and blue represent high and low CNV levels, respectively. Normal B cells (n = 3 healthy controls) were defined as the reference. (E) Inferred intercellular communication network outputs generated via CellChat. Circle plots display the total number of interactions (left) and interaction strength (right) among 7 major cell clusters.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820757.1/csbj.0287.fig.004.webp?md5=96329b2ac9839c7a80226f69ecc21e3c",
+            "articleURL": "https://doi.org/10.34133/csbj.0287",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Chenqing Huang; Meng Cao; Qiang Chen; Jiankai Xu; Nihui Zhang; Jiale Cai; et al.. NPCAtlas: A Multi-Omics Data Resource and Bioinformatics Platform for Nasopharyngeal Carcinoma.. DOI: 10.34133/csbj.0287. Copyright holder: Chenqing Huang et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "supp-1",
+            "label": "Supplementary 1",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820757.1/csbj.0287.f1.zip?md5=4d308bcb810c93f9f72f10c67b46ae1a",
+            "license": "CC BY",
+            "sha256": "34cbf4c7f0c557be467f86048461c992f1754ca045d31952e901d399433b0aea",
+            "status": "downloaded_private",
+            "bytes": 2247009,
+            "format": "zip",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/XDH-lab/NPCAtlas_R_code"
+        ],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-04T02:35:50.028094+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/XDH-lab/NPCAtlas_R_code",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13820757.1/PMC13820757.1.xml?md5=d6ec671db69b55b6e477c275e4fa7d76"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Chenqing Huang; Meng Cao; Qiang Chen; Jiankai Xu; Nihui Zhang; Jiale Cai; et al."
+      },
+      "repository": {
+        "status": "inspected",
+        "url": "https://github.com/XDH-lab/NPCAtlas_R_code",
+        "commit": "a6150108eb036c75f142e8a749525a74eb206881",
+        "license": "unknown",
+        "scripts": [
+          {
+            "path": "code/3.1Differential expression analysis_limma.R",
+            "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.1Differential%20expression%20analysis_limma.R",
+            "sha256": "c1f8a9143922389638146b8e7afa035aeee269b741d89fd60e126c95997137cc",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "condition",
+                "line": 14,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "status",
+                "line": 14,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "symbol",
+                "line": 28,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "code/3.2Differential expression analysis_limma-voom.R",
+            "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.2Differential%20expression%20analysis_limma-voom.R",
+            "sha256": "26beac237eca2433fdd2ab14dccaa963aa8356f8c1ebfe7ded98fe334a586c34",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "GSE68799_raw_counts_GRCh38.p13_NCBI.tsv",
+                "reader": "read.delim",
+                "line": 10,
+                "status": "literal_path",
+                "format": "tsv",
+                "readerOptions": {}
+              },
+              {
+                "path": "Human.GRCh38.p13.annot.tsv",
+                "reader": "read.delim",
+                "line": 11,
+                "status": "literal_path",
+                "format": "tsv",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "Symbol",
+                "line": 13,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "status",
+                "line": 21,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 10,
+                "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.2Differential%20expression%20analysis_limma-voom.R#L10"
+              },
+              {
+                "type": "io_reference",
+                "line": 11,
+                "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.2Differential%20expression%20analysis_limma-voom.R#L11"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "code/3.3Differential expression analysis_Wilcoxon.R",
+            "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.3Differential%20expression%20analysis_Wilcoxon.R",
+            "sha256": "5097f3101e575045f16491cb194083cf5950a496bb56c725653392f5d138766d",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "./GSE52068/exprSet.txt",
+                "reader": "read.table",
+                "line": 5,
+                "status": "literal_path",
+                "format": "txt",
+                "readerOptions": {
+                  "header": 0
+                }
+              },
+              {
+                "path": "./GSE52068/phenotype.csv",
+                "reader": "read.csv",
+                "line": 6,
+                "status": "literal_path",
+                "format": "csv",
+                "readerOptions": {
+                  "header": 0
+                }
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "status",
+                "line": 10,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "group",
+                "line": 26,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p.value",
+                "line": 27,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p_adjust",
+                "line": 33,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p_value",
+                "line": 33,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "delta_beta",
+                "line": 34,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "symbol",
+                "line": 39,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 5,
+                "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.3Differential%20expression%20analysis_Wilcoxon.R#L5"
+              },
+              {
+                "type": "io_reference",
+                "line": 6,
+                "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.3Differential%20expression%20analysis_Wilcoxon.R#L6"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "code/3.4Differential expression analysis_dreamlet.R",
+            "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.4Differential%20expression%20analysis_dreamlet.R",
+            "sha256": "12e119d5b90940172d0b7db018b6f1312a87fa73809c2d5ce83ba94d5864c68f",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "GSE150825.rds",
+                "reader": "readRDS",
+                "line": 10,
+                "status": "literal_path",
+                "format": "rds",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "RNA",
+                "line": 14,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "celltype",
+                "line": 22,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample",
+                "line": 23,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "grp",
+                "line": 57,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "symbol",
+                "line": 66,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 10,
+                "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.4Differential%20expression%20analysis_dreamlet.R#L10"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "code/1.1Microarray_affymetrix.R",
+            "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/1.1Microarray_affymetrix.R",
+            "sha256": "3ad53e3cfa811ff3897950e3b2beb65999106bfe77b9badec92a762d842736c0",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "probe_id",
+                "line": 31,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GPL570",
+                "line": 39,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "symbol",
+                "line": 56,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "code/1.2Microarray_Agilent.R",
+            "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/1.2Microarray_Agilent.R",
+            "sha256": "9ea0709836af0fc08eb0427d9ea8747425a9fae31c21d20a1577cf59be101b14",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "genes",
+                "line": 31,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ProbeName",
+                "line": 31,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "E",
+                "line": 33,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GPL16956",
+                "line": 46,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "symbol",
+                "line": 63,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          }
+        ],
+        "inputs": [
+          {
+            "name": "GSE68799_raw_counts_GRCh38.p13_NCBI.tsv",
+            "path": "",
+            "reader": "read.delim",
+            "format": "tsv",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "Symbol",
+                "line": 13,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "status",
+                "line": 21,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.2Differential%20expression%20analysis_limma-voom.R",
+            "line": 10,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "Human.GRCh38.p13.annot.tsv",
+            "path": "",
+            "reader": "read.delim",
+            "format": "tsv",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "Symbol",
+                "line": 13,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "status",
+                "line": 21,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.2Differential%20expression%20analysis_limma-voom.R",
+            "line": 11,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "./GSE52068/exprSet.txt",
+            "path": "",
+            "reader": "read.table",
+            "format": "txt",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "status",
+                "line": 10,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "group",
+                "line": 26,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p.value",
+                "line": 27,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p_adjust",
+                "line": 33,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p_value",
+                "line": 33,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "delta_beta",
+                "line": 34,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "symbol",
+                "line": 39,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.3Differential%20expression%20analysis_Wilcoxon.R",
+            "line": 5,
+            "url": "",
+            "readerOptions": {
+              "header": 0
+            }
+          },
+          {
+            "name": "./GSE52068/phenotype.csv",
+            "path": "",
+            "reader": "read.csv",
+            "format": "csv",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "status",
+                "line": 10,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "group",
+                "line": 26,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p.value",
+                "line": 27,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p_adjust",
+                "line": 33,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p_value",
+                "line": 33,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "delta_beta",
+                "line": 34,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "symbol",
+                "line": 39,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.3Differential%20expression%20analysis_Wilcoxon.R",
+            "line": 6,
+            "url": "",
+            "readerOptions": {
+              "header": 0
+            }
+          },
+          {
+            "name": "GSE150825.rds",
+            "path": "",
+            "reader": "readRDS",
+            "format": "rds",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "RNA",
+                "line": 14,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "celltype",
+                "line": 22,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample",
+                "line": 23,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "grp",
+                "line": 57,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "symbol",
+                "line": 66,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.4Differential%20expression%20analysis_dreamlet.R",
+            "line": 10,
+            "url": "",
+            "readerOptions": {}
+          }
+        ],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed.",
+          "Repository license unverified: link-only, no copied or redistributed annotated author code."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": true
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "4.8",
+        "jcr": "Q2",
+        "cas": "生物学3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-04T02:35:53Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-04T02:35:53Z",
+        "url": "https://openalex.org/W7225624196",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "differential",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "partial",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "inspected",
+          "metrics": "matched",
+          "ai": "generated"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-04T02:35:53Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-04T02:35:53Z",
+          "lastOutcome": "automatic_complete",
+          "nextAttemptAt": "2026-12-05T02:35:53Z"
+        }
+      },
+      "selectionScore": {
+        "total": 70,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 25,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-04T02:35:55Z",
+      "ai": {
+        "status": "generated",
+        "title_zh": "NPCAtlas:鼻咽癌多组学数据资源与生物信息学平台",
+        "summary_zh": "该文献介绍 NPCAtlas,一个面向鼻咽癌患者的多维组学资源平台,声称汇总、协调并可视化 50 个多组学数据集,提供差异表达、基因组变异、非编码 RNA 网络、蛋白质组学、表观遗传甲基化、临床生存以及单细胞异质性与细胞通讯等交互分析工具。图 1 展示数据收集、标准化、预处理流程、Web 架构与交互工具总览;图 2 展示浏览、检索、差异分析、富集分析与免疫浸润等界面;图 3 以 bulk 转录组案例展示数据集信息、火山图、GO/KEGG 富集、CIBERSORT 免疫浸润及基因表达箱线图。提供的代码证据仅为静态观察,未执行,不能视为复现验证。",
+        "learning_points": [
+          "图 1 可用于学习多组学平台的总体架构表达:数据收集、标准化与元数据、预处理与统计流程、Web 部署、交互工具五个层次。",
+          "图 2 展示平台界面组织方式:浏览模块、检索模块、差异分析模块、富集分析模块与免疫浸润模块并列呈现。",
+          "图 2 的差异分析示例给出可视化要素:limma  moderated 统计的火山图,阈值 adjusted P < 0.05 且 |logFC| ≥ 1,并用红蓝区分上下调。",
+          "图 2 与图 3 的箱线图图注说明了图形元素含义:中心线为中位数、箱限为 IQR、须为 1.5×IQR、点为单个样本。",
+          "图 3 展示 bulk 转录组案例的分析链条:数据集信息、差异分析火山图、GO/KEGG 富集条形图、CIBERSORT 免疫浸润、候选基因表达验证。",
+          "代码静态观察显示差异分析存在多种实现路径:limma、limma-voom、Wilcoxon 与 dreamlet,并涉及不同数据集文件(如 GSE68799、GSE52068、GSE150825)。",
+          "可学习在绘图说明中明确统计方法与阈值,例如双侧 Wilcoxon 秩和检验、FDR 校正与超几何检验等。",
+          "可学习将多组学结果统一到基因检索入口,以支持假设生成与候选标志物优先级排序的叙述方式。"
+        ],
+        "limitations": [
+          "作者代码未执行,静态检查不构成复现验证,不能宣称结果已复现或与原文一致。",
+          "未观察到输入数据的完整列名、字段结构与数据字典,相关细节未知。",
+          "图号与代码脚本之间的对应关系未明示,不能推断某脚本生成某图。",
+          "未观察到平台许可、数据使用条款或期刊指标信息,相关事项未知。",
+          "图 2 图注在免疫浸润模块处被截断,该部分完整内容未知。",
+          "图 3 图注在 MILIP 验证数据集处被截断,完整样本信息未知。",
+          "未提供图形渲染参数、配色方案与可复现的绘图代码细节。",
+          "未观察到 50 个数据集的具体清单与标准化质控指标,无法评估数据协调质量。",
+          "未观察到单细胞分析、表观遗传与蛋白质组学模块的具体图形与统计细节。",
+          "平台可访问性与长期维护情况未在证据中体现,未知。",
+          "作者代码未运行；静态检查不等于图形复现或结果验证。"
+        ],
+        "evidence_ids": [
+          "publication",
+          "inspection-boundary",
+          "figure-0",
+          "figure-1",
+          "figure-2",
+          "figure-3",
+          "script-0",
+          "script-1",
+          "script-2",
+          "script-3"
+        ],
+        "review_required": true,
+        "author_code_executed": false,
+        "generated_at": "2026-12-04T02:36:00Z",
+        "model": "deepseek-flash",
+        "source_fingerprint": "baf8a942db6e4338ac15135e5724323c95f2477ae69800126ab6f5467a5f1cc2",
+        "summary_fingerprint": "b5f75b073ddcf7da7c61af68600d094801160785884ec0d3dbe2e2981a6f58ff",
+        "ai_attempts": 1,
+        "max_ai_attempts": 3,
+        "retry_success_count": 0
+      }
+    },
+    {
+      "id": "doi-e558f1492854a50d",
+      "doi": "10.3390/cells15191743",
+      "paper": "Physiological Reference Mapping Reveals Context-Dependent Dysregulation of Regenerative Programs in Duchenne Muscular Dystrophy.",
+      "journal": "Cells",
+      "date": "2026-09-24",
+      "year": "2026",
+      "pmcid": "PMC13664023",
+      "pmid": "42882441",
+      "paperURL": "https://doi.org/10.3390/cells15191743",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2073-4409",
+      "eissn": "2073-4409",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "0d94b379f82481f8b0c62ed34a3cc053b80fb9c5c86dc3eb569642439dbe5dd8"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664023.1/PMC13664023.1.xml?md5=91705bb8bad9ba0558475b13e6e03e2e",
+        "figures": [
+          {
+            "id": "cells-15-01743-f001",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Physiological reference mapping separates normal activation state displacement from disease-associated transcriptional deviation in dystrophic muscle stem cells. (A) A conceptual workflow. A conventional comparison of mdx muscle stem cells (MuSCs) with homeostatic/quiescent wild-type (WT) MuSCs may combine transcriptional changes associated with normal activation and changes not explained by physiological regeneration. A normal regeneration reference was therefore used to match dystrophic cells to the most transcriptionally similar normal activation state. Disease-associated deviation was defined conceptually as the component of the observed dystrophic state remaining after accounting for the matched normal expectation. (B) Uniform manifold approximation and projection (UMAP) representation of the PRJNA771932 MuSC/myogenic compartment annotated into homeostatic quiescent MuSCs, dystrophic Pax7-positive MuSCs, Runx1-positive-activated progenitors, cycling myogenic progenitors and differentiating myogenic cells. Each point represents one nucleus; UMAP positions are descriptive and were not treated as independent biological replicates. (C) The same UMAP embedding colored by experimental condition, showing the distribution of WT and mdx nuclei across the MuSC/myogenic state space. (D) MuSC-lineage state composition for each biological replicate in PRJNA771932. Bars represent individual mice and show the percentage of MuSC-lineage nuclei assigned to each annotated state. The dataset contained three WT and four mdx mice. (E) Normal MuSC activation reference derived from GSE163856, represented by the T0 quiescent, T2 early-activation and T4 activation/commitment transcriptional signatures. These reference points define relative physiological states and should not be interpreted as exact elapsed-time assignments for dystrophic cells. (F) Projection of each PRJNA771932 biological replicate onto the normal T0–T2–T4 activation reference. Lines connect the three reference similarity scores calculated for each mouse; blue lines indicate WT mice and orange lines indicate mdx mice. WT samples showed the greatest relative similarity to the quiescent T0 reference, whereas several mdx samples showed greater relative similarity to the T2 or T4 activation references. These projections measure relative transcriptional similarity and do not assign an exact injury time or pseudotime to individual mice.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664023.1/cells-15-01743-g001.webp?md5=419a39ccea697eeedc73b4e675aa5700",
+            "articleURL": "https://doi.org/10.3390/cells15191743",
+            "asset": "assets/pmc13664023-e81a9bf343396f62.webp",
+            "sha256": "e81a9bf343396f627bad6ad56047f9d93a0205665265bba3677b625304c38329",
+            "width": 1600,
+            "height": 1137,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Laura Perin; Yan-Yun Liu; Gregory A. Brent; Anna Milanesi. Physiological Reference Mapping Reveals Context-Dependent Dysregulation of Regenerative Programs in Duchenne Muscular Dystrophy.. DOI: 10.3390/cells15191743. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "e81a9bf343396f627bad6ad56047f9d93a0205665265bba3677b625304c38329",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "cells-15-01743-f002",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Replicated genotype-by-state analysis distinguishes excessive, insufficient and state-dependent molecular responses across the dystrophic muscle stem cell lineage. (A) Principal component analysis of normalized bulk RNA-sequencing profiles from GSE268313. The experiment comprised 24 libraries representing wild-type (WT) and mdx cells across four MuSC-lineage states, freshly isolated satellite cells (FiSC), activated satellite cells collected 3 days after injury (ASC 3 dpi), myoblasts and myotubes with three biological replicates per genotype–state group. Colors indicate cell state and symbols indicate genotype. PC1 and PC2 explain 52.2% and 25.9% of the total variance, respectively, demonstrating that lineage state is the principal source of transcriptomic variation. (B) Mean standardized scores for five prespecified molecular programs across the eight genotype–state groups. Columns are ordered along the MuSC-lineage progression, with WT and mdx shown separately within each state. Rows represent extracellular matrix (ECM), oxidative phosphorylation (OXPHOS), MYC targets, mTORC1 signaling and TNF/NF-κB signaling. Red indicates a higher program score and blue a lower score; values within cells are group means across three biological replicates. (C) ECM program trajectory across the four MuSC-lineage states. Filled points represent individual biological replicates and open circles connected by lines represent genotype-specific group means. Activated mdx MuSCs showed excessive ECM induction relative to state-matched WT cells (mdx−WT = +1.431, FDR = 3.69 × 10−9). (D) MYC program trajectory shown using the same representation as in panel C. MYC induction during activation was attenuated in mdx MuSCs, producing a negative activated-state residual relative to WT (mdx−WT = −0.731, BH q = 0.000257). Lines connect group means across states and do not imply that biological replicates were longitudinally paired. (E) State-specific mdx−WT residual estimates for all five programs. Points represent genotype-effect estimates from the prespecified genotype-by-state models, and horizontal bars indicate 95% t-based confidence intervals (16 residual degrees of freedom). Red denotes effects passing the BH threshold across five programs within each state of FDR < 0.05; gray denotes effects for which a statistically supported residual was not established. The vertical dashed line indicates no mdx−WT difference. (F) Leave-one-library-out sensitivity analysis for the activated-state ECM and MYC residuals. Each point represents the genotype-effect estimate obtained after omitting one of the 24 libraries. Horizontal blue lines indicate the corresponding full-data estimates, and dashed gray lines indicate no genotype difference. All leave-one-library-out analyses retained the original effect direction and FDR < 0.05, demonstrating that neither result was driven by a single library. All standard-model omission fits retained the effect direction and BH q < 0.05. HC3 significance persisted in 24/24 ECM and 22/24 MYC fits.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664023.1/cells-15-01743-g002.webp?md5=2c174b2e7ff41fcec841091e01950d06",
+            "articleURL": "https://doi.org/10.3390/cells15191743",
+            "asset": "assets/pmc13664023-8c90bf5f41da3589.webp",
+            "sha256": "8c90bf5f41da3589f62016edaa7a972956e6f01161f55256118e6aadee339f7d",
+            "width": 1600,
+            "height": 1610,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Laura Perin; Yan-Yun Liu; Gregory A. Brent; Anna Milanesi. Physiological Reference Mapping Reveals Context-Dependent Dysregulation of Regenerative Programs in Duchenne Muscular Dystrophy.. DOI: 10.3390/cells15191743. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "8c90bf5f41da3589f62016edaa7a972956e6f01161f55256118e6aadee339f7d",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "cells-15-01743-f003",
+            "label": "Figure 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Spatial niche matching separates altered tissue composition from disease-associated transcriptional remodeling within matched niches. (A) Representative spatial spot-coordinate maps from GSE225766 showing wild-type DBA/2J and D2-mdx muscle annotated using the harmonized spatial niche classification. Maps were redrawn from source coordinates without the histology background. Colors indicate contractile-, ECM/FAP-, perivascular-, regenerating-, and immune-enriched spot niches; clusters not meeting the prespecified cross-replicate validation criteria are shown as other/unresolved. Regenerating- and immune-enriched niches were reproducibly detected in mdx tissue but lacked corresponding evaluable WT regions and were therefore retained for descriptive visualization but excluded from matched-niche genotype inference. (B) Spatial niche composition for each biological replicate. Bars show the fraction of tissue spots assigned to each niche in three WT and five D2-mdx mice; the dashed vertical line separates genotypes. Dystrophic tissue showed pronounced compositional remodeling, including expansion of regenerating- and immune-enriched regions and a reduction in the relative contractile compartment. (C) Decomposition of each observed tissue-level D2-mdx–WT program score contrast into contributions from differences in niche composition and transcriptional remodeling within niches shared between genotypes. Bars show the absolute contribution of each component relative to the total contribution. Within-niche remodeling accounted for 84% of the ECM contrast, 87% of mTORC1, 94% of MYC, 86% of TNF/NF-κB, and 62% of OXPHOS. These percentages partition the total contribution and are not estimates of variance explained. (D) A forest plot of D2-mdx–WT program score differences within the three cross-group-validated niches. Points represent estimated genotype differences and horizontal lines indicate 95% confidence intervals. Red points denote effects passing the within-niche false discovery rate threshold (FDR < 0.05); gray points indicate effects for which a corrected genotype difference was not established. The vertical dashed line indicates no genotype difference. Inference was performed using mouse × niche summaries as biological units rather than individual spatial spots. (E) Mouse-level ECM program scores within contractile-, ECM/FAP-, and perivascular-enriched niches. Each point represents one biological replicate after aggregation of eligible clusters within the corresponding mouse and niche; horizontal lines indicate genotype means. ECM was elevated in D2-mdx muscle within the contractile niche (D2-mdx–WT = 0.938, FDR = 0.00105), ECM/FAP niche (0.803, FDR = 0.00273), and perivascular niche (1.182, FDR = 0.000389). Contractile and ECM/FAP analyses included three WT and five D2-mdx mice; the perivascular analysis included three WT and four evaluable D2-mdx mice. Blue indicates WT and orange-red D2-mdx. (F) Leave-one-mouse-out sensitivity analysis of the ECM genotype effect within each matched niche. Each point represents the D2-mdx–WT estimate after omission of the indicated mouse; horizontal blue lines show the corresponding full-data estimates and dashed gray lines indicate no genotype difference. Forest intervals use the retained mixed-model degrees of freedom (df = 6); BH correction covers five programs per niche. Omission indices in F follow the accompanying source table.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664023.1/cells-15-01743-g003.webp?md5=4f06c471fb26d98e24d6c9d49b79004f",
+            "articleURL": "https://doi.org/10.3390/cells15191743",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Laura Perin; Yan-Yun Liu; Gregory A. Brent; Anna Milanesi. Physiological Reference Mapping Reveals Context-Dependent Dysregulation of Regenerative Programs in Duchenne Muscular Dystrophy.. DOI: 10.3390/cells15191743. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "cells-15-01743-f004",
+            "label": "Figure 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Physiological injury references distinguish normal regenerative responses from disease-associated deviations. (A) ECM program scores in the regeneration-enriched spatial niche of normal injured muscle at days 1, 3, and 5 after injury in GSE225766. ECM increased progressively across the sampled early regenerative interval. Because one section was available at each injury day, this trajectory is descriptive. (B) The position of five D2-mdx mice (mdx on the DBA/2J background) relative to the GSE225766 normal-injury ECM trajectory. The blue shaded band spans the minimum and maximum of the three sampled normal injury scores; it is neither a confidence interval nor a computed subtraction residual; individual D2-mdx mouse scores are shown in orange-red, with the horizontal line indicating the median. Dystrophic ECM scores exceeded the observed normal-injury range. (C) Three WT and five D2-mdx mice were compared for gene-level coherence of the frozen five-collagen ECM program in replicated whole-section GSE225766 samples. Points show the D2-mdx–WT difference in median log2(CPM + 1) for Col1a1, Col1a2, Col3a1, Col5a1, and Col5a2. All five D2-mdx mice were above the WT median for each collagen gene, with BH-adjusted FDR = 0.037. This whole-section analysis supports coordinated collagen induction but does not separate changes in tissue composition from within-niche regulation. (D) Normal-injury OXPHOS program trajectory in the regeneration-enriched niche of GSE225766. OXPHOS remained suppressed at days 1–3 and increased by day 5, consistent with early suppression followed by recovery. The trajectory is descriptive because one section was available per injury day. (E) Later-minus-earlier changes among measurable OXPHOS genes in three independent normal-injury spatial datasets: GSE225766, day 5 minus day 1; GSE161318, day 7 minus day 2; and GSE223813, day 8 minus day 4. Pale points represent individual genes; red points and bars indicate the median and interquartile range. The positive central tendency across datasets supports recovery of the OXPHOS program during regeneration. (F) A conceptual summary of physiological calibration. ECM induction occurs during normal regeneration, but excessive magnitude, persistence, or localization constitutes a disease-associated residual. The OXPHOS schematic illustrates how reduced expression relative to resting muscle may nevertheless represent insufficient suppression relative to normal regeneration. This interpretation is exploratory; the curves are illustrative rather than quantitative. The y axis in B reports program scores. D2-mdx is the disease cohort available in the spatial dataset. Tests in C are the saved mouse-level Wilcoxon tests with BH across five collagens; panels A, B, D and E are descriptive. OXPHOS refers only to transcription.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664023.1/cells-15-01743-g004.webp?md5=c88ef2258b2ba0e15944aebc9656be49",
+            "articleURL": "https://doi.org/10.3390/cells15191743",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Laura Perin; Yan-Yun Liu; Gregory A. Brent; Anna Milanesi. Physiological Reference Mapping Reveals Context-Dependent Dysregulation of Regenerative Programs in Duchenne Muscular Dystrophy.. DOI: 10.3390/cells15191743. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "cells-15-01743-f005",
+            "label": "Figure 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Whole-biopsy and regional ECM transcription in human dystrophinopathy. (A) An overview of the human spatial–transcriptomic cohort, comprising three control and eight dystrophinopathy donors. Two biopsies from one control donor were averaged so that each donor contributed one value. (B) Whole-biopsy differences in the five prespecified transcriptional programs between dystrophinopathy and control samples. Points indicate dystrophinopathy-minus-control program score differences. Bars show approximate Welch 95% confidence intervals. ECM was the only program significant after multiple-testing correction (effect = 1.718; q = 0.0303). Red indicates q < 0.05; the gray line indicates no difference. (C) Expression differences of five collagen genes contributing to the ECM program: COL1A1, COL1A2, COL3A1, COL5A1 and COL5A2. Points show mean log2(CPM + 0.5) differences, with approximate Welch 95% confidence intervals. All five genes were elevated in dystrophinopathy (q = 0.00758–0.0121). (D) ECM scores in MuSC-enriched and regeneration-enriched regions. Each point represents one donor; horizontal lines indicate group means. Scores were higher in dystrophinopathy, but neither regional comparison reached significance after correction (differences = 0.828 and 0.938, respectively; both q = 0.0848). p values were obtained by exact donor-label permutation tests, with Benjamini–Hochberg correction across five programs in B, five genes in C and ten region–program comparisons in D.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664023.1/cells-15-01743-g005.webp?md5=9b637101ef2fbc70ad95b4dd67edede7",
+            "articleURL": "https://doi.org/10.3390/cells15191743",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Laura Perin; Yan-Yun Liu; Gregory A. Brent; Anna Milanesi. Physiological Reference Mapping Reveals Context-Dependent Dysregulation of Regenerative Programs in Duchenne Muscular Dystrophy.. DOI: 10.3390/cells15191743. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "cells-15-01743-f006",
+            "label": "Figure 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Physiological reference mapping distinguishes regenerative state displacement from context-dependent disease-associated deviations. (A) Conventional comparison of dystrophic muscle with uninjured wild-type (WT) muscle can conflate displacement along the normal regenerative trajectory with disease-associated dysregulation. Matching the dystrophic sample to the appropriate physiological state separates regenerative state displacement from the remaining disease-associated deviation. (B) An ECM-type response illustrates a physiological program that is normally transient but becomes excessive in magnitude or persistent in dystrophy. (C) A MYC-type response illustrates preservation of the expected activation-associated direction with an attenuated transcriptional response in dystrophy. (D) State matching can change the interpretation of a disease–control difference. Although a dystrophic OXPHOS program score may be lower than that of resting WT muscle, it may remain higher than the expected score for the matched regenerative state, suggesting insufficient suppression or altered metabolic adaptation. This OXPHOS interpretation is hypothesis-generating because the normal trajectory was sparsely sampled. (E) Tissue-level disease contrasts may reflect changes in niche composition, disease-associated remodeling within matched niches, or both. The summary workflow shows how observed disease–control differences are assigned a physiological state and tissue context, matched to an appropriate normal regenerative reference, evaluated relative to expected physiology, and classified as physiologically compatible, excessive or persistent, attenuated, spatially or compositionally conditional, or unresolved. Curves, positions and tissue diagrams are conceptual illustrations and do not represent quantitative experimental data.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664023.1/cells-15-01743-g006.webp?md5=b5252110a71dbf8b9365abf85bd42db5",
+            "articleURL": "https://doi.org/10.3390/cells15191743",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Laura Perin; Yan-Yun Liu; Gregory A. Brent; Anna Milanesi. Physiological Reference Mapping Reveals Context-Dependent Dysregulation of Regenerative Programs in Duchenne Muscular Dystrophy.. DOI: 10.3390/cells15191743. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "cells-15-01743-s001",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13664023.1/cells-15-01743-s001.zip?md5=a8518950c25763ea338f6548dbd655e8",
+            "license": "CC BY",
+            "sha256": "b5d2b9d939588ce2e43e0948a5578c2d491e9398c35d4d15e619437d376d257e",
+            "status": "downloaded_private",
+            "bytes": 1334649,
+            "format": "zip",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-04T02:35:27.681118+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Laura Perin; Yan-Yun Liu; Gregory A. Brent; Anna Milanesi"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "6.0",
+        "jcr": "Q2",
+        "cas": "生物学2区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-04T02:35:29Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-04T02:35:29Z",
+        "url": "https://openalex.org/W7214179186",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-04T02:35:29Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-04T02:35:29Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-05T02:35:29Z"
+        }
+      },
+      "selectionScore": {
+        "total": 50,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-04T02:36:01Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -280246,6 +281715,240 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-6e969cc413c41688": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-04a7a381cc420cc7": {
+      "tree": "GSE68799_raw_counts_GRCh38.p13_NCBI.tsv\nHuman.GRCh38.p13.annot.tsv\n./GSE52068/exprSet.txt\n./GSE52068/phenotype.csv\nGSE150825.rds",
+      "shape": "方向/单位待核",
+      "status": "静态输入候选；未执行",
+      "files": [
+        {
+          "name": "GSE68799_raw_counts_GRCh38.p13_NCBI.tsv",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "tsv",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.2Differential%20expression%20analysis_limma-voom.R；读取行 10；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.2Differential%20expression%20analysis_limma-voom.R",
+          "observedFieldReferences": [
+            {
+              "name": "Symbol",
+              "line": 13,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "status",
+              "line": 21,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "Human.GRCh38.p13.annot.tsv",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "tsv",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.2Differential%20expression%20analysis_limma-voom.R；读取行 11；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.2Differential%20expression%20analysis_limma-voom.R",
+          "observedFieldReferences": [
+            {
+              "name": "Symbol",
+              "line": 13,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "status",
+              "line": 21,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "./GSE52068/exprSet.txt",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "txt",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.3Differential%20expression%20analysis_Wilcoxon.R；读取行 5；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.3Differential%20expression%20analysis_Wilcoxon.R",
+          "observedFieldReferences": [
+            {
+              "name": "status",
+              "line": 10,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "group",
+              "line": 26,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "p.value",
+              "line": 27,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "p_adjust",
+              "line": 33,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "p_value",
+              "line": 33,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "delta_beta",
+              "line": 34,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "symbol",
+              "line": 39,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "./GSE52068/phenotype.csv",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "csv",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.3Differential%20expression%20analysis_Wilcoxon.R；读取行 6；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.3Differential%20expression%20analysis_Wilcoxon.R",
+          "observedFieldReferences": [
+            {
+              "name": "status",
+              "line": 10,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "group",
+              "line": 26,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "p.value",
+              "line": 27,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "p_adjust",
+              "line": 33,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "p_value",
+              "line": 33,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "delta_beta",
+              "line": 34,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "symbol",
+              "line": 39,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "GSE150825.rds",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "rds",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.4Differential%20expression%20analysis_dreamlet.R；读取行 10；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/XDH-lab/NPCAtlas_R_code/blob/a6150108eb036c75f142e8a749525a74eb206881/code/3.4Differential%20expression%20analysis_dreamlet.R",
+          "observedFieldReferences": [
+            {
+              "name": "RNA",
+              "line": 14,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "celltype",
+              "line": 22,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sample",
+              "line": 23,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "grp",
+              "line": 57,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "symbol",
+              "line": 66,
+              "kind": "code_field_reference"
+            }
+          ]
+        }
+      ]
+    },
+    "doi-e558f1492854a50d": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -281864,7 +283567,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-03T09:33:17Z",
+  "generatedAt": "2026-12-04T02:36:02Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -282098,18 +283801,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-04T02:33:45Z",
-    "updatedAt": "2026-12-04T02:33:53Z",
+    "updatedAt": "2026-12-04T02:36:10Z",
     "batchCount": 1,
-    "requests": 0,
-    "aiAttempts": 0,
+    "requests": 49,
+    "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
