@@ -214290,6 +214290,998 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-ee7c46c04329fa2e",
+      "doi": "10.1038/s41588-026-02737-1",
+      "paper": "Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.",
+      "journal": "Nature genetics",
+      "date": "2026-09-08",
+      "year": "2026",
+      "pmcid": "PMC13553300",
+      "pmid": "42711427",
+      "paperURL": "https://doi.org/10.1038/s41588-026-02737-1",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1061-4036",
+      "eissn": "1546-1718",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "36415ce41313e9cbeab0cee46a349a31815eecc167ec7bfa413f16172e8b4753"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/PMC13553300.1.xml?md5=6b8eddc353607a650e95035f376b2897",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of the study.Comprehensive scRNA-seq and high-resolution spatial transcriptomics atlas of adult human and mouse adrenal glands and human fetal adrenal development. NK, natural killer; ST, spatial transciptomics; VSMCs, vascular smooth muscle cells; SCPs, Schwann cell precursors; FZ, fetal zone; DZ, definitive zone.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig1_HTML.webp?md5=aa9ba3c84496e57a1978d8aa51fe66c8",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "General transcriptional and spatial heterogeneity of the human adult adrenal cortex.a, UMAP of integrated adrenocortical and mesenchymal cells with zonation indicated (39,985 cells). b, Schematic of steroidogenesis in the human adrenal gland, with cluster-specific pathway specializations highlighted. c, DotPlot of cluster-specific marker genes and key steroidogenic enzymes (underlined in red). Genes are shown on Visium slides (d and e) underlined in green. Cluster hierarchy is shown on the left. d, Spatial expression of key marker genes by Visium, with each cluster localizing predominantly to the ZG, ZF or ZR. e, Schematic of the normal human adult adrenal cortex zones, markers, steroidogenic roles and ZG internal heterogeneity. DHEA, dehydroepiandrosterone; DHEAS, dehydroepiandrosterone sulfate.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig2_HTML.webp?md5=7e85738a6d3c4c5d99e72da63bffd187",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Resolved cell states and sexual dimorphism of the human adult cortex.a, ForceAtlas2 embedding of reclustered ZG and ZF (20,255 cells). b, DotPlot of cluster-specific genes with cluster hierarchy. c, Stereo-seq spatial transcriptomics of three samples with unsupervised zone identification, cell segmentation and scRNA-seq reference-based annotation. Whole slides (85,276, 64,499 and 75,402 cells) and representative cortical areas (8,420, 7,076 and 5,536 cells) are shown; each dot represents one annotated cell colored by zone. d, Bar plots showing fractional ZG or ZF cluster composition from ZR–medulla to capsule. The vertical lines mark zone boundaries. e–j, Sexual dimorphism in adrenocortical cholesterol (CHOL) biosynthesis. e, CHOL.ZG/ZF and CHOL.ZR subpopulations with predominantly ZG or ZR signatures. f, Compositional differences between sexes: loadings from 5,000-bootstrap permutation (left) and adjusted P values (right). CHOL.ZG/ZF is male overrepresented (P = 0.007) and CHOL.ZR is female overrepresented (P = 0.037), using a one-sided bootstrap test and Benjamini–Hochberg (BH) adjusted. g, Cholesterol balance score on male (right) and female (left) UMAP subsets. h, Cholesterol balance score by zone and sex. Cell counts are: female ZG: 4,610; male ZG: 5,456; female ZF: 3,946; male ZF: 5,894; female ZR: 6,322; and male ZR: 8,205. A one-sided bootstrap test was used, with BH-adjusted P values: 0.0001 (ZG), 0.0075 (ZF) and 0.4410 (ZR). i, Spatial distribution of CHOL.ZG/ZF and CHOL.ZR. j, Summary of sex differences in cholesterol biosynthesis. For all box plots, the center is the median, the bounds the quartiles and the whiskers 1.5× the interquartile range (IQR). *Padj < 0.05; **P < 0.01; ***P < 0.001; NS, nonsignificant: P > 0.05. FA, ForceAtlas dimension; F, female; M, male.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig3_HTML.webp?md5=304a482d231b81a7cc3cd23615949ac9",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "assets/pmc13553300-4fc0d51c02dda65c.webp",
+            "sha256": "4fc0d51c02dda65c631dbdc1e70eeb8bd16b744668919d2925bf07086be55ba8",
+            "width": 1600,
+            "height": 1919,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "4fc0d51c02dda65c631dbdc1e70eeb8bd16b744668919d2925bf07086be55ba8",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Fine-cell populations and transitions in adult adrenal renewal.a, Focused re-analysis of clusters 7–10 and 12 from the main embedding (left, 39,985 cells) at higher resolution (right, 16,926 cells). Original clusters 9, 12, 7 and 8 retain their colors; original cluster 10 is resolved into new clusters 2–4. b, DotPlot of cluster-specific marker genes and steroidogenic enzymes, with cluster hierarchy. c, UMAP of focused human adult mesenchymal cell reintegration (1,177 cells). d, Mapping of mesenchymal subclusters on to the main adrenocortical–mesenchymal UMAP. e, Expression of TOP2A, PTCH1, MC2R and WT1 in adult mesenchymal cells. f, DotPlot of mesenchymal subpopulation marker genes. g, The mCA clonal analysis in one female donor (aged 64 years) identifying an aberrant clone with chr. 13 or chr. 22 deletions and chr. 8 or chr. 9 amplifications (Supplementary Fig. 31). Normal and aberrant cells are shown on the main and focused UMAPs; the TFPI2+ intermediate state expression supports VSMC-to-ZF or VSMC-to-ZG transition. h, Visium expression of mesenchymal subpopulation markers. i, Renewal-associated cell types in Stereo-seq data (8,420-cell representative area). The source and target cell types are indicated above each panel. j, Violin plots of renewal cell-type spatial distribution from capsule to medulla, with zone boundaries indicated. k, Scheme of human adrenocortical renewal depicting transitions from mesenchymal subpopulations and ProlCS cells. Max, maximum.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig4_HTML.webp?md5=a786a2bcc67fa0c98c9432710f304b22",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Comparative analysis of adult human adrenocortical renewal and fetal development.a, Key renewal populations on the main UMAP (left, 39,985 cells) and central region (right): transition 1 (fibroblasts, green), transition 2 (VSMCs, blue) and ProlCS (red). b, UMAP of integrated fetal and newborn adrenocortical and mesenchymal cells from four published datasets22–25 (130,911 cells; Supplementary Fig. 34). c, Adult renewal populations overlaid on fetal–newborn–adult integration: ProlCS (red), transition 1 (green), transition 2 (blue) and fetal mesenchyme-to-cortex transition (orange). d, Venn diagram of ProlCS marker genes in adult versus fetal datasets after exclusion of cell-cycle genes (differential expression by two-sided Wilcoxon’s test, with BH adjustment, log(fold-change) (log(FC)) > 0.05, P < 0.05). e, DotPlot of ProlCS-specific markers and transcriptional differences between adult and fetal ProlCSs, including mesenchymal and adrenocortical reference genes. f, Gene set overrepresentation analysis (gene ontology (GO) biological process (BP)) of adult and fetal ProlCS marker genes from d. One-sided hypergeometric test with the BH adjustment. g, Temporal dynamics of ProlCS representation across fetal (7–21 weeks after conception, n = 35), newborn (6 days, n = 2), and adult (18–73 years, n = 12) samples22–25. For each box plot, the center line is the median, the box limits the upper and lower quartiles and the whiskers 1.5× the IQR. The red dots and error bars are the mean ± s.e.m. from Poisson’s linear mixture model. w, week; y, year; d, day.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig5_HTML.webp?md5=71c7de2be24c389fbaf07c787fb1699e",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Interspecies comparison of adult adrenal cortex between humans and mice.a, UMAP of mouse adrenocortical and mesenchymal cells with zonation indicated (25,932 cells). b, Cluster annotation on mouse (left, 25,932 cells) and human (right, 39,985 cells) UMAPs, as mapped on to the integrated embedding in d. c, Interspecies integration UMAP (65,917 cells): mouse clusters in red–yellow, human clusters in blue–green. Cluster names are prefixed M or H. d, Contribution of human and mouse cells to the integrated embedding. e, The two transcriptionally conserved cell populations: aldosterone-producing Cyp11b2+ and CYP11B2+ cells and Hsd3b6+ and HSD3B2high 3β-hydroxysteroid dehydrogenase-expressing ZG cells. Key marker expression shown in scRNA-seq and spatial data (Stereo-seq for human, Visium HD for mouse). One female slide per species is shown. f, Spatial distribution of homologous cell states across all samples after coordinate transformation equalizing ZG and ZF sizes between species. Norm. expr., normalized expression.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig6_HTML.webp?md5=57f3312291ef30d8ca6ed77a03538124",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Systematic spatial interspecies comparison of the adult adrenal cortex.a,b, Spatial distribution of adrenocortical cell states in humans (a) and mice (b) across all samples after coordinate transformation enabling cross-species comparison. c–e, Expression of key heterogeneity markers in human (39,985 cells) and mouse (25,932 cells) scRNA-seq (upper) and representative female spatial slides (human 85,276 cells, mouse 11,313 cells, lower). c, DCN, VCAN, CCN3 and DLK1 human ZG markers largely absent in mouse cortex. d, ZR markers CYB5A, SULT2A1 and CYP17A1 absent in mouse and CYP11B1 (ZF glucocorticoid synthesis) conserved. e, Mouse ZG markers Ly6d and Ptn showing no cortical specificity in humans. f,g, Spatial distribution of renewal-related cell states in humans (f) and mice (g), including endothelium and mesenchymal clusters of the capsular and perivascular niche. h–k, Key marker gene expression in scRNA-seq and spatial data (one female and one male slide per species). h, Capsule-localized mesenchymal stem cells. i, ProlCS cells. j, Human-specific RGS5+ VSMC-to-adrenocortical transition. k, Mouse-specific Wt1+ stem cell transition. The transition–Wt1 state was detectable in mouse spatial data despite low Gata4 expression. l, NES (NESTIN) expression showing no direct association with adrenocortical renewal in either species.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig7_HTML.webp?md5=cf5f047123340a81b17e75976bb12809",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "assets/pmc13553300-317f1585b020b96e.webp",
+            "sha256": "317f1585b020b96ebc6ef74328e0c25efe544c85f85e8fa9854ad9ec60b3e11e",
+            "width": 1600,
+            "height": 2345,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "317f1585b020b96ebc6ef74328e0c25efe544c85f85e8fa9854ad9ec60b3e11e",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig8",
+            "label": "Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "ProlCS cells show partially distinct molecular features between humans and mice.a, Scheme of adult mouse adrenocortical renewal depicting transitions from mesenchymal subpopulations and ProlCS cells. b, ProlCS cell counts (log10(transformed) Laplace-smoothed fractions) by sex—human scRNA-seq: six female and five male; mouse scRNA-seq: five female and six male (10×); human Stereo-seq: one female and two male (two and four slide pieces as independent samples); and mouse Visium HD: five females and six males. No significant sex differences were seen in humans or mice (two-sided Wilcoxon’s test). c, Top: DE pathways between male and female mice ProlCS (pseudo-bulk, cacoa; two-sided gene set enrichment analysis (GSEA), BH adjusted). The human cohort was insufficient for an equivalent analysis. Bottom: fraction of ProlCS in S or G2M phase per spatial sample—female mouse ProlCS shows higher cycling fraction (P= 0.009, two-sided Wilcoxon’s test). The sample counts are as in b. d, Venn diagram of ProlCS marker genes, human versus mouse (homolog-filtered, cell-cycle genes excluded; two-sided Wilcoxon’s test, BH adjusted, log(FC) > 0.05, P < 0.05). e, Gene set overrepresentation analysis (GO BP) of human and mouse ProlCS markers from d (one-sided hypergeometric test, BH adjusted). f, Spatial distribution of ProlCS across all samples after coordinate transformation. g, DotPlot of ProlCS-specific markers in humans and mice with mesenchymal and adrenocortical reference genes. h, SHH or Shh (left) and WNT4 or Wnt4 (right) expression in ProlCS versus CYP11B2+ or Cyp11b2+ cells. The horizontal lines are means; P values: 0.0003, 0.016, 0.020 and 0.009 (two-sided Wilcoxon’s test). For all box plots, the center is the median, the bounds the quartiles and the whiskers 1.5× the IQR. *P < 0.05; **P < 0.01; ***P < 0.001; NS, P > 0.05. KEGG, Kyoto Encyclopedia of Genes and Genomes.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig8_HTML.webp?md5=3d85ab0016a47f2fbf38bf317947fa5f",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Extended Data Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Cell type heterogeneity of human and mouse adult adrenal gland.a-d, Human data, e-h, mouse data. a, UMAP of human adult adrenal gland cells, color coded by cell type (60,146 cells). b, Proliferating cells defined by MKI67 expression. c, Key cell type markers on the combined UMAP. STAR - adrenocortical cells, PLVAP - endothelium, ACTA2 - vascular smooth muscle cells (VSMCs), LUM - Pericytes (Fibroblasts), PTPRC - immune cells, CHGA - chromaffin cells. d, DotPlot of cell type marker genes. e, UMAP of mouse adult adrenal gland cells, color coded by cell type (67,665 cells). f, Proliferating cells defined by Mki67 expression. g, Key cell type markers on the combined UMAP. Star - adrenocortical cells, Plvap - endothelium, Acta2, Lum - mesenchymal, Ptprc - immune cells, Chga - chromaffin cells. h, DotPlot displaying genes defining each cell type. VSMCs: vascular smooth muscle cells; SCPs: Schwann cell precursors.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig9_ESM.webp?md5=094c460e2980fe702209d963db62666e",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig10",
+            "label": "Extended Data Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Visium cell type deconvolution for adrenocortical, mesenchymal and medullary cell types.a, Joint clusters from Seurat integration of four Visium samples shown on each tissue slide. b, Proportion of adrenocortical, mesenchymal (fibroblast or vascular smooth muscle cell-VSMC), medullary (chromaffin or Schwann cell precursor-SCP) cell types per Visium spot, obtained by RCTD cell type deconvolution using the human adult adrenal single cell RNA-sequencing reference. VSMCs: vascular smooth muscle cells; ZG: zona glomerulosa; ZF: zona fasciculata; ZR: zona reticularis.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig10_ESM.webp?md5=d725e0a68903e28513d974c2fe98828d",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Extended Data Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Validation of CCN3 and DLK1 in healthy human adult adrenal cortex.a. RNAscope in situ hybridization for CCN3 combined with immunofluorescence for CYP11B1/2 showing CCN3 enrichment in zona glomerulosa (ZG) and apical zona fasciculata (ZF) in the adrenal cortex from a 20-year-old female. b. Immunofluorescence against CYP17A1 (zona fasciculata/reticularis marker) and CCN3 shows partial overlap in apical zona fasciculata additionally to the CYP17A1− zona glomerulosa. c, d. Immunofluorescence against DLK1, CCN3 and zona glomerulosa marker VSNL1 on adrenal cortex biopsies of a 31-year-old male and 43-year-old female respectively reveals CCN3 in ZG, CCN3 and DLK1 co-expression in ZG and apical ZF. Note CCN3+/VSNL1+ rosettes in apical ZG in 43 year old, and stronger DLK1 expression in basal ZG. Experiments repeated independently twice with similar staining patterns. ZG: zona glomeruolosa; ZF: zona fasciculata; ZR: zona reticularis.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig11_ESM.webp?md5=669ef48c60913cdd5e51e2b2f346538c",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Extended Data Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Validation of HSD3B2+/CYP11B1+/CYP11B2− steroidogenic cells within human adult zona glomerulosa increasing with age.a-d. Immunodetection for CYP11B2 and HSD3B2 combined with RNAscope in situ hybridization for CYP11B1 mRNA on adrenal cortex biopsies of a 20-year-old female, 31-year-old, 48-year-old and 52-year-old male respectively reveals several HSD3B2+/CYP11B1+/CYP11B2− cellular clusters in zona glomerulosa, increasingly with age, corresponding to plausible involvement in glucocorticoid synthesis. Stainings for CYP11B2 and HSD3B2 repeated independently three times with reproducible findings. ZG: zona glomerulosa; ZF: zona fasciculata.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig12_ESM.webp?md5=ef5fc11ddaa957409b915041212c9b3d",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig13",
+            "label": "Extended Data Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Expression of key gene groups in human adult adrenal cortex and mesenchyme.DotPlots of genes involved in putative pathways of adult adrenal renewal regulation, divided into four groups by maximum percentage of expressing cells in any cluster (e.c. for genes on the first DotPlot maximal percent positive cells in any cluster is 10%). Clusters include subpopulations from the adrenocortical and mesenchymal integration (Fig. 2a,c), focused zona glomerulosa (ZG) reclustering (prefix ZGFoc-, Supplementary Fig. 8), central part of the embedding and proliferating cortical state (ProlCS) cells (prefix CenFoc-, Fig. 4a), and mesenchyme (prefix MesFoc-, Fig. 4c). VSMCs: vascular smooth muscle cells; ZG: zona glomerulosa; ZF: zona fasciculata; ZR: zona reticularis; CHOL: cholesterol.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig13_ESM.webp?md5=e66298252245f6efec103bcf5bd88961",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig14",
+            "label": "Extended Data Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Proliferating cells throughout the human adult adrenal cortex.a, b, c. SF1 (encoded by NR5A1) and KI67 immunofluorescence showing steroidogenic cells (evident by autofluorescence in characteristic rosette-like and columnar-like structures) in adrenal cortex biopsies from a 18-year-old (a), 20-year-old (b) and 43-year-old (c) female respectively. Arrowheads in insets show KI67+ proliferating cells. Note that SF1 is not detected in the majority of cycling cells within the cortex, apart from a rare case in the biopsy of the 20-year-old female. d. Immunofluorescence against EZH2 and either pan-steroidogenic marker CYP21A2 (left panel) or KI67 (right panel) on an adrenal cortex biopsy of a 20-year-old female reveals co-expression in numerous cells within zona glomerulosa and extensive nuclear EZH2 immunoreactivity. Stainings performed on multiple donors once. ZG: zona glomerulosa; ZF: zona fasciculata; ZR: zona reticularis.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig14_ESM.webp?md5=9298a5821e48ca04c48d67018ee6695e",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig15",
+            "label": "Extended Data Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Transcriptional heterogeneity of the human fetal adrenal cortex.a, UMAP of integrated fetal adrenocortical and mesenchymal cells with zonation indicated (130,911 cells). b, Schematic of steroidogenesis in the human adrenal gland with cluster-specific pathway specializations. c, d, DotPlots of cluster-specific marker genes with cluster hierarchy based on transcriptional similarity. c, 10x single cell data (53,140 cells). d, 10x single nuclei data (69,723 cells). e-f, DotPlots displaying literature markers for key fetal adrenal compartments, steroidogenic enzymes (underlined red) and cholesterol metabolism genes (underlined blue). e, single cell data. f, single nuclei data. CE: coelomic epithelium; DZ: definitive zone; FZ: fetal zone; CHOL: cholesterol.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig15_ESM.webp?md5=fcb180f15c632e6c87edc49c05e3b09f",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig16",
+            "label": "Extended Data Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Human adult and fetal adrenocortical cell integration.a,b, UMAP embedding of integrated adult (39,985 cells) and fetal (53,140 cells) adrenocortical and mesenchymal cells (93,125 total). a, Adult (red) versus fetal (blue) compositional contribution. b, Adult renewal populations and transitions overlaid on adult-fetal integration: proliferating cortical state (ProlCS, red), transition 1 (from Fibroblasts) in green, transition 2 (from VSMCs) in blue, fetal mesenchyme-to-cortex transition in orange. c-f, UMAP of re-integrated adult (36,924 cells) and fetal (43,466 cells) adrenocortical cells (80,390 total). c, Adult/fetal compositional contribution. d, Joint clustering with areas selected for reclustering. e, CPB1 expression in adult (left) and fetal (right) subsets. f, EZH2 expression in adult and fetal subsets. g–j, Re-integration of adult ZG/ZF (22,043 cells) and fetal DZ (26,906 cells) cells. g, Joint clustering. h, DotPlot of cluster marker genes. i, Adult/fetal compositional contribution. j, Expression of adult ZG markers (DCN, CCN3, DLK1, VCAN, CYP11B2, HSD3B2) in adult (left) and fetal (right) subsets. k–n, Re-integration of adult ZR (18,770 cells) and fetal FZ (21,160 cells) cells (39,930 total). k, Joint clustering l, DotPlot of cluster marker genes. m, Adult/fetal compositional contribution. n, Expression of adult ZR markers (GSTA1, CYB5A) and cholesterol biosynthesis marker (HMGCS1) in adult and fetal subsets. ZG, zona glomerulosa; ZF, zona fasciculata; ZR, zona reticularis; DZ, definitive zone; FZ, fetal zone; ProlCS, proliferating cortical state.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig16_ESM.webp?md5=9e8c5b5b1e11c48bb6495d0099938823",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig17",
+            "label": "Extended Data Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Transcriptional heterogeneity of adult mouse adrenal cortex.a, UMAP of reintegrated mouse adrenocortical and mesenchymal cells with zonation indicated (25,932 cells). b, Schematic of steroidogenesis in the mouse adrenal gland with cluster-specific pathway specializations. c, DotPlot of cluster-specific marker genes and steroidogenic enzymes (underlined red) with cluster hierarchy. ZG: zona glomerulosa; ZF: zona fasciculata; ProlCS: proliferating cortical state cells.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig17_ESM.webp?md5=1b938d7a013c90a5ede34d84e298fc62",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig18",
+            "label": "Extended Data Fig. 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Spatial alignment of human and mouse samples.a, Representative areas with intact zonal structure selected for spatial alignment and comparison (highlighted). b, Human Stereo-seq spatial alignment procedure (see Methods). c, Mouse VisiumHD spatial alignment procedure (see Methods). d-g, Spatial distribution of cell clusters across all samples after coordinate transformation equalizing ZG and ZF sizes between species. d, Human adrenal cell types. e, Human adrenal zones. f, Mouse adrenal zones. g, Human adrenal cell types. Zone distribution violins confirm successful alignment across all human and mouse samples. ZG: zona glomerulosa; ZF: zona fasciculata; ZR: zona reticularis; XZ: X-zone; ProlCS: proliferating cortical state.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_Fig18_ESM.webp?md5=ec6fdae302dfce8f4f770966a72f315b",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02737-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al.. Human and mouse adrenal glands are characterized by species-specific steroidogenic states and tissue turnover.. DOI: 10.1038/s41588-026-02737-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_MOESM1_ESM.pdf?md5=4ea1d00201ae14f4bc46950660849ad4",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_MOESM2_ESM.pdf?md5=6847446c9b617f45106554162a6c428b",
+            "license": "CC BY",
+            "sha256": "5eb97ebdf51a6975fbecc650e08184ced01290a068a5a1951fd81ebb31b02084",
+            "status": "downloaded_private",
+            "bytes": 454689,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 4,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_MOESM3_ESM.pdf?md5=48b5454b673822041aefc8b64efff7f3",
+            "license": "CC BY",
+            "sha256": "b0b9fbae946d12185944c58c3565a2ef31f503dafed44545319c5adc14389831",
+            "status": "downloaded_private",
+            "bytes": 4453069,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 74,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13553300.1/41588_2026_2737_MOESM4_ESM.xlsx?md5=039949deac91767f2bf45de249c13c6c",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-05T09:53:40.339239+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Maria E. Kastriti; Denis Maksimov; Julia Krupinova; Marina Utkina; Dmitry Beltsevich; Anna Roslyakova; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "25.5",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-05T09:53:43Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-05T09:53:44Z",
+        "url": "https://openalex.org/W7211966900",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-05T09:53:44Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-05T09:53:44Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-06T09:53:44Z"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-05T09:55:26Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-d1b9c4d6c637d649",
+      "paper": "Flavonoids derived from fermented potato pulp regulate piglet intestinal integrity via the AMPK-Wnt pathway: molecular docking and in vivo validation.",
+      "doi": "10.1186/s40104-026-01520-w",
+      "journal": "Journal of animal science and biotechnology",
+      "date": "2026-12-03",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1186/s40104-026-01520-w",
+      "pmcid": "PMC13831833",
+      "pmid": "43127556",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1674-9782",
+      "eissn": "2049-1891",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-05",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes",
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "075dde51a08ea3e9dafe525ba9c46bf8c6b89db46b4c556d501c7785b45eed04"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/PMC13831833.1.xml?md5=b4486657da4a67519d9cbcbf6f6eca35",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Evaluation of potato pulp fermented by Bacillus subtilis BSM1 and Aspergillus niger H1 and its efficacy as a dietary corn substitute in weaned piglets. A–I Degradation of fiber components, including NDF, ADF, hemicellulose, and pectin, under different fermentation treatments (n = 3). O Schematic illustration of the 28-day animal trial design (n = 12). Weaned piglets were randomly assigned to a control diet (CON) or diets where corn was partially substituted with 10% DFP or WFP. P–R Performance metrics for piglet growth: ADG, ADFI, and F:G (n = 12). S Daily feed intake trajectory monitored throughout the 30-day experimental period (n = 12). T ATTD for nutrients, underscoring the variations in EE and EN digestibility across the groups. U Relative colon weight expressed as a percentage of body weight (n = 12). V Concentrations of cytokines IL-6 and IL-10 (pg/mL) in the serum (n = 6). Data are presented as mean ± standard error of the mean. PP, unfermented sample; EP, enzyme treatment; MP, fermentation with microorganisms alone; EMP, combined microbial and enzymatic fermentation; EEP, fermentation with pectinase. *P < 0.05, **P < 0.01",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_Fig1_HTML.webp?md5=458bb165599e0f39f0c79c00cc7c00d7",
+            "articleURL": "https://doi.org/10.1186/s40104-026-01520-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yang Zhao; Ziyi Guo; Chenxi Li; Guodong Sun; Teng Teng; Baoming Shi. Flavonoids derived from fermented potato pulp regulate piglet intestinal integrity via the AMPK-Wnt pathway: molecular docking and in vivo validation.. DOI: 10.1186/s40104-026-01520-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Effects of fermented potato pulp on antioxidant capacity, glucose metabolism, and key differential metabolites compounds. A–E Levels of antioxidant and oxidative stress biomarkers, including GSH-px (A), T-AOC (B), CAT (C), MDA (D), and SOD (E) in the serum. F–H Parameters of glucose homeostasis across different groups: Glucose (F), insulin (G), and the (HOMA-IR) index (H). I Concentration of leptin in the serum. J–K Monosaccharide composition (including mannose (Man), galacturonic acid (GalA), and glucose (Glc)) in unfermented feed (J) and fermented feed (K). L Chemical classification of the identified differential metabolites based on metabolomics analysis. Data are presented as mean ± standard error of the mean (n = 6). *P < 0.05, **P < 0.01",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_Fig2_HTML.webp?md5=61dd01230fd31e6b657c436f4c01e227",
+            "articleURL": "https://doi.org/10.1186/s40104-026-01520-w",
+            "asset": "assets/pmc13831833-9c2fb13e36e8daa1.webp",
+            "sha256": "9c2fb13e36e8daa147093bc2596e8ee5c21679311c3f34d9e427aa534c79d762",
+            "width": 1600,
+            "height": 2109,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yang Zhao; Ziyi Guo; Chenxi Li; Guodong Sun; Teng Teng; Baoming Shi. Flavonoids derived from fermented potato pulp regulate piglet intestinal integrity via the AMPK-Wnt pathway: molecular docking and in vivo validation.. DOI: 10.1186/s40104-026-01520-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "9c2fb13e36e8daa147093bc2596e8ee5c21679311c3f34d9e427aa534c79d762",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Molecular docking simulations of metabolites from fermented potato pulp and the effects of fermented potato pulp on the AMPK/AKT and Wnt/β-catenin signaling pathways in the jejunum of weaned piglets. A–D The effects of dihydrocannabinol on AMPK (A)and GSK3β (B), daidzin on AMPK (C), and GSK3β (D). E Summary table of the binding energies (kcal/mol) of candidate metabolites docking with AMPK and GSK3β. Compounds exhibiting the lowest binding energies (Daidzin and Dihydrokaempferol) are highlighted in red. F and G Comparative levels of mRNA expression for Wnt ligands (WNT3A, WNT5A, AMPK, AKT) (F) and intestinal mucosal markers (GSK3β, OLFM4, LYZ) (G) detected in the jejunum (n = 6). H Exemplary Western blot visuals showcasing AMPK, p-AMPK, AKT, p-AKT, WNT3A, GSK3β, and SDHA proteins within the jejunum. β-actin served as the benchmark for loading control (n = 3). I Measurement of density for the ratios of p-AMPK/T-AMPK and p-AKT/T-AKT (n = 3). J The comparative protein levels of WNT3A, GSK3β, and SDHA were standardized in relation to β-actin (n = 3). Data are presented as mean ± standard error of the mean. *P < 0.05, **P < 0.01",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_Fig3_HTML.webp?md5=6c40fea64bf835226200c0193385712e",
+            "articleURL": "https://doi.org/10.1186/s40104-026-01520-w",
+            "asset": "assets/pmc13831833-a559ba34d29a7d61.webp",
+            "sha256": "a559ba34d29a7d610382dc134143937cd23a19fcdf2bebdc66e1fc75c7f17e96",
+            "width": 1600,
+            "height": 2078,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yang Zhao; Ziyi Guo; Chenxi Li; Guodong Sun; Teng Teng; Baoming Shi. Flavonoids derived from fermented potato pulp regulate piglet intestinal integrity via the AMPK-Wnt pathway: molecular docking and in vivo validation.. DOI: 10.1186/s40104-026-01520-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "a559ba34d29a7d610382dc134143937cd23a19fcdf2bebdc66e1fc75c7f17e96",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Effects of fermented potato pulp on energy metabolism, jejunum morphology, and intestinal barrier function in weaned piglets. A Comparative mRNA quantities of genes linked to mitochondrial respiratory chain and energy metabolism in the jejunum (n = 6). B Comparative mRNA expression of downstream targets in the Wnt pathway and cellular growth indicators (LGR5, CTNNB1, C-Myc, PCNA, CyclinD1) (n = 6). C Representative Western blot images of β-catenin, LGR5, C-Myc, and CyclinD1 proteins in the jejunum (n = 3). D The relative expression levels of β-catenin, LGR5, C-Myc and CyclinD1 proteins were quantified and normalized against β-actin (n = 3). E Exemplary images of jejunal structure using H&E staining in the CON, DFP, and WFP groups (n = 3). F–H Morphometric analysis of jejunal crypt depth (F), villus height (G), and villus/crypt (H) (n = 3). J and K Quantitative analysis of ZO-1 positive area (J) and relative AOD fold change (K). I Exemplary images of ZO-1 in the jejunum of the CON and WFP groups, stained by IHC (n = 3). Data are presented as mean ± standard error of the mean. *P < 0.05, **P < 0.01",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_Fig4_HTML.webp?md5=d31c2716e5badf0f04da7dfc4f88db16",
+            "articleURL": "https://doi.org/10.1186/s40104-026-01520-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yang Zhao; Ziyi Guo; Chenxi Li; Guodong Sun; Teng Teng; Baoming Shi. Flavonoids derived from fermented potato pulp regulate piglet intestinal integrity via the AMPK-Wnt pathway: molecular docking and in vivo validation.. DOI: 10.1186/s40104-026-01520-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Effects of fermented potato pulp on jejunal intestinal barrier function, glucose transporters, and inflammatory response in weaned piglets. A Comparative levels of mRNA expression for various glucose transporters (GLUT1, GLUT2, GLUT3, GLUT4) in the jejunum (n = 6). B Comparative mRNA quantities of ZO1, Claudin1, Occludin, MUC2, TFF3 within the jejunum (n = 6). C Western blot representative images. D Quantitative analysis of relative protein expression of GLUT2, GLUT4, Claudin-1 and Occludin in the jejunum, with β-actin serving as the loading control (n = 3). E and F Exemplary Western blot visuals (E) and comparative protein expression rates (F) of IL-6 and TNF-α in the jejunum, standardized against β-actin (n = 3). G Comparative mRNA levels of IL8, IL6, TNF-α in the jejunum (n = 6). Data are presented as mean ± standard error of the mean. *P < 0.05, **P < 0.01",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_Fig5_HTML.webp?md5=c05a5f1e52d8d02216bb75fb40ff9e46",
+            "articleURL": "https://doi.org/10.1186/s40104-026-01520-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yang Zhao; Ziyi Guo; Chenxi Li; Guodong Sun; Teng Teng; Baoming Shi. Flavonoids derived from fermented potato pulp regulate piglet intestinal integrity via the AMPK-Wnt pathway: molecular docking and in vivo validation.. DOI: 10.1186/s40104-026-01520-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Effects of fermented potato pulp on ileal morphology, AMPK/AKT signaling, Wnt/β-catenin pathway, and energy metabolism in weaned piglets. A Exemplary images of ileal structure using hematoxylin and eosin (H&E) staining in the CON, DFP, and WFP groups (n = 3). B–D Conducting a morphometric examination of the height of ileal villi (B), the depth of crypts (C), and the proportion of villus height to crypt depth (Villus/Crypt) (D) (n = 3). E Comparative levels of mRNA expression for Wnt-associated genes (WNT3A, WNT5A, GSK3β) within the ileum (n = 6). F Comparative expression levels of mRNA for AMPK and AKT in the ileum (n = 6). G and H Outstanding Western blot images (G) and densitometric analysis (H) display the proportions of p-AMPK/T-AMPK and p-AKT/T-AKT, FGF19 and GSK3β within the ileum (n = 3). Data are presented as mean ± standard error of the mean. *P < 0.05, **P < 0.01",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_Fig6_HTML.webp?md5=4f7e838d8a964fce5ff601ea83f59c30",
+            "articleURL": "https://doi.org/10.1186/s40104-026-01520-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yang Zhao; Ziyi Guo; Chenxi Li; Guodong Sun; Teng Teng; Baoming Shi. Flavonoids derived from fermented potato pulp regulate piglet intestinal integrity via the AMPK-Wnt pathway: molecular docking and in vivo validation.. DOI: 10.1186/s40104-026-01520-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Impacts of fermented potato pulp on the AMPK/AKT signaling cascade, glucose metabolism and FGFR4 expression in the liver of weaned piglets. A Transcript abundance of AMPK, AKT and GSK3β in hepatic tissues (n = 6). B Comparative levels of transcripts for genes related to mitochondrial energy metabolism (UQCRB, NDUFV2, SDHA, NDUFS2) in the liver (n = 6). C and D Analysis of phosphorylation ratios of p-AMPK/T-AMPK and p-AKT/T-AKT in liver samples through Western blot (C) and densitometric methods (D) (n = 3). E Comparative levels of mRNA expression for glucose transporters (GLUT2, GLUT4, GLUT1) within the liver (n = 6). F Relative mRNA expression levels of key enzymes and receptors involved in glucose and glycogen metabolism (G6PC, GCK, GYS2, INSR, FOXO1, PYGL) in the liver (n = 6). G and H Representative Western blot images (G) of INSR, GCK, G6PC, FGFR4, and GLUT2, and densitometric quantification (H) of INSR, GCK, G6PC, and FGFR4 relative protein expression levels in the liver (n = 3). β-Actin was used as the loading control. Data are presented as mean ± standard error of the mean. *P < 0.05, **P < 0.01",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_Fig7_HTML.webp?md5=58024f1dacadff334055af543e10583c",
+            "articleURL": "https://doi.org/10.1186/s40104-026-01520-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yang Zhao; Ziyi Guo; Chenxi Li; Guodong Sun; Teng Teng; Baoming Shi. Flavonoids derived from fermented potato pulp regulate piglet intestinal integrity via the AMPK-Wnt pathway: molecular docking and in vivo validation.. DOI: 10.1186/s40104-026-01520-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Effects of fermented potato pulp on colonic microbiota composition, functional predictions, and SCFA production in weaned piglets. A Alpha diversity of the gut microbiota evaluated by the Shannon index at the OTU level (n = 6). B Relative abundance of the predominant gut microbiota at the phylum level. C–E Relative abundances of Bacillota and Bacteroidota, and the ratio of Bacillota to Bacteroidota (n = 6). F Relative abundance of the gut microbiota at the genus level. G and H Extended error bar plots identifying specific microbial genera with significant differential abundance between the marked experimental groups (n = 6). I LEfSe cladogram illustrating the phylogenetic distribution of the differentially abundant microbial taxa across different groups. J Linear discriminant SCFAs, including acetic acid, propionic acid, butyric acid, isobutyric acid, valeric acid, and isovaleric acid, in the colonic contents. K Heatmap of the predictive functional profiling of microbial communities based on KEGG pathway enrichment. L Bar chart showing the concentrations of short-chain fatty acids (SCFAs), including acetic acid, propionic acid, butyric acid, isobutyric acid, valeric acid, and isovaleric acid, in the colonic contents (n = 6). Data are presented as mean ± standard error of the mean. *P < 0.05, **P < 0.01",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_Fig8_HTML.webp?md5=62a02cb50019c4df7ff6a4a2ccb21e69",
+            "articleURL": "https://doi.org/10.1186/s40104-026-01520-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Yang Zhao; Ziyi Guo; Chenxi Li; Guodong Sun; Teng Teng; Baoming Shi. Flavonoids derived from fermented potato pulp regulate piglet intestinal integrity via the AMPK-Wnt pathway: molecular docking and in vivo validation.. DOI: 10.1186/s40104-026-01520-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_MOESM1_ESM.docx?md5=a12f8a6f428f95d3909d48a9f0244782",
+            "license": "CC BY",
+            "sha256": "beff3f2d81a6c72ce26b8c88c82dd9b5f80f68d59112c4ca42e1c32448803cda",
+            "status": "downloaded_private",
+            "bytes": 1032485,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831833.1/40104_2026_1520_MOESM2_ESM.docx?md5=1ce04fdbf680fe077be493c7b618cd08",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-05T09:55:00.204088+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Yang Zhao; Ziyi Guo; Chenxi Li; Guodong Sun; Teng Teng; Baoming Shi"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "7.9",
+        "jcr": "Q1",
+        "cas": "农林科学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-05T09:55:05Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-05T09:55:05Z",
+        "url": "https://openalex.org/W7242246897",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-05T09:55:05Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-05T09:55:05Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-06T09:55:05Z"
+        }
+      },
+      "selectionScore": {
+        "total": 35,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-05T09:55:27Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -283859,6 +284851,18 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-ee7c46c04329fa2e": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-d1b9c4d6c637d649": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -285477,7 +286481,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-05T09:52:07Z",
+  "generatedAt": "2026-12-05T09:55:28Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -285711,18 +286715,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-05T09:48:40Z",
-    "updatedAt": "2026-12-05T09:52:29Z",
+    "updatedAt": "2026-12-05T09:55:37Z",
     "batchCount": 2,
-    "requests": 43,
+    "requests": 83,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 3,
+    "dailyNewCount": 5,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
