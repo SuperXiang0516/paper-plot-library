@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -212927,6 +212927,1369 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-e41b126cc0d083a9",
+      "doi": "10.1038/s44161-026-00844-0",
+      "paper": "Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.",
+      "journal": "Nature cardiovascular research",
+      "date": "2026-08-03",
+      "year": "2026",
+      "pmcid": "PMC13461346",
+      "pmid": "42547848",
+      "paperURL": "https://doi.org/10.1038/s44161-026-00844-0",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2731-0590",
+      "eissn": "2731-0590",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "8b2b7862d9f3afe750cf6c3aeaf50010e06988ff70624bcac2e3e02ae5418384"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/PMC13461346.1.xml?md5=13588baf8b099e5a8351fce8894746e3",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "SVD ACT zone exhibits decreased myogenic tone in vivo.a, Schematic of in vivo two-photon imaging and Imaris-based vascular network reconstruction. b, Representative cranial windows from WT and SVD mice expressing SMMHC-GCaMP6f with TRITC-dextran lumen diameter fill. Zoomed-in sections show filament renderings and segment diameter heatmaps under basal and 0 Ca2+ conditions. The dashed box indicates the Imaris filament network selection where mean diameter was taken for each segment. c,d, Quantification of ACT zone basal diameters (c) and percentage tone (d) from WT and SVD mice (n = 6, 7 mice, 3–5 capillaries per mouse). **P = 0.0035, ***P = 0.0001, two-sided, unpaired Student’s t-test performed on mouse averages. Illustration in a created in BioRender; Jeffrey, D. https://BioRender.com/ylvt62o (2026).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig1_HTML.jpg?md5=8654c0863e8e6f51249e52c955106d33",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "SVD ACT zone has reduced tone ex vivo and pericytes are hyperpolarized.a, Workflow for ex vivo pressurized CaPA experiments. b, Representative diameter traces and myogenic tone curves across luminal pressures pressure (20–80 mm Hg) for WT (top) and SVD (bottom) mice. c, Summary data of myogenic tone–pressure curves (20–80 mm Hg). *P = 0.0360, 0.0289; **P = 0.0081, 0.0015, respectively, per two-way repeated-measures analysis of variance (ANOVA) followed by Bonferroni’s correction post-hoc (n = 7 WT, 4 SVD mice). The error bar shows the mean ± s.e.m. d, Magnified pressurized (40 mm Hg) CaPA sharp electrode impalement (left), Alexa Fluor (AF) 633 hydrazide from the sharp electrode cell fill in SMMHC-GCaMP6f-expressing pericytes, visualized via confocal z-stack (right). e,f, Representative traces representing five mice (e) and average quantification of basal membrane potential in ACT pericytes (f). ***P = 0.0003 via two-sided Welch’s t-test averaged per mouse (n = 5 mice). Illustration in a created in BioRender; Jeffrey, D. https://BioRender.com/wsp4efk (2026).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig2_HTML.jpg?md5=24296d9b7fb3f1c373523c6ebd4e9018",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Spatial transcriptomics and functional assays reveal impaired mitochondrial bioenergetics in SVD pericytes.a, Spatial transcriptomics performed using the 10x Genomics Visium platform on isolated vasculature and brain slices and the Visium HD platform on brain slices. b, Top downregulated pathways in SVD-isolated vasculature (b, left) and brain slice (b, right) from the Visium platform via Metascape51. A network plot displays relationships among enriched terms in Cytoscape, where terms with a similarity score >0.3 are connected by edges to highlight functional associations. The top differentially expressed pathways are displayed. c, Visium HD spatial transcritptomic representation of genes involving oxidative phosphorylation (OXPHOS) with pathway enrichment scores for both WT and SVD. d, Visium HD differential expression analysis showing global downregulation of genes involved in ATP synthesis in SVD. e,f, Endothelial (e) or pericyte (f) cell-specific downregulated pathways in SVD, with −log(P) displayed for each enrichment term per Wilcoxon’s rank-sum test, Bonferroni’s correction, adjusted P (Padj) < 0.05. g, Representative trace from one mouse per sample with three technical replicates of OCRs in isolated pericytes. The error bar shows the mean ± s.e.m. The pop-out window shows isolated cells from our SMMHC-GCaMP6f mice stained with α-GFP and WT mice stained with α-PDGFRβ and α-ΑTP13a5. h, Maximal respiratory capacity after the addition of FCCP. i, Nonmitochondrial oxygen consumption summary data after the addition of rotenone and antimycin A. j, Basal bioenergetic balance, OCR to ECAR, for WT versus SVD mice. For h–j, each preparation was normalized to control, reported as relative change to WT, with the change calculated as ((SVD − WT)/WT). *P = 0.0148, 0.0482 and 0.0291, respectively, per two-sided, one-sample Student’s t-test and Wilcoxon’s test from four mice per condition with three technical replicates performed per mouse. GABA, γ-amiinobutyric acid; Mito., mitochondrial; mRNA, messenger RNA; OXPHOS, oxidative phosphorylation. Illustration in a created in BioRender; Jeffrey, D. https://biorender.com/8j517vu (2026).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig3_HTML.jpg?md5=3585ea70171b68d52457968b6d909c39",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "assets/pmc13461346-8520cfcef65c851b.jpg",
+            "sha256": "8520cfcef65c851ba599ad9206b43487bf67b2dcca3afe0e363339535873dbe0",
+            "width": 720,
+            "height": 881,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "8520cfcef65c851ba599ad9206b43487bf67b2dcca3afe0e363339535873dbe0",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "KATP channel is constitutively active in SVD ACT pericytes.a, Workflow showing microvascular integrity-maintained perforated patch. b, Experimental protocol. c, Representative traces of basal (top) and glibenclamide-sensitive (bottom) currents. d, Inward base currents for WT and SVD ACT pericytes measured at −70 mV. *P = 0.0155 via two-sided Mann–Whitney U-test (n = 6, 8 mice). e, Glibenclamide-sensitive inward currents for WT and SVD measured at −70 mV, using 10 μM glibenclamide. *P = 0.0255 via two-sided, unpaired Student’s t-test (n = 6 mice). f, CCD brightfield image from IonOptix software showing edge detection of capillary lumina and pericytes. g, Pharmacological representation of KATP channel agonist and antagonist. h, Representative traces of WT and SVD capillary luminal diameter over time and with KATP pharmacological treatment. i, Pinacidil-induced change in diameter, shown as a percentage change from baseline. Both 1 μM and 10 μM concentrations are reported. *P = 0.0192 and **P = 0.0062 via two-sided ANOVA, post-hoc Dunn’s multiple-comparison test (n = 6 and 8 mice). j, Glibenclamide-induced change in diameter (percentage change from baseline), using 10 μM glibenclamide. **P = 0.017 via two-sided, unpaired Student’s t-test (n = 8 mice). k, Representative traces of glucose curve for WT and SVD. l, Summary data of glibenclamide-induced constriction in the presence of glucose. *P = 0.0189, 0.0161, 0.0369; **P = 0.0027; ***P = 0.0045; and ****P < 0.0001 per repeated-measure ANOVA with post-hoc Bonferroni’s correction (n = 4 mice). Glib., glibenclamide; pin., pinacidil. Illustration in a created in BioRender; Jeffrey, D. https://biorender.com/cyv44hn (2026).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig4_HTML.jpg?md5=c10848592353e642d49013f57a27a4d3",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "assets/pmc13461346-ae599b442a15171a.jpg",
+            "sha256": "ae599b442a15171a1c10840bd7d738f50797da1391ca75bd8bcf128443699dee",
+            "width": 655,
+            "height": 1081,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "ae599b442a15171a1c10840bd7d738f50797da1391ca75bd8bcf128443699dee",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "SVD ACT zone displays decreased sensitivity to pinacidil and increased vasoconstriction to glibenclamide compared to WT.a, Experimental workflow as acute cranial window and pharmacological representation of KATP channel agonist or antagonist. b,c, Superior view of representative cranial windows from both WT (b) and SVD (c) mice expressing SMMHC-GCaMP6f with TRITC-dextran lumen diameter fill. Zoomed-in sections show filament renderings and segment diameter heatmaps under basal 10 μΜ pinacidil treatment and 10 μM glibenclamide treatment. The dashed box indicates a parenchymal arteriole and the corresponding ACT zone, where the mean diameter was taken for each segment. A heatmap of the mean segment diameter (μm) is displayed with percentage change in diameter shown for each treatment. b, Schematic of in vivo acute cranial window and Imaris filament rendering. d, Pinacidil-induced change in diameter (%) calculated at 10 μM and 100 μM perfusion of pinacidil over cranial windows for WT and SVD mice (n = 4 mice, with 3–5 ACT zone segments measured from each mouse). **P = 0.0082, *P = 0.0471 via two-sided ANOVA, post-hoc Šidák’s multiple-comparison test performed on mouse averages. e, Summary data of glibenclamide-induced change in diameter calculated at 10 μM and 100 μM perfusion of glibenclamide for WT and SVD mice (n = 4 mice, 3–5 ACT zone segments measured from each mouse). ****P < 0.0001, **P = 0.0035 via two-sided ANOVA, post-hoc Šidák’s multiple-comparison test performed on mouse averages. Illustration in a created in BioRender; Jeffrey, D. https://BioRender.com/9b4mcyy (2026).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig5_HTML.jpg?md5=32d41cecae28dd5f36c1868b0f600f5d",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig6_HTML.jpg?md5=a26b5cb0098feff9a26d3fb198246d90",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "link_only",
+            "downloadStatus": "not_permitted_or_unresolved",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Cortical RBC flux analysis reveals spatial heterogeneity.a, Schematic of in vivo three-photon laser scanning microscopy. b, TRITC-dextran microvascular-labeled z-stack and mural-cell GCaMP6f (Myhll × GCaMP6f) using three-photon (3P) fluorescence (620/60 nm; filtering out wavelengths outside of 590 and 650 nm and 525/50 nm; filtering wavelengths outside of 500–550 nm). c, A 3P z-stack (left) and Imaris-rendered filament reconstruction (right) using Texas Red to illustrate microvascular diameter. Red indicates larger PAs whereas all other colors represent capillaries. d, Representative 3P fluorescence z-stack illustrating imaging depth capability up to 1,000 μm in the cortex, before reaching the white matter. Cortical layers I–III and V are visualized, demonstrating structural and vascular resolution across deep cortical regions. e, Line-scan acquisition of example capillary positions shown using TRITC-dextran-labeled and GCaMP6f-labeled mural cells. f, Representative line scans shown for both WT and SVD mice. g, Layers I–III imaged at 135-μm to 260-μm deep whereas layer V was imaged at 500-μm to 740-μm deep. h, RBC flux for both WT and SVD mice in layers I–III and V (n = 3 mice). *P = 0.0150, ***P = 0.0009 per one-way ANOVA, post-hoc Šidák’s multiple-comparison test performed on mouse averages. i,j, Linear regression analysis of cortical depth to RBC flux for WT (i) and SVD (j) mice. Illustration in a created in BioRender; Jeffrey, D. https://biorender.com/10fznwn (2026).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig7_HTML.jpg?md5=7a754c37b718e08d8d3807bdc2b69d89",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Pericyte KATP channel hyperactivity disrupts cortical perfusion homeostasis.In vivo and ex vivo analyses reveal that ACT pericytes in SVD exhibit reduced ATP-related gene expression and are hyperpolarized under basal conditions due to constitutive KATP channel activity. This hyperactivity impairs pressure-induced constriction, disrupting pericyte-mediated regulation of local vascular resistance. As a result, the normal depth-dependent resistance gradient is lost, causing blood flow to be preferentially redirected along lower-resistance pathways to superficial cortical layers and reducing perfusion to deeper regions. Although total cortical perfusion is preserved, this redistribution leads to underperfusion of deeper territories, directly linking microvascular dysfunction to the selective vulnerability of deep brain tissue. Schematic created in BioRender; Jeffrey, D. https://BioRender.com/aao9pxo (2026).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig8_HTML.jpg?md5=958b209f2ccac90fba434e6cca1128d6",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Extended Data Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Imaris analysis workflow.Steps 1–11 on how Imaris was utilized for unbiased 3D reconstruction and quantification of microvascular diameter. Raw z-stacks using retro-orbital TRITC-dextran was used as input followed by Imaris machine learning surface creation and filament rendering. Then full width half max (FHWM) validation is performed using VasoMetrics to ensure filament calculation accuracy where randomly selected parenchymal arterioles (PAs) and arteriole to capillary (ACT) zone were measured. Representation of 3 windows (2 are shown in 7a/7b) with 3 randomly selected vessels are not significantly different per paired t-test. Once filaments are validated, parenchymal arterioles based on SMMHC-GCaMP6f expression are architecture are selected and corresponding ACT-zones are selected for comparison Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig9_ESM.jpg?md5=03525bcab12350974763b94a6ab4c532",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig10",
+            "label": "Extended Data Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Vascular characteristics in WT and SVD mice.(a) Capillaries were filtered out using a < 7.5 μm diameter limitation. Tortuosity was calculated using the displacement of the segment divided by the track length. (b) Tortuosity data for WT and SVD mice, * p < 0.05 per two-sided unpaired t-test with Welch’s correction, n = 5 mice for each. (c) Microvascular area fraction calculation in Imaris representative image. Total segment volume (SV) over total slice volume was calculated to generate the vascular area fraction. (d) Vascular area fraction summary data, n = 4 mice for WT and SVD, data non-significant per two-sided unpaired t-test. (e) Offshoot quantification of WT and SVD PA corresponding to the ACT zone 200 μm deep. (f) Representative selection of PA for WT and SVD mice. White arrowhead indicates 0 offshoots, blue is 1, while purple is 3 or more. (g) Summary data of PA branch points, n = 10 and 8 mice with 3 PAs selected per mouse, per two-sided unpaired t-test. (h/i) Immunohistochemistry of WT (h) and SVD (i) isolated microvasculature stained with α-SMA and hydrazide. WT= wildtype, SVD = small vessel disease, PA = parenchymal arteriole, α-SMA = alpha smooth muscle actin. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig10_ESM.jpg?md5=0f39631f2a1846df0f6efe35b77acc60",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Extended Data Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Arteriole to capillary transition (ACT) zone characterization and checkpoints.(a/b) WT (a) SVD (b) Micrographs of two independent vessels from a SMMHC-GCaMP6f mouse, incubated in AlexaFluor (AF) 633-Hydrazide to indicate the presence (in arterioles) versus absence (indicative of capillaries) of elastin. Identification of the ACT zone based on five criteria: (1) 1–4th order capillaries; (2) The expression of SMMHC-GCaMP6f; (3) The ovoid soma and extended processes which indicate pericytes; (4) The presence of AF-633 Hydrazide to indicate the presence of elastin (in arterioles) versus absence (indicative of capillaries); (5) Basal lumen diameter under 7 μm, consistent with capillary dimension where RBCs pass in single file. This criteria represents all mice used in this study.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig11_ESM.jpg?md5=ce6f2330202d0b5617004540f29944aa",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Extended Data Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "No significant difference in KV1.5 channel activity or voltage-gated Ca2+ channel (VGCC) in SVD ACT zone.(a) CCD brightfield image from IonOptix software showing edge detection of capillary lumen surrounding a pericyte, scale bar is shown. (b) 1 mM 4-AP-induced constriction measured as percent change in baseline diameter. N = 6 mice, not significant per two-sided unpaired t-test. (c) 60 mM K+-induced constriction measured as percent change from baseline, n = 6 mice, not significant per two-sided unpaired t-test. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig12_ESM.jpg?md5=b6f525b54d25cce513a0bb8d3697b539",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig13",
+            "label": "Extended Data Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "H&E validation of 10x Genomics Visium HD and Visium platform bin clustering.(a) Four coronal brain slices (n = 2 WT, SVD) 10 μm thick slices including the cortex, hippocampus, and corpus collosum submitted. Hematoxylin and eosin (H&E) staining reveals anatomical features across cortical and subcortical regions. (b) Spatial bin clustering overlays transcriptomic profiles onto the tissue architecture, enabling identification of distinct molecular domains aligned with histological landmarks. (c) Two coronal brain slices (n = 1 WT, SVD) and isolated subcortical microvasculature (n = 3, WT, SVD), post H&E staining. (d) Spatial bin clustering for both slice and isolated vasculature. (e) Visium HD sample ID, number of spots, and number of genes detected for spatial transcriptomics analysis between samples.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig13_ESM.jpg?md5=b4a23c3ed9d03f282f4172dd5fcaa439",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig14",
+            "label": "Extended Data Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Canonical CADASIL gene markers in SVD isolated microvasculature and Visium vasculature versus slice comparison and cell annotation for Visium HD with Kcnj8 and Abcc9 expression spatial transcriptomics.(a) 10x Genomics Loupe Browser generated Log2 expression of Notch3, Timp3, and Htra1 all of which have been shown to be differentially regulated in TgNotch3R169C (SVD) mouse model. (b)Top significantly (adjusted p value, p < 0.0005, Benjamin-Hochberg procedure) differentially expressed genes in both SVD coronal slice and isolated microvasculature. Venn diagram of overlapping genes between the two sample inputs with a subset genes highlighted per Wilcoxon rank-sum test, Bonferroni correction, adjusted p-value < 0.05. (c) Protein-protein interaction network using significant differentially expressed genes in SVD isolated vasculature. Protein-protein interaction enrichment analysis was performed for each gene list using Metascape51. Only physical interactions were considered, with a physical interaction score > 0.132 and all physical interactions. (d) Enrichment pathways and log10(p) values are reported. (e) Spatial mapping of cell annotations using Azimuth52 in both WT and SVD. (f-g) Overall gene expression of Kcnj8 (f; Kir6.1 pore forming unit in KATP channel) or Abcc9 (g; Sur2b component of KATP channel) in both WT and SVD (n = 2 each). No significant differences in expression between groups. (h-i) Pericyte-specific Kcnj8 (h) and Abcc9 (i) gene expression in both WT and SVD. (a-b) No significant statistical difference per Wilcoxon ranked sum test between groups. WT = wildtype, SVD = small vessel disease.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig14_ESM.jpg?md5=fa64fb0184011fd262ba3c190a4d16dc",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig15",
+            "label": "Extended Data Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Cell-type annotation dot plot displaying expression of canonical markers curated from the NIH Human Biomolecular Atlas Project (HuBMAP).Dot plot summarizing normalized expression levels and detection frequencies of selected cell-type–specific markers across annotated clusters. Each row represents a canonical marker gene, and each column corresponds to a transcriptionally defined cell cluster. Dot color indicates scaled average expression within the cluster, whereas dot size reflects the proportion of cells expressing the gene. Marker sets used for annotation were derived from HuBMAP reference cell atlases and associated metadata using the Azimuth reference-based mapping, enabling systematic identification of major cell populations and relevant subtypes. This visualization supports validation of cluster identities by demonstrating enrichment of expected marker genes within their corresponding cell types.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig15_ESM.jpg?md5=96f0d0c0caca91fbd329dc0bd2afd280",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig16",
+            "label": "Extended Data Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Pericyte soma ATP is decreased in SVD.(a) Representative images of WT and SVD isolated and pressurized capillaries. Both groups expressed Myh11, enabling mural cell-specific expression of GCaMP6f for visualization of mural cells, shown in green. ATP live-cell is shown in red while Imaris generated puncta is represented in purple. * pericyte-specific ATP volume quantification and is shown in yellow. Scale bar is denoted. (b) Schematic of puncta rendering workflow and how only pericyte somas are selected to avoid inputs from endothelial cells. Arteriole-to-capillary (ACT) zone is depicted. (c) Volume of ATP puncta quantified from z-stack confocal images, n = 4 mice from WT and SVD where 3 pericytes were analyzed from each mouse and represented with corresponding symbols, **** p < 0.0001 via two-sided unpaired t-test averaged per mouse. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig16_ESM.jpg?md5=2921e5e08bd004442af5a93c9278d9ee",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig17",
+            "label": "Extended Data Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Perfusion fraction to cortical Layer VI under varying PA dilation.Simulations in two vascular networks with high (55%) (red) and low (34%) (blue) capillary contribution to the total hydrodynamic resistance. % change in perfusion fraction to layer VI relative to WT is shown with and without dilation of the PAs. Compromised PC tone can dramatically affect blood flow distribution and compromise deep zone supply. The phenomenon can be partially compensated by reducing myogenic tone in PAs.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_Fig17_ESM.jpg?md5=f1b79c385a299de86366dada2469dd3a",
+            "articleURL": "https://doi.org/10.1038/s44161-026-00844-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al.. Pericyte K&lt;sub&gt;ATP&lt;/sub&gt; channel hyperactivity redistributes cortical blood flow in a CADASIL mouse model.. DOI: 10.1038/s44161-026-00844-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_MOESM1_ESM.pdf?md5=bd68593dbe4a8082421f9ad36f5e33c1",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "ValueError"
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_MOESM2_ESM.pdf?md5=1ff4cfa55ca89aa3fcce774d9303deea",
+            "license": "CC BY",
+            "sha256": "8632de592547981f0361b2127b034948dd2def8e56c8e6b916e6ea814acf76c3",
+            "status": "downloaded_private",
+            "bytes": 610741,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 33,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_MOESM3_ESM.mp4?md5=31feca9568b487650928161a10afe86f",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unsupported_format_link_only",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_MOESM4_ESM.xlsx?md5=ff8af8e96809d9860f48ba47749f326e",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13461346.1/44161_2026_844_MOESM5_ESM.xlsx?md5=016b65281779d9de3d44e5b63fd04725",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-05T09:50:53.898224+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Danielle A. Jeffrey; Eric W. Prince; Niloufar Khakpour; Hannah R. Ferris; Colin H. Peters; Gregory Seedorf; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "12.6",
+        "jcr": "",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-05T09:50:59Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-05T09:51:00Z",
+        "url": "https://openalex.org/W7172249082",
+        "cited_by_count": 3,
+        "fwci": 4.5066,
+        "citation_normalized_percentile": 0.92343434,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-05T09:51:00Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-05T09:51:00Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-06T09:51:00Z"
+        }
+      },
+      "selectionScore": {
+        "total": 66.6171717,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 4.6171717,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-05T09:52:04Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-639c7cbf3a5f8234",
+      "paper": "MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.",
+      "doi": "10.1002/advs.79109",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-03",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/advs.79109",
+      "pmcid": "PMC13831326",
+      "pmid": "43128275",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2198-3844",
+      "eissn": "2198-3844",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-05",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "5370f79f329f4e56eb4fd846f3df994dd110fe8c912b44fc765c0735a0345217"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/PMC13831326.1.xml?md5=3dd5a014973cf173ae62797b8d565894",
+        "figures": [
+          {
+            "id": "advs79109-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "MBD2 is transcriptionally regulated by PRDM16 and exhibits stage‐dependent expression in DKD. (A–C) MBD2 expression in BUMPT cells exposed to NG (5 mmol/L D‐glucose), mannitol (5 mmol/L D‐glucose + 25 mmol/L D‐mannitol), or HG (30 mmol/L D‐glucose) for 24–48 h, assessed by RT–qPCR (A) and immunoblotting and quantification (B, C). (D) Immunofluorescence analysis of MBD2 expression in NG‐ and HG‐treated BUMPT cells. Scale bar, 20 µm. (E) Two predicted PRDM16‐binding sites, WT1 (−968 to −958 bp) and WT2 (−1980 to −1970 bp), within the MBD2 promoter. (F, G) ChIP‐PCR (F) and ChIP‐qPCR (G) analyses of PRDM16 enrichment at the MBD2 promoter. (H–J) MBD2 expression following PRDM16 overexpression evaluated by RT–qPCR (H) and immunoblotting and quantification (I, J). (K–M) MBD2 expression following PRDM16 knockdown analyzed by RT–qPCR (K) and immunoblotting and quantification (L, M). Mice were treated with sodium citrate (SC) or streptozotocin (STZ). (N–Q) H&E and Masson staining with corresponding quantification of tubular damage and tubulointerstitial collagen deposition in STZ‐induced diabetic mice at 4 and 16 weeks. (R, S) MBD2 immunohistochemistry and nuclear H‐score in STZ‐induced diabetic mice. (T–V) Renal MBD2 expression assessed by RT–qPCR (T) and immunoblotting and quantification (U, V). (W, X) MBD2 immunohistochemistry and nuclear H‐score in human control, early‐stage DKD, and late‐stage DKD renal tissues. Scale bars, 100 µm. Data are presented as mean ± SD (n = 6). For (A, C), # p < 0.05 versus NG and * p < 0.05 versus HG 24 h. For (G), # p < 0.05 versus NG/IP. For (H, J), # p < 0.05 versus NG/vector and * p < 0.05 versus HG/vector. For (K, M), # p < 0.05 versus NG/Scramble and * p < 0.05 versus HG/Scramble. For (O, Q, S, T, V), # p < 0.05 versus SC 16 W and * p < 0.05 versus STZ 4 W. For (X), # p < 0.05 versus control and * p < 0.05 versus early‐stage DKD.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g008.webp?md5=75563632e8b22b49908386ed8e2d98ed",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "assets/pmc13831326-e084de223e062ef3.webp",
+            "sha256": "e084de223e062ef3d1a7695b87192acc189f9da205de43dcf6891661bf00f95a",
+            "width": 600,
+            "height": 980,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "e084de223e062ef3d1a7695b87192acc189f9da205de43dcf6891661bf00f95a",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79109-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "HG‐induced ferroptosis was suppressed by MBD2 in BUMPT cells. BUMPT cells transfected with Scramble or MBD2 siRNA were exposed to NG or HG for 48 h. Intracellular Fe2+ levels (A), MDA levels (B), GSH/GSSG ratio (C), ROS levels measured by flow cytometry (D, E), and expression of ferroptosis‐related proteins NOX1, COX2, and GPX4 (F, G) were evaluated. Similar ferroptosis‐related parameters were assessed in BUMPT cells transfected with an empty vector or MBD2 expression plasmid under NG or HG conditions: Fe2+ (H), MDA (I), GSH/GSSG ratio (J), ROS levels (K, L), and expression of NOX1, COX2, and GPX4 (M, N) were measured. Data are presented as mean ± SD (n = 6). For (A–C, E, G), # p < 0.05 versus NG/Scramble and * p < 0.05 versus HG/Scramble. For (H–J, L, N), # p < 0.05 versus NG/vector and * p < 0.05 versus HG/vector.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g003.webp?md5=a6eb1c4c84d4ab229704892f8a98f487",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "assets/pmc13831326-13816bfd88c5d103.webp",
+            "sha256": "13816bfd88c5d103b643be29691a2d5855ea410aa7c0dd6236be12ee7c211c6d",
+            "width": 820,
+            "height": 985,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "13816bfd88c5d103b643be29691a2d5855ea410aa7c0dd6236be12ee7c211c6d",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79109-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "MBD2 represses CEBPD transcription through its CpG‐rich promoter. (A) RNA‐seq heatmap of HG‐treated BUMPT cells transfected with Scramble or MBD2 siRNA (n = 3/group). (B) Volcano plot highlighting differentially expressed genes (DEGs) showing at least a 3‐fold expression change. (C) Eight functionally prioritized candidates ranked by q‐value. (D) Predicted CpG‐rich region in the CEBPD promoter. (E, F) ChIP‐PCR (E) and ChIP‐qPCR (F) analyses of MBD2 enrichment at the CEBPD promoter. (G) CEBPD promoter luciferase activity following MBD2 or mutant MBD2 transfection. (H) MeDIP‐qPCR indicating increased CEBPD promoter 5mC enrichment under HG conditions. (I–N) CEBPD expression after MBD2 knockdown or overexpression. (O–Q) CEBPD expression following NG, mannitol, or HG treatment for 24–48 h. β‐Tubulin served as the loading control. Quantitative data are presented as mean ± SD (n = 6). For (F), # p < 0.05 versus NG/IP. For (G), # p < 0.05 versus control and * p < 0.05 versus MBD2. For (H), the exact p‐value is indicated in the figure. For (I, K), # p < 0.05 versus NG/Scramble and * p < 0.05 versus HG/Scramble. For (L, N), # p < 0.05 versus NG/vector and * p < 0.05 versus HG/vector. For (O, Q), # p < 0.05 versus NG.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g005.webp?md5=c3fb3a29bf14a94f545a2d7963fc8470",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79109-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "CEBPD promotes high glucose‐induced ferroptosis through NCOA4 in BUMPT cells. (A–E) Effects of CEBPD knockdown on intracellular Fe2+ (A), ROS production (B, C), and protein expression levels of CEBPD, NOX1, COX2, and GPX4 (D, E) under NG or HG conditions. (F–J) Effects of CEBPD overexpression on intracellular Fe2+ (F), ROS production (G, H), and protein expression levels of CEBPD, NOX1, COX2, and GPX4 (I, J) under NG or HG conditions. (K) Predicted CEBPD‐binding motif and two putative binding sites, WT1 (−161 bp to −154 bp) and WT2 (−1919 bp to −1912 bp), within the NCOA4 promoter. (L) Luciferase reporter activities of wild‐type and mutant NCOA4 promoters following CEBPD overexpression. (M, N) ChIP‐PCR (M) and ChIP‐qPCR (N) analyses of CEBPD enrichment at the NCOA4 promoter. (O, P) NCOA4 mRNA expression following CEBPD knockdown (O) or overexpression (P) under NG or HG conditions. (Q–V) Effects of NCOA4 knockdown on ferroptosis induced by CEBPD overexpression, assessed by intracellular Fe2+ (Q), GSH/GSSG ratio (R), ROS production (S, T), and protein expression levels of CEBPD, NCOA4, NOX1, COX2, and GPX4 (U, V). β‐Tubulin served as the loading control. Quantitative data are presented as mean ± SD (n = 3 for L; n = 6 for the other quantitative analyses). For (A, C, E, O), # p < 0.05 versus NG/Scramble and * p < 0.05 versus HG/Scramble. For (F, H, J, P), # p < 0.05 versus NG/vector and * p < 0.05 versus HG/vector. For (L), # p < 0.05 versus NCOA4‐WT/Vector and * p < 0.05 versus NCOA4‐WT/CEBPD. For (N), # p < 0.05 versus Vector/IP. For (Q, R, T, V), # p < 0.05 versus NG/vector/Scramble, * p < 0.05 versus HG/vector/Scramble, and ^ p < 0.05 versus HG/CEBPD plasmid/Scramble.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g001.webp?md5=8a46241c2e6b038ee17b418ed6525c91",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79109-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "CEBPD mediates the function of MBD2 in inhibiting ferroptosis in BUMPT cells. BUMPT cells were transfected with Scramble, MBD2 siRNA, or MBD2 siRNA together with CEBPD siRNA and exposed to NG or HG as indicated. Intracellular Fe2+ (A), MDA (B), GSH/GSSG ratio (C), ROS levels measured by flow cytometry (D, E), and the expression of MBD2, CEBPD, NOX1, COX2, and GPX4 proteins (F, G) were assessed. β‐Tubulin served as the loading control. Data are presented as mean ± SD (n = 6). For (A–C,E,G), # p < 0.05 versus NG/Scramble, * p < 0.05 versus HG/Scramble, and ^ p < 0.05 versus HG/MBD2 siRNA.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g010.webp?md5=2f242d43e22690ff83947be7c4133a37",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79109-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Ferroptosis links MBD2 to profibrotic responses in renal tubular epithelial cells. (A, B) Effects of ferrostatin‐1 (Fer‐1) on MBD2 deficiency‐induced expression of MBD2, collagen I, collagen IV, and FN under HG conditions. (C–I) Effects of Fer‐1 on MBD2 deficiency‐induced ferroptosis, as assessed by intracellular Fe2+ (C), MDA (D), GSH/GSSG ratio (E), ROS production (F, G), and protein expression levels of NOX1, COX2, and GPX4 (H, I). (J, K) Effects of erastin on MBD2 overexpression‐mediated changes in MBD2, collagen I, collagen IV, and FN expression under HG conditions. (L–R) Effects of erastin on MBD2‐regulated ferroptosis, assessed by intracellular Fe2+ (L), MDA (M), GSH/GSSG ratio (N), ROS production (O, P), and protein expression levels of NOX1, COX2, and GPX4 (Q, R). β‐Tubulin was used as the loading control. Quantitative data are presented as mean ± SD (n = 6). For (B–E, G, I), # p < 0.05 versus NG/Scramble, * p < 0.05 versus HG/Scramble, ^ p < 0.05 versus HG/MBD2 siRNA, and & p < 0.05 versus HG/Fer‐1. For (K–N, P, R), # p < 0.05 versus NG/vector, * p < 0.05 versus HG/vector, ^ p < 0.05 versus HG/MBD2 plasmid, and & p < 0.05 versus HG/erastin.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g002.webp?md5=03867f2f387ed69964c30e13eef87b34",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79109-fig-0007",
+            "label": "FIGURE 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Tubular MBD2 deficiency exacerbates ferroptosis and TIF in diabetic mice. MBD2‐WT and renal tubular epithelial cell‐specific MBD2 conditional knockout (MBD2‐CKO) mice were treated with sodium citrate (SC) or streptozotocin (STZ). (A–C) Renal Fe2+ levels (A), MDA levels (B), and GSH/GSSG ratio (C). (D, E) Immunoblot analysis and quantification of MBD2, CEBPD, NCOA4, NOX1, COX2, and GPX4. (F–I) Representative DHE staining (F) and immunohistochemical staining of MBD2 (G), CEBPD (H), and NCOA4 (I). (J–M) Quantification of DHE fluorescence intensity (J), nuclear H‐scores for MBD2 (K) and CEBPD (L), and cytoplasmic H‐score for NCOA4 (M). (N–Q) Representative immunohistochemical staining of collagen I (N), collagen IV (O), FN (P), and α‐SMA (Q). (R–U) Quantification of collagen I (R), collagen IV (S), FN (T), and α‐SMA (U) staining. (V, W) Immunoblot analysis and quantification of collagen I, collagen IV, FN, and α‐SMA. β‐Tubulin served as the loading control. Scale bar, 100 µm. Quantitative data are presented as mean ± SD (n = 6). # p < 0.05 versus MBD2‐WT/SC; * p < 0.05 versus MBD2‐WT/STZ.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g006.webp?md5=519e449ad62a3676076317409b7a1a32",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79109-fig-0008",
+            "label": "FIGURE 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Inhibition of ferroptosis attenuates tubular MBD2 deficiency‐exacerbated renal injury and tubulointerstitial fibrosis in diabetic mice. MBD2‐WT and renal tubular epithelial cell‐specific MBD2 conditional knockout (MBD2‐CKO) mice were treated with sodium citrate (SC) or streptozotocin (STZ), with or without ferrostatin‐1 (Fer‐1), as indicated. (A–C) Kidney weight/body weight (KW/BW) ratio (A), blood glucose levels (B), and urinary albumin‐to‐creatinine ratio (ACR) (C). (D, E) Representative H&E staining (D) and Masson's trichrome staining (E) of kidney sections. (F, G) Quantification of tubular damage score (F) and Masson‐positive fibrotic area (G). (H, I) Immunoblot analysis and quantification of collagen I, collagen IV, FN, and α‐SMA. (J, K) Representative DHE staining (J) and quantification of DHE fluorescence intensity (K). (L, M) Immunoblot analysis and quantification of NOX1 and COX2 expression. β‐Tubulin was used as the loading control. Scale bar, 100 µm. Quantitative data are presented as mean ± SD (n = 6). For (A–C, F, G, I, K, M), # p < 0.05 versus MBD2‐WT/SC; * p < 0.05 versus MBD2‐WT/STZ; ^ p < 0.05 versus MBD2‐CKO/STZ.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g004.webp?md5=98164f027464818effb861f3b1524ef4",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79109-fig-0009",
+            "label": "FIGURE 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "MBD2 overexpression attenuates ferroptosis and tubulointerstitial fibrosis in db/db mice. db/m and db/db mice were treated with AAV‐Vector or AAV‐MBD2. (A–C) Renal Fe2+ levels (A), MDA levels (B), and GSH/GSSG ratio (C). (D, E) Immunoblot analysis and quantification of MBD2, CEBPD, NCOA4, NOX1, COX2, and GPX4. (F–I) Representative DHE staining (F) and immunohistochemical staining of MBD2 (G), CEBPD (H), and NCOA4 (I). (J–M) Quantification of DHE fluorescence intensity (J), nuclear H‐scores for MBD2 (K) and CEBPD (L), and cytoplasmic H‐score for NCOA4 (M). (N–Q) Representative immunohistochemical staining of collagen I (N), collagen IV (O), FN (P), and α‐SMA (Q). (R–U) Quantification of collagen I (R), collagen IV (S), FN (T), and α‐SMA (U) staining. (V, W) Immunoblot analysis and quantification of collagen I, collagen IV, FN, and α‐SMA. β‐Tubulin was used as the loading control. Scale bar, 100 µm. Quantitative data are presented as mean ± SD (n = 6). # p < 0.05 versus db/m/AAV‐Vector; * p < 0.05 versus db/db/AAV‐Vector.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g009.webp?md5=6c54c2b4d294af2a0fb0c51b2b0b4ece",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79109-fig-0010",
+            "label": "FIGURE 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Human single‐nucleus transcriptomics reveals an injury‐associated MBD2 response in DKD. (A) Tubular cell composition across 6 control and 5 DKD donors in the GSE195460 human kidney snRNA‐seq dataset using the published cell annotations. (B) Proportion of VCAM1‐positive injury‐associated proximal tubular (PT_VCAM1) cells in control and DKD kidneys. (C) Paired comparison of MBD2 expression between PT and PT_VCAM1 cells across all 11 donors. (D, E) Correlations of MBD2 expression with HAVCR1/KIM‐1 (D) and KRT18 (E) within PT_VCAM1 cells. (F–H) Exploratory paired analysis of MBD2 (F), CEBPD (G), and NCOA4 (H) expression between PT and PT_VCAM1 cells in the five DKD donors. Each point represents one donor. Statistical significance was determined using the Mann–Whitney U test in (B), paired Wilcoxon signed‐rank test in (C, F–H), and Spearman correlation analysis in (D, E). Exact p‐values are shown in the figure.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-g007.webp?md5=0d990c972841abfdb92b03e212a9de53",
+            "articleURL": "https://doi.org/10.1002/advs.79109",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al.. MBD2 Suppresses the CEBPD-NCOA4 Axis to Attenuate Ferroptosis as a Mechanism for Low Tubulointerstitial Fibrosis in Diabetic Kidney Disease.. DOI: 10.1002/advs.79109. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "advs79109-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79109-supitem-0001",
+            "label": "Supporting File: advs79109‐sup‐0001‐SuppMat.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13831326.1/ADVS-9999-e79109-s001.docx?md5=3e113c75989e364f994cc066d44be50d",
+            "license": "CC BY",
+            "sha256": "3a81f6ae7a581d12c754b27fd9437ca86e3f762137831af5227c88afca0a669f",
+            "status": "downloaded_private",
+            "bytes": 4753292,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-05T09:51:41.720577+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Jingya Yuan; Xujun Peng; Wenbo Zhang; Yanchuan Xie; Yingyu Zhang; Qian Zhao; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "14.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-05T09:51:45Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-05T09:51:45Z",
+        "url": "https://openalex.org/W7242504259",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-05T09:51:45Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-05T09:51:45Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-06T09:51:45Z"
+        }
+      },
+      "selectionScore": {
+        "total": 35,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-05T09:52:05Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-ddd0306548af010f",
+      "paper": "Widespread cryptic RAG-mediated recombination in developing T lymphocytes.",
+      "doi": "10.1371/journal.pone.0364203",
+      "journal": "PloS one",
+      "date": "2026-12-03",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1371/journal.pone.0364203",
+      "pmcid": "PMC13833120",
+      "pmid": "43131273",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1932-6203",
+      "eissn": "1932-6203",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-05",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "b69f4807a77ff1ea37c8b23e601ac56759e5885433b9e8dc944e36c5a6b5ade6"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/PMC13833120.1.xml?md5=e81c451b31a34de59851111c4d25690a",
+        "figures": [
+          {
+            "id": "pone.0364203.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Amplification strategy for cRSS detection at the TCRβ locus.The top schematic represents the structure of the TCRβ locus, with functional gene segments and pseudogenes indicated by black and grey vertical lines, respectively. Long intergenic regions are not shown to scale, including those between Vβ1 and Vβ2 and between Vβ30 and Dβ1. Enlarged schematics of a representative region tested for cRSSs within the Vβ region and of the Jβ2 cluster illustrate the positions of primers used for semi-nested PCR (above the dotted line) and nested PCR (below the dotted line). The positions of the radioactive Jβ-specific probes are indicated by horizontal lines.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/pone.0364203.g001.webp?md5=568c7a40b06f183202c2d5b71adc90d2",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364203",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Daniel Sobral; Joana Silva; Diogo Santos; José B. Perreira-Leal; Salvatore Spicuglia; Jocelyne Demengeot; et al.. Widespread cryptic RAG-mediated recombination in developing T lymphocytes.. DOI: 10.1371/journal.pone.0364203. Copyright holder: Sobral et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364203.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Detection and quantification of low-frequency Vβ pseudogene and cryptic rearrangements.(A) Agarose gel images of PCR amplification of five-fold serial dilutions of WT thymocyte gDNA, from 100 ng to 0.8 ng per reaction, showing Vβ22, Vβ10 and Vβ6 rearrangements with Jβ2.7. (B) Agarose gel image of 12 PCR reactions amplifying Vβ30–Jβ2.1 rearrangements, using 20 ng of gDNA per reaction. (C) Autoradiograph of Southern blot analysis of PCR reactions amplifying Vβ9–Jβ2.7 and Vβ25–Jβ2.7 rearrangements, using 60 ng of WT thymocyte gDNA per reaction. The autoradiographs were obtained using different exposure durations, accounting for the differences in background intensity between panels. (D) Estimated rearrangement frequencies of the detected Vβ pseudogene segments, calculated from fluctuation-PCR analyses. (E) Coding-joint sequences of cryptic rearrangements identified by PCR. Th: whole thymocyte gDNA; DN3E: gDNA from sorted early DN3 thymocytes. Asterisks (*) indicate cryptic rearrangement products.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/pone.0364203.g002.webp?md5=13477ebb222d7cbefb3eb2c1fd6d0549",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364203",
+            "asset": "assets/pmc13833120-5e751695e9d4b950.webp",
+            "sha256": "5e751695e9d4b950910e3c68bd3e7f15051263639f40304b6498baa52bcafa73",
+            "width": 1600,
+            "height": 1687,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Daniel Sobral; Joana Silva; Diogo Santos; José B. Perreira-Leal; Salvatore Spicuglia; Jocelyne Demengeot; et al.. Widespread cryptic RAG-mediated recombination in developing T lymphocytes.. DOI: 10.1371/journal.pone.0364203. Copyright holder: Sobral et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "5e751695e9d4b950910e3c68bd3e7f15051263639f40304b6498baa52bcafa73",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pone.0364203.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Frequencies of cryptic RSS rearrangements assessed by fluctuation PCR.(A) Representative fluctuation-PCR analyses of cryptic-site rearrangements with Jβ2.1. B–Jβ2.1 rearrangements were assessed in 12 reactions containing 480 ng of WT thymocyte gDNA each (~960,000 cells in total); Z24–Jβ2.1 rearrangements in 10 reactions containing 240 ng each (~400,000 cells); F–Jβ2.1 rearrangements in 12 reactions containing 20 ng each (~40,000 cells); Z30–Jβ2.1 rearrangements in 16 reactions containing 125 ng each (~333,333 cells); and Z43–Jβ2.1 rearrangements in 10 reactions containing 240 ng each (~400,000 cells). (B, C) Agarose gel images showing rearrangements of the L and R cryptic sites with the Jβ1 (B) and Jβ2 (C) clusters. For each cryptic site and Jβ cluster, 12 reactions containing 500 ng of WT thymocyte gDNA each were performed, corresponding to approximately one million cells in total.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/pone.0364203.g003.webp?md5=976dce7329d14825f71006ccebcddd92",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364203",
+            "asset": "assets/pmc13833120-efe643e2f9968075.webp",
+            "sha256": "efe643e2f9968075ca68d846a6878d9710b6da8abd8e9156d598f36939ee3729",
+            "width": 1600,
+            "height": 1413,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Daniel Sobral; Joana Silva; Diogo Santos; José B. Perreira-Leal; Salvatore Spicuglia; Jocelyne Demengeot; et al.. Widespread cryptic RAG-mediated recombination in developing T lymphocytes.. DOI: 10.1371/journal.pone.0364203. Copyright holder: Sobral et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "efe643e2f9968075ca68d846a6878d9710b6da8abd8e9156d598f36939ee3729",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pone.0364203.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Cryptic RAG-mediated rearrangements across the TCRβ locus and their genetic and epigenetic context.Functional Vβ gene segments are shown in red and Vβ pseudogenes in orange. Vβ1 and Vβ31 are located at the extreme 5′ and 3′ ends of the locus, respectively, whereas the remaining Vβ segments are clustered within a ~ 230-kb region. Regions interrogated for cryptic rearrangements are shown in grey, extending 2 kb downstream of each designed primer, with black lines indicating the specific candidate cRSSs targeted. Cryptic recombination events detected by PCR and confirmed by sequencing are shown as red lines. REC+ indicates sites passing the stringent REC threshold (putative cRSSs), and Z-DNA+ indicates regions computationally predicted to have Z-DNA-forming potential. CTCF indicates peaks of ChIP-seq signal enrichment in double-negative thymocytes. The remaining tracks show the relative signal intensity of the indicated epigenetic features across the locus in double-negative thymocytes; white regions indicate absence of available data. GLT+ indicates positive-strand germline transcription, measured by stranded total RNA sequencing.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/pone.0364203.g004.webp?md5=225894f7ce6ee5b4912f59b786612da0",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364203",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Daniel Sobral; Joana Silva; Diogo Santos; José B. Perreira-Leal; Salvatore Spicuglia; Jocelyne Demengeot; et al.. Widespread cryptic RAG-mediated recombination in developing T lymphocytes.. DOI: 10.1371/journal.pone.0364203. Copyright holder: Sobral et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364203.g005",
+            "label": "Fig 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Genetic and epigenetic features of recombination sites and their ability to predict cryptic recombination.(A) Genetic and epigenetic features of genomic sites grouped according to their recombination status. Features include REC score, distance (bp) to the nearest CTCF peak, and signal intensity for the indicated epigenetic marks (see Methods). All variables were transformed to standard scores. Error bars indicate 95% confidence intervals of the mean. (B) Classification performance of Random Forest models. Bars show the mean frequency of out-of-bag (OOB) classification outcomes across 100 repeated Random Forest models, grouped according to observed and predicted classes. Error bars indicate 95% confidence intervals across the 100 repetitions and therefore represent run-to-run variability of the classifier on the fixed dataset rather than sampling variability of the underlying population.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/pone.0364203.g005.webp?md5=8cbc01b18587994024889eccd6fdbdcb",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364203",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Daniel Sobral; Joana Silva; Diogo Santos; José B. Perreira-Leal; Salvatore Spicuglia; Jocelyne Demengeot; et al.. Widespread cryptic RAG-mediated recombination in developing T lymphocytes.. DOI: 10.1371/journal.pone.0364203. Copyright holder: Sobral et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364203.g006",
+            "label": "Fig 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Cryptic RAG-mediated rearrangements across the Bcl11b locus and their genetic and epigenetic context.Bcl11b exons are shown as numbered red boxes, with introns represented by dashed connecting lines; note that Bcl11b is located on the reverse strand. Approximate positions of the previously described cRSSs are indicated by starts. Regions interrogated for cryptic rearrangements are shown in grey, extending 2 kb downstream of each designed primer, with black lines indicating the specific candidate cRSSs targeted. Cryptic recombination events detected by PCR and confirmed by sequencing are shown as red lines. REC+ indicates sites passing the stringent REC threshold (putative cRSSs), and Z-DNA+ indicates regions computationally predicted to have Z-DNA-forming potential. CTCF indicates peaks of ChIP-seq signal enrichment in double-negative thymocytes. The remaining tracks show the relative signal intensity of the indicated epigenetic features across the locus in double-negative thymocytes; white regions indicate absence of available data. FAIRE and H3K9me2 data were unavailable for this locus and are not represented. The scale is identical to that used in Fig 4.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/pone.0364203.g006.webp?md5=cf4a0f9d1a7bf7d7d08a5f7e0c86f597",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364203",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Daniel Sobral; Joana Silva; Diogo Santos; José B. Perreira-Leal; Salvatore Spicuglia; Jocelyne Demengeot; et al.. Widespread cryptic RAG-mediated recombination in developing T lymphocytes.. DOI: 10.1371/journal.pone.0364203. Copyright holder: Sobral et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pone.0364203.s001",
+            "label": "S1 File",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/pone.0364203.s001.pdf?md5=e0e0ddf0794d60fa794ac6554dbd31db",
+            "license": "CC BY",
+            "sha256": "e85744bb5d28a6e6c2a0858893255cc9574197b91ef4b36f93daaf429081435f",
+            "status": "downloaded_private",
+            "bytes": 1656576,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 9,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "pone.0364203.s002",
+            "label": "S2 File",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/pone.0364203.s002.pdf?md5=9e56d5c449cd12f109aadbd1cbc02f92",
+            "license": "CC BY",
+            "sha256": "314ba3976749bba8a3f2bb5dbf0b5d7bd24d3acba692ae4b8cb038bd8f9c73a0",
+            "status": "downloaded_private",
+            "bytes": 976069,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 22,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "pone.0364203.s003",
+            "label": "S3 File",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833120.1/pone.0364203.s003.pdf?md5=0568b5773796f8b42691239ad3d676a7",
+            "license": "CC BY",
+            "sha256": "c489aa11d08c864dfd4b28f3f6bb2b164650c76c487b84beb98fc4b07a562ed3",
+            "status": "downloaded_private_identity_unconfirmed",
+            "bytes": 969456,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "identity_unconfirmed",
+              "page_count": 16,
+              "identityEvidence": "PDF 可解析；前3页未找到论文/补充材料身份标志，需人工核查"
+            }
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-05T09:51:57.093648+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Daniel Sobral; Joana Silva; Diogo Santos; José B. Perreira-Leal; Salvatore Spicuglia; Jocelyne Demengeot; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "2.8",
+        "jcr": "Q2",
+        "cas": "综合性期刊3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-05T09:52:03Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-05T09:52:04Z",
+        "url": "https://openalex.org/W7208812346",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-05T09:52:04Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-05T09:52:04Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-06T09:52:04Z"
+        }
+      },
+      "selectionScore": {
+        "total": 30,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-05T09:52:06Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -282478,6 +283841,24 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-e41b126cc0d083a9": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-639c7cbf3a5f8234": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-ddd0306548af010f": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -284096,7 +285477,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-04T02:38:02Z",
+  "generatedAt": "2026-12-05T09:52:07Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -284330,18 +285711,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-05T09:48:40Z",
-    "updatedAt": "2026-12-05T09:48:47Z",
+    "updatedAt": "2026-12-05T09:52:16Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 43,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
