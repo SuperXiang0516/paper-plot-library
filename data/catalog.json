@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-06",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -215282,6 +215282,963 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-8a5a9141db1765af",
+      "doi": "10.1002/advs.79063",
+      "paper": "MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-03",
+      "year": "2026",
+      "pmcid": "PMC13832674",
+      "pmid": "43130582",
+      "paperURL": "https://doi.org/10.1002/advs.79063",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2198-3844",
+      "eissn": "2198-3844",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "2040a9843aa8335dd9f587eb93c2861a17394b62d62fb33dd54ac8f2dcf8c0de"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/PMC13832674.1.xml?md5=ea55082179ccbb37b7e70f2473e569e5",
+        "figures": [
+          {
+            "id": "advs79063-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of the study design, model development, validation, and multi‐omics interpretation.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-g003.webp?md5=5cb7b155451e5e559c106f146fa93cfc",
+            "articleURL": "https://doi.org/10.1002/advs.79063",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al.. MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.. DOI: 10.1002/advs.79063. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79063-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Development and validation of the RadDL‐RS. (a) C‐index comparison of 117 candidate RadDL models across the training, internal validation, and external test cohorts. (b) Feature importance of the 20 features retained in the final model. (c) Pairwise correlations among retained features. (d) Optimal RadDL risk‐score cutoff. (e–g) KM curves for the RadDL‐RS groups in three cohorts. (h–j) Time‐dependent ROC curves for 1‐ and 3‐year OS in three cohorts.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-g006.webp?md5=df659229d3beb37755ee4964eeed36bf",
+            "articleURL": "https://doi.org/10.1002/advs.79063",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al.. MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.. DOI: 10.1002/advs.79063. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79063-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Comparative prognostic performance of RadDL and conventional scoring systems. (a–c) Time‐dependent ROC curves for 1‐year OS in the training, internal validation, and external test cohorts. (d–f) Corresponding ROC curves for 3‐year OS. RadDL was compared with RPA, GPA, RPA+GPA, and RPA+GPA combined with EGFR/ALK/ROS1 alteration status and PD‐L1 expression. AUC, area under the curve; GPA, graded prognostic assessment; OS, overall survival; PD‐L1, programmed death‐ligand 1; RadDL, radiomics–deep learning; RPA, recursive partitioning analysis.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-g001.webp?md5=cfac94a1cd7360f822a5b2e67e9d3f74",
+            "articleURL": "https://doi.org/10.1002/advs.79063",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al.. MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.. DOI: 10.1002/advs.79063. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79063-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Development and validation of the clinical–RadDL nomogram. (a) Univariable Cox regression analysis of candidate prognostic factors in the training cohort. (b) Multivariable Cox regression analysis of variables significant in univariable analysis. (c) Final clinical–RadDL model derived by stepwise selection. (d) Nomogram for predicting 1‐ and 3‐year OS. (e–g) Time‐dependent ROC curves in the training, internal validation, and external test cohorts. (h–j) Corresponding calibration curves for 1‐ and 3‐year survival predictions. AUC, area under the curve; BM, brain metastasis; CI, confidence interval; OS, overall survival; RadDL‐RS, radiomics–deep learning‐based risk stratification system.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-g005.webp?md5=df04dfc11f35642bc41a39a4d9f7180e",
+            "articleURL": "https://doi.org/10.1002/advs.79063",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al.. MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.. DOI: 10.1002/advs.79063. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79063-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Cross‐omic and immune characterization of the RadDL groups. (a) Concordance of RNA and protein expression changes between high‐ and low‐risk tumors. (b) Concordant GO biological process, KEGG, and Hallmark pathway enrichment across transcriptomic and proteomic datasets. (c) Immune‐cell infiltration estimated using CIBERSORT, EPIC, and MCP‐counter. (d,e) Associations of the continuous risk score with IFN‐γ, IFN‐α, and G2M‐checkpoint activity. (f) ssGSEA scores of 28 immune‐cell populations between the risk groups. NES, normalized enrichment score; ssGSEA, single‐sample gene set enrichment analysis.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-g002.webp?md5=246ef780cddda2e0edd34b08cce25c77",
+            "articleURL": "https://doi.org/10.1002/advs.79063",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al.. MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.. DOI: 10.1002/advs.79063. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79063-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Identification of RadDL‐RS associated hub genes and development of the immune‐related score. (a) WGCNA module identification. (b) Module–trait correlations, highlighting the yellow and black modules associated with RadDL‐RS classification. (c, d) Protein–protein interaction networks of the top 25 hub genes in the yellow and black modules. (e) GO biological‐process enrichment of the two modules. (f) CMap‐predicted compounds potentially reversing the high‐risk transcriptional profile. (g) Kaplan–Meier analyses of IRS‐defined groups in the NCC and GSE200563 cohorts. (h) Correlation between the continuous RadDL risk score and IRS. CMap, Connectivity Map; GO, Gene Ontology; IRS, immune‐related score; WGCNA, weighted gene co‐expression network analysis.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-g010.webp?md5=928f5da45078f9ca83f57ec5ae959e01",
+            "articleURL": "https://doi.org/10.1002/advs.79063",
+            "asset": "assets/pmc13832674-f00eb23dd520ce25.webp",
+            "sha256": "f00eb23dd520ce256e76c36110404c2766017c648c0bbe3624e04dc4ecf4838a",
+            "width": 715,
+            "height": 999,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al.. MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.. DOI: 10.1002/advs.79063. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "f00eb23dd520ce256e76c36110404c2766017c648c0bbe3624e04dc4ecf4838a",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "advs79063-fig-0007",
+            "label": "FIGURE 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Spatial organization of proliferative epithelial and immune niches across RadDL‐RS groups. (a) Spatial distribution of major cell types and G2M‐high and G2M‐low epithelial bins in two low‐risk and one high‐risk specimen. (b) Representative nearest‐neighbor maps linking epithelial bins to CD8 T, NKT, and macrophage bins. (c) Quantification of nearest‐neighbor distances from G2M‐high and G2M‐low epithelial bins to the three immune‐cell populations. (d) Spatial patterns in CD8 T‐cell abundance, NKT‐cell abundance, cytotoxicity, and MHC class II antigen‐presentation scores around G2M‐high versus G2M‐low epithelium at 50‐, 100‐, and 200‐µm scales. (e, f) MISTY‐derived differences in intra‐, juxta‐, and para‐view interaction importance between high‐ and low‐risk specimens. (g) Spatial projection of the immune‐related score. IRS, immune‐related score; MISTy, multiview intercellular spatial modeling; NND, nearest‐neighbor distance; NKT, natural killer T cell.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-g009.webp?md5=6394ed935c4d5df275aefa9287492714",
+            "articleURL": "https://doi.org/10.1002/advs.79063",
+            "asset": "assets/pmc13832674-b80952bf2261c6ab.webp",
+            "sha256": "b80952bf2261c6ab891464980dc6a2f7b03d7fc3e82bbb4d1b5e7e2acb1214a1",
+            "width": 583,
+            "height": 998,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al.. MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.. DOI: 10.1002/advs.79063. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "b80952bf2261c6ab891464980dc6a2f7b03d7fc3e82bbb4d1b5e7e2acb1214a1",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "advs79063-fig-0008",
+            "label": "FIGURE 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Cell‐type‐specific pathway activity and intercellular communication across RadDL‐RS groups. (a) AUCell‐based pathway activity across major cell types in low‐ and high‐risk specimens. (b) Comparison of the total number and aggregate strength of inferred cell–cell interactions. (c,d) CellChat networks showing the number and strength of intercellular interactions, respectively. (e) Relative information flow of signaling pathways between risk groups. (f, g) Reactome enrichment of ligand–receptor genes in low‐ and high‐risk specimens. (h) Cell‐type‐specific APP, CEACAM, COLLAGEN, and FN1 signaling networks across risk groups. AUCell, area under the recovery curve; CellChat, cell–cell communication analysis; FN1, fibronectin 1.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-g008.webp?md5=cd6b842c0c0b4f289597d28067ee7930",
+            "articleURL": "https://doi.org/10.1002/advs.79063",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al.. MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.. DOI: 10.1002/advs.79063. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79063-fig-0009",
+            "label": "FIGURE 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Multiplex immunofluorescence validation of RadDL‐RS‐associated tumor proliferation and CD8+ T‐cell infiltration. (a) Representative mIF images of low‐ and high‐risk tumors showing DAPI (blue), EpCAM (white), Ki‐67 (yellow), CD3 (red), and CD8 (green). Scale bars, 100 µm. (b) Tumor Ki‐67 index (EpCAM+Ki‐67+/EpCAM+ cells). (c) CD8+ T‐cell density (EpCAM−CD3+CD8+ cells/mm2). (d) Median nearest‐neighbor distance from proliferating tumor cells (EpCAM+Ki‐67+) to CD8+ T cells. Each dot represents one patient (low‐risk, n = 18; high‐risk, n = 15). P values were determined using two‐sided Wilcoxon rank‐sum tests with tie and continuity corrections.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-g004.webp?md5=420a7958a9f66ff1fc860ead7e035e01",
+            "articleURL": "https://doi.org/10.1002/advs.79063",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al.. MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype in Non-Small Cell Lung Cancer Brain Metastases.. DOI: 10.1002/advs.79063. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "advs79063-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79063-supitem-0001",
+            "label": "Supporting File 1: advs79063‐sup‐0001‐SuppMat.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-s001.docx?md5=eb21686d5379171d426c78a85271062c",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "advs79063-supitem-0002",
+            "label": "Supporting File 2: advs79063‐sup‐0001‐SuppMat.xls.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832674.1/ADVS-9999-e79063-s002.xls?md5=bf345440cfb2b31edbded8d7a5dd2dd7",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unsupported_format_link_only",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-06T09:31:56.768750+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Hongliang Mao; Fengchun Mu; Xinyu Wang; Chen Yang; Lin Cheng; Wenxi Huang; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "14.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-06T09:32:01Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-06T09:32:01Z",
+        "url": "https://openalex.org/W7242429918",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-06T09:32:01Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-06T09:32:01Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-07T09:32:01Z"
+        }
+      },
+      "selectionScore": {
+        "total": 50,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-06T09:32:48Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-8f7dc3c38604bb26",
+      "paper": "DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.",
+      "doi": "10.1371/journal.pgen.1012394",
+      "journal": "PLoS genetics",
+      "date": "2026-12-03",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1371/journal.pgen.1012394",
+      "pmcid": "PMC13832998",
+      "pmid": "43131195",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1553-7390",
+      "eissn": "1553-7404",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-06",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "epigenetic_profile",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "57b32b639d803bd5e5317d66b17ca45a55e79099046b94b08469c491390c128c"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/PMC13832998.1.xml?md5=2684eec30844209bd36bbe266da55d38",
+        "figures": [
+          {
+            "id": "pgen.1012394.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "An overview of the DeHierTAD.DeHierTAD consists of three modules: the Scorer, the Matcher, and the Fine Localizer. a. The Scorer calculates upper and lower boundary scores for each bin on the chromosome. b. The Matcher uses these scores to detect the potential TAD boundary positions and pairs the upper and lower boundaries. c. The Fine Localizer refines the TAD hierarchy, implements quality control, and outputs the final results.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.g001.webp?md5=dfe8d076d02491d4182b67b29b0a80c4",
+            "articleURL": "https://doi.org/10.1371/journal.pgen.1012394",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zihan Li; Teer Ba; Lu Chai; Jie Gao; Tinghe Guo; Yushuo Zhuang; et al.. DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.. DOI: 10.1371/journal.pgen.1012394. Copyright holder: Li et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pgen.1012394.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Characterization of DeHierTAD parameters.a. Visualization of DeHierTAD results at a 10 kb resolution with parameters P = 0.15, 0.20, 0.25, 0.30, and 0.35 using CoolBox (chr1: 64,000,000 - 68,000,000) [33]. b. TADadjR2 for K562 assessed at a 50 kb step size. c. Mean TADadjR2 across six cell lines at varying values of parameter P. d. Distribution of QSTAD across all levels at varying resolutions in K562. e. Jaccard indices of TAD boundaries under different Amain settings (left panel) and resolution settings (right panel) for DeHierTAD (chr1-chrX, K562). f. Jaccard indices of TAD boundaries under different lsize settings (left panel) and resolution settings (right panel) for OnTAD (chr1-chrX, K562). g. TADadjR2 for K562 across various Amain settings (left panel), and the length distribution of TADs across all levels (right panel). h. TADadjR2 for K562 across various resolutions (left panel), and the length distribution of TADs across all levels (right panel).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.g002.webp?md5=fd356c45758bead7146569c25c4b89ea",
+            "articleURL": "https://doi.org/10.1371/journal.pgen.1012394",
+            "asset": "assets/pmc13832998-3085aae16ac8825b.webp",
+            "sha256": "3085aae16ac8825b34fa7146c92e47b76b9e9362ca4494a5e09ea2d8e49238d2",
+            "width": 1600,
+            "height": 1563,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zihan Li; Teer Ba; Lu Chai; Jie Gao; Tinghe Guo; Yushuo Zhuang; et al.. DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.. DOI: 10.1371/journal.pgen.1012394. Copyright holder: Li et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "3085aae16ac8825b34fa7146c92e47b76b9e9362ca4494a5e09ea2d8e49238d2",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pgen.1012394.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "a. Distribution of the CSR and BSR in CTCF signal enrichment analysis.b. Ranking of the top 30 transcription factors and histone modifications based on their enrichment score. c. Signal intensity of selected transcription factors and histone modifications within a ± 200 kb region flanking the boundaries (CTCF, SMC3, POLR2AphosphoS2, POLR2AphosphoS5, H3K36me3, H3K4me3, H3K4me1, H3K9me3). d. Hi-C heatmap of the region chr1:64000000-66450000 in K562, showing identified TADs and track plots displaying selected transcription factors and histone modification signals (ChIP-seq signal tracks (ENCODE bigWig, signal p-value output; − log10(p-value)) are shown on a common Y-axis scale of 0-4) [33].",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.g003.webp?md5=ce1bb8b4928d38905815b40d5acbe853",
+            "articleURL": "https://doi.org/10.1371/journal.pgen.1012394",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zihan Li; Teer Ba; Lu Chai; Jie Gao; Tinghe Guo; Yushuo Zhuang; et al.. DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.. DOI: 10.1371/journal.pgen.1012394. Copyright holder: Li et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pgen.1012394.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Signal enrichment of CTCF at TAD boundaries.a. Definition of nested and isolated boundaries (top panel); CTCF enrichment scores at nested and isolated boundaries across five cell lines (bottom panel). b. Distribution of CTCF signal intensity at TAD boundaries across the top five hierarchical levels in K562 and NHEK.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.g004.webp?md5=604d7992f868085780b815f86ee69299",
+            "articleURL": "https://doi.org/10.1371/journal.pgen.1012394",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zihan Li; Teer Ba; Lu Chai; Jie Gao; Tinghe Guo; Yushuo Zhuang; et al.. DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.. DOI: 10.1371/journal.pgen.1012394. Copyright holder: Li et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pgen.1012394.g005",
+            "label": "Fig 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Use TADShop to conduct a comprehensive evaluation of DeHierTAD.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.g005.webp?md5=f71f4b26085de6dbe672be7133cf4b98",
+            "articleURL": "https://doi.org/10.1371/journal.pgen.1012394",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zihan Li; Teer Ba; Lu Chai; Jie Gao; Tinghe Guo; Yushuo Zhuang; et al.. DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.. DOI: 10.1371/journal.pgen.1012394. Copyright holder: Li et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pgen.1012394.g006",
+            "label": "Fig 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Comparative evaluation of TADs in K562.a. Number of TADs identified by different methods. b. Genome coverage of TADs across chromosomes 1-X. c. Distribution of QSTAD across different TAD size groups for all TADs in different methods. d. Distribution of mean QSTAD for all TADs in different methods.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.g006.webp?md5=546f38344311dbc9ef75d6531e943ad1",
+            "articleURL": "https://doi.org/10.1371/journal.pgen.1012394",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zihan Li; Teer Ba; Lu Chai; Jie Gao; Tinghe Guo; Yushuo Zhuang; et al.. DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.. DOI: 10.1371/journal.pgen.1012394. Copyright holder: Li et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pgen.1012394.g007",
+            "label": "Fig 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "a. Distribution of TAD numbers at each level across different cell lines.b. Distribution of TAD sizes across all levels in different cell lines. c. Distribution of QSTAD across all levels in different cell lines. d. Distribution of QSTAD across different TAD size groups for all TADs in different cell lines.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.g007.webp?md5=673c2f06b5e13af39a1af0b8ad1e4185",
+            "articleURL": "https://doi.org/10.1371/journal.pgen.1012394",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zihan Li; Teer Ba; Lu Chai; Jie Gao; Tinghe Guo; Yushuo Zhuang; et al.. DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.. DOI: 10.1371/journal.pgen.1012394. Copyright holder: Li et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pgen.1012394.g008",
+            "label": "Fig 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Functional and structural characterization of highly nested TADs in the K562 cell line.a. Functional enrichment analysis of genes overlapping with TADs at levels >7 in the K562 cell line (Top20). b. Sankey diagram illustrating the grouping relationship between primary TADs (left) and their corresponding sub-TADs (right) across all levels. c. Level distribution of TADs across the four SDOC groups. d. Comparison of mean gene expression across TADs of different levels, stratified by the four SDOC categories. e. Distribution of highest levels of TADs within A/B compartments. f. Distribution of all TAD levels within A/B compartments. g-h. Three-dimensional reconstruction of nested TADs based on Pastis-PM2 coordinates (top panels), with corresponding H3K4me3 and H3K27me3 ChIP-seq signals across the same genomic region (bottom panels) (ChIP-seq signal tracks (ENCODE bigWig, signal p-value output; − log10(p-value)) are shown on a common Y-axis scale of 0-5).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.g008.webp?md5=cfaa937cc3d9ff4c1525b58e0dc4d5ae",
+            "articleURL": "https://doi.org/10.1371/journal.pgen.1012394",
+            "asset": "assets/pmc13832998-416a138d96e1a719.webp",
+            "sha256": "416a138d96e1a7190af91f319f73dd70d95a47191538b8463fd8b9c49322d747",
+            "width": 1542,
+            "height": 2480,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zihan Li; Teer Ba; Lu Chai; Jie Gao; Tinghe Guo; Yushuo Zhuang; et al.. DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.. DOI: 10.1371/journal.pgen.1012394. Copyright holder: Li et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "416a138d96e1a7190af91f319f73dd70d95a47191538b8463fd8b9c49322d747",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pgen.1012394.s001",
+            "label": "S1 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s001.tif?md5=37f922b516038dc7078a2dffd2b9e37f",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unsupported_format_link_only",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s002",
+            "label": "S2 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s002.tif?md5=4742af8a7ad49562fc28aa8767594401",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unsupported_format_link_only",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s003",
+            "label": "S3 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s003.tif?md5=718a15cbf5973648c34b2b326d918e11",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unsupported_format_link_only",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s004",
+            "label": "S4 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s004.tif?md5=9a2483a1a01ae9d30d4c40d7781e5f84",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s005",
+            "label": "S5 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s005.tif?md5=68ea26bafc07ffb95602bb1b5ba53aeb",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s006",
+            "label": "S6 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s006.tif?md5=eb3f4345a9ec759f147a85c6a68b1b6a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s007",
+            "label": "S7 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s007.tif?md5=cf46ff355c5287e7b55cedc068e59c41",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s008",
+            "label": "S8 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s008.tif?md5=4a5d280c1e5748fdddaf8bfb847e1eb7",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s009",
+            "label": "S9 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s009.tif?md5=43639bebe53d8ac24b5b908999043a53",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s010",
+            "label": "S10 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s010.tif?md5=e4ce96a600371906e75d653bf1a16355",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s011",
+            "label": "S11 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s011.tif?md5=de76324d0f97ff62ad92ea36f27cee71",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s012",
+            "label": "S12 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s012.tif?md5=f39ff567cb86de8d3a85903ee587df7a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s013",
+            "label": "S1 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s013.xlsx?md5=5e50d43dac26f27aa7f276aa80c5a982",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s014",
+            "label": "S2 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s014.xlsx?md5=611fb7181edae8a5e582ad5affe6e946",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s015",
+            "label": "S3 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s015.xlsx?md5=2de3db9b444aec007909e2fd324aec84",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s016",
+            "label": "S4 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s016.xlsx?md5=cc867e64f8844b2c714f11297c5502e2",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s017",
+            "label": "S5 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s017.xlsx?md5=5a89368c2378fad1f972475b6b6de1c8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s018",
+            "label": "S6 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s018.xlsx?md5=8c4592c2a8b64a2f41bb1e3a0ca6cb54",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s019",
+            "label": "S7 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s019.xlsx?md5=8d5fdc6cf0bcaad2e402aedc0e39cb89",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pgen.1012394.s020",
+            "label": "S8 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13832998.1/pgen.1012394.s020.xlsx?md5=24e3e7178bc191e420ecab514b1c6517",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-06T09:32:42.314643+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Zihan Li; Teer Ba; Lu Chai; Jie Gao; Tinghe Guo; Yushuo Zhuang; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "3.9",
+        "jcr": "Q2",
+        "cas": "生物学2区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-06T09:32:47Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-06T09:32:47Z",
+        "url": "https://openalex.org/W7242371800",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-06T09:32:47Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-06T09:32:47Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-07T09:32:47Z"
+        }
+      },
+      "selectionScore": {
+        "total": 45,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-06T09:32:49Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -284863,6 +285820,18 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-8a5a9141db1765af": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-8f7dc3c38604bb26": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -286481,7 +287450,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-05T09:55:28Z",
+  "generatedAt": "2026-12-06T09:32:50Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -286715,18 +287684,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-06T09:30:11Z",
-    "updatedAt": "2026-12-06T09:30:19Z",
+    "updatedAt": "2026-12-06T09:32:58Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 36,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 2,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
