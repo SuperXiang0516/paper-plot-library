@@ -448,11 +448,44 @@
     "2026-12-06": {
       "newDOIs": [
         "10.1002/advs.79063",
+        "10.1002/advs.79130",
+        "10.1038/s41477-026-02422-5",
+        "10.1111/jcmm.71476",
         "10.1371/journal.pgen.1012394"
       ]
     }
   },
   "candidates": {
+    "10.1002/advs.79130": {
+      "checkedAt": "2026-12-06T09:35:13Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1111/jcmm.71476": {
+      "checkedAt": "2026-12-06T09:34:59Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.2147/jhc.s641006": {
+      "checkedAt": "2026-12-06T09:34:47Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1126/sciadv.aeg2088": {
+      "checkedAt": "2026-12-06T09:34:45Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1038/s41477-026-02422-5": {
+      "checkedAt": "2026-12-06T09:34:35Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
     "10.1371/journal.pgen.1012394": {
       "checkedAt": "2026-12-06T09:32:47Z",
       "status": "source_confirmed",
@@ -488,18 +521,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.2147/jhc.s641006": {
-      "checkedAt": "2026-12-05T09:54:38Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1126/sciadv.aeg2088": {
-      "checkedAt": "2026-12-05T09:54:19Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
     },
     "10.1038/s41588-026-02737-1": {
       "checkedAt": "2026-12-05T09:53:44Z",
@@ -3717,61 +3738,6 @@
           "paperURL": "https://doi.org/10.12688/wellcomeopenres.26477.2"
         },
         "updatedAt": "2026-10-22T06:40:20Z"
-      }
-    },
-    "10.1038/s41477-026-02422-5": {
-      "checkedAt": "2026-10-22T06:39:18Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1038/s41477-026-02422-5",
-        "metadataHash": "160ac6e6650be5c46db32334004cd02bc88a8bf882919162e60347fe4fb2856d",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13680272.1/PMC13680272.1.xml?md5=a7046e7852b1b7c1f7d9e2d91295797e",
-          "license": "CC BY",
-          "figures": [
-            {
-              "width": 1600,
-              "sha256": "33aab47aecaf60ee055efd8408748caed8776ed743ef427111e834354cbc5b0c",
-              "label": "Fig. 3",
-              "height": 1682,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13680272.1/41477_2026_2422_Fig3_HTML.webp?md5=237aadf3b3b2e56a06fe495ccda3ba40",
-              "asset": "assets/pmc13680272-33aab47aecaf60ee.webp",
-              "license": "CC BY",
-              "assetSHA256": "33aab47aecaf60ee055efd8408748caed8776ed743ef427111e834354cbc5b0c",
-              "id": "Fig3",
-              "captionHash": "84f474991839447db86421102d0bcf5819d6c3913cdcc2de2fa7e877317f2218"
-            },
-            {
-              "width": 1600,
-              "sha256": "be116645b9f6c2fd0bc1218de7cb0902c0fc381b511d0c34ca7015f7d71e0675",
-              "label": "Fig. 4",
-              "height": 1979,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13680272.1/41477_2026_2422_Fig4_HTML.webp?md5=046b66a0ed7a44ee88cd09c551a6811f",
-              "asset": "assets/pmc13680272-be116645b9f6c2fd.webp",
-              "license": "CC BY",
-              "assetSHA256": "be116645b9f6c2fd0bc1218de7cb0902c0fc381b511d0c34ca7015f7d71e0675",
-              "id": "Fig4",
-              "captionHash": "b74483a56d887fd47c1cb14d45c0d64a6386240303df65a4afe857853f4df9c2"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-3865a5ef2e089eef",
-          "doi": "10.1038/s41477-026-02422-5",
-          "paper": "Assembly-graph-assisted haplotype-resolved scaffolding of polyploid genomes.",
-          "journal": "Nature plants",
-          "date": "2026-10-16",
-          "year": "2026",
-          "pmcid": "PMC13680272",
-          "pmid": "42888234",
-          "paperURL": "https://doi.org/10.1038/s41477-026-02422-5"
-        },
-        "updatedAt": "2026-10-22T06:39:17Z"
       }
     },
     "10.1002/oby.70293": {
@@ -10424,12 +10390,12 @@
     }
   },
   "dailyCollectionSession": {
-    "requests": 36,
+    "requests": 73,
     "maxAiAttempts": 165,
     "status": "active",
     "uncertainRequests": 0,
-    "updatedAt": "2026-12-06T09:33:15Z",
-    "dailyNewCount": 2,
+    "updatedAt": "2026-12-06T09:35:26Z",
+    "dailyNewCount": 5,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "aiAttempts": 0,
@@ -10439,12 +10405,7 @@
     "maxSeconds": 2700,
     "maxRequests": 1800,
     "batchCount": 2,
-    "elapsedSeconds": 185,
-    "startedAt": "2026-12-06T09:30:11Z",
-    "inFlight": {
-      "startedAt": "2026-12-06T09:33:15Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "elapsedSeconds": 316,
+    "startedAt": "2026-12-06T09:30:11Z"
   }
 }
