@@ -220782,6 +220782,692 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-1d0b70887e6c64aa",
+      "doi": "10.1038/s41467-026-78344-9",
+      "paper": "cPRIME enables endogenous mapping of genetic variant effects at RNA level.",
+      "journal": "Nature communications",
+      "date": "2026-10-15",
+      "year": "2026",
+      "pmcid": "PMC13675207",
+      "pmid": "42888231",
+      "paperURL": "https://doi.org/10.1038/s41467-026-78344-9",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2041-1723",
+      "eissn": "2041-1723",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "504f0c2c6aa79b52fdda13e9a93b6180bd26b627c3d5aaab2b6ea19fe9ade32c"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/PMC13675207.1.xml?md5=ca3b481db88655e4837cc18da926c4d5",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Synonymous marker edits enable the accurate quantification of low-frequency prime editing events.a Overview of pooled prime editing screens to introduce genetic variants into exon 27 of NF1. RPM: reads per million. b Synonymous marker strategy. c Frequency of SNVs without and with marker edit in unedited control samples (background). d Signal-to-background ratios from prime editor screens with and without (w/o) synonymous marker edits. Odds ratio was calculated using Fisher’s exact test. e Distribution of the NF1 exon 27 pegRNA library used throughout this study. The x-axis shows the normalized read count of each pegRNA (raw count divided by the mean count across all pegRNAs). The y-axis shows the cumulative fraction of pegRNAs (each count divided by the summed counts of all pegRNAs, accumulated from lowest to highest). f Prime editing frequencies as reads per million (RPM) in KBM7 cells at 21 days post-transduction of the pegRNA library and g K562 cells at 45 days post-transduction. Combined edit-marker variants are denoted as the intended amino acid change followed by the nucleotide substitution introduced as a synonymous marker. Values represent the mean of biological replicates; n = 3. h Correlation of editing frequencies between KBM7 and K562 cells. Values represent the mean of biological replicates; error bars, SD (n = 3). Pearson correlation was used to determine the r value. i Editing frequencies from pegRNAs with five consecutive thymine bases (5xT) and pegRNAs with less than five consecutive thymine bases (<5xT). Unpaired two-tailed t-test; KBM7 P value = 0.006; K562 P value = 0.002. Values represent the mean of biological replicates (n = 3). j Editing frequencies separated by different pegRNA spacer sequences. Values represent the mean of biological replicates (n = 3). Source data are provided as a Source Data file.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_Fig1_HTML.webp?md5=2420102a61c2f82ce4bea01168444923",
+            "articleURL": "https://doi.org/10.1038/s41467-026-78344-9",
+            "asset": "assets/pmc13675207-fbe53dd4e1b525ac.webp",
+            "sha256": "fbe53dd4e1b525acd3213c08bd511e116421343f8c2d760afcb92acfa2f64bfc",
+            "width": 1600,
+            "height": 1941,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ghanem El Kassem; Constanze Westphal; Marvin Doebel; Jasmine Hillmer; Tanja Seifert; Michael Boettcher. cPRIME enables endogenous mapping of genetic variant effects at RNA level.. DOI: 10.1038/s41467-026-78344-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "fbe53dd4e1b525acd3213c08bd511e116421343f8c2d760afcb92acfa2f64bfc",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "cPRIME enables the systematic mapping of genetic variant effects at the RNA level.a An overview of the cPRIME strategy. Exon 27 is amplified via PCR from gDNA (primer binding sites in intron 26 and intron 27) and cDNA (primer binding sites in exon 26 and exon 28). RT: reverse transcription. b Editing frequencies as reads per million (RPM) at genomic DNA (gDNA) versus RNA (cDNA) level in KBM7 and c K562 cells. Nonsense (STOP) variants are shown in red. Pearson correlation was determined between non-STOP variants only. Values represent the mean of biological replicates; error bars, SD (n = 3). d cPRIME scores in KBM7 and e K562 cells. Nonsense variants are shown in red. Values represent the mean of biological replicates; n = 3. f Correlation of cPRIME scores between KBM7 and K562 cells. Nonsense variants are shown in red. Predicted splice variants are shown in blue. Values represent the mean of biological replicates; error bars, SD (n = 3). g Correlation between Pangolin scores and cPRIME scores in KBM7 and h K562 cells. Nonsense variants are shown in red. Predicted splice variants are shown in blue. Values represent the mean of biological replicates; error bars, SD (n = 3). Source data are provided as a Source Data file.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_Fig2_HTML.webp?md5=e5b7460f5c367afca6a87c7c29f48d1a",
+            "articleURL": "https://doi.org/10.1038/s41467-026-78344-9",
+            "asset": "assets/pmc13675207-cb743a16c23071e9.webp",
+            "sha256": "cb743a16c23071e9cc8210be1006b5f382bf57dcb7bd9ed708a32f5c28567d46",
+            "width": 1600,
+            "height": 2493,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ghanem El Kassem; Constanze Westphal; Marvin Doebel; Jasmine Hillmer; Tanja Seifert; Michael Boettcher. cPRIME enables endogenous mapping of genetic variant effects at RNA level.. DOI: 10.1038/s41467-026-78344-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "cb743a16c23071e9cc8210be1006b5f382bf57dcb7bd9ed708a32f5c28567d46",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Multi-exon NF1 screen.a Schematic of the NF1 multi-exon pooled prime editing screen. b Correlation of cPRIME scores between KBM7 and K562 cells. Nonsense variants are shown in red. Pearson correlation was used to determine the r value. Values represent the mean of biological replicates; error bars, SD (n = 3). c cPRIME scores in KBM7 (top) and K562 (bottom) cells. Nonsense variants are shown in red. Percentages of variants above threshold (5 RPM) are indicated for each targeted exon. Values represent the mean of biological replicates; n = 3. d Relationship between Pangolin splice prediction scores and cPRIME scores for variants in KBM7 and e K562 cells. Variants with cPRIME scores below 1 and nominal P-value < 0.05 are highlighted in red. Nominal significance was estimated in an exploratory analysis by testing the log₂-transformed cPRIME scores against a baseline of 0, corresponding to no change in relative variant RPM between cDNA and gDNA. An unpaired two-stage step-up (Benjamini, Krieger and Yekutieli) t-test was used. Values represent the mean of biological replicates; n = 3. f Relationship of Pangolin scores between multi-exon screen NF1 variants with and without marker edits. Marker edits whose predicted Pangolin score is altered by the marker by |ΔPangolin| < 0.2 are shown in red (non-confounding markers). |ΔPangolin| represents the absolute value of the change in Pangolin score. Source data are provided as a Source Data file.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_Fig3_HTML.webp?md5=8f047b92375acf63bf19818c5f501d16",
+            "articleURL": "https://doi.org/10.1038/s41467-026-78344-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ghanem El Kassem; Constanze Westphal; Marvin Doebel; Jasmine Hillmer; Tanja Seifert; Michael Boettcher. cPRIME enables endogenous mapping of genetic variant effects at RNA level.. DOI: 10.1038/s41467-026-78344-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "cPRIME distinguishes ClinVar pathogenic NF1 variants associated with altered RNA abundance.a Receiver operating characteristic (ROC) curve analysis assessing the ability of the cPRIME score to distinguish ClinVar-classified pathogenic or likely pathogenic variants from other ClinVar categories in KBM7 (top) and K562 (bottom) cells. Area under the curve (AUC) values are indicated. ROC analysis is based on non-STOP variants only, 3 pathogenic and 17 benign variants in each cell line. b Distribution of NF1 cPRIME scores in KBM7 and c K562 cells, grouped by ClinVar pathogenicity classification. Only non-STOP variants listed in ClinVar are shown. d Three-component Gaussian mixture model fitted to normalized cPRIME scores in KBM7 and e K562 cells. Models were fitted on all variant types, including nonsense variants. Variants were assigned to RNA-depleted, RNA-intermediate and RNA-neutral classes according to the component with the highest posterior probability. Bar plots show the number of variants assigned to each class. f Distribution of variants across Pangolin-predicted splice-gain categories in KBM7 (top) and K562 (bottom) cells, grouped by cPRIME response class. g Distribution of variant consequence types among cPRIME response classes in KBM7 (top) and K562 (bottom) cells. h Distribution of ClinVar pathogenicity classifications among cPRIME response classes in KBM7 (top) and K562 (bottom) cells. Shaded portions within the bars indicate nonsense variants. Counts represent variants included in the NF1 multi-exon screen. Source data are provided as a Source Data file.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_Fig4_HTML.webp?md5=2c3b3c46d2b7f8f25aa6acc46823e881",
+            "articleURL": "https://doi.org/10.1038/s41467-026-78344-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ghanem El Kassem; Constanze Westphal; Marvin Doebel; Jasmine Hillmer; Tanja Seifert; Michael Boettcher. cPRIME enables endogenous mapping of genetic variant effects at RNA level.. DOI: 10.1038/s41467-026-78344-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_MOESM1_ESM.pdf?md5=6d8c4957a48b899f78b3a92696c53e80",
+            "license": "CC BY",
+            "sha256": "fa05a3188b8839501aa432f6977b25a137534461a2c8cdbd1b28ab3fb8e124fd",
+            "status": "downloaded_private",
+            "bytes": 914149,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 6,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_MOESM2_ESM.pdf?md5=ba4f6b9a39c0adc1a8e820ccae2ffb8c",
+            "license": "CC BY",
+            "sha256": "f3a462ddaa2669e54a101bd58c2f2dd87dc347f0781a89161b794187e67eb35c",
+            "status": "downloaded_private",
+            "bytes": 6405,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 1,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_MOESM3_ESM.zip?md5=1bd5930307e0af72790f9e5a32978bc0",
+            "license": "CC BY",
+            "sha256": "a88a9850874d0ef21478406c6e7c9e437dc7fe7f29ece32c84033efe8940a614",
+            "status": "downloaded_private",
+            "bytes": 748065,
+            "format": "zip",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_MOESM4_ESM.pdf?md5=2e684d6c8cc47c1906fdb97c0d0a7c24",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_MOESM5_ESM.pdf?md5=1ff7494a9e84102b260b865242659687",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_MOESM6_ESM.xlsx?md5=6cf16371315bed8a8fecde1842b16f27",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/41467_2026_78344_MOESM7_ESM.xlsx?md5=17c377c310bdba74be61318bbc4c919d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/Boettcher-Lab/cPRIME"
+        ],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-07T10:41:18.263825+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/Boettcher-Lab/cPRIME",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13675207.1/PMC13675207.1.xml?md5=ca3b481db88655e4837cc18da926c4d5"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Ghanem El Kassem; Constanze Westphal; Marvin Doebel; Jasmine Hillmer; Tanja Seifert; Michael Boettcher"
+      },
+      "repository": {
+        "status": "inspected",
+        "url": "https://github.com/Boettcher-Lab/cPRIME",
+        "commit": "30125415304664c33370cd7801f820a345834e40",
+        "license": "MIT",
+        "scripts": [
+          {
+            "path": "ex27_screen/Count_edits_in_fastq/mask_low_quality_bases.py",
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Count_edits_in_fastq/mask_low_quality_bases.py",
+            "sha256": "323a17328e2e427a4a3e4244bee9d9f8c996dd840dbca6a579703530315703e4",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_input_sequences_for_PrimeDesign_STOP_and_synonymous_edit.R",
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_input_sequences_for_PrimeDesign_STOP_and_synonymous_edit.R",
+            "sha256": "ce687e33fa6d4b6c60f5ded5cbe9495701760b69c59ac2b4ed267da3f5c62403",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "NF1-Exons-positions.txt",
+                "reader": "read.table",
+                "line": 20,
+                "status": "literal_path",
+                "format": "txt",
+                "readerOptions": {
+                  "header": null
+                }
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "Exon",
+                "line": 24,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 20,
+                "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_input_sequences_for_PrimeDesign_STOP_and_synonymous_edit.R#L20"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_cDNA.R",
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_cDNA.R",
+            "sha256": "d9f6b1ee9baccad305fd1aea592e577e4874fab2b2dcaabebf14eb6bc6ff4d11",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "NF1-Exons-positions.txt",
+                "reader": "read.table",
+                "line": 18,
+                "status": "literal_path",
+                "format": "txt",
+                "readerOptions": {
+                  "header": null
+                }
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "Exon",
+                "line": 22,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 18,
+                "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_cDNA.R#L18"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_gDNA.R",
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_gDNA.R",
+            "sha256": "e91fdc8fcd1ae67582174e15cb17340408ecd37f08707bad78719e71a02d8eb5",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "NF1-Exons-positions.txt",
+                "reader": "read.table",
+                "line": 19,
+                "status": "literal_path",
+                "format": "txt",
+                "readerOptions": {
+                  "header": null
+                }
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "Exon",
+                "line": 23,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 19,
+                "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_gDNA.R#L19"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_cDNA.R",
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_cDNA.R",
+            "sha256": "5ae71e3e044d4fa4d66cb2feb473f52754257498e34792c5325b66b0f75a48bd",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "NF1-Exons-positions.txt",
+                "reader": "read.table",
+                "line": 19,
+                "status": "literal_path",
+                "format": "txt",
+                "readerOptions": {
+                  "header": null
+                }
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "Exon",
+                "line": 23,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 19,
+                "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_cDNA.R#L19"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_gDNA.R",
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_gDNA.R",
+            "sha256": "1963b785e622ea27ecc5f56e5e60cd414b7d5f31d7a906d9609c59133a44a878",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "NF1-Exons-positions.txt",
+                "reader": "read.table",
+                "line": 18,
+                "status": "literal_path",
+                "format": "txt",
+                "readerOptions": {
+                  "header": null
+                }
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "Exon",
+                "line": 22,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 18,
+                "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_gDNA.R#L18"
+              }
+            ],
+            "lineScope": "source file"
+          }
+        ],
+        "inputs": [
+          {
+            "name": "NF1-Exons-positions.txt",
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "reader": "read.table",
+            "format": "txt",
+            "status": "header_unresolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "Exon",
+                "line": 24,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_input_sequences_for_PrimeDesign_STOP_and_synonymous_edit.R",
+            "line": 20,
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "readerOptions": {
+              "header": null
+            },
+            "headerSHA256": "1543eedb12a0938b4cb2ba3bc69e6088e978cd7b96b8e02b09c532a0cc7a6de7"
+          },
+          {
+            "name": "NF1-Exons-positions.txt",
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "reader": "read.table",
+            "format": "txt",
+            "status": "header_unresolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "Exon",
+                "line": 22,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_cDNA.R",
+            "line": 18,
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "readerOptions": {
+              "header": null
+            },
+            "headerSHA256": "1543eedb12a0938b4cb2ba3bc69e6088e978cd7b96b8e02b09c532a0cc7a6de7"
+          },
+          {
+            "name": "NF1-Exons-positions.txt",
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "reader": "read.table",
+            "format": "txt",
+            "status": "repository_file_found",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "Exon",
+                "line": 23,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_gDNA.R",
+            "line": 19,
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "readerOptions": {
+              "header": null
+            }
+          },
+          {
+            "name": "NF1-Exons-positions.txt",
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "reader": "read.table",
+            "format": "txt",
+            "status": "repository_file_found",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "Exon",
+                "line": 23,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_cDNA.R",
+            "line": 19,
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "readerOptions": {
+              "header": null
+            }
+          },
+          {
+            "name": "NF1-Exons-positions.txt",
+            "path": "ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "reader": "read.table",
+            "format": "txt",
+            "status": "repository_file_found",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "Exon",
+                "line": 22,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_gDNA.R",
+            "line": 18,
+            "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+            "readerOptions": {
+              "header": null
+            }
+          }
+        ],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": true
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "18.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-07T10:41:25Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-07T10:41:26Z",
+        "url": "https://openalex.org/W7222237483",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "partial",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "inspected",
+          "metrics": "matched",
+          "ai": "generated"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-07T10:41:26Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-07T10:41:26Z",
+          "lastOutcome": "automatic_complete",
+          "nextAttemptAt": "2026-12-08T10:41:26Z"
+        }
+      },
+      "selectionScore": {
+        "total": 60,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 25,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-07T10:42:58Z",
+      "ai": {
+        "status": "generated",
+        "title_zh": "cPRIME:在内源基因组位点于RNA层面解析遗传变异效应",
+        "summary_zh": "该文献提出cPRIME(prime editing with cDNA readout)方法,利用先导编辑将遗传变异引入内源基因组位点,再通过比较RNA(cDNA)与基因组DNA(gDNA)层面变异频率的变化来评估变异对RNA的影响。图注显示该方法在NF1外显子27及多外显子筛选中应用,并在KBM7与K562细胞中比较cPRIME评分,还涉及与Pangolin剪接预测评分及ClinVar致病性分类的关系。研究同时指出,先导编辑筛选中常用的同义标记编辑本身可能改变RNA加工,从而干扰变异效应的解读。作者代码未运行,静态检查不构成复现验证;输入数据尺度与图号对应关系未明示处保持未知。",
+        "learning_points": [
+          "cPRIME通过先导编辑在内源位点引入变异,并以cDNA与gDNA层面变异频率变化作为读出。",
+          "同义标记编辑可提高低频先导编辑事件的定量准确性,但也可能自身影响RNA加工。",
+          "图注展示了在NF1外显子27及多外显子水平开展汇总先导编辑筛选的设计。",
+          "cPRIME评分在KBM7与K562两种细胞系间进行比较,并与Pangolin剪接预测评分关联分析。",
+          "图注显示以ROC分析评估cPRIME评分区分ClinVar致病/可能致病变异与其他类别变异的能力。",
+          "图注显示使用三成分高斯混合模型将变异划分为RNA-depleted、RNA-intermediate与RNA-neutral类别。",
+          "作者代码仅做静态观察,未执行,不能据此宣称复现或结果一致。"
+        ],
+        "limitations": [
+          "作者代码未运行,静态检查不是复现验证,无法确认流程可执行性或结果一致性。",
+          "输入数据的具体尺度、列名与数据结构未在证据中明示,属未知。",
+          "图号与具体分析步骤的对应关系未完全明示,部分内容未知。",
+          "证据未提供许可、期刊指标或独立复现结果,相关事项未知。",
+          "图注中部分统计细节(如Fig.1 f/g的重复数与误差表示)被截断,无法完整确认。",
+          "ROC分析基于非STOP变异且每细胞系仅3个致病与17个良性变异,样本量有限(据图注)。",
+          "cPRIME评分与Pangolin等预测评分的相关性为图注所述观察,不能外推为因果机制。",
+          "方法在NF1相关位点与特定细胞系中展示,其他基因与体系的适用性未知。",
+          "作者代码未运行；静态检查不等于图形复现或结果验证。"
+        ],
+        "evidence_ids": [
+          "publication",
+          "inspection-boundary",
+          "figure-0",
+          "figure-1",
+          "figure-2",
+          "figure-3",
+          "script-0",
+          "script-1",
+          "script-2",
+          "script-3"
+        ],
+        "review_required": true,
+        "author_code_executed": false,
+        "generated_at": "2026-12-07T10:43:02Z",
+        "model": "deepseek-flash",
+        "source_fingerprint": "ba93b1602f19325968529e2c395ac5f50a2948e98010f05d000a09359c7b5356",
+        "summary_fingerprint": "f4d7a0f291e381300bda18f5b5106bcca98b836b5be5d23f42e868519285c43c",
+        "ai_attempts": 1,
+        "max_ai_attempts": 3,
+        "retry_success_count": 0
+      }
     }
   ],
   "inputSpecs": {
@@ -291729,6 +292415,138 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-1d0b70887e6c64aa": {
+      "tree": "NF1-Exons-positions.txt\nNF1-Exons-positions.txt\nNF1-Exons-positions.txt\nNF1-Exons-positions.txt\nNF1-Exons-positions.txt",
+      "shape": "方向/单位待核",
+      "status": "静态输入候选；未执行",
+      "files": [
+        {
+          "name": "NF1-Exons-positions.txt",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "txt",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_input_sequences_for_PrimeDesign_STOP_and_synonymous_edit.R；读取行 20；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+          "observedFieldReferences": [
+            {
+              "name": "Exon",
+              "line": 24,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "NF1-Exons-positions.txt",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "txt",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_cDNA.R；读取行 18；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+          "observedFieldReferences": [
+            {
+              "name": "Exon",
+              "line": 22,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "NF1-Exons-positions.txt",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "txt",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_searching_sequences_for_STOP_and_synonymous_edit_gDNA.R；读取行 19；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+          "observedFieldReferences": [
+            {
+              "name": "Exon",
+              "line": 23,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "NF1-Exons-positions.txt",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "txt",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_cDNA.R；读取行 19；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+          "observedFieldReferences": [
+            {
+              "name": "Exon",
+              "line": 23,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "NF1-Exons-positions.txt",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "txt",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/Design_WT_sequences_for_STOP_and_synonymous_edit_gDNA.R；读取行 18；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Boettcher-Lab/cPRIME/blob/30125415304664c33370cd7801f820a345834e40/ex27_screen/Design_pegRNAs_additional_STOP_codon/NF1-Exons-positions.txt",
+          "observedFieldReferences": [
+            {
+              "name": "Exon",
+              "line": 22,
+              "kind": "code_field_reference"
+            }
+          ]
+        }
+      ]
     }
   },
   "taxonomy": {
@@ -293347,7 +294165,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-07T10:36:00Z",
+  "generatedAt": "2026-12-07T10:43:03Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -293581,18 +294399,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-07T10:33:25Z",
-    "updatedAt": "2026-12-07T10:36:19Z",
+    "updatedAt": "2026-12-07T10:43:11Z",
     "batchCount": 2,
-    "requests": 62,
-    "aiAttempts": 2,
+    "requests": 114,
+    "aiAttempts": 3,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 4,
+    "dailyNewCount": 5,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
