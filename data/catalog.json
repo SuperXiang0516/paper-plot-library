@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -221468,6 +221468,524 @@
         "max_ai_attempts": 3,
         "retry_success_count": 0
       }
+    },
+    {
+      "id": "doi-8f3c1da35a6c69f6",
+      "doi": "10.1038/s41467-026-77419-x",
+      "paper": "Genetic architecture of MRI-derived cervical spinal cord morphology reveals sensory-motor axis and systemic disease associations.",
+      "journal": "Nature communications",
+      "date": "2026-09-16",
+      "year": "2026",
+      "pmcid": "PMC13677749",
+      "pmid": "42893988",
+      "paperURL": "https://doi.org/10.1038/s41467-026-77419-x",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2041-1723",
+      "eissn": "2041-1723",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "4f9887bdf8ec29be6a14559267337ab4529eaa1e17e785125baac9716350dd8d"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/PMC13677749.1.xml?md5=8843b4519d45e49d0cf33a8cd0b8d6b2",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_Fig1_HTML.webp?md5=e4430fe38b7c3fafbc012cd69d04ee4e",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77419-x",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zhuopin Sun; Jiru Han; Zachary F. Gerring; Victoria E. Jackson; Oneil G. Bhalala; Gustavo M. Jarola; et al.. Genetic architecture of MRI-derived cervical spinal cord morphology reveals sensory-motor axis and systemic disease associations.. DOI: 10.1038/s41467-026-77419-x. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "link_only",
+            "downloadStatus": "not_permitted_or_unresolved",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Ideogram of genomic loci associated with 12 spinal cord shape phenotypes.Shapes represent the four spinal cord shape metrics: cross-sectional area CSA, eccentricity ECC, anterior-posterior AP and right-left RL diameters, and are shaded by vertebral level (C1 to C3). Loci were defined by merging genome-wide independent significant variants (P < 4.17 × 10⁻⁹, REGENIE; Bonferroni-corrected for 12 phenotypes) that were in linkage disequilibrium (r² > 0.1) and located within 250 kb, based on the discovery GWAS in individuals of European ancestry (C1: n = 37,068; C2: n = 36,309; C3: n = 32,453). Each locus is labelled with the nearest protein-coding gene, and loci annotated to the same gene were merged for clarity. Complete results of all independent significant variants are presented in Supplementary Data 2.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_Fig2_HTML.webp?md5=ecc363c3e2c36aa11d3d2d7be29802b4",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77419-x",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zhuopin Sun; Jiru Han; Zachary F. Gerring; Victoria E. Jackson; Oneil G. Bhalala; Gustavo M. Jarola; et al.. Genetic architecture of MRI-derived cervical spinal cord morphology reveals sensory-motor axis and systemic disease associations.. DOI: 10.1038/s41467-026-77419-x. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Heritability estimation and correlations of spinal cord shape metrics.a SNP-based heritability (h2) and (b) phenotypic (lower half of the heatmap) and genetic correlations (upper half of the heatmap) of the spinal cord shape metrics (LDSC). Sample sizes used are 37,068 (C1), 36,309 (C2), 32,453 (C3) to calculate SNP-based heritability and genetic correlation. Error bars in (a) represent standard error. Correlations shown in (b) reached statistical significance after Bonferroni correction for multiple comparisons; non-significant correlations are set to 0 in the heatmap. Spinal cord shape metric icons in (a) are reproduced based on Spinal Cord Toolbox documentation²5. AP: Anterior-Posterior; RL: Right-Left; CSA: cross sectional area; ECC: eccentricity. The complete heritability estimates are provided in Supplementary Data 7; phenotypic and genetic correlation results are provided in Supplementary Data 8 and 9.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_Fig3_HTML.webp?md5=364d43ce2f0ab844e26318d20f57904a",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77419-x",
+            "asset": "assets/pmc13677749-5a713f1bcd145616.webp",
+            "sha256": "5a713f1bcd145616a6be95166ba7c65f6641d5c4d9b66e29a5d248e30ab3c0c6",
+            "width": 1600,
+            "height": 611,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zhuopin Sun; Jiru Han; Zachary F. Gerring; Victoria E. Jackson; Oneil G. Bhalala; Gustavo M. Jarola; et al.. Genetic architecture of MRI-derived cervical spinal cord morphology reveals sensory-motor axis and systemic disease associations.. DOI: 10.1038/s41467-026-77419-x. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "5a713f1bcd145616a6be95166ba7c65f6641d5c4d9b66e29a5d248e30ab3c0c6",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Top 20 prioritised gene-based associations for spinal cord morphology phenotypes.a For each combination of spinal cord vertebra (C1, C2, C3) and spinal cord morphology phenotype (CSA, AP diameter, RL diameter, and eccentricity), we extracted gene-level association results from six gene-based analysis methods: MAGMA, mBAT, SMR (BrainMeta and eQTLgen), and TWAS (GTEx and PsychENCODE). For each method and verbetra-morphology feature pair, we identified the gene with the minimum p value. From these results, a set of unique gene identifiers was extracted to summarise the most significant associations across all analytic approaches and phenotype combinations. The genes are ordered by the number of times they were significant after Bonferroni correction across all verbetra-morphology feature pair combinations. * FDR < 0.05; ** Bonferroni P < 0.05; dashed boxes represent significant gene-based associations (Bonferroni P < 0.05) with evidence the same causal variant underlies the GWAS and eQTL association using the HEIDI test in SMR (HEIDI P > 0.05) or colocalisation in TWAS (COLOC PP.H4 > 0.8). b Gene sets prioritised by MAGMA, ranked by GSA-MiXeR fold enrichment. GSA-MiXeR fold enrichment estimates with standard errors; the vertical dashed line denotes enrichment threshold (fold enrichment = 1). MAGMA -log(10) P values gene set analysis; the vertical dashed line indicates the Bonferroni-corrected significance threshold. GOMF: Gene Ontology Molecular Function; GOBP: Gene Ontology Biological Process; GOCC: Gene Ontology Cellular Component.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_Fig4_HTML.webp?md5=d0bec28cc0ec7938822a16aa3dbb5e4e",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77419-x",
+            "asset": "assets/pmc13677749-1c18889e9a3aba89.webp",
+            "sha256": "1c18889e9a3aba8935d9b2ed3befbbdb262c501d2bd377d16ff5aa467040589e",
+            "width": 1599,
+            "height": 934,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zhuopin Sun; Jiru Han; Zachary F. Gerring; Victoria E. Jackson; Oneil G. Bhalala; Gustavo M. Jarola; et al.. Genetic architecture of MRI-derived cervical spinal cord morphology reveals sensory-motor axis and systemic disease associations.. DOI: 10.1038/s41467-026-77419-x. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "1c18889e9a3aba8935d9b2ed3befbbdb262c501d2bd377d16ff5aa467040589e",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Genetic and phenotypic associations between spinal cord phenotypes and brain volumes.a Heatmap of significant associations (two-sided, Bonferroni-corrected P < 0.05/504, correcting for 42 brain regions × 12 spinal cord phenotypes) sorted by effect size: upper blue triangle shows genetic correlations (rg), lower orange triangle shows phenotypic associations (beta). Eccentricity and cortical regions are not displayed due to no significant genetic associations. Genetic correlation for intracranial volume is not calculated as it’s used as a covariate in GWAS. b top row: subcortical and brainstem regions in Freesurfer aseg atlas, generated using the ggseg R package94; middle: significant genetic associations for C2 cross-sectional area (CSA); bottom: phenotypic associations for C2 CSA. SCP: Superior Cerebellar Peduncle; ventral DC: ventral diencephalon. AP: anterior-posterior; RL: right-left. Colour intensity indicates magnitude of the correlations/beta values. Complete results of all genetic and phenotypic associations with brain volumes are presented in Supplementary Data 32-33.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_Fig5_HTML.webp?md5=0230f89320215f9dceb20a4b1ab7f491",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77419-x",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zhuopin Sun; Jiru Han; Zachary F. Gerring; Victoria E. Jackson; Oneil G. Bhalala; Gustavo M. Jarola; et al.. Genetic architecture of MRI-derived cervical spinal cord morphology reveals sensory-motor axis and systemic disease associations.. DOI: 10.1038/s41467-026-77419-x. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Associations between spinal cord phenotypes and health-related outcomes.a Heatmap of phenotypic associations (two-sided, logistic regression) between spinal cord shape metrics and health-related outcomes (converted to PhecodeX diseases) in the UKB. Only associations with FDR-adjusted P < 0.05 and diseases associated with multiple spinal cord phenotype are displayed. The number of cases available for each disease is shown in parentheses next to the disease name. Diseases are grouped by category (legend on the right) and ordered by hierarchical clustering based on similarity in association patterns across 12 phenotypes. b Genetic associations (LDSC) for diseases/ traits. Asterisks indicate significance: * P < 0.05 (nominal); **FDR-adjusted P < 0.05. Blue indicates negative effect size; red indicates positive effect size, where effect size is beta for phenotypic associations and rg for genetic correlations. ADHD: attention-deficit/hyperactivity disorder; CSA: cross-sectional area; AP: anterior-posterior diameter; RL: right-left diameter; ECC: eccentricity. Complete results of all phenotypic and genetic association analyses are presented in Supplementary Data 34 and 37.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_Fig6_HTML.webp?md5=deb9feabd6c158fef9aa80e682401daa",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77419-x",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Zhuopin Sun; Jiru Han; Zachary F. Gerring; Victoria E. Jackson; Oneil G. Bhalala; Gustavo M. Jarola; et al.. Genetic architecture of MRI-derived cervical spinal cord morphology reveals sensory-motor axis and systemic disease associations.. DOI: 10.1038/s41467-026-77419-x. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM1_ESM.pdf?md5=0ff9f847b49e4cebbdb3bc7275906da3",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM2_ESM.pdf?md5=aec43e08d1dba2a5e0d4d9c79869be70",
+            "license": "CC BY",
+            "sha256": "c3f30ed91d629437024790c2075674684d30317bbdf5cd98b38a42e366f17f01",
+            "status": "downloaded_private",
+            "bytes": 213236,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 3,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM3_ESM.xlsx?md5=6bb99900488103e3a8cc9fd81d940bd1",
+            "license": "CC BY",
+            "sha256": "abcaabf6b256c254f40c210d1588876de773925ca92a6738cf2d04695de64ce2",
+            "status": "downloaded_private",
+            "bytes": 9590,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM4_ESM.xlsx?md5=6e646d5467ccaefedc053991efdb9154",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM5_ESM.xlsx?md5=a317bcdae6dbdaf596933fb719b2e873",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM6_ESM.xlsx?md5=ff71c71252ab9d50a031252bfeb76634",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM7_ESM.xlsx?md5=1aeb161e0bdb452a47e6ca90e99a0185",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM8",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM8_ESM.xlsx?md5=72470baa4793d01269424afb66dbf0eb",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM9",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM9_ESM.xlsx?md5=7370ca28100c98c5a28f990c91840344",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM10",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM10_ESM.xlsx?md5=2754126b1d2a6e5705b01ba0220630fb",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM11",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM11_ESM.xlsx?md5=15b57e8ede653a0e4fd979048f7ddddf",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM12",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM12_ESM.xlsx?md5=49bb58014f26577af451f245eb401ec3",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM13",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM13_ESM.xlsx?md5=dcadfdb03f558c54eff7c964e41d52eb",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM14",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM14_ESM.xlsx?md5=575bb1ca01b98796f5ee2ad4c8db8587",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM15",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM15_ESM.xlsx?md5=f8c0d3c896a24156b88bcedb0e2d94c8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM16",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM16_ESM.xlsx?md5=ee0aa72b8eb1c8d38d1b85793b1c2b3a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM17",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM17_ESM.xlsx?md5=aaae2e0a0ed1eb9dc35efe684792bb8b",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM18",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM18_ESM.xlsx?md5=37620860a46c8d384767c495f52d6d34",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM19",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM19_ESM.xlsx?md5=2ea22def5f482188211c359c27573fdc",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM20",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13677749.1/41467_2026_77419_MOESM20_ESM.xlsx?md5=eca2aea555041ed8ecff87a6f314e7f4",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-08T03:19:35.143584+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Zhuopin Sun; Jiru Han; Zachary F. Gerring; Victoria E. Jackson; Oneil G. Bhalala; Gustavo M. Jarola; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "18.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-08T03:19:38Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-08T03:19:38Z",
+        "url": "https://openalex.org/W7213399134",
+        "cited_by_count": 1,
+        "fwci": 1.5398,
+        "citation_normalized_percentile": 0.73557149,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-08T03:19:38Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-08T03:19:38Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-09T03:19:38Z"
+        }
+      },
+      "selectionScore": {
+        "total": 26.67785745,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 8,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 3.67785745,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-08T03:20:59Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -292547,6 +293065,12 @@
           ]
         }
       ]
+    },
+    "doi-8f3c1da35a6c69f6": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -294165,7 +294689,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-07T10:43:03Z",
+  "generatedAt": "2026-12-08T03:21:00Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -294399,18 +294923,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-08T03:14:04Z",
-    "updatedAt": "2026-12-08T03:14:12Z",
+    "updatedAt": "2026-12-08T03:21:09Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 40,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 1,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
