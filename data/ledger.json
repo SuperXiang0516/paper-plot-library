@@ -466,11 +466,44 @@
     "2026-12-08": {
       "newDOIs": [
         "10.1038/s41467-026-77419-x",
-        "10.1038/s41467-026-77591-0"
+        "10.1038/s41467-026-77591-0",
+        "10.1038/s41467-026-78050-6",
+        "10.1371/journal.pone.0332782",
+        "10.1371/journal.pone.0362679"
       ]
     }
   },
   "candidates": {
+    "10.1371/journal.pone.0332782": {
+      "checkedAt": "2026-12-08T03:27:19Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.2337/db26-0636": {
+      "checkedAt": "2026-12-08T03:27:14Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1111/aji.70348": {
+      "checkedAt": "2026-12-08T03:27:05Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1371/journal.pone.0362679": {
+      "checkedAt": "2026-12-08T03:27:04Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1038/s41467-026-78050-6": {
+      "checkedAt": "2026-12-08T03:27:00Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
     "10.1111/dgd.70085": {
       "checkedAt": "2026-12-08T03:25:23Z",
       "status": "pending",
@@ -670,61 +703,6 @@
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
     },
-    "10.1371/journal.pone.0332782": {
-      "checkedAt": "2026-12-04T02:38:00Z",
-      "status": "source_confirmed",
-      "retryClass": "transient",
-      "reason": "正文图已验证；代码、输入或注释待补齐",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1371/journal.pone.0332782",
-        "metadataHash": "ae121ce6705b2ee9a5a9306e7c41cbbb4723ba3a7a5a3d6f0543a13bfd2089dd",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13823081.1/PMC13823081.1.xml?md5=e4a1c11f98ab13962fcbe07d79ed4a0b",
-          "license": "CC BY",
-          "figures": [
-            {
-              "license": "CC BY",
-              "assetSHA256": "970acc9eb06967d11f740536bd13eb9bdfb5006abe86aba9ab3fab86a78a2213",
-              "asset": "assets/pmc13823081-970acc9eb06967d1.webp",
-              "sha256": "970acc9eb06967d11f740536bd13eb9bdfb5006abe86aba9ab3fab86a78a2213",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13823081.1/pone.0332782.g001.webp?md5=7025e2f3c672fef1154a9562b1a8093b",
-              "id": "pone.0332782.g001",
-              "height": 924,
-              "label": "Fig 1",
-              "width": 1600,
-              "captionHash": "85dbb1e5ec552e94504363483243de0af70da2d5ffc6b04d86e8317c988925aa"
-            },
-            {
-              "license": "CC BY",
-              "assetSHA256": "0b22fc380a48d9483b7a8e1dbde4c33e63341d40e6461d57f559f7d23903eb77",
-              "asset": "assets/pmc13823081-0b22fc380a48d948.webp",
-              "sha256": "0b22fc380a48d9483b7a8e1dbde4c33e63341d40e6461d57f559f7d23903eb77",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13823081.1/pone.0332782.g006.webp?md5=3802d4272799209fde225113739c482f",
-              "id": "pone.0332782.g006",
-              "height": 1951,
-              "label": "Fig 6",
-              "width": 1600,
-              "captionHash": "4c8a22a2b31b7ad761bd96a4c050dc7c38c4fc9c8a74f8fd9e4461d3c9832b0a"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-f5a64a2de2bbc008",
-          "doi": "10.1371/journal.pone.0332782",
-          "paper": "ACGDC: Adaptive conditional graph diffusion convolutional networks for annotation-guided astrocyte-associated transcriptomic sample generation.",
-          "journal": "PloS one",
-          "date": "2026-12-01",
-          "year": "2026",
-          "pmcid": "PMC13823081",
-          "pmid": "43118199",
-          "paperURL": "https://doi.org/10.1371/journal.pone.0332782"
-        },
-        "updatedAt": "2026-12-04T02:37:57Z"
-      }
-    },
     "10.1016/j.nsa.2026.107033": {
       "checkedAt": "2026-12-04T02:37:49Z",
       "status": "source_confirmed",
@@ -760,12 +738,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.2337/db26-0636": {
-      "checkedAt": "2026-12-03T09:33:04Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
     },
     "10.1016/j.cell.2026.09.014": {
       "checkedAt": "2026-12-03T09:32:42Z",
@@ -4698,61 +4670,6 @@
           "paperURL": "https://doi.org/10.1371/journal.ppat.1014534"
         },
         "updatedAt": "2026-10-17T06:29:12Z"
-      }
-    },
-    "10.1038/s41467-026-78050-6": {
-      "checkedAt": "2026-10-17T06:29:04Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1038/s41467-026-78050-6",
-        "metadataHash": "3ef96b32a98cd3705aa36334c08521aa1e5e647ecba738706a2083da595e7fcf",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13642264.1/PMC13642264.1.xml?md5=8cc2e740351a65308c3443cc1d536371",
-          "license": "CC BY",
-          "figures": [
-            {
-              "id": "Fig4",
-              "sha256": "4261dfef5d0078c019b28292aadbe64260cb5eef12e16199780b91523d0966d8",
-              "height": 1612,
-              "assetSHA256": "4261dfef5d0078c019b28292aadbe64260cb5eef12e16199780b91523d0966d8",
-              "asset": "assets/pmc13642264-4261dfef5d0078c0.webp",
-              "width": 1600,
-              "license": "CC BY",
-              "label": "Fig. 4",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13642264.1/41467_2026_78050_Fig4_HTML.webp?md5=fb10bed54e7ce0b6c9dc034221c0b075",
-              "captionHash": "7c19e8876440d83abfba5b04cf7f1a95ed8cf5884abec526be4a92e8a0128c23"
-            },
-            {
-              "id": "Fig7",
-              "sha256": "501a84b0e2a8c7477bcd8fad288e1753f854da66b1b3bf19a111a55cd37f18ca",
-              "height": 1457,
-              "assetSHA256": "501a84b0e2a8c7477bcd8fad288e1753f854da66b1b3bf19a111a55cd37f18ca",
-              "asset": "assets/pmc13642264-501a84b0e2a8c747.webp",
-              "width": 1599,
-              "license": "CC BY",
-              "label": "Fig. 7",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13642264.1/41467_2026_78050_Fig7_HTML.webp?md5=f5b82171797eb6447d810aca9cd7f76e",
-              "captionHash": "f6803dcf5bb453827702a5795f54e32a97e240285e0fb8495e30787f3dc797b5"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-aca0b4bd007ace9b",
-          "doi": "10.1038/s41467-026-78050-6",
-          "paper": "Near-atomistic simulations reveal the molecular principles that control chromatin structure and phase separation.",
-          "journal": "Nature communications",
-          "date": "2026-10-03",
-          "year": "2026",
-          "pmcid": "PMC13642264",
-          "pmid": "42838973",
-          "paperURL": "https://doi.org/10.1038/s41467-026-78050-6"
-        },
-        "updatedAt": "2026-10-17T06:29:03Z"
       }
     },
     "10.1093/bib/bbag525": {
@@ -10074,27 +9991,22 @@
     }
   },
   "dailyCollectionSession": {
-    "elapsedSeconds": 704,
+    "elapsedSeconds": 808,
     "date": "2026-12-08",
     "endReason": "",
     "aiAttempts": 0,
-    "requests": 71,
+    "requests": 109,
     "batchCount": 3,
     "maxBatches": 36,
-    "updatedAt": "2026-12-08T03:25:47Z",
+    "updatedAt": "2026-12-08T03:27:32Z",
     "maxRequests": 1800,
     "maxAiAttempts": 165,
     "uncertainAiAttempts": 0,
-    "dailyNewCount": 2,
+    "dailyNewCount": 5,
     "status": "active",
     "startedAt": "2026-12-08T03:14:04Z",
     "maxSeconds": 2700,
     "uncertainRequests": 0,
-    "version": 1,
-    "inFlight": {
-      "startedAt": "2026-12-08T03:25:47Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "version": 1
   }
 }
