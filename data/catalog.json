@@ -221986,6 +221986,345 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-3c45235647a843bc",
+      "doi": "10.1038/s41467-026-77591-0",
+      "paper": "Privacy-preserving pangenome graphs.",
+      "journal": "Nature communications",
+      "date": "2026-09-14",
+      "year": "2026",
+      "pmcid": "PMC13669366",
+      "pmid": "42875443",
+      "paperURL": "https://doi.org/10.1038/s41467-026-77591-0",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "issn": "2041-1723",
+      "eissn": "2041-1723",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "a54426ff9f7a48dfb24cd1cf6c2ca083627e9186f17a3bf60fe34e8530926b6f"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/PMC13669366.1.xml?md5=f6e573940b2f111272985d953cae8cf6",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Privacy-preserving pangenome release by haplotype path obfuscation.A In the current pangenome release model, a cohort of patients is gathered, sequenced, and combined into a pangenome reference using a pangenome graph builder. This pangenome graph, where individual haplotypes are represented as paths traversing a sequence of nodes containing varying lengths of DNA, is released to the public. Although releasing both the graph and the haplotype paths enables comprehensive representation of population-level variation, an individual’s haplotype paths may reveal private or rare variants that risk re-identification or sensitive attribute inference. B PanMixer updates this release model by obfuscating the target individual’s paths before release to improve the privacy of these target individuals. C PanMixer (1) identifies LD blocks, (2) computes privacy and utility metrics for potential obfuscation moves sampled via a Li-Stephens-like HMM to preserve LD structure, (3) selects an optimal subset of moves via knapsack optimization given a utility budget, and (4) applies these moves to produce the released obfuscated paths.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/41467_2026_77591_Fig1_HTML.webp?md5=015c8cb6cb4faddb28e96c26e562aa0d",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77591-0",
+            "asset": "assets/pmc13669366-fd048561433fac31.webp",
+            "sha256": "fd048561433fac31c5160d843a8769e7ef0af7089cfbeab4e582ccc502287d62",
+            "width": 1600,
+            "height": 1268,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jacob Blindenbach; Shaunak Soni; Gamze Gürsoy. Privacy-preserving pangenome graphs.. DOI: 10.1038/s41467-026-77591-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "fd048561433fac31c5160d843a8769e7ef0af7089cfbeab4e582ccc502287d62",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Privacy-utility tradeoff across individuals and ancestries.A Schematic of the privacy-utility tradeoff curve generation process. We picked various utility-loss capacities, and then minimized the privacy risk (ϵ) for a target individual constrained by that utility loss (η). B Privacy risk (ϵ) achieved by PanMixer across a range of fixed utility-loss levels, averaged over all individuals (n = 44). The solid line shows the mean across individuals; the shaded band denotes the full range (minimum to maximum) across individuals. The privacy risk has been normalized to [0, 1] by dividing by the total privacy risk, ϵtot (not having any obfuscation). C Reciprocal optimization: utility loss incurred under fixed privacy constraints. The solid line shows the mean across individuals (n = 44); the shaded band denotes the full range (minimum to maximum) across individuals. Tradeoff curves are nearly identical, confirming symmetry in the optimization problem and consistency across ancestries.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/41467_2026_77591_Fig2_HTML.webp?md5=9308561274d9174db4939ca80599d566",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77591-0",
+            "asset": "assets/pmc13669366-91f0a97090d1cdb6.webp",
+            "sha256": "91f0a97090d1cdb6b0fcf636fe252a208f2b8042ee6454e0c11012a706c2565e",
+            "width": 1350,
+            "height": 503,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jacob Blindenbach; Shaunak Soni; Gamze Gürsoy. Privacy-preserving pangenome graphs.. DOI: 10.1038/s41467-026-77591-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "91f0a97090d1cdb6b0fcf636fe252a208f2b8042ee6454e0c11012a706c2565e",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Validating privacy risk through re-identification attacks.A Schematic of a re-identification attack. An adversary attempts to link an obfuscated individual in the released pangenome graph to an entry in an external genotype database using a rarity-weighted matching score. B Box plots of privacy risk (ϵ) and utility loss (η) for individuals successfully linked versus not linked by the attacker. In both box plots, the center line is the median, box bounds are the 25th and 75th percentiles, whiskers extend to 1.5 × IQR, and points beyond are plotted as outliers; minima and maxima are the outermost plotted points. Higher privacy risk (ϵ) is associated with increased re-identification success, confirming that individuals who are successfully linked retain higher PMI values (less privacy) than those who are safe. This validates the empirical relevance of ϵ as a meaningful privacy metric.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/41467_2026_77591_Fig3_HTML.webp?md5=5a6d040ce4650c6375e3bfc2007b68be",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77591-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jacob Blindenbach; Shaunak Soni; Gamze Gürsoy. Privacy-preserving pangenome graphs.. DOI: 10.1038/s41467-026-77591-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Downstream utility analysis for individuals within the pangenome reference.A Fidelity of allele frequency (AF; all, SNP, and rare SNP variants) and linkage disequilibrium (LD) from obfuscated pangenome graphs across privacy levels (ϵ). AF divergence (Wasserstein) remains below 0.008 across all ϵ but rises sharply under the removed baseline (complete removal of the target’s haplotypes). Likewise, the LD loss stays low (<0.006) for all targets (ϵprivate). B Correlation between PanMixer’s utility-loss metric and empirical distortions in downstream statistics. Utility loss correlates strongly with both AF divergence (R2 = 1.00 across all variants; 0.99 for SNPs; 0.95 for rare SNPs) and LD decay (R2 = 0.91), supporting its validity as an indicator of downstream impact.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/41467_2026_77591_Fig4_HTML.webp?md5=9f774719f32a8e013f1d9f0a35993fcc",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77591-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jacob Blindenbach; Shaunak Soni; Gamze Gürsoy. Privacy-preserving pangenome graphs.. DOI: 10.1038/s41467-026-77591-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Downstream utility analysis for individuals outside of the pangenome reference.A Percent of reads mapped exactly, gaplessly, or with MAPQ 60 on pangenome graphs generated by PanMixer and the original graph, evaluated across three graph constructions: the full pangenome, an allele-frequency-filtered pangenome (variants with alternative allele frequency < 10% removed), and a personalized pangenome35. In all box plots, the center line is the median, box bounds are the 25th and 75th percentiles, whiskers extend to 1.5 × IQR, and points beyond are plotted as outliers; minima and maxima are the outermost plotted points. We aligned 1000 Genomes individuals from five populations (EUR, EAS, AMR, SAS, AFR) against four PanMixer graphs, each obfuscating one target individual (HG00438, HG00733, HG02145, HG03492) at a maximum privacy risk of ϵprivate = 0.002, preventing linkage to the original. For each construction, PanMixer’s mapping rates closely track those of the corresponding original graph, demonstrating that obfuscation preserves downstream alignment quality across all three pangenome regimes. Alignments were performed using vg giraffe5 (v1.68.0), and mapping statistics were obtained with vg stats. B Correlation between utility loss and percent of perfectly aligned, gapless, and MAPQ 60 reads for the full pangenome with target individual HG00733 obfuscated at various utility loss levels. Utility loss correlated moderately with perfect alignments (R2 = 0.703), strongly with gapless alignments (R2 = 0.737), and strongly with MAPQ 60 alignments (R2 = 0.724).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/41467_2026_77591_Fig5_HTML.webp?md5=5a1222a93c2a133558cddb629d54cc8e",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77591-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jacob Blindenbach; Shaunak Soni; Gamze Gürsoy. Privacy-preserving pangenome graphs.. DOI: 10.1038/s41467-026-77591-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Schematic of the haplotype sampling process using a HMM modeled from Li-Stephens23 and PanGenie6.PanMixer picks a random starting haplotype, and probabilistically either stays (solid arrow) or switches (dashed arrow and represents a recombination event). The HMM uses SNPs from xj ∈ Vsnps. Model parameters: effective population size Ne = 10,000; standard recombination rate r = 1.26 43; distance between SNPs Δx (centiMorgans); d = Δx ⋅ Ne ⋅ r; stay probability \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$p={e}^{-\\frac{d}{n}}+\\frac{1-{e}^{-\\frac{d}{n}}}{n}$$\\end{document}p=e−dn+1−e−dnn; switch probability \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$q=\\frac{1-{e}^{-\\frac{d}{n}}}{n}$$\\end{document}q=1−e−dnn.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/41467_2026_77591_Fig6_HTML.webp?md5=585f21892b51b0299eb3eba5da3cc4ce",
+            "articleURL": "https://doi.org/10.1038/s41467-026-77591-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jacob Blindenbach; Shaunak Soni; Gamze Gürsoy. Privacy-preserving pangenome graphs.. DOI: 10.1038/s41467-026-77591-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/41467_2026_77591_MOESM1_ESM.pdf?md5=44c132a144db4e2d474de89376c2b823",
+            "license": "CC BY",
+            "sha256": "dacea2f0a2bca2882ea79f5f091c2e423fe7a410abbc61c98281a6427df071e0",
+            "status": "downloaded_private",
+            "bytes": 1464425,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 10,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/41467_2026_77591_MOESM2_ESM.pdf?md5=c3e01b9cf3169b098390da420dbe2a70",
+            "license": "CC BY",
+            "sha256": "af434f9ed327c39f208843dd19262b69d3ef187f988041e9ce16a21df398b7c5",
+            "status": "downloaded_private",
+            "bytes": 75070,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 3,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13669366.1/41467_2026_77591_MOESM3_ESM.pdf?md5=0441fb1585533da0597c99292246cac8",
+            "license": "CC BY",
+            "sha256": "23a6091bc3b14569eeb7e5e2d8837ffabf11f97197a5ded1379d3b63f1b95831",
+            "status": "downloaded_private",
+            "bytes": 953279,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 17,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-08T03:22:43.145458+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Jacob Blindenbach; Shaunak Soni; Gamze Gürsoy"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "18.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-08T03:19:38Z",
+        "metric_year": "unknown",
+        "cache_hit": true
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-08T03:22:45Z",
+        "url": "https://openalex.org/W7212634191",
+        "cited_by_count": 1,
+        "fwci": 0.9563,
+        "citation_normalized_percentile": 0.76076375,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-08T03:22:45Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-08T03:22:45Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-09T03:22:45Z"
+        }
+      },
+      "selectionScore": {
+        "total": 45.80381875,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 12,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 3.8038187499999996,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-08T03:25:24Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -293071,6 +293410,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-3c45235647a843bc": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -294689,7 +295034,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-08T03:21:00Z",
+  "generatedAt": "2026-12-08T03:25:25Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -294923,18 +295268,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-08T03:14:04Z",
-    "updatedAt": "2026-12-08T03:21:20Z",
+    "updatedAt": "2026-12-08T03:25:34Z",
     "batchCount": 2,
-    "requests": 40,
+    "requests": 71,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 1,
+    "dailyNewCount": 2,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
