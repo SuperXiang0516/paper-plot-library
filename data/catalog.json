@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -223569,6 +223569,406 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-6f08890130a2fc80",
+      "doi": "10.1038/s41467-026-71632-4",
+      "paper": "Large-scale molecular endotype discovery in synovial fluid reveals osteoarthritis as a single biological continuum.",
+      "journal": "Nature communications",
+      "date": "2026-06-02",
+      "year": "2026",
+      "pmcid": "PMC13230806",
+      "pmid": "42230587",
+      "paperURL": "https://doi.org/10.1038/s41467-026-71632-4",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2041-1723",
+      "eissn": "2041-1723",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "0c80355139561f888aecb0cf1a7a0e69d5584b1ea77dfc2bbe7b302a9146b43c"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/PMC13230806.1.xml?md5=f98cf72fc361f83067b71cb9a78b2710",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Endotype discovery by cluster analysis in Discovery, Replication and Combined datasets.A f(K) metric for non-IPS and IPS regressed analyses. Significant clustering was observed (f(K) < 0.85) across all three datasets (green = Discovery, pink = Replication, blue = Combined dataset) for non-IPS-regressed analyses only (left panel). B Visualisation of data structure and IPS on UMAP by dataset, stratified by non-IPS (top panel) and IPS regressed (bottom panel) analyses. f(K) metric plots for Combined dataset stratified by C biological sex (green = female, pink = male), D advanced radiographic status (KL grades: 0-2 as ‘Non-advanced OA’ (green) and ≥3 as ‘Advanced OA’ (pink)) or E blood staining (visual blood staining: 1 as ‘No blood staining’ (green) and ≥ 2 as ‘With blood staining’ (pink)) for non-IPS and IPS regressed analyses. OA osteoarthritis, IPS intracellular protein score, UMAP Uniform Manifold Approximation and Projection, KL Kellgren Lawrence.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_Fig1_HTML.jpg?md5=b57ef80526403c6ccdf7a1b37e1f4e3f",
+            "articleURL": "https://doi.org/10.1038/s41467-026-71632-4",
+            "asset": "assets/pmc13230806-05c44cd34d7e2db8.jpg",
+            "sha256": "05c44cd34d7e2db81c88eb90ac4cf983868cbf36deec359dd7d22df5f58d0bcb",
+            "width": 668,
+            "height": 379,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "T. A. Perry; Y. Deng; P. A. Hulley; R. A. Maciewicz; J. Mitchelmore; S. Larsson; et al.. Large-scale molecular endotype discovery in synovial fluid reveals osteoarthritis as a single biological continuum.. DOI: 10.1038/s41467-026-71632-4. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "05c44cd34d7e2db81c88eb90ac4cf983868cbf36deec359dd7d22df5f58d0bcb",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Association between protein abundance and advanced radiographic knee OA status in non-IPS regressed data using logistic regression modelling.Protein abundance was measured in 1,322 samples (Combined: 1,096 spun, 226 unspun), adjusted for spin-status (using ComBat) and then age and biological sex. This included 1,016 advanced and 306 non-advanced cases. A Volcano plot: logORs for proteins associated with advanced radiographic status (KL grades 3-4) in Combined dataset against Benjamini-Hochberg adjusted p-values (padj). Positively (red) and negatively (blue) associated proteins are shown (padj ≤ 0.05). Top 30 proteins, by padj, are labelled. Proteins that replicated (significant (padj ≤0.05) with consistent effects in both Discovery & Replication) and remained significant after cohort adjustment in Combined dataset are orange. Proteins that either did not replicate but remained significant after cohort adjustment, or replicated but lost significance after cohort adjustment, are green. B Boxplots: log-transformed protein expression by ordinal KL grade (Combined: N = 766). Associations with KL grade were tested by proportional odds ordinal regression, adjusted for age and biological sex. LogOR and unadjusted p-values are shown, with sample counts per KL grade. Two additional OA-related proteins (MMP-13 & COL2) are included. Boxplots show median, interquartile range, and whiskers representing the most extreme values within 1.5 times the interquartile range, with outliers plotted individually. C Bubble plot: enriched pathways (padj <0.05) for advanced radiographic disease across datasets. D–F Protein-protein interaction networks for Epithelial-Mesenchymal Transition, Complement, and Angiogenesis pathways, built using the top 1,000 proteins (by logOR). G Scatter plot: logOR from logistic regression models of protein abundance with advanced radiographic disease status shows significantly associated proteins (padj ≤ 0.05) in the Discovery and Replication datasets. Pearson correlation coefficient and p-value (unadjusted) are presented. IPS intracellular protein score, KL Kellgren-Lawrence, logOR log odds ratio, padj adjusted p-value, LYVE1 Lymphatic vessel endothelial hyaluronan receptor 1, IGFBP-6 Insulin-like growth factor-binding protein-6, FGFP1 Fibroblast Growth Factor Binding Protein-1, sFRP-3 secreted frizzled-related protein 3, TSG-6 tumour necrosis factor-inducible gene 6, sTREM-1 soluble triggering receptor expressed on myeloid cells-1, RSPO2 R-spondin-2, MMP-13 Matrix metalloproteinase-13 and COL2 Collagen Type II, GM-CSF Granulocyte-macrophage colony-stimulating factor, NES normalised enrichment score. Data available in Source Data file 1.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_Fig2_HTML.jpg?md5=a13efc102fdeca6230e5899234f95057",
+            "articleURL": "https://doi.org/10.1038/s41467-026-71632-4",
+            "asset": "assets/pmc13230806-972d206103272888.jpg",
+            "sha256": "972d2061032728889ebde1d91c89d81a8a6042cd659d0ff900ff2ce01dee15ef",
+            "width": 668,
+            "height": 848,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "T. A. Perry; Y. Deng; P. A. Hulley; R. A. Maciewicz; J. Mitchelmore; S. Larsson; et al.. Large-scale molecular endotype discovery in synovial fluid reveals osteoarthritis as a single biological continuum.. DOI: 10.1038/s41467-026-71632-4. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "972d2061032728889ebde1d91c89d81a8a6042cd659d0ff900ff2ce01dee15ef",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Association between protein abundance and advanced radiographic disease status stratified by obese and non-obese OA participants in non-IPS regressed Combined data using logistic regression modelling.Protein abundance was measured in 1236 samples where BMI was available (Combined: 1045 spun, 191 unspun), adjusted for spin-status (using ComBat) and then age and biological sex. The groups were then stratified by BMI into obese, BMI ≥ 30 (N = 587, 504 spun samples) and non-obese, BMI < 30 (N = 649, 541 spun samples) participants. Volcano plot showing log odds ratios (logOR) per standard deviation change in protein expression for proteins associated with advanced radiographic status (KL grades 3-4) in the Combined dataset, with Benjamini-Hochberg adjusted p-values (padj), in A obese and B non-obese groups. Proteins in red are positively associated, and those in blue are negatively associated with advanced radiographic status (padj ≤ 0.05). Top 20 associated proteins in each direction, by padj, are labelled. In orange are proteins that replicated (significant at padj ≤0.05 and with effects in the same direction) in obese and non-obese groups, whereas white labelled proteins were only associated in the obese-status specific set. C Scatter plot of logOR from logistic regression models of the associations between protein abundance and advanced radiographic disease status in obese and non-obese groups is shown, with significantly associated proteins (at padj ≤ 0.05) in different groups shown in different colours (see key). Pearson correlation coefficient and p-value (unadjusted) are presented for the correlation between logOR generated in obese only and non-obese-only analyses (Combined dataset). D Bubble plot of significantly enriched pathways (padj <0.05) using the Hallmark Gene set for proteins associated with advanced radiographic disease status by obesity status. IPS intracellular protein score, logOR log odds ratio, SD standard deviation, padj adjusted p-value, NES normalised enrichment score. The full list of proteins is available in Source Data file 5.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_Fig3_HTML.jpg?md5=0c677228d8e9035b92f49f00f2e9ab48",
+            "articleURL": "https://doi.org/10.1038/s41467-026-71632-4",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "T. A. Perry; Y. Deng; P. A. Hulley; R. A. Maciewicz; J. Mitchelmore; S. Larsson; et al.. Large-scale molecular endotype discovery in synovial fluid reveals osteoarthritis as a single biological continuum.. DOI: 10.1038/s41467-026-71632-4. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Association between protein abundance and radiographic OA severity after stratifying for biological sex in non-IPS regressed Combined data using logistic regression modelling.Protein abundance was measured in 1322 samples (Combined: 1096 spun, 226 unspun), adjusted for spin-status (using ComBat) and then age. Volcano plot showing log odds ratios (logOR) per standard deviation change in protein expression for proteins associated with advanced radiographic status (KL grades 3-4) in the Combined dataset, with Benjamini-Hochberg adjusted p-values (padj), in A males (N = 623) and B females (N = 699). Proteins in red are positively associated, and those in blue negatively associated with advanced radiographic status (padj ≤ 0.05). Top 20 associated proteins in each direction, by padj, are labelled. In orange are proteins that replicated (significant at padj ≤0.05 and with effects in the same direction) in males and females, whereas white labelled proteins were only associated in the sex-specific set. C Scatter plot of logOR from logistic regression models of the associations between protein abundance and advanced radiographic disease status in males and females is shown with significantly associated proteins (at padj ≤ 0.05) in different groups shown in different colours (see key). Pearson correlation coefficient and p-value (unadjusted) are presented for the correlation between logOR generated in male-only and female-only analyses (Combined dataset). D Bubble plot of significantly enriched pathways (padj <0.05) using the Hallmark Gene set for proteins associated with advanced radiographic disease status by biological sex with and without additional adjustment for log (haemoglobin A protein expression). IPS intracellular protein score, SD standard deviation, logOR log odds ratio, padj adjusted p-value, SD standard deviation, NES normalised enrichment score. The full list of proteins is available in the Source Data file 7.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_Fig4_HTML.jpg?md5=d44532a02f5d9a8b610f6ba1d37493f5",
+            "articleURL": "https://doi.org/10.1038/s41467-026-71632-4",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "T. A. Perry; Y. Deng; P. A. Hulley; R. A. Maciewicz; J. Mitchelmore; S. Larsson; et al.. Large-scale molecular endotype discovery in synovial fluid reveals osteoarthritis as a single biological continuum.. DOI: 10.1038/s41467-026-71632-4. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Association between protein abundance and WOMAC knee pain subscore in non-IPS regressed data using linear regression modelling.Protein abundance was measured in 805 OA samples where WOMAC knee pain subscore data was available (Combined: 748 spun, 57 unspun), adjusted for spin-status (using ComBat) and then age and biological sex. A Volcano plot showing beta estimates per standard deviation change in protein expression for proteins associated with WOMAC knee pain subscore in the Combined dataset, with Benjamini-Hochberg adjusted p-values (padj). Proteins in red are positively associated, those in blue are negatively associated, with increasing WOMAC knee pain subscore at padj ≤ 0.05. Top 30 associated proteins, for each direction, ordered by padj are labelled. In green are two proteins that were significant in Replication and Combined datasets (at padj ≤ 0.05), including after cohort adjustment, see Supplementary Fig. 7. B A scatter plot of beta estimates from linear regression models of the associations between protein abundance and WOMAC knee pain in non-IPS analyses is shown for Discovery and Replication datasets with significantly associated proteins (at padj ≤ 0.05) in different groups shown in different colours (see key). Pearson correlation coefficient and p-value (unadjusted) are presented for the correlation between beta estimates generated in non-IPS regressed analyses using Discovery and Replication datasets. C Scatter plots of WOMAC pain subscore against NOE2 or NAR3 protein abundance (transformed by natural logarithms) in OA participants using Combined, spin-status corrected, non-IPS regressed data. Beta estimates and p-values (unadjusted) are presented for linear models adjusted for age and biological sex. D Bubble plot of significantly enriched pathways (padj <0.05) using the Hallmark Gene set for proteins associated with WOMAC knee pain subscore by Replication and Combined datatsets not adjusted for IPS or cohort. No pathways were significantly enriched at padj <0.05 in the Discovery dataset. OA osteoarthritis, SD standard deviation, IPS intracellular protein score, WOMAC Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC, 0 = no pain, 100 = worst possible pain), noelin-2 (NOE2); ecto-ADP-ribosyltransferase 3 (NAR3), (padj) adjusted p-value, NES normalised enrichment score. Full list of proteins available in Source Data file 8.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_Fig5_HTML.jpg?md5=f31015400d3f9063427cfeb0501d60e2",
+            "articleURL": "https://doi.org/10.1038/s41467-026-71632-4",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "T. A. Perry; Y. Deng; P. A. Hulley; R. A. Maciewicz; J. Mitchelmore; S. Larsson; et al.. Large-scale molecular endotype discovery in synovial fluid reveals osteoarthritis as a single biological continuum.. DOI: 10.1038/s41467-026-71632-4. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM1_ESM.pdf?md5=a81ee0154f10622c1530728666cdbc99",
+            "license": "CC BY",
+            "sha256": "d6842bcd3ebb5b6fbafa49a7c82d5c4abf295e6bf4e6de751498813627de0717",
+            "status": "downloaded_private",
+            "bytes": 918178,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 25,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM2_ESM.pdf?md5=7f7dc11106cf9b11fa909ed1b9294874",
+            "license": "CC BY",
+            "sha256": "a064a5e72e06be8073e0f3732dfe4996546a276ff0ac886a5d8fcccaa55ee7de",
+            "status": "downloaded_private",
+            "bytes": 682211,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 4,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM3_ESM.zip?md5=7030db8db600fa0b8b39bbe897739ce1",
+            "license": "CC BY",
+            "sha256": "5f59c95afbe4977f8d833e8ec3f3173063084bb30d0d879a17535f9c7bf04c33",
+            "status": "downloaded_private",
+            "bytes": 798604,
+            "format": "zip",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM4_ESM.zip?md5=a6b3180383bea85ae788e91add3bfc79",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM5_ESM.zip?md5=d6c2db22f64053715e97bf9e816643b1",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM6_ESM.zip?md5=518e38c23e6b69a724e19b67a6ffafb3",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM7_ESM.zip?md5=6b893d17f169ef95c8f205934076f0cc",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM8",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM8_ESM.zip?md5=3427f9db17bc01d6af2e03f4350e34ec",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM9",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM9_ESM.zip?md5=c24109c518b1d0f162e0da16e8758ccb",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM10",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM10_ESM.zip?md5=380d6def900ef618c78e43970c71b5c9",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM11",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230806.1/41467_2026_71632_MOESM11_ESM.zip?md5=c7852ff33fd8ba8454533f506e2385f3",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-09T00:25:17.798354+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "T. A. Perry; Y. Deng; P. A. Hulley; R. A. Maciewicz; J. Mitchelmore; S. Larsson; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "18.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-09T00:25:21Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-09T00:25:22Z",
+        "url": "https://openalex.org/W7163200003",
+        "cited_by_count": 13,
+        "fwci": 32.2245,
+        "citation_normalized_percentile": 0.99789826,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-09T00:25:22Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-09T00:25:22Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-10T00:25:22Z"
+        }
+      },
+      "selectionScore": {
+        "total": 35.9894913,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 16,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 4.9894913,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-09T00:25:52Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -294678,6 +295078,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-6f08890130a2fc80": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -296296,7 +296702,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-08T03:27:22Z",
+  "generatedAt": "2026-12-09T00:25:53Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -296530,18 +296936,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-09T00:23:17Z",
-    "updatedAt": "2026-12-09T00:23:25Z",
+    "updatedAt": "2026-12-09T00:26:01Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 30,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 1,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
