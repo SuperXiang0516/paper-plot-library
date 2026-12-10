@@ -480,9 +480,95 @@
         "10.1038/s41591-026-04439-x",
         "10.1111/dgd.70085"
       ]
+    },
+    "2026-12-10": {
+      "newDOIs": [
+        "10.1371/journal.pdig.0001867",
+        "10.1371/journal.pone.0364265",
+        "10.1371/journal.pone.0364409"
+      ]
     }
   },
   "candidates": {
+    "10.1371/journal.pdig.0001867": {
+      "checkedAt": "2026-12-10T04:47:23Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1371/journal.pone.0364409": {
+      "checkedAt": "2026-12-10T04:46:11Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1002/alz71965_005969": {
+      "checkedAt": "2026-12-10T04:45:59Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1371/journal.pone.0364265": {
+      "checkedAt": "2026-12-10T04:45:53Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1016/j.nsa.2026.107017": {
+      "checkedAt": "2026-12-10T04:45:46Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全",
+      "checkpoint": {
+        "version": 1,
+        "doi": "10.1016/j.nsa.2026.107017",
+        "metadataHash": "e4f26ea1e3bd0c277ef335d031417e4c82cfb3786ea4f2851763032a76c7b1c7",
+        "article": {
+          "status": "inspected",
+          "version": "1",
+          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/PMC13312545.1.xml?md5=56763ba070abe8d2c15ecf57ca9dcef2",
+          "license": "CC BY",
+          "figures": [
+            {
+              "id": "fig2",
+              "sha256": "c25f3037fe7bfaa1af148b93d30ffdc0b2d4eafd3413f2d3df48fb9f46ec7b07",
+              "height": 305,
+              "assetSHA256": "c25f3037fe7bfaa1af148b93d30ffdc0b2d4eafd3413f2d3df48fb9f46ec7b07",
+              "asset": "assets/pmc13312545-c25f3037fe7bfaa1.jpg",
+              "width": 764,
+              "license": "CC BY",
+              "label": "Fig. 2",
+              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/gr2.jpg?md5=c51d7c71c4a8c3297e756825d3db5c2b",
+              "captionHash": "c36c5c0591c15831c3ec104451b79c936b6c4ec6e7b3ba43a0d6f1b4e1377583"
+            },
+            {
+              "id": "fig3",
+              "sha256": "0a60bf9484cd5889ae706636b128f14b40066d7f6674a938a0e06611fb25a002",
+              "height": 306,
+              "assetSHA256": "0a60bf9484cd5889ae706636b128f14b40066d7f6674a938a0e06611fb25a002",
+              "asset": "assets/pmc13312545-0a60bf9484cd5889.jpg",
+              "width": 764,
+              "license": "CC BY",
+              "label": "Fig. 3",
+              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/gr3.jpg?md5=55d8f4fffacf84bd331ec8919d407ad2",
+              "captionHash": "efeab11c93b95afd1244f1a6ce15e9422334bfd478fe3090b76352c118d0ba1a"
+            }
+          ]
+        },
+        "seed": {
+          "id": "doi-065736b45adccb9e",
+          "doi": "10.1016/j.nsa.2026.107017",
+          "paper": "Shared genetic architecture between psychiatric and insulin-related traits in the general population.",
+          "journal": "Neuroscience applied",
+          "date": "2026-06-17",
+          "year": "2026",
+          "pmcid": "PMC13312545",
+          "pmid": "42375481",
+          "paperURL": "https://doi.org/10.1016/j.nsa.2026.107017"
+        },
+        "updatedAt": "2026-10-17T06:19:36Z"
+      }
+    },
     "10.14814/phy2.71204": {
       "checkedAt": "2026-12-09T00:30:11Z",
       "status": "source_confirmed",
@@ -5913,61 +5999,6 @@
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
     },
-    "10.1016/j.nsa.2026.107017": {
-      "checkedAt": "2026-10-17T06:19:39Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1016/j.nsa.2026.107017",
-        "metadataHash": "e4f26ea1e3bd0c277ef335d031417e4c82cfb3786ea4f2851763032a76c7b1c7",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/PMC13312545.1.xml?md5=56763ba070abe8d2c15ecf57ca9dcef2",
-          "license": "CC BY",
-          "figures": [
-            {
-              "id": "fig2",
-              "sha256": "c25f3037fe7bfaa1af148b93d30ffdc0b2d4eafd3413f2d3df48fb9f46ec7b07",
-              "height": 305,
-              "assetSHA256": "c25f3037fe7bfaa1af148b93d30ffdc0b2d4eafd3413f2d3df48fb9f46ec7b07",
-              "asset": "assets/pmc13312545-c25f3037fe7bfaa1.jpg",
-              "width": 764,
-              "license": "CC BY",
-              "label": "Fig. 2",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/gr2.jpg?md5=c51d7c71c4a8c3297e756825d3db5c2b",
-              "captionHash": "c36c5c0591c15831c3ec104451b79c936b6c4ec6e7b3ba43a0d6f1b4e1377583"
-            },
-            {
-              "id": "fig3",
-              "sha256": "0a60bf9484cd5889ae706636b128f14b40066d7f6674a938a0e06611fb25a002",
-              "height": 306,
-              "assetSHA256": "0a60bf9484cd5889ae706636b128f14b40066d7f6674a938a0e06611fb25a002",
-              "asset": "assets/pmc13312545-0a60bf9484cd5889.jpg",
-              "width": 764,
-              "license": "CC BY",
-              "label": "Fig. 3",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/gr3.jpg?md5=55d8f4fffacf84bd331ec8919d407ad2",
-              "captionHash": "efeab11c93b95afd1244f1a6ce15e9422334bfd478fe3090b76352c118d0ba1a"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-065736b45adccb9e",
-          "doi": "10.1016/j.nsa.2026.107017",
-          "paper": "Shared genetic architecture between psychiatric and insulin-related traits in the general population.",
-          "journal": "Neuroscience applied",
-          "date": "2026-06-17",
-          "year": "2026",
-          "pmcid": "PMC13312545",
-          "pmid": "42375481",
-          "paperURL": "https://doi.org/10.1016/j.nsa.2026.107017"
-        },
-        "updatedAt": "2026-10-17T06:19:36Z"
-      }
-    },
     "10.1038/s41467-026-74415-z": {
       "checkedAt": "2026-10-17T06:19:33Z",
       "status": "pending",
@@ -9859,13 +9890,13 @@
     }
   },
   "dailyCollectionSession": {
-    "elapsedSeconds": 7,
-    "requests": 0,
+    "elapsedSeconds": 361,
+    "requests": 48,
     "uncertainRequests": 0,
     "version": 1,
     "startedAt": "2026-12-10T04:41:33Z",
     "endReason": "",
-    "updatedAt": "2026-12-10T04:41:39Z",
+    "updatedAt": "2026-12-10T04:47:33Z",
     "aiAttempts": 0,
     "batchCount": 1,
     "maxRequests": 1800,
@@ -9874,12 +9905,7 @@
     "uncertainAiAttempts": 0,
     "status": "active",
     "date": "2026-12-10",
-    "dailyNewCount": 0,
-    "maxAiAttempts": 165,
-    "inFlight": {
-      "startedAt": "2026-12-10T04:41:39Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "dailyNewCount": 3,
+    "maxAiAttempts": 165
   }
 }

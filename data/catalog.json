@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -225211,6 +225211,1118 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-60631f891afbde01",
+      "paper": "Integrative computational and in vivo analysis of Curly suppressor mutations in Drosophila melanogaster.",
+      "doi": "10.1371/journal.pone.0364265",
+      "journal": "PloS one",
+      "date": "2026-12-04",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1371/journal.pone.0364265",
+      "pmcid": "PMC13838173",
+      "pmid": "43138355",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1932-6203",
+      "eissn": "1932-6203",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-10",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "cfb4bd054bcc22508a3dab6dbfcd99cae3577d81a9b4004cee21f61d09ac59cb"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/PMC13838173.1.xml?md5=af36f077b7c72aab08f1a2758abbdf3b",
+        "figures": [
+          {
+            "id": "pone.0364265.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Computational analysis of dMPO protein in Drosophila.A. Line chart of the Alanine scanning & saturated mutagenesis of dMPO, highlighting top two destabilizing and top two stabilizing missense mutations (Top). Heatmap showing the 5 most destabilizing and the 5 most stabilizing single-site mutations (Bottom). B. Global Pair-wise alignment of hMPO and dMPO showing the peroxinectin domain sequence. Conserved dMPO residues G378 and W621 are shown in the red vertical rectangle. The * indicates conserved residues, and the purple lines represent conserved motifs with 5 + residues. PyMOL structural alignments between wild-type and mutant residues C. G378W and D. W621R. Wild-type residue in blue and mutant residue in red.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/pone.0364265.g001.webp?md5=2e85a15a8588a02b0f054d235173493b",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364265",
+            "asset": "assets/pmc13838173-d9bcbe4cab565d5e.webp",
+            "sha256": "d9bcbe4cab565d5e6c3355c87873f5c2f7a5f55ca78afc5b46dd3858f84a6741",
+            "width": 1600,
+            "height": 2352,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Adebiyi Sobitan; Md Shah Jalal; Qiaobin Yao; Melissa Constantin; Jinrui Xu; Ginger Hunter; et al.. Integrative computational and in vivo analysis of Curly suppressor mutations in Drosophila melanogaster.. DOI: 10.1371/journal.pone.0364265. Copyright holder: Sobitan et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "d9bcbe4cab565d5e6c3355c87873f5c2f7a5f55ca78afc5b46dd3858f84a6741",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pone.0364265.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Drosophila dMPO mutants exhibit wing deformities and decreased lifespan.A. Schematic representation of the Drosophila CySu/dMPO gene locus, including the structure of the newly generated dMPO mutant lines. More detailed information is provided in the Methods section. B. Wing phenotypes of control and dMPO mutants. C. dMPO mutants show significantly reduced lifespan. Statistical significance observed in w1118 compared to G378W: ***, as determined by the Log-rank and Gehan–Breslow–Wilcoxon tests. Significance between w1118 and W621R: **, according to the Log-rank test, and *, per the Gehan–Breslow–Wilcoxon tests. N = 100 flies per genotype. Scale bars: 5 kilobase pairs in A and 50μm in B.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/pone.0364265.g002.webp?md5=c111dd1c3db9806f2458cf4435d8986c",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364265",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Adebiyi Sobitan; Md Shah Jalal; Qiaobin Yao; Melissa Constantin; Jinrui Xu; Ginger Hunter; et al.. Integrative computational and in vivo analysis of Curly suppressor mutations in Drosophila melanogaster.. DOI: 10.1371/journal.pone.0364265. Copyright holder: Sobitan et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364265.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "RNA-Seq analysis.A. Control group vs mutant group design of Drosophila samples. Letter A denotes the wild-type fly sample. B denotes W621R mutants. F denotes the G378W mutants. Hierarchical Clustering of Differentially Expressed Genes (DEGs): B. WT v W621R, C. WT v G378W. Each line represents a DEG. The Blue lines represent downregulated genes, and the green lines represent upregulated genes. The overlaid lines show the expression patterns of individual DEGs across biological replicates. Background boxplots show the distribution of standardized read counts for each sample.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/pone.0364265.g003.webp?md5=bb31af18eddf7d50d2d7419246860af8",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364265",
+            "asset": "assets/pmc13838173-920e4243f49feebd.webp",
+            "sha256": "920e4243f49feebd10f65b6632035a1d1ed48c1414fcd58a81f6b19152212462",
+            "width": 1600,
+            "height": 720,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Adebiyi Sobitan; Md Shah Jalal; Qiaobin Yao; Melissa Constantin; Jinrui Xu; Ginger Hunter; et al.. Integrative computational and in vivo analysis of Curly suppressor mutations in Drosophila melanogaster.. DOI: 10.1371/journal.pone.0364265. Copyright holder: Sobitan et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "920e4243f49feebd10f65b6632035a1d1ed48c1414fcd58a81f6b19152212462",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pone.0364265.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "The Scatter and volcano (-log10(pvalue) vs. logFC) of DEGs.A, B. control vs W621R C, D. control vs G378W. The Volcano plots are annotated with Adh and CoI genes. The Overlay of upregulated genes in green and downregulated genes in blue.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/pone.0364265.g004.webp?md5=4f217a80b0d4e60a7236a96a46ba2fa0",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364265",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Adebiyi Sobitan; Md Shah Jalal; Qiaobin Yao; Melissa Constantin; Jinrui Xu; Ginger Hunter; et al.. Integrative computational and in vivo analysis of Curly suppressor mutations in Drosophila melanogaster.. DOI: 10.1371/journal.pone.0364265. Copyright holder: Sobitan et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364265.g005",
+            "label": "Fig 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Analysis of the top overlapping DEGs using RT-qPCR.Venn diagram showing the number of overlapping A. Upregulated and B. Downregulated genes in two or more control vs mutant groups. Vertical rectangles show genes common to both treatment groups. C. Top 3 GO-Terms (BP, CC, MF) of differentially expressed genes (DEGs) in the W621R and G378W mutant flies. BP- Biological Processes. MF- Molecular Functions. CC-Cellular Components.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/pone.0364265.g005.webp?md5=2258c104796c148c71be8627fc1a2e00",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364265",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Adebiyi Sobitan; Md Shah Jalal; Qiaobin Yao; Melissa Constantin; Jinrui Xu; Ginger Hunter; et al.. Integrative computational and in vivo analysis of Curly suppressor mutations in Drosophila melanogaster.. DOI: 10.1371/journal.pone.0364265. Copyright holder: Sobitan et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pone.0364265.s001",
+            "label": "S1 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/pone.0364265.s001.xlsx?md5=b2d64e8388bbe48b8e15b8d1236d876d",
+            "license": "CC BY",
+            "sha256": "bef37ccbb3310aa58ac911f83563aa6736d269f5c60c11a72d10487877be43f3",
+            "status": "downloaded_private",
+            "bytes": 327398,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0364265.s002",
+            "label": "S2 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/pone.0364265.s002.pdf?md5=e4cc47849511880fb36de49b65171d05",
+            "license": "CC BY",
+            "sha256": "4804c789d5d680ba913b0d0200a30e319568dc128b323b2a554876eaaaa22313",
+            "status": "downloaded_private",
+            "bytes": 365911,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 2,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "pone.0364265.s003",
+            "label": "S3 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/pone.0364265.s003.pdf?md5=ef2b8964ff2bea94d351a273236fefc2",
+            "license": "CC BY",
+            "sha256": "3d523e02aa954eb5ab673418bb62ff99fa071d69115136a505bfdc457c924213",
+            "status": "downloaded_private_identity_unconfirmed",
+            "bytes": 51114,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "identity_unconfirmed",
+              "page_count": 2,
+              "identityEvidence": "PDF 可解析；前3页未找到论文/补充材料身份标志，需人工核查"
+            }
+          },
+          {
+            "id": "pone.0364265.s004",
+            "label": "S4 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13838173.1/pone.0364265.s004.pdf?md5=7c64d32e42330a3c2fb53657480c376f",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-10T04:45:48.153505+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Adebiyi Sobitan; Md Shah Jalal; Qiaobin Yao; Melissa Constantin; Jinrui Xu; Ginger Hunter; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "2.8",
+        "jcr": "Q2",
+        "cas": "综合性期刊3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-10T04:45:53Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-10T04:45:53Z",
+        "url": "https://openalex.org/W4414370688",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-10T04:45:53Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-10T04:45:53Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-11T04:45:53Z"
+        }
+      },
+      "selectionScore": {
+        "total": 53,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 16,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-10T04:47:24Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-ae7356aab57179ce",
+      "paper": "Vitamin D insufficiency is associated with hepatic steatosis in US adolescents: Exploratory insights into FXR-TLR9 from multi-omics and in vitro analyses.",
+      "doi": "10.1371/journal.pone.0364409",
+      "journal": "PloS one",
+      "date": "2026-12-08",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1371/journal.pone.0364409",
+      "pmcid": "PMC13847319",
+      "pmid": "43153447",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1932-6203",
+      "eissn": "1932-6203",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-10",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "multiomics",
+          "omics"
+        ],
+        "topicMatches": [
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "fae26648575e46ee4adf14f94b53fba5168d27250c18896bb6ac386e197e3e7d"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/PMC13847319.1.xml?md5=8ff5a33dd2bbd96b79a4d3af8c9b7c36",
+        "figures": [
+          {
+            "id": "pone.0364409.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Vitamin D status by NAFLD status in US adolescents (N = 2921).(A) Distribution of vitamin D categories (deficient, insufficient, sufficient) among adolescents with and without NAFLD. (B) Box plots showing serum 25(OH)D levels (nmol/L) by NAFLD status. Boxes represent the interquartile range (IQR); horizontal lines indicate medians; whiskers extend to the most extreme values within 1.5 × IQR. NAFLD was defined as HSI > 36. P values were calculated using Rao–Scott χ² tests (A) and Wilcoxon rank-sum tests (B).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.g001.webp?md5=da70c818ee37ba2be67cf6c8a896e111",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364409",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Qian Xu; Yi Yun; Ling Liu. Vitamin D insufficiency is associated with hepatic steatosis in US adolescents: Exploratory insights into FXR-TLR9 from multi-omics and in vitro analyses.. DOI: 10.1371/journal.pone.0364409. Copyright holder: Xu et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364409.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Vitamin D status and NAFLD risk: main findings, dose-response, and mediation analyses.(A) Forest plot showing fully adjusted ORs for vitamin D insufficiency (OR 2.05, 95% CI 1.37–3.08, P = 0.001) and deficiency (OR 1.55, 95% CI 0.69–3.49, P = 0.293) vs sufficiency. (B) RCS curve revealing a threshold effect at 50–60 nmol/L 25(OH)D. (C) Mediation analysis showing negligible indirect effects for five pathways (TyG and ALT significant but with minimal effect sizes). Models adjusted for age, sex, race/ethnicity, BMI, and PIR. Abbreviations: OR, odds ratio; CI, confidence interval; RCS, restricted cubic spline; 25(OH)D, 25-hydroxyvitamin D; TyG, triglyceride-glucose index; ALT, alanine aminotransferase. Red points indicate statistically significant indirect effects (P < 0.05).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.g002.webp?md5=6cfcd81434212ae545b035ca84f3fad9",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364409",
+            "asset": "assets/pmc13847319-7d117f736d3c2fa1.webp",
+            "sha256": "7d117f736d3c2fa17c7d89667d6b67ff0c76bf24b086d92b40eba3035a33d04f",
+            "width": 1599,
+            "height": 931,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Qian Xu; Yi Yun; Ling Liu. Vitamin D insufficiency is associated with hepatic steatosis in US adolescents: Exploratory insights into FXR-TLR9 from multi-omics and in vitro analyses.. DOI: 10.1371/journal.pone.0364409. Copyright holder: Xu et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "7d117f736d3c2fa17c7d89667d6b67ff0c76bf24b086d92b40eba3035a33d04f",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pone.0364409.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Integrated network pharmacology and exploratory transcriptomic consistency.(A) Venn diagram showing five overlapping core targets (FXR, TGR5, TLR9, HSD11B1, NOS2). (B) PPI network with 35 nodes, highlighting GPBAR1 and NR1H4 as hub nodes bridging metabolic and inflammatory modules. (C) Enrichment analysis revealing pathways in steroid metabolism, inflammation, and xenobiotic metabolism. (D) Exploratory GEO validation (GSE138376) confirming consistent FXR upregulation (logFC = 0.52–0.54, P < 0.05) and TLR9 downregulation (logFC = −0.26, P < 0.05) across two contrast models; these findings are hypothesis-generating, not confirmatory. Abbreviations: NAFLD, non-alcoholic fatty liver disease; PPI, protein–protein interaction; VDR, vitamin D receptor. *P < 0.05.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.g003.webp?md5=ffa3d1bae4c8186aca2b2f2611ea3460",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364409",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Qian Xu; Yi Yun; Ling Liu. Vitamin D insufficiency is associated with hepatic steatosis in US adolescents: Exploratory insights into FXR-TLR9 from multi-omics and in vitro analyses.. DOI: 10.1371/journal.pone.0364409. Copyright holder: Xu et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364409.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "In vitro exploratory experiments examining the vitamin D–FXR–TLR9 pathway.HepG2 cells were treated with Vehicle, FFA, or FFA + calcitriol (100 nM) for 24 h. (A) qPCR validation showing CYP24A1 and FXR upregulation and TLR9 downregulation. (B) Intracellular TG quantification showing calcitriol reversed FFA-induced lipid accumulation. (C) Protein expression (Western blot) confirming FXR upregulation and TLR9 downregulation. (D) Representative blots for TLR9, FXR, and GAPDH. Data are mean ± SD (n = 3). ***P < 0.001; **P < 0.01; *P < 0.05. FFA, free fatty acid mixture; VitD, calcitriol; TG, triglyceride.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.g004.webp?md5=68c519d26182021b837a95b999e12e43",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364409",
+            "asset": "assets/pmc13847319-c54641d701fb77ae.webp",
+            "sha256": "c54641d701fb77ae69855596ca2f6779262e69a6284e42f12153addc91530ec8",
+            "width": 1599,
+            "height": 923,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Qian Xu; Yi Yun; Ling Liu. Vitamin D insufficiency is associated with hepatic steatosis in US adolescents: Exploratory insights into FXR-TLR9 from multi-omics and in vitro analyses.. DOI: 10.1371/journal.pone.0364409. Copyright holder: Xu et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "c54641d701fb77ae69855596ca2f6779262e69a6284e42f12153addc91530ec8",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pone.0364409.s001",
+            "label": "S1 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.s001.docx?md5=9d6520f18f1675e03d8bb623ed9fdae8",
+            "license": "CC BY",
+            "sha256": "fb9fe5129646ba060dcef696fa8daf2bbca225aa42766e56dbab5e629ac9881d",
+            "status": "downloaded_private",
+            "bytes": 46641,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0364409.s002",
+            "label": "S1 File",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.s002.docx?md5=2dc05c2cfabf1cfabaca19a7282a3122",
+            "license": "CC BY",
+            "sha256": "f7e43f1054c9d3036ee5d1e899aa1d5935e5f4b7154801b776c4fd63c9ef63bb",
+            "status": "downloaded_private",
+            "bytes": 31547,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0364409.s003",
+            "label": "S2 File",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.s003.xlsx?md5=641c228e45b63eb3a34fed9253b3f81f",
+            "license": "CC BY",
+            "sha256": "efca612189d9105622ac26dcf6a75470fda39f0cb16d5d4160a2473703ea8ffb",
+            "status": "downloaded_private",
+            "bytes": 16158,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0364409.s004",
+            "label": "S2 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.s004.pdf?md5=c9ea673162e223d04b5ddac9800ae92e",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0364409.s005",
+            "label": "Attachment",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.s005.docx?md5=a4925decf599cbee3709042163b3f815",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0364409.s006",
+            "label": "Attachment",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847319.1/pone.0364409.s006.docx?md5=3cc7342624098ba2d7450a4c141a0184",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-10T04:46:08.388072+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Qian Xu; Yi Yun; Ling Liu"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "2.8",
+        "jcr": "Q2",
+        "cas": "综合性期刊3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-10T04:45:53Z",
+        "metric_year": "unknown",
+        "cache_hit": true
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-10T04:46:11Z",
+        "url": "https://openalex.org/W7248841706",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-10T04:46:11Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-10T04:46:11Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-11T04:46:11Z"
+        }
+      },
+      "selectionScore": {
+        "total": 45,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-10T04:47:25Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-c60619fc9296b01c",
+      "paper": "AI-assisted diagnostic framework for rare and complex syndromic cleft lip and/or palate.",
+      "doi": "10.1371/journal.pdig.0001867",
+      "journal": "PLOS digital health",
+      "date": "2026-12-08",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1371/journal.pdig.0001867",
+      "pmcid": "PMC13847347",
+      "pmid": "43153457",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2767-3170",
+      "eissn": "2767-3170",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-10",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "ac8a78b0b1e935425c482673a7f255f2021695ca2b0a3105c31811575ccbccb3"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/PMC13847347.1.xml?md5=7b483535e2558306d5308ac376b541d4",
+        "figures": [
+          {
+            "id": "pdig.0001867.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Architecture and diagnostic workflow of SCL/P-AI.The framework integrates structured clinical phenotypes with a locally deployed retrieval-augmented language model. Phenotype-driven prioritization first narrows the disease space; genomic evidence, when available, is then evaluated for genotype-phenotype concordance. The knowledge environment combines a 604-disease SCL/P ontology with curated literature and de-identified institutional development data. Abbreviations: SCL/P, syndromic cleft lip and/or palate; EMR, electronic medical record; WES, whole-exome sequencing.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.g001.webp?md5=a67dc1e4865e7d133930033c7fac3ef9",
+            "articleURL": "https://doi.org/10.1371/journal.pdig.0001867",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiangpu Wang; Xinyue Guo; Yanli Zhang; Yunpeng Li; Xiaohong Duan. AI-assisted diagnostic framework for rare and complex syndromic cleft lip and/or palate.. DOI: 10.1371/journal.pdig.0001867. Copyright holder: Wang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pdig.0001867.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Construction and update logic of the SCL/P evidence base.OMIM Clinical Synopsis searches using “cleft palate” and “cleft lip” yielded 604 unique curated disease entities after manual review. A PubMed search (January 2019–January 2026) retrieved 2,616 records, of which 401 publications met disease- or publication-level inclusion criteria; 294 directly documented an orofacial cleft and 107 contributed phenotype- or genotype-expansion evidence. Fifty de-identified institutional cases were incorporated during framework development. Reports describing potentially new syndromes or gene-disease relationships were retained for manual review and future updates rather than automatically expanding the current 604-disease diagnostic output space.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.g002.webp?md5=8870a283d0147dc200391bc22b765ed8",
+            "articleURL": "https://doi.org/10.1371/journal.pdig.0001867",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiangpu Wang; Xinyue Guo; Yanli Zhang; Yunpeng Li; Xiaohong Duan. AI-assisted diagnostic framework for rare and complex syndromic cleft lip and/or palate.. DOI: 10.1371/journal.pdig.0001867. Copyright holder: Wang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pdig.0001867.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Phenotypic complexity and multisystem involvement across 604 SCL/P-associated disorders.(A) Number of documented affected systems per disease entity. (B) Ten most frequently documented systems; percentages are disease-level documentation frequencies rather than patient-level prevalence estimates. (C) Most common two-, three-, and four-system co-occurrence patterns; higher-order combinations are provided in S12 Table. Node size indicates system frequency and edge thickness indicates co-occurrence frequency. The “Skin, nails, & hair” icon was created by the authors; all other icons were obtained from Health Icons and are available under the CC0 license.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.g003.webp?md5=743e66acd61ba687e97992f1e56ac97a",
+            "articleURL": "https://doi.org/10.1371/journal.pdig.0001867",
+            "asset": "assets/pmc13847347-23fb899f14990c36.webp",
+            "sha256": "23fb899f14990c36902b086a70e11ff99f935df96b29296204c8bf040196f6cc",
+            "width": 1600,
+            "height": 896,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiangpu Wang; Xinyue Guo; Yanli Zhang; Yunpeng Li; Xiaohong Duan. AI-assisted diagnostic framework for rare and complex syndromic cleft lip and/or palate.. DOI: 10.1371/journal.pdig.0001867. Copyright holder: Wang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "23fb899f14990c36902b086a70e11ff99f935df96b29296204c8bf040196f6cc",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pdig.0001867.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Inheritance and molecular landscape of SCL/P-associated disorders.(A) Inheritance categories across 604 disease entities. (B) STRING protein-protein interaction network for the 441 established disease-associated genes; nodes represent proteins and edges represent associations with a combined confidence score >0.7. Hub proteins were ranked by eigenvector centrality. (C) Top KEGG and Reactome pathway enrichments shown as -log10 P values.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.g004.webp?md5=309725f2f2b4cf72520f7aea56ee80d1",
+            "articleURL": "https://doi.org/10.1371/journal.pdig.0001867",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiangpu Wang; Xinyue Guo; Yanli Zhang; Yunpeng Li; Xiaohong Duan. AI-assisted diagnostic framework for rare and complex syndromic cleft lip and/or palate.. DOI: 10.1371/journal.pdig.0001867. Copyright holder: Wang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pdig.0001867.g005",
+            "label": "Fig 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Illustrative end-to-end application of SCL/P-AI in a previously undiagnosed syndromic cleft palate case.(A) Major multisystem findings in the proband. (B) Sequential phenotype-driven narrowing of the candidate disease space. (C) Trio sequencing and genotype-phenotype concordance prioritized compound heterozygous DHCR7 variants, which were confirmed by Sanger sequencing and parental segregation. (D) Characteristic sterol abnormalities provided biochemical support for Smith-Lemli-Opitz syndrome.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.g005.webp?md5=4c5561659456d688ab481e7c0a7395a7",
+            "articleURL": "https://doi.org/10.1371/journal.pdig.0001867",
+            "asset": "assets/pmc13847347-4e73d08480d91c95.webp",
+            "sha256": "4e73d08480d91c95fb1c17cbb2890c9a241a424554c9b3f7b8416adaa6e88dbb",
+            "width": 1600,
+            "height": 578,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiangpu Wang; Xinyue Guo; Yanli Zhang; Yunpeng Li; Xiaohong Duan. AI-assisted diagnostic framework for rare and complex syndromic cleft lip and/or palate.. DOI: 10.1371/journal.pdig.0001867. Copyright holder: Wang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "4e73d08480d91c95fb1c17cbb2890c9a241a424554c9b3f7b8416adaa6e88dbb",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pdig.0001867.g006",
+            "label": "Fig 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "End-to-end workflow for SCL/P-AI development and diagnostic concordance evaluation.(I) Multi-source knowledge-base construction from OMIM, curated PubMed evidence, and de-identified institutional development cases. (II) Data harmonization, phenotype encoding, retrieval indexing, candidate-ranking calibration, and retrieval-grounded diagnostic generation. (III) Evaluation in a 50-case, case-level non-overlapping literature-derived retrospective benchmark against DeepSeek-R1 and Hunyuan-T1 using the predefined 0–2 concordance scale. Benchmark source publications were excluded from the retrieval corpus. Icons were obtained from the built-in Microsoft 365 PowerPoint Icons library. SCL/P-AI outputs scored 0 or 1 were reviewed for common error patterns: phenotype insufficiency, syndrome-subtype ambiguity, overlapping genotype-phenotype spectra, and knowledge-base coverage limitations.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.g006.webp?md5=747b34b76df4068d7dc091721e68270b",
+            "articleURL": "https://doi.org/10.1371/journal.pdig.0001867",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xiangpu Wang; Xinyue Guo; Yanli Zhang; Yunpeng Li; Xiaohong Duan. AI-assisted diagnostic framework for rare and complex syndromic cleft lip and/or palate.. DOI: 10.1371/journal.pdig.0001867. Copyright holder: Wang et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pdig.0001867.s001",
+            "label": "S1 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s001.tif?md5=5458be6658a2466fb9cbbfefba7b72e6",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unsupported_format_link_only",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s002",
+            "label": "S2 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s002.tif?md5=4c140b305cdb542071851da8a9062a95",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unsupported_format_link_only",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s003",
+            "label": "S1 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s003.docx?md5=a414523b3b764bd9175aeb8d97426f9d",
+            "license": "CC BY",
+            "sha256": "6d1d79b16bc45f66f3573678a1e0055b90fc0c24a95cd06e9c198fdd148f2768",
+            "status": "downloaded_private",
+            "bytes": 17111,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s004",
+            "label": "S2 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s004.xlsx?md5=708d609c625b3bd4d9a86dd3ba7bad95",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s005",
+            "label": "S3 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s005.xlsx?md5=3ac3101c1ab6c8108efba313eb5a9847",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s006",
+            "label": "S4 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s006.docx?md5=b318e8035e20aef04ec5477923dd5ba6",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s007",
+            "label": "S5 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s007.xlsx?md5=4a12aa1606d04f205f68e63568c360c3",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s008",
+            "label": "S6 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s008.xlsx?md5=dca2be976a19414450026087e8efd7b2",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s009",
+            "label": "S7 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s009.docx?md5=2298e80680c58bd982996eea34792ffe",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s010",
+            "label": "S8 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s010.docx?md5=74e3073a5b4af6b35d3fbd83024a3d0a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s011",
+            "label": "S9 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s011.docx?md5=24404aebcc9dba6f5721be5d30871b27",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s012",
+            "label": "S10 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s012.docx?md5=253db99e456c900f74cf49c91989025a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s013",
+            "label": "S11 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s013.xlsx?md5=0438ebcae298ede3b041d16fc65735e5",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s014",
+            "label": "S12 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s014.xlsx?md5=5689590ad1125272d7eafe3faa34c054",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pdig.0001867.s015",
+            "label": "Attachment",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847347.1/pdig.0001867.s015.docx?md5=cb8bfb56a01fb40409c96d14d59f671d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-10T04:47:17.695694+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Xiangpu Wang; Xinyue Guo; Yanli Zhang; Yunpeng Li; Xiaohong Duan"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "7.7",
+        "jcr": "",
+        "cas": "",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-10T04:47:23Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-10T04:47:23Z",
+        "url": "https://openalex.org/W7248783869",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-10T04:47:23Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-10T04:47:23Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-11T04:47:23Z"
+        }
+      },
+      "selectionScore": {
+        "total": 26,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 16,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-10T04:47:26Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -296350,6 +297462,24 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-60631f891afbde01": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-ae7356aab57179ce": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-c60619fc9296b01c": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -297968,7 +299098,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-09T00:30:13Z",
+  "generatedAt": "2026-12-10T04:47:27Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -298202,18 +299332,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-10T04:41:33Z",
-    "updatedAt": "2026-12-10T04:41:39Z",
+    "updatedAt": "2026-12-10T04:47:33Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 48,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
