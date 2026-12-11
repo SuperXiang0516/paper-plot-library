@@ -228345,6 +228345,251 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-2705f158343d63ba",
+      "paper": "An epigenetic ageing clock in butterflies.",
+      "doi": "10.1098/rspb.2026.1679",
+      "journal": "Proceedings. Biological sciences",
+      "date": "2026-12-01",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1098/rspb.2026.1679",
+      "pmcid": "PMC13847648",
+      "pmid": "43154542",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "0962-8452",
+      "eissn": "1471-2954",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-11",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "epigenetic_profile"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "760134246beac18e2694983cfbf2bbb5a41bbb37c1e8ead913b82ed63c63f741"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847648.1/PMC13847648.1.xml?md5=f58b93eef45d944081b35aa4628f06e3",
+        "figures": [
+          {
+            "id": "fig1",
+            "label": "Figure 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "DNA methylation levels in coding sequences across 53 experimental samples reared under two laboratory conditions (E1 and E2; see supplementary material, table S1 and Material and methods (§4) for details) and 10 wild-caught individuals. Wild samples are divided into two categories based on expected ages: young (ME, excretions of meconium) and old (LD, long-distance migrants, greater than 2500 km as determined by stable isotope geolocation inference). Bars within points represent 95% CIs.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847648.1/rspb.2026.1679.f001.webp?md5=161a764690fce882830b0aacb7a890d1",
+            "articleURL": "https://doi.org/10.1098/rspb.2026.1679",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jesper Boman; Gemma Díaz-Martínez; Iu Vilaseca; Megan S. Reich; Niclas Backström; Gerard Talavera. An epigenetic ageing clock in butterflies.. DOI: 10.1098/rspb.2026.1679. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig2",
+            "label": "Figure 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Varying-seed approach and an epigenetic clock for chronological adult ageing based on methylation levels of coding sequences in experimental samples (E.clock). (A) We produced separate clocks based on 1000 random samples (seeds) of training (75%) and test (25%) sets of the n = 53 experimental samples. Light-blue boxes represent individuals randomly picked to be part of the test set, while the elastic net model is trained on the remaining samples. Each slope shows the relationship between the known age (in days) and the predicted age using the E.clock. Each individual line represents a clock built on a certain seed set. The dashed line is the 1 : 1 line, and shown in red are the line and equation of the average of slopes and intercepts across all seed sets (see also supplementary material, figure S2). (B) Slope of linear regressions between DNA methylation level and age for all age-predictive loci across all training + test seed sets. Most age-predictive loci show a positive linear slope with age, indicating that older individuals are associated with higher methylation levels. (C) Histogram of the number of CpG loci included in a certain percentage of models. Most loci are only age-predictive in particular seeds of training + test sets. These loci correspond to 197 genes that are included in more than 10% of models and 64 genes that are included in more than 50% of models (supplementary material, table S2). (D) Randomly picked subsamples of the full dataset from sample size n = 20 to n = 45. MADi, median absolute deviation of the intercept. MADS, median absolute deviation of slopes. For more statistics of the subsamples, see supplementary material, figure S5. Note that the number of training + test seed sets that successfully went through the pipeline was less than the full 1000 for n = 20 (only 173 successful seeds) and n = 25 (691 successful seeds).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847648.1/rspb.2026.1679.f002.webp?md5=ea532d9ebc7b9598540aeac5cf03b3ed",
+            "articleURL": "https://doi.org/10.1098/rspb.2026.1679",
+            "asset": "assets/pmc13847648-290694c823aca95e.webp",
+            "sha256": "290694c823aca95ecb0203cd0712e28d2891de8b11b50cccef98d5aab3292580",
+            "width": 1600,
+            "height": 1649,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jesper Boman; Gemma Díaz-Martínez; Iu Vilaseca; Megan S. Reich; Niclas Backström; Gerard Talavera. An epigenetic ageing clock in butterflies.. DOI: 10.1098/rspb.2026.1679. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "290694c823aca95ecb0203cd0712e28d2891de8b11b50cccef98d5aab3292580",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "fig3",
+            "label": "Figure 3.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Estimating DNA methylation age of wild samples. (A) Integrated estimates of natal origin for the five long-distance migrants (LD). Averaged probabilistic surface of natal origin based on hydrogen and strontium isotopes [24], and an ecological niche model of reproductive habitat during August [29]. Long-distance migrants captured in Senegal and Benin probably emerged within specific areas of Europe (dark blue) before migrating southwest, with individual migratory distances estimated to be at least 2450 km, and up to 7320 km (supplementary material, table S4). (B) Wild samples prediction for young (ME) individuals and old long-distance (LD) migrants. Points here and in (D,E) represent the average W.clock age prediction among seed sets, and bars represent the 95% CI. (C) Average difference between groups (LD − ME) across the 1000 training + test seed sets. Histogram of the predicted average age difference between LD and ME sample groups. Light bars compose the histogram of the average difference (LD − ME) for all training + test seed sets and dark orange bars compose the histogram of significantly different seed sets. Predicted age was significantly higher in LD for 40% of seeds (dark orange), in line with expectations that long-distance migrants are older. (D) Relationship between predicted flight distance and W.clock age. Vertical bars represent minimum and maximum predicted flight distance based on sampling location and isotope-based natal geolocation (for LD). For ME samples, we assumed a flight distance close to 0. (E) Wing wear measured on a scale from 1 (fresh) to 5 (extremely worn) versus W.clock age. Pictures illustrate a worn-out butterfly, typically used as a proxy for senescence, and traces of meconium (ME) from a recently emerged individual, here proposed as indicative of young age. Illustrations: Amaia Gonzaga and Blanca Martí.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847648.1/rspb.2026.1679.f003.webp?md5=ed786c2aa8adec9ed8a61db76c612ea6",
+            "articleURL": "https://doi.org/10.1098/rspb.2026.1679",
+            "asset": "assets/pmc13847648-4041b45bcb5bd150.webp",
+            "sha256": "4041b45bcb5bd15001d0879977ef068202c5684e9f09f6d9e5af9584bbc5bcc9",
+            "width": 1600,
+            "height": 2272,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jesper Boman; Gemma Díaz-Martínez; Iu Vilaseca; Megan S. Reich; Niclas Backström; Gerard Talavera. An epigenetic ageing clock in butterflies.. DOI: 10.1098/rspb.2026.1679. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "4041b45bcb5bd15001d0879977ef068202c5684e9f09f6d9e5af9584bbc5bcc9",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          }
+        ],
+        "supplements": [
+          {
+            "id": "sup1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13847648.1/rspb.2026.1679.zip?md5=81608cbe43ad8d062c848d38872862ec",
+            "license": "CC BY",
+            "sha256": "b50347de776da9d60ad869c05bd43c35651a0a14d07ae4a0a0af079622ecd493",
+            "status": "downloaded_private",
+            "bytes": 4679830,
+            "format": "zip",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-11T00:50:41.715958+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Jesper Boman; Gemma Díaz-Martínez; Iu Vilaseca; Megan S. Reich; Niclas Backström; Gerard Talavera"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "error",
+        "if": "",
+        "jcr": "",
+        "cas": "",
+        "source": "EasyScholar",
+        "retrieved_at": "",
+        "metric_year": "unknown",
+        "error_reason": "metrics_rank_shape_invalid"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-11T00:50:45Z",
+        "url": "https://openalex.org/W7248826420",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "error",
+          "ai": "missing_evidence"
+        },
+        "errors": [
+          "metrics: error"
+        ],
+        "lastCheckedAt": "2026-12-11T00:50:45Z",
+        "repairSchedule": {
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-11T00:50:45Z",
+          "lastOutcome": "failure"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-11T00:52:05Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -299538,6 +299783,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-2705f158343d63ba": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -301156,7 +301407,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-11T00:47:43Z",
+  "generatedAt": "2026-12-11T00:52:06Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -301390,18 +301641,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-11T00:43:03Z",
-    "updatedAt": "2026-12-11T00:48:10Z",
+    "updatedAt": "2026-12-11T00:52:18Z",
     "batchCount": 2,
-    "requests": 48,
+    "requests": 102,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 4,
+    "dailyNewCount": 5,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
