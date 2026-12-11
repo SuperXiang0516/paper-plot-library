@@ -489,9 +489,47 @@
         "10.1371/journal.pone.0364265",
         "10.1371/journal.pone.0364409"
       ]
+    },
+    "2026-12-11": {
+      "newDOIs": [
+        "10.1002/advs.79166",
+        "10.1016/j.nsa.2026.107017",
+        "10.1111/acel.70875",
+        "10.1186/s13059-026-04342-1"
+      ]
     }
   },
   "candidates": {
+    "10.1186/s13059-026-04342-1": {
+      "checkedAt": "2026-12-11T00:47:37Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1111/jdi.70501": {
+      "checkedAt": "2026-12-11T00:47:20Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1111/acel.70875": {
+      "checkedAt": "2026-12-11T00:47:19Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1002/advs.79166": {
+      "checkedAt": "2026-12-11T00:47:01Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1016/j.nsa.2026.107017": {
+      "checkedAt": "2026-12-11T00:46:45Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
     "10.1002/ece3.74859": {
       "checkedAt": "2026-12-10T04:49:26Z",
       "status": "source_confirmed",
@@ -594,61 +632,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.1016/j.nsa.2026.107017": {
-      "checkedAt": "2026-12-10T04:45:46Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1016/j.nsa.2026.107017",
-        "metadataHash": "e4f26ea1e3bd0c277ef335d031417e4c82cfb3786ea4f2851763032a76c7b1c7",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/PMC13312545.1.xml?md5=56763ba070abe8d2c15ecf57ca9dcef2",
-          "license": "CC BY",
-          "figures": [
-            {
-              "id": "fig2",
-              "sha256": "c25f3037fe7bfaa1af148b93d30ffdc0b2d4eafd3413f2d3df48fb9f46ec7b07",
-              "height": 305,
-              "assetSHA256": "c25f3037fe7bfaa1af148b93d30ffdc0b2d4eafd3413f2d3df48fb9f46ec7b07",
-              "asset": "assets/pmc13312545-c25f3037fe7bfaa1.jpg",
-              "width": 764,
-              "license": "CC BY",
-              "label": "Fig. 2",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/gr2.jpg?md5=c51d7c71c4a8c3297e756825d3db5c2b",
-              "captionHash": "c36c5c0591c15831c3ec104451b79c936b6c4ec6e7b3ba43a0d6f1b4e1377583"
-            },
-            {
-              "id": "fig3",
-              "sha256": "0a60bf9484cd5889ae706636b128f14b40066d7f6674a938a0e06611fb25a002",
-              "height": 306,
-              "assetSHA256": "0a60bf9484cd5889ae706636b128f14b40066d7f6674a938a0e06611fb25a002",
-              "asset": "assets/pmc13312545-0a60bf9484cd5889.jpg",
-              "width": 764,
-              "license": "CC BY",
-              "label": "Fig. 3",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/gr3.jpg?md5=55d8f4fffacf84bd331ec8919d407ad2",
-              "captionHash": "efeab11c93b95afd1244f1a6ce15e9422334bfd478fe3090b76352c118d0ba1a"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-065736b45adccb9e",
-          "doi": "10.1016/j.nsa.2026.107017",
-          "paper": "Shared genetic architecture between psychiatric and insulin-related traits in the general population.",
-          "journal": "Neuroscience applied",
-          "date": "2026-06-17",
-          "year": "2026",
-          "pmcid": "PMC13312545",
-          "pmid": "42375481",
-          "paperURL": "https://doi.org/10.1016/j.nsa.2026.107017"
-        },
-        "updatedAt": "2026-10-17T06:19:36Z"
-      }
     },
     "10.14814/phy2.71204": {
       "checkedAt": "2026-12-09T00:30:11Z",
@@ -9916,10 +9899,10 @@
     }
   },
   "dailyCollectionSession": {
-    "updatedAt": "2026-12-11T00:43:13Z",
+    "updatedAt": "2026-12-11T00:47:54Z",
     "maxBatches": 36,
     "maxAiAttempts": 165,
-    "elapsedSeconds": 11,
+    "elapsedSeconds": 292,
     "uncertainAiAttempts": 0,
     "maxSeconds": 2700,
     "startedAt": "2026-12-11T00:43:03Z",
@@ -9928,15 +9911,10 @@
     "version": 1,
     "status": "active",
     "batchCount": 1,
-    "requests": 0,
-    "dailyNewCount": 0,
+    "requests": 48,
+    "dailyNewCount": 4,
     "uncertainRequests": 0,
     "date": "2026-12-11",
-    "aiAttempts": 0,
-    "inFlight": {
-      "startedAt": "2026-12-11T00:43:13Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "aiAttempts": 0
   }
 }

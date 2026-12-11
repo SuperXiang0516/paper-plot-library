@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-11",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -226945,6 +226945,1406 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-109d60f09460aac9",
+      "paper": "Age-Related MICOS Complex Dysregulation Impairs Mitochondrial 3D Architecture and Metabolic Homeostasis in the Liver.",
+      "doi": "10.1111/acel.70875",
+      "journal": "Aging cell",
+      "date": "2026-12-01",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1111/acel.70875",
+      "pmcid": "PMC13849441",
+      "pmid": "43157922",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1474-9718",
+      "eissn": "1474-9726",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-11",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "multiomics",
+          "omics"
+        ],
+        "topicMatches": [
+          "aging",
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "9dd00b60b686e2bd153702d9c40a4b162e6cd12200bfa8f5d8403549d54c4050"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/PMC13849441.1.xml?md5=35c58cefc7ada3cb710ea15fd8a06396",
+        "figures": [
+          {
+            "id": "acel70875-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Assessing the relationship between CHCHD3, CHCHD6, and OPA1 genetically modeled gene expression and liver diseases in a clinical biobank. (A) Genetically regulated gene expression (GREX) was modeled from GTEx version 8 data, which includes genotype data linked to measured gene expression across 49 tissues. GREX was calculated within the BioVU population for the MICOS complex genes CHCHD3, CHCHD6, and OPA1. Liver disease phenotypes were extracted from the de‐identified medical records of BioVU participants. Associations between the MICOS GREX and liver phenotypes were performed using logistic regression models. (B, C). Association results for CHCHD3 GREX in (B) 65,363 individuals of European (EUR) genetic ancestry and (C) 12,313 individuals of African (AFR) genetic ancestry with three liver disease phenotypes. (D, E) Association results for OPA1 GREX in (D) 65,363 individuals of European (EUR) genetic ancestry and (E) 12,313 individuals of African (AFR) genetic ancestry with three liver disease phenotypes (phecode 571: Chronic liver disease and cirrhosis, phecode 571.51: Cirrhosis of liver without mention of alcohol, phecode 573.2: Liver replaced by transplant). Gray line annotates nominal significance (p = 0.05) and black line annotates the within‐tissue Bonferroni‐corrected p‐value (p = 0.0056). GREX tissue model results are ranked by −log10 p value on the y axis and ‐log10 p values are represented on the x axis. A comprehensive supplementary table with all association results (effect sizes, standard errors, p‐values) for all gene‐tissue‐phenotype combinations are found in the Supplementary Information.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g007.webp?md5=d76ba1f00ff703fd2a59ca9196bf27d6",
+            "articleURL": "https://doi.org/10.1111/acel.70875",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sepiso K. Masenga; Joyonna Gamble‐George; Alexandria Murphy; Mohd Mabood Khan; Prasanna Venkhatesh; Zer Vue; et al.. Age-Related MICOS Complex Dysregulation Impairs Mitochondrial 3D Architecture and Metabolic Homeostasis in the Liver.. DOI: 10.1111/acel.70875. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70875-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Spatial profiling reveals zonal differences in MICOS/MIB expression and age‐associated changes in hepatic transcriptional pathways. Spatial localization and mouse‐level analysis of age‐associated liver transcriptional changes. (A) Representative young and old hematoxylin and eosin (H&E)‐stained liver sections with spatial overlays of hepatic zone, MICOS/MIB module score, and normalized Chchd3, Dnajc11, Mtx1, and Opa1 expression. (B) Spatial transcriptomic dimensional reduction/UMAP representation showing age‐ and hepatic zone‐associated organization of spatial spots, with periportal and pericentral regions defined using established liver zonation markers. (C) UMAP expression of zonation markers Cyp2f2, Cyp2e1, and Glul. (D) UMAP expression of Chchd3, Dnajc11, Mtx1, Mtx2, Mtx3, and Opa1. (E) Heatmap showing relative gene expression in young and old periportal (PP) and pericentral (PC) liver regions. Colors represent standardized expression (z‐scores), with turquoise indicating lower expression and purple indicating higher expression for each gene. Asterisks indicate young versus old differences within each region based on spot‐level Wilcoxon tests with Benjamini–Hochberg correction across 24 comparisons: *q spot < 0.05, **q spot < 0.01, ***q spot < 0.001, ****q spot < 0.0001. (F) Plot showing age‐associated differences in gene expression in periportal (PP) and pericentral (PC) liver regions, based on mouse‐level analysis. Points represent log2 fold changes in old compared with young mice, and horizontal bars indicate approximate 95% confidence intervals. Positive values indicate higher expression in old mice, and negative values indicate higher expression in young mice. (G) Genome‐wide DESeq2 volcano plots showing log2 fold change and −log10 adjusted P, with selected MICOS/MIB and zonation genes highlighted. (H) Leading eight Reactome pathways associated with age‐dependent MICOS/MIB‐related transcriptional changes within the indicated murine hepatic zone. Purple indicates enrichment toward old liver and turquoise toward young liver. Each age group contains two mice.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g006.webp?md5=a0d13a49d3657b9506889a79840e4e98",
+            "articleURL": "https://doi.org/10.1111/acel.70875",
+            "asset": "assets/pmc13849441-34fa5492b573be6c.webp",
+            "sha256": "34fa5492b573be6c459714e02fc0b437bd3c8ed5f1366b1754673e8253d64628",
+            "width": 1064,
+            "height": 1535,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sepiso K. Masenga; Joyonna Gamble‐George; Alexandria Murphy; Mohd Mabood Khan; Prasanna Venkhatesh; Zer Vue; et al.. Age-Related MICOS Complex Dysregulation Impairs Mitochondrial 3D Architecture and Metabolic Homeostasis in the Liver.. DOI: 10.1111/acel.70875. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "34fa5492b573be6c459714e02fc0b437bd3c8ed5f1366b1754673e8253d64628",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "acel70875-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Loss of Mic60/mitofilin and Chchd6 in HepG2 cells results in reduced mCa2+ uptake and calcium retention capacity and oxidative stress. (A) Raw traces showing mitochondrial calcium uptake in permeabilized MIC60/MITOFILIN and CHCHD6 knockdown HepG2 cells along with scr‐siRNA tranfected controls. (B) Percentage change in mCa2+ uptake rate quantified from raw traces. (C) Recordings of mitochondrial calcium retention capacity in scr‐siRNA, MIC60/MITOFILIN siRNA, and CHCHD6 siRNA HepG2 cells. The circles indicate the number of calcium boluses taken up by specific cells. (D) Percentage change in mitochondrial calcium retention capacity quantified from recordings of mitochondrial calcium retention capacity (CRC). (E) Immunoblot confirming siRNA‐mediated knockdown of CHCHD6 in HepG2 cells. (F) Immunoblot confirming siRNA‐mediated knockdown of MIC60/MITOFILIN in HepG2 cells. (G) 4′,6‐diamidino‐2‐phenylindole (DAPI) staining, MitoPY1 (5 μM, 45 min at 37°C magnification of 60×), and merge channels in scramble‐siRNA (control), MIC60/MITOFILIN‐siRNA, and CHCHD6‐siRNA transfected permeabilized HepG2 cells. (H) 4′,6‐diamidino‐2‐phenylindole (DAPI) staining, MitoBright Deep Red (10 μM, 30 min at 37°C), DCFDA (10 μM, 30 min at 37°C, magnification of 60×), and merge channels in scramble‐siRNA (control), MIC60/MITOFILIN‐siRNA, and CHCHD6‐siRNA transfected permeabilized HepG2 cells. (I) Plate reader‐based reactive oxygen species (ROS) quantification. (J) Microscopy‐based ROS quantification of MitoPY1 orange, (K) MitoSox Deep Red, and (L) DCFDA. For all statistical tests, a one‐way ANOVA statistical test was performed with Dunnett's multiple comparisons test. N = 5–10 for all calcium experiments, each indicated by dots, as run in triplicate. N = 9–13 for all oxidative stress experiments, each indicated by dots, as run in triplicate. Significance values indicate **p ≤ 0.01 and ****p ≤ 0.0001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g001.webp?md5=b997c60705aea1572b78519110d64bf0",
+            "articleURL": "https://doi.org/10.1111/acel.70875",
+            "asset": "assets/pmc13849441-7ca447f9b6c7bcfe.webp",
+            "sha256": "7ca447f9b6c7bcfe82b8bf6c71b100cb079bfdcdbba2819935409b617a9c71f1",
+            "width": 1064,
+            "height": 1499,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sepiso K. Masenga; Joyonna Gamble‐George; Alexandria Murphy; Mohd Mabood Khan; Prasanna Venkhatesh; Zer Vue; et al.. Age-Related MICOS Complex Dysregulation Impairs Mitochondrial 3D Architecture and Metabolic Homeostasis in the Liver.. DOI: 10.1111/acel.70875. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "7ca447f9b6c7bcfe82b8bf6c71b100cb079bfdcdbba2819935409b617a9c71f1",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "acel70875-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Aging reprograms hepatic lipid storage and mitochondrial architecture to drive bioenergetic decline. (A–D) Oil Red O Staining of liver tissue from 3‐month (A, B) and 2‐year (C, D) old mice at (A, C) 20× and (B, D) 40× magnification. (E) Quantification of Oil Red O staining per area (n = 10 per group). (F) Quantification of liver weight relative to total body weight as a percent (n = 10), (G) relative real‐time quantitative polymerase chain reaction mtDNA content (n = 8), (H) bile acids concentrations (n = 10), (I) liver triglycerides concentration (n = 8), (J) and serum triglycerides concentration (n = 8). (K–N) TEM image of mouse liver tissue from (K) 3‐month and (L) 2‐year‐old mice. (M) Number of lipid droplets per μm2 of area in TEM image. (N) Total area of TEM image consisting of lipid droplets in μm2. (O‐R) Representative transmission electron micrographs in (O, Q) males and (P, R) females from (O‐P) 3‐month and (Q‐R) 2‐year murine liver tissue. (S) Combined Mitochondrial quantifications of male and female mitochondria number per μm2 unit area in TEM image across aging. (n = 21 each sex, 3‐months; n = 25 each sex, 2‐years) (T) Combined mitochondrial area for males and females across aging (n = 1253 female, n = 1309 male, 3‐months; n = 1018 female, n = 1333 males, 2‐years) and (U) Combined cristae score by sex across aging. (V–Z) Seahorse extracellular flux analysis of mitochondrial respiration in control and MICOS‐deficient conditions, including OPA1 knockout (OPA1KO), Mic19 (CHCHD3), and Mic25 (CHCHD6) perturbations. (V) Basal oxygen consumption rate (OCR). Basal respiration is significantly reduced in OPA1KO and Mic25‐deficient cells compared to control, with partial preservation in Mic19‐deficient cells. (W) Spare respiratory capacity. Cells lacking OPA1 and Mic25 exhibit a marked reduction in spare respiratory capacity, indicating impaired ability to respond to energetic stress. (X) ATP‐linked respiration. ATP production‐associated OCR is decreased in OPA1KO and Mic25 conditions, while Mic19 disruption shows a comparatively moderate effect. (Y) Maximal respiration. Maximal OCR following uncoupler treatment is significantly reduced across all perturbations, with the strongest impairment observed in OPA1KO and Mic25‐deficient cells. (Z) Proton leak. Proton leak is modestly altered across conditions, with no significant change in some comparisons, suggesting that respiratory deficits are primarily driven by impaired electron transport capacity rather than increased membrane uncoupling. Data are presented as mean ± SEM with individual replicates. Statistical significance was determined using one‐way ANOVA followed by multiple comparisons testing (*p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001; ns, not significant).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g005.webp?md5=a9acacfdc1efcbb30f73d310a6006b03",
+            "articleURL": "https://doi.org/10.1111/acel.70875",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sepiso K. Masenga; Joyonna Gamble‐George; Alexandria Murphy; Mohd Mabood Khan; Prasanna Venkhatesh; Zer Vue; et al.. Age-Related MICOS Complex Dysregulation Impairs Mitochondrial 3D Architecture and Metabolic Homeostasis in the Liver.. DOI: 10.1111/acel.70875. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70875-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Global lipidomic profiling reveals variations in lipid classes and chain lengths with age in liver tissues. (A) Lipid class enrichment heatmap. (B) Volcano plot labeling significant hits in lipid expression between 3‐month and 2‐year‐old livers, which have adjusted p‐value < 0.05 and fold change (+ or −) greater than 1. (C) Lipid class (D) and lipid chain length enrichment based on comparison between 3‐month and 2‐year‐old livers. For each tissue and metabolite in the heatmaps, the 2‐year‐old samples were normalized to the median of the 3‐month samples and then log2 transformed. Significantly different lipid classes represented in the figures are those with adjusted p‐values < 0.05 (p‐values were adjusted to correct for multiple comparisons using an FDR procedure) and log fold changes greater than one or less than −1. 3‐month, n = 4; 2‐year‐old, n = 4. For all panels, error bars indicate SEM, ** indicates p < 0.01; and *p < 0.05, calculated with Student's t‐test.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g002.webp?md5=e2cf0a2aae542e10764b2b10894cb1b4",
+            "articleURL": "https://doi.org/10.1111/acel.70875",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sepiso K. Masenga; Joyonna Gamble‐George; Alexandria Murphy; Mohd Mabood Khan; Prasanna Venkhatesh; Zer Vue; et al.. Age-Related MICOS Complex Dysregulation Impairs Mitochondrial 3D Architecture and Metabolic Homeostasis in the Liver.. DOI: 10.1111/acel.70875. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70875-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Aging transforms mitochondrial form from complex networks to simplified, spherical structures (A) Schematic illustrating how mitochondrial sphericity and the mitochondrial complexity index were calculated from reconstructed mitochondrial volume and surface area. (B, C) 3D reconstructions of mitochondria displayed from the transverse viewpoint in (B) 3‐month and (C) 2‐year murine liver tissue. (B′, C′) Representative images of 3D reconstructions of mitochondria displayed from the longitudinal viewpoint in (B′) 3‐month and (C′) 2‐year murine liver tissue. (D, E) Measurement of average mitochondrial sphericity (D) and complexity index (E) in 3‐month and 2‐year‐old murine liver samples. Display of individual mitochondria as displayed by mitotyping for (F) 3‐month and (G) 2‐year murine liver tissue. For SBF‐SEM, a total of approximately 1500 mitochondria were analyzed, 750 per age group, from 3 mice per group. For all panels, error bars indicate SEM, Mann–Whitney tests were used for statistical analysis, and significance values are denoted as follows: **p ≤ 0.01, ****p ≤ 0.001, and ns, not significant.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g004.webp?md5=402d6f3b44f4ed29b926a049e3ea009a",
+            "articleURL": "https://doi.org/10.1111/acel.70875",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sepiso K. Masenga; Joyonna Gamble‐George; Alexandria Murphy; Mohd Mabood Khan; Prasanna Venkhatesh; Zer Vue; et al.. Age-Related MICOS Complex Dysregulation Impairs Mitochondrial 3D Architecture and Metabolic Homeostasis in the Liver.. DOI: 10.1111/acel.70875. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "acel70875-supitem-0001",
+            "label": "Figure S1: MICOS mRNA fold changes in young and old subjects. Human mRNA fold change in (A) Mic19/CHCHD3, (B) Mic25/CHCHD6, (C) Mic60/mitofilin, (D) B",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-s003.pptx?md5=73aab48b25a68857efccdb60777e60f1",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "acel70875-supitem-0002",
+            "label": "Data S1: Supporting Information.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-s004.docx?md5=390031ad1cdd2e234d87f47233b12ad8",
+            "license": "CC BY",
+            "sha256": "6e40d0517d518079d93436d46a9bd468e0b1e618f7f384bc96abee118b2888b2",
+            "status": "downloaded_private",
+            "bytes": 29396,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "acel70875-supitem-0003",
+            "label": "Data S2: Supporting Information.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-s002.pptx?md5=6fcce9c3a613ffbc3a6ecc387e9558e8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "acel70875-supitem-0004",
+            "label": "Data S3: Supporting Information.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-s001.xlsx?md5=7a9bb7f44ca5ba539c3e671aa2e9a3d0",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-11T00:47:14.700334+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Sepiso K. Masenga; Joyonna Gamble‐George; Alexandria Murphy; Mohd Mabood Khan; Prasanna Venkhatesh; Zer Vue; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "7.7",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-11T00:47:18Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-11T00:47:18Z",
+        "url": "https://openalex.org/W4400018028",
+        "cited_by_count": 2,
+        "fwci": 0.9761,
+        "citation_normalized_percentile": 0.66806278,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-11T00:47:18Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-11T00:47:18Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-12T00:47:18Z"
+        }
+      },
+      "selectionScore": {
+        "total": 65.3403139,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 3.3403139,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-11T00:47:38Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-e2610974bc36ad4b",
+      "paper": "Aging-Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response.",
+      "doi": "10.1002/advs.79166",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-06",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/advs.79166",
+      "pmcid": "PMC13841626",
+      "pmid": "43145022",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2198-3844",
+      "eissn": "2198-3844",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-11",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "single_cell_profile"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "130af3895b9eb1006c3e011f9296205ab1fbe95a6956e3c61bff0bee482a71db"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841626.1/PMC13841626.1.xml?md5=2bc7d7dd8882e3acf7acdcf63d926bdd",
+        "figures": [
+          {
+            "id": "advs79166-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Integrated analysis reveals key phenotypic remodeling of microglia in aged mouse GBM. (A) Schematic diagram of tumor modeling and single‐cell RNA sequencing workflow in mice of different ages. (B,C) t‐SNE and UMAP plots of single‐cell sequencing data for CD45+ cells in GBM tissues from different age groups. (D,E) Proportions of immune cells in different age groups. (F,G) Differential expression and distribution of Plin2 in microglia (scRNA‐seq‐annotated) from different age groups. (H) Schematic illustration of tumor modeling, isolation of CD45lowCD11b+ microglia‐enriched myeloid compartment from GBM tissues, and RNA‐seq. (I–K) Volcano plot of differentially expressed genes and bubble plots of GO and KEGG enrichment analyses of microglial RNA‐seq data from different age groups. ( *** , p < 0.001; ** , p < 0.01; *, p < 0.05).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841626.1/ADVS-9999-e79166-g001.webp?md5=2e70d8faf1ceb2eb090fccc5250c7c33",
+            "articleURL": "https://doi.org/10.1002/advs.79166",
+            "asset": "assets/pmc13841626-d4b58a0773c49907.webp",
+            "sha256": "d4b58a0773c499072e0d90930b1ad73398887715192e4cc9ed7bd5b71dc8b294",
+            "width": 820,
+            "height": 965,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jie Zeng; Haonan Ye; Zhangda Xiong; Yuqi Wen; Xinyu Tu; Bin Liao; et al.. Aging-Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response.. DOI: 10.1002/advs.79166. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "d4b58a0773c499072e0d90930b1ad73398887715192e4cc9ed7bd5b71dc8b294",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79166-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "In vitro validation that PA‐stimulated microglia exhibit pro‐tumorigenic effects. (A–F) Representative bright‐field images and statistical analysis of Oil Red O staining in PA‐treated microglia (n = 3). (G–L) Representative bright‐field images and statistical analysis of SA‐β‐gal staining in PA‐treated microglia (n = 3). (M) Schematic diagram of the co‐culture assay between tumor cells and microglia. (N,T,Q,W) Representative images and quantification of colony formation assays of glioma cells treated with conditioned medium from HMC3 or primary microglia under different treatment conditions (n = 3). (O,U,R,X) Representative images and quantification of wound healing assays of glioma cells treated with conditioned medium from HMC3 cells under different treatment conditions (n = 3). (P,V,S,Y) Representative images and quantification of Transwell invasion assays of glioma cells treated with conditioned medium from HMC3 or primary microglia under different treatment conditions (n = 3). ( ***, p < 0.001; **, p < 0.01; *, p < 0.05).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841626.1/ADVS-9999-e79166-g006.webp?md5=33a9c37f21a320c8197d4f5f3c9b7fce",
+            "articleURL": "https://doi.org/10.1002/advs.79166",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jie Zeng; Haonan Ye; Zhangda Xiong; Yuqi Wen; Xinyu Tu; Bin Liao; et al.. Aging-Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response.. DOI: 10.1002/advs.79166. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79166-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "In vivo evidence that PA‐stimulated microglia promote tumor growth. (A) Schematic illustration of the orthotopic intracranial tumor model using glioma cells co‐injected with PA‐stimulated primary microglia. (B‐C, F‐G) Bioluminescence imaging and quantification of GL261‐Luc and CT2A‐Luc intracranial tumor‐bearing mice from different treatment groups (n = 6). (D‐E, H‐I) Body weight and survival analysis of GL261‐Luc and CT2A‐Luc intracranial tumor‐bearing mice from different treatment groups (n = 6). (J–L) Representative flow cytometry plots and statistical analysis of CD45+CD8+ and CD45+CD4+ cells in GBM tissues from GL261‐Luc intracranial tumor‐bearing mice of different treatment groups (n = 3). (M, P) IFN‐γ protein levels and statistical analysis in CD45+CD8+ cells from GBM tissues of GL261‐Luc mice of different treatment groups (n = 3). (N, O) PD‐1 protein levels and statistical analysis in CD45+CD8+ cells from GBM tissues of GL261‐Luc mice of different treatment groups (n = 3). ( *** , p < 0.001; ** , p < 0.01; * , p < 0.05).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841626.1/ADVS-9999-e79166-g004.webp?md5=9c62895ebe3dfa26a1a0298dbb6fc4a2",
+            "articleURL": "https://doi.org/10.1002/advs.79166",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jie Zeng; Haonan Ye; Zhangda Xiong; Yuqi Wen; Xinyu Tu; Bin Liao; et al.. Aging-Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response.. DOI: 10.1002/advs.79166. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79166-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "In vitro antigen presentation assay confirms that PA impairs microglial immune function. (A) Schematic diagram of the antigen presentation assay. (B,C) Flow cytometric analysis of CD8+ T cell proliferation and statistical analysis (n = 3). (D,E) Flow cytometric analysis of MHC‐I surface expression on microglia under different treatments and statistical analysis (n = 3). (F,G) ELISA measurement of IFN‐γ and TNF‐α levels in the co‐culture supernatant (n = 3). (H) Schematic diagram of flow cytometric analysis of CD86 and CD206 expression in the CD45lowCD11b+ microglia‐enriched myeloid compartment from GBM tumor tissues. (I–L) Flow cytometry plots showing CD86 and CD206 expression in the CD45lowCD11b+ microglia‐enriched myeloid compartment from GL261‐Luc tumor tissues and statistical analysis (n = 3). (M) Schematic diagram of flow cytometric analysis of PD‐1 expression in CD8+ T cells co‐cultured with differentially treated microglia under OVA stimulation. (N,O) Flow cytometric analysis of PD‐1 expression in CD8+ T cells and statistical analysis (n = 3). ( *** , p < 0.001; ** , p < 0.01; * , p < 0.05).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841626.1/ADVS-9999-e79166-g005.webp?md5=8d3c5373c2ec7e1de0c3234e76664656",
+            "articleURL": "https://doi.org/10.1002/advs.79166",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jie Zeng; Haonan Ye; Zhangda Xiong; Yuqi Wen; Xinyu Tu; Bin Liao; et al.. Aging-Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response.. DOI: 10.1002/advs.79166. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79166-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "BATF forms phase‐separated condensates as a super‐enhancer‐driven master transcription factor to maintain the immunosuppressive phenotype of LDAM. (A) Schematic illustration of the microglia–tumor cell co‐culture model in vitro. (B) Volcano plot of differentially expressed genes from RNA‐seq comparing PA‐treated microglia and controls. (C) Super‐enhancer analysis based on the ROSE algorithm using H3K27ac CUT&Tag data. (D) Genome‐wide enrichment profiles of H3K27ac at transcription start sites (TSS) and transcription termination sites (TTS). (E) Workflow for target screening. (F) Predicted disordered regions of mouse and human BATF proteins. (G) Immunofluorescence staining showing formation of BATF nuclear puncta in primary microglia (n = 3). (H,I) Representative images and statistical analysis of FRAP assays in primary microglia transfected with EGFP‐BATF‐C plasmid (n = 3). (J,K) Representative images and statistical analysis of FRAP assays in primary microglia transfected with EGFP‐BATF‐C plasmid after 1,6‐hex treatment (n = 3). ( *** , p < 0.001; ** , p < 0.01; * , p < 0.05).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841626.1/ADVS-9999-e79166-g003.webp?md5=08a3ae287216f61f4fb6c02357af2b1e",
+            "articleURL": "https://doi.org/10.1002/advs.79166",
+            "asset": "assets/pmc13841626-17da1d4ce3122c8b.webp",
+            "sha256": "17da1d4ce3122c8b2076abacb6d18b8157833a80969d2326b676bceaa17e9b9b",
+            "width": 820,
+            "height": 738,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jie Zeng; Haonan Ye; Zhangda Xiong; Yuqi Wen; Xinyu Tu; Bin Liao; et al.. Aging-Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response.. DOI: 10.1002/advs.79166. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "17da1d4ce3122c8b2076abacb6d18b8157833a80969d2326b676bceaa17e9b9b",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79166-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Targeting BATF combined with PD‐1 inhibitor effectively suppresses tumor growth in vivo. (A) Schematic diagram of the experimental strategy for targeting BATF in the GBM model. (B,C) Representative fluorescence images and statistical analysis of 20‐month‐old intracranial tumor‐bearing GBM mice at 14 days post‐tumor implantation in different treatment groups (n = 6). (D,E) Survival analysis and body weight changes of 20‐month‐old GBM mice (n = 6). (F,G) Immunohistochemical (IHC) staining images and statistical analysis of PD‐1 in tumor tissues from 20‐month‐old GBM mice (n = 3). (H,I) Survival analysis and body weight changes of 8‐week‐old GBM mice (n = 6). (J,K) Representative fluorescence images and statistical analysis of 8‐week‐old intracranial tumor‐bearing GBM mice at 14 days post‐tumor implantation in different treatment groups (n = 6). (L–O) Immunofluorescence staining images and statistical analysis of CD86/CD206, IBA1, and DAPI in tumor tissues from 20‐month‐old GBM mice (n = 3). ( *** , p < 0.001; ** , p < 0.01; * , p < 0.05).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841626.1/ADVS-9999-e79166-g007.webp?md5=dcae653fae7323556534c841949390ca",
+            "articleURL": "https://doi.org/10.1002/advs.79166",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jie Zeng; Haonan Ye; Zhangda Xiong; Yuqi Wen; Xinyu Tu; Bin Liao; et al.. Aging-Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response.. DOI: 10.1002/advs.79166. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "advs79166-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79166-supitem-0001",
+            "label": "Supporting File: advs79166‐sup‐0001‐SuppMat.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841626.1/ADVS-9999-e79166-s001.docx?md5=8bf763ad10f38fbbc555735119d3827b",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-11T00:46:58.010714+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Jie Zeng; Haonan Ye; Zhangda Xiong; Yuqi Wen; Xinyu Tu; Bin Liao; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "14.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-11T00:47:01Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-11T00:47:01Z",
+        "url": "https://openalex.org/W7247541228",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "differential",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-11T00:47:01Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-11T00:47:01Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-12T00:47:01Z"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-11T00:47:39Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-065736b45adccb9e",
+      "doi": "10.1016/j.nsa.2026.107017",
+      "paper": "Shared genetic architecture between psychiatric and insulin-related traits in the general population.",
+      "journal": "Neuroscience applied",
+      "date": "2026-06-17",
+      "year": "2026",
+      "pmcid": "PMC13312545",
+      "pmid": "42375481",
+      "paperURL": "https://doi.org/10.1016/j.nsa.2026.107017",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2772-4085",
+      "eissn": "2772-4085",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes",
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "2fe2112086771188b0434b1e3537735cab9859879e95b8d2ce9a7262f819c3e7"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/PMC13312545.1.xml?md5=56763ba070abe8d2c15ecf57ca9dcef2",
+        "figures": [
+          {
+            "id": "fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Three-factor model path diagram. The structural equation model path diagram of the identified three factor model as the best model fit to the data based on the confirmatory factor analysis in Genomic SEM with standardized parameter estimates. Abbreviations: IR=Insulin Resistance, ADHD_total_symp = ADHD total symptom score; OCS_OCD = obsessive-compulsive symptoms and OCD case-control score; BMI = body mass index; FPI = fasting insulin; FPG = fasting glucose; HbA1c = glycated haemoglobin; HOMA-IR = homeostatic model assessment for insulin resistance. Figure created with https://semdiag.psychstat.org/.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/gr1.jpg?md5=a9b4fd0ae6dccc2a9bcb192b843c0caf",
+            "articleURL": "https://doi.org/10.1016/j.nsa.2026.107017",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Barbara Šakić; Izel Erdogan; Giuseppe Fanelli; Marieke Klein; Martina Arenella; Nina Roth Mota; et al.. Shared genetic architecture between psychiatric and insulin-related traits in the general population.. DOI: 10.1016/j.nsa.2026.107017. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Manhattan plot of the gene-based analysis of the ADHD-IR latent factor.Gene-based Manhattan plot based on the input GWAS summary statistics of the multivariate GWAS of the ADHD-IR factor. The input SNPs were mapped to a total of 16,888 protein coding genes. The x-axis displays the positional location on the different chromosomes, and the y-axis displays the −log p-value of the gene-wide associations. The genome-wide significance threshold (red dashed line in the plot) was set at p = 0.05/16,888 = 2.961e-6 accounting for the number of genes tested.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/gr2.jpg?md5=c51d7c71c4a8c3297e756825d3db5c2b",
+            "articleURL": "https://doi.org/10.1016/j.nsa.2026.107017",
+            "asset": "assets/pmc13312545-c25f3037fe7bfaa1.jpg",
+            "sha256": "c25f3037fe7bfaa1af148b93d30ffdc0b2d4eafd3413f2d3df48fb9f46ec7b07",
+            "width": 764,
+            "height": 305,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Barbara Šakić; Izel Erdogan; Giuseppe Fanelli; Marieke Klein; Martina Arenella; Nina Roth Mota; et al.. Shared genetic architecture between psychiatric and insulin-related traits in the general population.. DOI: 10.1016/j.nsa.2026.107017. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "c25f3037fe7bfaa1af148b93d30ffdc0b2d4eafd3413f2d3df48fb9f46ec7b07",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Manhattan plot of gene-based analysis of the OCD/OCS-IR latent factor.Gene-based Manhattan plot based on the input GWAS summary statistics of the multivariate GWAS of the OCD/OCS-IR latent factor. The input SNPs were mapped to a total of 16,888 protein coding genes. The x-axis displays the positional location on the different chromosomes, and the y-axis displays the −log p-value of the gene-wide associations. The genome-wide significance threshold (red dashed line in the plot) was set at p = 0.05/16888 = 2.961e-6. accounting for the number of genes tested.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/gr3.jpg?md5=55d8f4fffacf84bd331ec8919d407ad2",
+            "articleURL": "https://doi.org/10.1016/j.nsa.2026.107017",
+            "asset": "assets/pmc13312545-0a60bf9484cd5889.jpg",
+            "sha256": "0a60bf9484cd5889ae706636b128f14b40066d7f6674a938a0e06611fb25a002",
+            "width": 764,
+            "height": 306,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Barbara Šakić; Izel Erdogan; Giuseppe Fanelli; Marieke Klein; Martina Arenella; Nina Roth Mota; et al.. Shared genetic architecture between psychiatric and insulin-related traits in the general population.. DOI: 10.1016/j.nsa.2026.107017. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "0a60bf9484cd5889ae706636b128f14b40066d7f6674a938a0e06611fb25a002",
+            "checkpointAssetReused": true
+          }
+        ],
+        "supplements": [
+          {
+            "id": "mmc1",
+            "label": "Multimedia component 1",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/mmc1.docx?md5=7d1db018ba7c61a963959788cc1f8ee2",
+            "license": "CC BY",
+            "sha256": "6284d927814885f8e444af59a775a7e12244c8bd16e1c1510e7c0d753853e57e",
+            "status": "downloaded_private",
+            "bytes": 3241629,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc2",
+            "label": "Multimedia component 2",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13312545.1/mmc2.xlsx?md5=23d5f8361a740944d082642fc2514bba",
+            "license": "CC BY",
+            "sha256": "f38ff0ce92614099cba3fdeae5f44116868387994e167d20da4d460dec9819f2",
+            "status": "downloaded_private",
+            "bytes": 24432,
+            "format": "xlsx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-11T00:46:40.977777+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+        "authorCredit": "Barbara Šakić; Izel Erdogan; Giuseppe Fanelli; Marieke Klein; Martina Arenella; Nina Roth Mota; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "3.0",
+        "jcr": "",
+        "cas": "",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-11T00:46:45Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-11T00:46:45Z",
+        "url": "https://openalex.org/W7164987539",
+        "cited_by_count": 4,
+        "fwci": 4.5824,
+        "citation_normalized_percentile": 0.92465297,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-11T00:46:45Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-11T00:46:45Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-12T00:46:45Z"
+        }
+      },
+      "selectionScore": {
+        "total": 23.623264849999998,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 4,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 4.62326485,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-11T00:47:41Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-e5ec20db136e2647",
+      "paper": "STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits.",
+      "doi": "10.1186/s13059-026-04342-1",
+      "journal": "Genome biology",
+      "date": "2026-12-08",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1186/s13059-026-04342-1",
+      "pmcid": "PMC13849623",
+      "pmid": "43155711",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1474-7596",
+      "eissn": "1474-760X",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-11",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "1c0f7f86f92928a63fc277c68a7a2171d62126d53d779080703cb1d2def47588"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/PMC13849623.1.xml?md5=86ab8f7bfb350bd5e37e8d08db3de76b",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Illustration of the approach and the STEAM framework. a Selected trait-tissue pairs, spatial datasets and gene sets included in the study. b Hematoxylin and Eosin (HE) stained mouse brain coronal tissue section (left) and clusters from SRT data (right). c Spatial distribution of number of genes (left) and unique molecular identifiers (UMIs) (right). d Null distribution of the median score for genetically implicated Alzheimer’s genes for cluster 3 in (b). e Median scores for ALZ cluster 3 in (b) in a sliding window of 50 genes, compared to null distribution ranges marked with dotted lines. ADHD = attention deficit hyperactivity disorder. AHD = anterior horn disorder. ALS = amyotrophic lateral sclerosis. ALZ = Alzheimer disease. ASD = autism spectrum disorder. AST = asthma. BIP = bipolar disorder. BRD = bronchial disease. CAD = coronary artery disease. CD = Crohn’s disease. CHD = congenital heart disease. CHOL = total cholesterol measurement. CIRR = cirrhosis of liver. CKD = chronic kidney disease. COPD = chronic obstructive pulmonary disease. EPI = epilepsy. IBD = inflammatory bowel disease. IKD = inherited kidney disorder. INS = insomnia. LD = liver disease. LDL = low-density lipoprotein cholesterol measurement. LID = large intestine disorder. LUD = lung disease. MDD = major depressive disorder. MI = myocardial infarction. MS = multiple sclerosis. NAFLD = non-alcoholic fatty liver disease. PAR = Parkinson’s disease. SCZ = schizophrenia. T1D = type 1 diabetes mellitus. T2D = type 2 diabetes mellitus. UC = ulcerative colitis",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_Fig1_HTML.webp?md5=0799b02c31209afff78584e1b0b84c4a",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04342-1",
+            "asset": "assets/pmc13849623-38c0c2de5a071abb.webp",
+            "sha256": "38c0c2de5a071abb37b062fdbc5fa2e03812c577f98fbe1907009c6683116209",
+            "width": 1417,
+            "height": 780,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Linda Kvastad; Aaron Kollotzek; Rasool Saghaleyni; Chih-Fan Chang; Tianze Cao; Tuuli Lappalainen. STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits.. DOI: 10.1186/s13059-026-04342-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "38c0c2de5a071abb37b062fdbc5fa2e03812c577f98fbe1907009c6683116209",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Summary of gene expression enrichments in tissue structures. a Enrichments across traits in all tissues for all genetically implicated genes, top-ranked genetically implicated genes, and drug target genes, visualized for each index sample in each tissue and all included developmental stages. b, c Enrichment nominal p-value distribution of trait-structure pairs, with the proportion of true positives measured as π1 statistics for (b) selected trait-tissue pairs for all genetically implicated genes and (c) selected trait-tissue pairs for drug targets. d, e Sharing of enrichment signal, with (d) enrichment p-value for drug target genes for trait-structure pairs that were significant for genetically implicated genes, (e) enrichment p-value for genetically implicated genes for trait-structure pairs that were significant for drug target genes for the same trait. Red dotted line = 0.05. f Proportions of significant structures per selected trait-tissue pair",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_Fig2_HTML.webp?md5=b13d2a44e1910f5b709ccce5e926156b",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04342-1",
+            "asset": "assets/pmc13849623-ff923bb1268aa64b.webp",
+            "sha256": "ff923bb1268aa64b088bf776e8c5c7f3939c4a6778373d6791d9ae69a79fbd8f",
+            "width": 1417,
+            "height": 1997,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Linda Kvastad; Aaron Kollotzek; Rasool Saghaleyni; Chih-Fan Chang; Tianze Cao; Tuuli Lappalainen. STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits.. DOI: 10.1186/s13059-026-04342-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "ff923bb1268aa64b088bf776e8c5c7f3939c4a6778373d6791d9ae69a79fbd8f",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Type 1 diabetes mellitus (T1D) enrichment in the pancreas during human development. a HE-stained pancreas sections for post-conceptual week (pcw) 15 (left), pcw 18 (middle) and pcw 20 (right). b Bonferroni-adjusted p-values for T1D using the top 130 genetically associated genes for the developmental time points. The red arrows show the location of exocrine and endocrine cells. c Expression of selected genes for the time points. d Spatial gene–gene correlation heatmap, including all top genes (top) and zoomed-in top left corner (10 genes) of each heatmap (bottom) for the time points",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_Fig3_HTML.webp?md5=a2e0c18f316ca15abf7dafc319fad4dc",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04342-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Linda Kvastad; Aaron Kollotzek; Rasool Saghaleyni; Chih-Fan Chang; Tianze Cao; Tuuli Lappalainen. STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits.. DOI: 10.1186/s13059-026-04342-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Spatial enrichments of brain related traits. a Mouse brain coronal tissue section with HE staining and annotation of selected regions (top left), and trait-specific Bonferroni adjusted permutation p-values for each spatial cluster, using top genetically associated genes for ALZ (top 70 genes), ADHD (top 200 genes), ASD (top 130 genes), BIP (top 80 genes) and SCZ (top 140 genes). b Spatial gene–gene correlation heatmap, including all top genes for each trait. c Spatial gene expression of selected genes from the heatmap in (b)",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_Fig4_HTML.webp?md5=f50ca9cd45c541462c170dc57e5265f4",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04342-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Linda Kvastad; Aaron Kollotzek; Rasool Saghaleyni; Chih-Fan Chang; Tianze Cao; Tuuli Lappalainen. STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits.. DOI: 10.1186/s13059-026-04342-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Single-cell contribution to spatial enrichments in the brain. a Cell type composition of the tissue structures of the index mouse coronal tissue section (Fig. 1b, Additional file 2: Fig. S1a), using the Allen Brain Atlas of the mouse cortex and hippocampus [48] scRNA-seq data. Enriched spatial structures are marked with a color legend, with (b) selected cell type proportions shown. Scale bar 1 mm. c, d Trait enrichment across cell types for top genetically associated genes among differentially expressed genes (c) for ALZ across subclasses in the mouse cortex and hippocampus [48] and (d) for SCZ across superclusters in the adult human brain [49]. The full list of mouse cell subclass abbreviations can be found in Additional file 8: Table S7; those shown in (b) are: VLMC = Vascular/leptomeningeal cells. Endo = Endothelial cells. Oligo = Oligodendrocytes. Pvalb = Pvalb positive cells. Micro-PVM = Microglia/perivascular macrophages. L2/3 IT CTX = Layer 2/3 intratelencephalic neurons in the isocortex. Human cell supercluster abbreviations; CA = Cornu Ammonis. MGE = Medial Ganglionic Eminence. CGE = Caudal Ganglionic Eminence. Grey dotted line, adj. p-value = 0.05",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_Fig5_HTML.webp?md5=e35e49d60079a850e4c3cbf2754f422f",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04342-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Linda Kvastad; Aaron Kollotzek; Rasool Saghaleyni; Chih-Fan Chang; Tianze Cao; Tuuli Lappalainen. STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits.. DOI: 10.1186/s13059-026-04342-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Spatial high-resolution enrichments of brain related traits. a Mouse brain coronal section with HE staining, annotation of selected regions, and trait-specific enrichment Bonferroni adjusted p-values for each spatial structure (resolution 16µm bins), using the following top genes (ALZ top 80, ADHD top 130, ASD top 130, BIP top 80 and SCZ top 170). b Cell type composition of the tissue structures in the mouse coronal high-resolution section, using the Allen Brain Atlas of the mouse cortex and hippocampus scRNA-seq data [48]. Top leading trait enrichments are marked with a color legend",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_Fig6_HTML.webp?md5=558e9b69996eb54a674366aacc4794ac",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04342-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Linda Kvastad; Aaron Kollotzek; Rasool Saghaleyni; Chih-Fan Chang; Tianze Cao; Tuuli Lappalainen. STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits.. DOI: 10.1186/s13059-026-04342-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Comparing STEAM with gsMap. STEAM (top row) and gsMap (middle row) enrichments for BIP in brain, liver and heart. The STEAM enrichments for human brain are based on the MetaSpot approach and mouse brain enrichments are the same as in Fig. 4a, replotted here for comparison with gsMap. STEAM (bottom row) enrichments for BIP using gsMap gene lists. Datasets: brain_human_151673, brain_mouse_10X, liver_human_JBO0018, and heart_human_ACH003",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_Fig7_HTML.webp?md5=9e774d1c52ec206f5ba64a27a01cb21c",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04342-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Linda Kvastad; Aaron Kollotzek; Rasool Saghaleyni; Chih-Fan Chang; Tianze Cao; Tuuli Lappalainen. STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits.. DOI: 10.1186/s13059-026-04342-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Spatial patterns of drug targets. Gene–gene spatial correlation heatmaps for the index mouse brain coronal tissue section, for genes genetically implicated in (a) ALZ and (b) BIP, with their drug target status indicated. Spatial gene expression of selected genes from the heatmaps are shown on the side",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_Fig8_HTML.webp?md5=aa87ae4d8b4ff81727b60609f89cb06b",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04342-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Linda Kvastad; Aaron Kollotzek; Rasool Saghaleyni; Chih-Fan Chang; Tianze Cao; Tuuli Lappalainen. STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits.. DOI: 10.1186/s13059-026-04342-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM1_ESM.xlsx?md5=c9ef207f1e9431d6bbe205b1b5824f9f",
+            "license": "CC BY",
+            "sha256": "13faf9376a1206eebbdb083fc6b2463c8008547ff12a927863d9e2e1e81e7979",
+            "status": "downloaded_private",
+            "bytes": 12454,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM2_ESM.pdf?md5=08d2812a8b36fc2fb0ef1ed0d4914961",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM3_ESM.xlsx?md5=47cfe849ed39f8ca02c4d3a66ee69da7",
+            "license": "CC BY",
+            "sha256": "f16160519e7ea88086bf2515061543daaf53814aa787a6c0b3be340f0c17dbe1",
+            "status": "downloaded_private",
+            "bytes": 817430,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM4_ESM.xlsx?md5=6f59db10d5e37e075692afbd11376022",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM5_ESM.xlsx?md5=fb4106183042edd46a4060f1bac19ceb",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM6_ESM.xlsx?md5=487aa6bea6b3d646bd979eac451d7b25",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM7_ESM.xlsx?md5=0e9ae99de9b61cf3b0f6e182b65948c5",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM8",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM8_ESM.xlsx?md5=27dd85d2ea5c219125e0c4a31ce97f39",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM9",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM9_ESM.xlsx?md5=df8a27b90eaf04ce5999d9493d9c3550",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM10",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM10_ESM.xlsx?md5=f0eb16338638c0ab69964431fb9cdafb",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM11",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM11_ESM.xlsx?md5=349ba486071437b5a5d62a8f46594b5d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM12",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM12_ESM.xlsx?md5=d8f499e9964238c113e3fce42a445b52",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM13",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849623.1/13059_2026_4342_MOESM13_ESM.pdf?md5=172454e82b562182aab1262916c6355d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-11T00:47:32.681256+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Linda Kvastad; Aaron Kollotzek; Rasool Saghaleyni; Chih-Fan Chang; Tianze Cao; Tuuli Lappalainen"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "9.2",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-11T00:47:37Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-11T00:47:37Z",
+        "url": "https://openalex.org/W4410059939",
+        "cited_by_count": 1,
+        "fwci": 0.9761,
+        "citation_normalized_percentile": 0.66806278,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-11T00:47:37Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-11T00:47:37Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-12T00:47:37Z"
+        }
+      },
+      "selectionScore": {
+        "total": 53.3403139,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 3.3403139,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-11T00:47:42Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -298114,6 +299514,30 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-109d60f09460aac9": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-e2610974bc36ad4b": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-065736b45adccb9e": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-e5ec20db136e2647": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -299732,7 +301156,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-10T04:49:28Z",
+  "generatedAt": "2026-12-11T00:47:43Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -299966,18 +301390,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-11T00:43:03Z",
-    "updatedAt": "2026-12-11T00:43:13Z",
+    "updatedAt": "2026-12-11T00:47:54Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 48,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 4,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
