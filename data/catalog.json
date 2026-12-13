@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-13",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -233975,6 +233975,2891 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-d1e52561a18c50bd",
+      "paper": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.",
+      "doi": "10.1038/s41588-026-02836-z",
+      "journal": "Nature genetics",
+      "date": "2026-12-02",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1038/s41588-026-02836-z",
+      "pmcid": "PMC13851979",
+      "pmid": "43126902",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1061-4036",
+      "eissn": "1546-1718",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-13",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "multiomics",
+          "epigenetic_profile",
+          "single_cell_profile"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "f8e089b3fe63e3c480c2a042ea27c94f55b96fcbbe98c0e32de929c6884af7d3"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/PMC13851979.1.xml?md5=7ae2cfc92b1a9d583b82b31bc01a12eb",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Single-cell multi-omics atlas of the human fetal and adult bone marrow.a, Schematic of study design. Multi-omics profiling (scRNA-seq, scVDJ-seq and scATAC-seq) from fetal and adult bone marrow and integrated with publicly available scRNA-seq datasets to define (1) B cell states; (2) antigen receptor repertoire; (3) comparison of fetal and adult B lymphopoiesis trajectories; (4) reconstruction of gene regulatory networks; (5) mapping of B cell and bone marrow niche interactions; and (6) development of protocols for in vitro B cell modeling. b, List of datasets analyzed, with donor and cell counts per dataset. c, Batch-corrected uniform manifold approximation and projection (UMAP) of the integrated bone marrow scRNA-seq data. d, Schematic illustration of the B cell differentiation process in fetal and adult bone marrow. ELPs and preProB cells are only defined in the fetal bone marrow. CLPs and preProB-like cells are only defined in the adult bone marrow. e, Batch-corrected UMAP embedding of the HS cell differentiation to B cells containing exclusively cells sequenced for this study, colored by cell type (left) and their origin (right). f, Dot plot showing log-transformed, min–max-normalized expression of marker genes for adult preProB-like cells. Populations highlighted in gray were included in the differential gene expression analysis between fetal and adult bone marrow (log(fold change) > 1, adjusted P < 0.05). g, Batch-corrected UMAP showing expression of CD34, CD19 and MME (CD10). h, Flow cytometric analysis of the preProB and preProB-like population, shown for one representative fetal and adult bone marrow donor. Representative gating strategy is shown in Extended Data Fig. 5c. i, Frequency of fetal preProB cells and adult preProB-like cells as a percentage of CD34+ cytoplasmic (cy)IgM− cells in fetal (n = 7) and adult (n = 7) bone marrow donors. Data were analyzed using a two-sided Mann–Whitney test and depicted as ***P = 0.0006. j, Median fluorescence intensity (MFI) for CD38, CD24 and PAX5 measured in indicated subpopulations of fetal and adult bone marrow. Data are shown as the mean of seven biological replicates; error bars, s.e.m. k, Box plot of the proportion of cells with productive or nonproductive heavy chain (IGH) and light chain (IGK or IGL). Orange color represents fetal samples; blue color represents adult samples. Each point represents one donor sample (n = 10–14). Boxes capture the first to third quartiles, and whiskers span a further 1.5× interquartile range on each side of the box. Statistical significance is defined using a generalized linear model, with P values calculated with a two-sided Wald test; differences are indicated by asterisks (*P < 0.05; **P < 0.01; ***P < 0.001). l, Box plot representing the inverse Simpson index for a group of early (largePreB and smallPreB) and late (immatureB and preNaiveB) B cell progenitors. Orange color represents fetal samples; blue color represents adult samples. Each point represents one donor sample (n = 8–10). Boxes capture the first to third quartiles, and whiskers span a further 1.5× interquartile range on each side of the box. Statistical significance is defined using a generalized linear model, with P values calculated with a two-sided Wald test. BM, bone marrow; yo, years old; MPP, multipotent progenitor; CMP, common myeloid progenitor; MEMP, megakaryocyte–erythorid–mast progenitor; GMP, granulocyte–monocyte progenitor; LMPP, lympho-myeloid primed progenitor; Eo, eosinophil; Baso, basophil; MK, megakaryocyte; MOP, myeloid progenitor; PDC, plasmacytoid dendritic cell; CDP, common dendritic cell; DC1, dendritic cell type 1; DC2, dendritic cell type 2; ILC3, innate lymphoid cell type 3; NK, natural killer; NKT, natural killer-T; T-DP, T cell double positive; Treg, regulatory T cell; EC/Endo, endothelial; MSC, mesenchymal stromal cell; VSMC, vascular smooth muscle cell; Pre, precursor; IGH, immunoglobulin heavy locus; IGK, immunoglobulin kappa locus; IGL, immunoglobulin lambda locus.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig1_HTML.webp?md5=ee61eca612c620547bbeb994da2b6b34",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "assets/pmc13851979-686691bc2ab3c92b.webp",
+            "sha256": "686691bc2ab3c92b877ceff2492868c08eecc71809be7db1e03f3b3bcec0e3b6",
+            "width": 1600,
+            "height": 2116,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "686691bc2ab3c92b877ceff2492868c08eecc71809be7db1e03f3b3bcec0e3b6",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Regulatory programs upregulated in fetal B lymphopoiesis.a, Heatmap showing TF activity (x axis) during fetal B lymphopoiesis (y axis), based on scRNA-seq and scATAC-seq co-modeling with SCENIC+. Cell color indicates TF expression, dot size reflects chromatin accessibility of TF eRegulon regions and dot transparency represents overall TF regulon activity. Cell types are ordered by B cell differentiation. TFs shown are upregulated and differentially active in comparisons between fetal and adult cell types. b, Smoothed spline curves showing log-transformed gene expression dynamics of key TFs upregulated in fetal B lymphopoiesis. c,d, Subset of the SCENIC+ inferred gene regulatory networks highlighting the regulatory relationships between the TFs shown in a and b (c) and the TFs that regulate the B cell recombination genes RAG1 and RAG2 (d), which are overexpressed in the fetal bone marrow. Connecting line thickness indicates the number (n) of target regions. e, Smoothed spline curves showing log-transformed expression dynamics of B cell recombination genes RAG1 and RAG2 upregulated in fetal B lymphopoiesis. f, Box plots showing the mean expression level per donor for genes upregulated in iB-ALL that meet two criteria: are upregulated in iB-ALL with KMT2A–MLLT1, KMT2A–MLLT2 and KMT2A–MLLT4 rearrangements compared to adult CLPs (log(fold change) > 1, adjusted P < 0.01); and are upregulated in fetal ELP compared to adult CLP (log(fold change) > 0, adjusted P < 0.05) (related to Supplementary Note 8). Each point represents one donor sample (n = 13 fetal bone marrow and n = 14 adult bone marrow, except for earlyProB fetal donors, n = 12). Boxes capture the first to third quartiles, and whiskers span a further 1.5× interquartile range on each side of the box. g, Subset of the SCENIC+ inferred gene regulatory network showing the targets of EBF1 and ZEB2 that are differentially expressed between iB-ALL with KMT2A–MLLT1, KMT2A–MLLT2 and KMT2A–MLLT4 rearrangement compared to adult bone marrow. h, Box plot showing the mean expression level per donor for genes upregulated in B-ALL involved in proliferation and B cell differentiation (selected according to the criteria described in f). Each point represents one donor sample (n = 13 fetal bone marrow and n = 14 adult bone marrow, except for earlyProB fetal donors, n = 12). Boxes capture the first to third quartiles and whiskers span a further 1.5× interquartile range on each side of the box. i, Smoothed spline curves showing the log-transformed expression of IL7R and ITGA4 in fetal B lymphopoiesis. j, Dot plot showing log-transformed, min–max-normalized expression of two ligands (IL7 and VCAM1) expressed in the stromal compartment of the fetal bone marrow, cognate ligands of IL7R and ITGA4; interactions identified with CellPhoneDB. ext, extended.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig2_HTML.webp?md5=015f9b45775fcbea0c2f107b2b7f88bd",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "assets/pmc13851979-b6bc026c1937d310.webp",
+            "sha256": "b6bc026c1937d310a0e45fa58d425e6be84b7fc0f33879452f140c9be9503302",
+            "width": 1600,
+            "height": 2233,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "b6bc026c1937d310a0e45fa58d425e6be84b7fc0f33879452f140c9be9503302",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Regulatory programs in adult B lymphopoiesis.a, Heatmap showing TF activity (x axis) during adult B lymphopoiesis (y axis), based on scRNA-seq and scATAC-seq co-modeling with SCENIC+. Cell color indicates TF expression, dot size reflects chromatin accessibility of TF eRegulon regions and dot transparency represents overall TF regulon activity. Cell types are ordered by B cell differentiation. TFs shown are upregulated and differentially active in comparisons between adult and fetal cell types. b, Smoothed spline curves showing DNTT log-transformed gene expression dynamics during fetal and adult B lymphopoiesis. c,d, Subsets of the SCENIC+ inferred gene regulatory network showing the TFs from a regulating DNTT, involved in B cell V(D)J recombination (c), and MME (CD10) (d). Connecting line thickness indicates the number (n) of target regions. e, Dot plot showing log-transformed, min–max-normalized expression of genes encoding cell–cell interaction molecules involved in B cell and plasma cell retention and function. Expression is shown across distinct B cell populations in adults (left) and stromal or endothelial cells (right). All ligands are upregulated in adult samples (log(fold change) > 0, adjusted P < 0.05). For visualization, adult adipo-MSC includes adipo-MSC and adipo-MSC-THY1 populations, whereas adult osteoblasts include preOsteoblast and osteoblast populations. Cell–cell interactions were identified with CellPhoneDB.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig3_HTML.webp?md5=f49260d24d8426c7bf5d730b0158f2a7",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Characterization of B cells differentiated from human iPS cells under feeder-based conditions.a, Schematic illustration of ‘Feeder human iPS cell–B cell protocol’ to produce human iPS cell-derived B cells under feeder conditions. b, Dot plot showing log-transformed, min–max-normalized expression of primitive and definitive HS cell markers in human iPS cell-derived endothelial (End.) and progenitor (Prog.) cells. c, UMAP embedding of human iPS cell-differentiated cells together with cultured fetal bone marrow cells and fetal and adult bone marrow. Colored by cell lineage (left) and experimental model (right; human iPS cell-differentiated, orange; cultured fetal bone marrow, dark gray; fetal and adult bone marrow, light gray). Total of 291,332 cells. d, Dot plot showing log-transformed, min–max-normalized expression of gene markers per cell type of human iPS cell-derived B cells (left). Bar plot showing the percentage of cells for each cell state at each time point of the experiment (right). e, Gene expression (log-normalized) of B cell-related markers and genes (CD34, PTPRC (CD45), CD19, MME (CD10), EBF1 and PAX5) across four B cell differentiation groups in fetal and adult bone marrow and human iPS cell-differentiated cells. Each point represents one cell. Lines indicate the mean expression for in vivo (light gray) and in vitro (orange) differentiation, and error bars represent 95% confidence intervals (CI) of the mean. Data are derived from n = 13 fetal and n = 14 adult donors for the in vivo group, and from n = 9 human iPS cell differentiation experiments for the in vitro group. f, Dot plot showing log-transformed, min–max-normalized expression of ligands (human orthologs) expressed by MS-5 stromal cells and receptors in human iPS cell–B cell-differentiated subpopulations. Arrows represent the ligand–receptor communications.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig4_HTML.webp?md5=67c91ca4ab756e151bbd7beabdd6b7dd",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Generation of human iPS cell-derived B cells under feeder-free conditions.a, Schematic illustration of ‘Feeder-free human iPS cell–B cell protocol’ to produce human iPS cell-derived B cells under feeder-free conditions. b, Flow cytometry plots for day 34 of culture showing a representative independent experiment. Numbers indicate the frequency of the population within the parent gate. Cells were sequentially gated on total cells, singlets, live cells and CD33− cells. c, Frequency of CD10+/CD19+ cells across days of culture as a percentage of CD33− cells. Data are shown for two biological replicates, technical replicates (n = 1–2). Each point represents one technical replicate. Cells were sequentially gated on total cells, singlets, live cells and CD33− cells. d, Intracellular staining of PAX5, cytoplasmatic (cy)CD79a and cytoplasmatic (cy)CD179a (VPREB1) at different days of culture. Negative control is shown in gray. e, UMAP embedding of human iPS cell-differentiated cells under feeder and feeder-free conditions together with cultured fetal bone marrow cells and fetal and adult bone marrow cells. Colored by cell lineage (top) and experimental model (bottom: human iPS cell-differentiated under feeder-free conditions, dark green; human iPS cell-differentiated under feeder conditions, orange; cultured fetal bone marrow, dark gray; fetal and adult bone marrow, light gray). Total of 291,742 cells. f, Dot plot showing log-transformed, min–max-normalized expression of B cell-related genes (left) and seven genes involved in the rearrangement of the BCR and Ig recombination (right) across early progenitors, ELP/CLP, proB cells (preProB, earlyProB and lateProB) and preB cells (largePreB and smallPreB) from merged fetal and adult bone marrow, and across human iPS cell-differentiated preB cells (largePreB and smallPreB) under feeder and feeder-free conditions. g, Percentage of preB cells with productive and nonproductive contigs at the Ig heavy chain (IGH), lambda (IGL) and kappa (IGK) loci, from a total of 7,093 cells in feeder conditions and 363 cells in feeder-free conditions. diff., differentiated.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig5_HTML.webp?md5=65e05c3ec6f81ec27da5f22143c86623",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Extended Data Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Single-cell RNA-sequencing datasets to build the integrated atlas of the human bone marrow.a, Gating strategies for the analysis of immune cells in fetal bone marrow: CD34+ enrichment (top) and CD19+ and CD10+ enrichment (bottom). b, Gating strategies for the analysis of immune cells in the adult bone marrow: enrichment of specific subpopulations (top), CD34+ enrichment (bottom left) and CD19+ and CD10+ enrichment (bottom right). c, Batch-corrected Uniform Manifold Approximation and Projection (UMAP) projections of scRNA-seq data coloured by cell lineage (left), cell source (middle) and cell cycle phase (right). d, Dot plot showing log-transformed, min-max normalised expression of gene markers per lineage. e, Bar plot showing the percentage of cells coming from the fetal and adult datasets. Cell types with fewer than 50 cells in either group were excluded. Fetal cells co-clustered with adult memoryB cells lacked expression of the markers characteristic of memoryB cells. HSC, hematopoietic stem cell; MPP, multipotent progenitor; CMP, common myeloid progenitor; MEMP, megakaryocyte-erythroid-mast progenitor; GMP, granulocyte-monocyte progenitor; LMPP, lympho-myeloid primed progenitor; ELP, early lymphoid progenitor; CLP, common lymphoid progenitor; Eo, eosinophil; Baso, basophil; MK, megakaryocyte; MOP, myeloid progenitor; PDC, plasmacytoid dendritic cell; CDP, common dendritic cell; DC1, dendritic cell type 1; DC2, dendritic cell type 2; ILC, innate lymphoid cell; ILC3, innate lymphoid cell type 3; NK, natural killer; NKT, natural killer-T; T-DP, T cell double positive; T-reg, regulatory T cell; EC/Endo, endothelial; MSC, mesenchymal stromal cell; VSMC, vascular smooth muscle cell; Pre, precursor.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig6_ESM.webp?md5=f26daacc8c39fc953adb4df8c4f4ade9",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Extended Data Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Cell population markers and chromatin accessibility annotation.a, Dot plot showing log-transformed, min-max normalised expression of gene markers per cell type. b, Batch-corrected Uniform Manifold Approximation and Projection (UMAP) projections of integrated human bone marrow highlighting fetal (orange), pediatric (green) and adult (blue) bone marrow datasets. c, Chromatin accessibility annotation of fetal (left) and adult (right) bone marrow subpopulations. Batch-corrected Uniform Manifold Approximation and Projection (UMAP) projections of scRNA-seq and scATAC-seq data coloured by cell lineage (left) and data modality (right). d, Chromatin accessibility annotation for fetal (left) and BM (right) B cell lineage. Batch-corrected UMAP projections of scRNA-seq and scATAC-seq data coloured by cell lineage (left) and data modality (right). BM, bone marrow; HSC, hematopoietic stem cell; MPP, multipotent progenitor; CMP, common myeloid progenitor; MEMP, megakaryocyte-erythorid-mast progenitor; GMP, granulocyte-monocyte progenitor; LMPP, lympho-myeloid primed progenitor; ELP, early lymphoid progenitor; CLP, common lymphoid progenitor; Eo, eosinophil; Baso, basophil; MK, megakaryocyte; MOP, myeloid progenitor; PDC, plasmacytoid dendritic cell; CDP, common dendritic cell; DC1, dendritic cell type 1; DC2, dendritic cell type 2; ILC3, innate lymphoid cell type 3; NK, natural killer; NKT, natural killer-T; T-DP, T cell double positive; T-reg, regulatory T cell; EC, endothelial; MSC, mesenchymal stromal cell; VSMC, vascular smooth muscle cell; Pre, precursor.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig7_ESM.webp?md5=451f160678dd77c6baed2140798d7b74",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Extended Data Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Flow cytometric characterisation of B cell differentiation in fetal and adult bone marrow.a, Gating strategies to identify early hematopoietic progenitors. Exemplary gating is shown for a fetal (top) and adult (bottom) bone marrow. Numbers indicate the frequency of population in the parent gate. b, Frequencies of early progenitors as percentage of CD34+ cells in fetal (n = 7) and adult (n = 6) bone marrow. Cells were sequentially gated on total cells, singlets and live cells. Data were analysed using two-sided multiple Mann-Whitney tests and corrected for multiple comparisons by Holm-Šidák correction and depicted as *P < 0.05 (P-value: HSC = 0.047, MEP = 0.032) c, Gating strategies to identify early B cell progenitors and mature B cell subsets. Exemplary gating is shown for a fetal (top) and adult (bottom) bone marrow. Numbers indicate the frequency of the population in the parent gate. d, Frequency of CD10+/CD19+ as percentage of CD33− cells in fetal (n = 7) and adult (n = 6) bone marrow. Cells were sequentially gated on total cells, singlets, live cells and CD33− cells. Data were analysed using two-sided multiple Mann-Whitney test and depicted as **P-value = 0.0023. e, Frequency of early B cell progenitors (left) and of mature B cell subsets (right) as percentage of CD10+/CD19+ cells in fetal (n = 7) and adult (n = 6) bone marrow. Cells were sequentially gated on total cells, singlets, live cells and CD33− cells. Data analysed using two-sided (multiple) Mann-Whitney tests and corrected for multiple comparisons by Holm-Šidák correction and depicted as *P < 0.05 (P-value: Immature=0.0058, all other populations: P = 0.0069). HSC, hematopoietic stem cell; MPP, multipotent progenitor; LMPP, lympho-myeloid primed progenitor; MLP, multi-lymphoid progenitor, CMP, common myeloid progenitor; GMP, granulocyte-monocyte progenitor; MEP, megakaryocyte-erythroid progenitor; CLP, common lymphoid progenitor; DN, double-negative; MZ, marginal zone; Mem, memory; ASC, antibody-secreting cells.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig8_ESM.webp?md5=e9e1ba041842f135ffda2e74701c3061",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Extended Data Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Single-cell RNA sequencing of B cell differentiation in fetal and adult bone marrow.a, Dot plot showing log-transformed, min-max normalised expression of gene markers per cell type of B cell lineage. b, Relative proportion of cells expressing MME (CD10) and CD19. c, Density plots of the distinct B cell populations along the pseudotime trajectory in fetal (left) and adult (right) bone marrow from the Vilarrasa-Blasi bone marrow dataset. d, Uniform Manifold Approximation and Projection (UMAP) visualisation of fetal (left) and adult (right) HSC to B cell differentiation. Trajectories reconstructed with Slingshot are overlaid on the embedding from the Vilarrasa-Blasi bone marrow dataset. e, UMAP visualisation of fetal (left) and adult (right) HSC to B cell differentiation. Trajectories reconstructed with PAGA are overlaid on the embedding across all studies. f, Density plots of the distinct B cell populations along the pseudotime trajectory in fetal (left) and adult (right) bone marrow across all studies. g, Batch-corrected UMAP embedding of the HSC differentiation to B cells containing exclusively cells sequenced for this study, highlighting preProB cells in fetal bone marrow and preProB-like cells in adult bone marrow. h, Dot plot showing log-transformed, min-max normalised expression of marker genes for adult preProB-like cells across HSC to late B cell differentiation. BM, bone marrow; HSC, hematopoietic stem cell; MPP, multipotent progenitor; CMP, common myeloid progenitor; LMPP, lympho-myeloid primed progenitor; ELP, early lymphoid progenitor; CLP, common lymphoid progenitor.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig9_ESM.webp?md5=86fd1794a178e945b99ff6fc6758ccdb",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig10",
+            "label": "Extended Data Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Characterisation of preProB-like cells and the B cell repertoire in fetal and adult populations.a, Percentage of cells in each cell cycle phase across the B cell lineage. b, Dot plot showing log-transformed, min-max normalised expression of marker genes for preProB-like cells, with data stratified to highlight pediatric bone marrow samples across all analysed bone marrow studies. Indicated number (n) of cells per cell state. c, Flow cytometry gating strategy for the identification of preProB-like cells in adult human bone marrow and preProB cells in fetal human bone marrow. d, Median Fluorescence Intensity (MFI) of the indicated markers in fetal (n = 7) and adult (n = 7) bone marrow subpopulations. e, Bar plot showing the percentage of cells with no contig or contig with specific constant region (IgA, IgD, IgG, IgM, IgM/IgD) per subpopulation. f, From left to right, box plots showing the number of N/P nucleotides in VD and DJ junctions (top) and complementarity determining region (CDR)3 junction length (bottom) of the heavy chain (IGH) (left) and light chain (IGK and IGL) (middle, right). Each point represents one donor sample (n = 10 fetal bone marrow and n = 14 adult bone marrow, except for smallPreB and immatureB cells, n = 13). Boxes capture the first to third quartiles and whiskers span a further 1.5X interquartile range on each side of the box. Statistical significance is defined using a generalised linear model, with P-values calculated via a two-sided Wald test and differences are indicated by asterisks (*P < 0.05; **P < 0.01; ***P < 0.001). g, Heatmap showing Morisita overlap index between samples. h, Box plot showing Morisita overlap index between samples compared within early B cell progenitors (large and small PreB) and late B cell progenitors (immatureB and preNaiveB). Each point represents the Morisita index from one pairwise donor comparison (fetal preB: 10 donors, n = 45; fetal immatureB/preNaiveB: 9 donors, n = 36; adult preB: 8 donors, n = 28; adult immatureB/preNaiveB: 10 donors, n = 45). Boxes capture the first to third quartiles and whiskers span a further 1.5X interquartile range on each side of the box. Statistical significance is defined using a generalised linear model, with P-values calculated via a two-sided Wald test and differences are indicated by asterisks (***P < 0.001; PreB=3.95×10−5 and ImmatureB/PreNaiveB=8.31×10−11). i, Bar plot showing the proportion of cells expressing distinct genes for IGHV, IGHD, IGKV, IGLV. Ordered by genomic position (from 5’ to 3’) and removed genes expressed less than 1% (for both fetal and adult bone marrow). FDR-adjusted P-values were calculated using the Benjamini–Hochberg method. Statistical significance is indicated by asterisks (*FDR < 0.05; **FDR < 0.01; ***FDR < 0.001). For IGHV and IGHD n = 10 fetal donors and n = 12 adult donors; for IGKV and IGLV n = 9 fetal donors and n = 12 adult donors. BM, bone marrow; FBM, fetal bone marrow; ABM, adult bone marrow; HSC, hematopoietic stem cell; MPP, multipotent progenitor; CMP, common myeloid progenitor; LMPP, lympho-myeloid primed progenitor; ELP, early lymphoid progenitor; CLP, common lymphoid progenitor; IGH, immunoglobulin heavy locus; IGK, immunoglobulin kappa locus; IGL, immunoglobulin lambda locus; IGHV, immunoglobulin heavy chain variable region; IGHD, immunoglobulin heavy chain diversity region; IGLV, immunoglobulin lambda light chain variable region; IGKL, immunoglobulin kappa light chain variable region.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig10_ESM.webp?md5=c3bc7c63323fdf0ce6f1938607ea9c26",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Extended Data Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Gene regulatory programs.a, Fetal activator regulons. b, Adult activator regulons. Transcription factors indicated by arrows: PAX5, TCF3 (E2A), FOXO1.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig11_ESM.webp?md5=c3367cc626b9b26a877d7b22b957f798",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Extended Data Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Gene regulatory programs differentially expressed in fetal bone marrow B cells.a, Dot plot showing log-transformed, min-max normalised expression of transcription factors differentially expressed and active in fetal B cells across both fetal and adult B cell populations. b, Box plot showing the mean gene expression level per donor for key B cell transcription factors, including IKZF2, TCF4, EBF1, LEF1 and ZEB2, across B cell differentiation in fetal and adult bone marrow donors. Each point represents one donor sample (n = 13, fetal bone marrow, except for earlyProB to preNaive B, n = 12; n = 14 adult bone marrow, except for smallPreB and immature B, n = 13). Boxes capture the first to third quartiles and whiskers span a further 1.5X interquartile range on each side of the box. c, Dot plot showing log-transformed, min-max normalised expression of marker transcription factors, with data stratified to highlight pediatric bone marrow samples across all analysed bone marrow studies. Indicated number (n) of cells per cell state. d, Heatmap showing enrichment z-scores for the top genes associated with each of the four selected hematological disease GWAS studies across B cell differentiation in fetal or adult bone marrow. For each GWAS study, the fifteen genes with the highest z-scores were selected, and the union of these eGRNs is shown. Rows represent genes and columns represent GWAS studies. Colour intensity indicates the enrichment z-score. e, Box plot showing the mean gene expression level per donor for enzymes and receptors involved in B cell development, including RAG1, RAG2, IL7R and ITGA4, across B cell differentiation in fetal and adult bone marrow donors. Each point represents one donor sample (n = 13 fetal bone marrow, except for earlyProB to preNaiveB, n = 12; n = 14 adult bone marrow, except for smallPreB and immature B, n = 13). Boxes capture the first to third quartiles and whiskers span a further 1.5X interquartile range on each side of the box. f, Dot plot showing log-transformed, min-max normalised expression of IL-7 target pathways in B cells. BM, bone marrow; HSC, hematopoietic stem cell; MPP, multipotent progenitor; CMP, common myeloid progenitor; LMPP, lympho-myeloid primed progenitor; ELP, early lymphoid progenitor; CLP, common lymphoid progenitor.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig12_ESM.webp?md5=bd204cabfc40301ded52c9088a2da4a7",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig13",
+            "label": "Extended Data Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Gene regulatory programs differentially expressed in adult bone marrow B cells.a, Smoothed spline curves showing gene expression dynamics of FOS and FOSB, which are upregulated during adult B lymphopoiesis. b, Subset of the SCENIC+ inferred gene regulatory network showing the regulatory relationships between FOS, FOSB, and the transcription factors shown in ‘Fig. 3a’. Connecting line thickness indicates the number (n) of target regions. c, Dot plot showing log-transformed, min-max normalised expression of transcription factors differentially expressed and active in adult B cells across both fetal and adult B cell populations. d, Box plots showing the mean gene expression level per donor for a key enzyme involved in B cell development, DNTT, across B cell differentiation in fetal and adult bone marrow donors. Each point represents one donor sample (n = 13 fetal bone marrow, except for earlyProB to preNaive B, n = 12; n = 14 adult bone marrow, except for smallPreB and immature B, n = 13). Boxes capture the first to third quartiles and whiskers span a further 1.5X interquartile range on each side of the box. e, Dot plot showing log-transformed, min-max normalised expression of genes encoding cell-cell interaction molecules involved in B and plasma cell retention and function across B cell differentiation in fetal and adult bone marrow. BM, bone marrow; HSC, hematopoietic stem cell; MPP, multipotent progenitor; CMP, common myeloid progenitor; LMPP, lympho-myeloid primed progenitor; ELP, early lymphoid progenitor; CLP, common lymphoid progenitor.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig13_ESM.webp?md5=d1be5667d588595f31c4b67e4855c17a",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig14",
+            "label": "Extended Data Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Feeder hiPSC-B cell differentiation.a, Batch-corrected Uniform Manifold Approximation and Projection (UMAP) embedding of the integrated hematopoiesis atlas and hiPSC-differentiated cells coloured by lineage (left) and specific differentiation protocols (right). b, Flow cytometry plots of iPSC11-derived cells using the Richardson protocol, showing the myeloid bias. Percentages correspond to the number of events in the gated population relative to the total number of events in the selected upstream population. c, Batch-corrected UMAP embedding of the integrated hematopoiesis atlas and hiPSC-differentiated highlighting hiPSC-derived progenitors and coloured by differentiation protocol. d, Cell culture images (day 8, 10X; day 22, 10X; and day 29, 10X and 20X). e, Flow cytometry plots and sorting gates for hiPSC-differentiation at day 29: hiPSC-differentiation (top) and peripheral blood mononuclear cell (PBMC) sample used as a gating control (bottom). Percentages correspond to the number of events in the gated population relative to the total number of events in the selected upstream population. S, indicates the sorted population or the gate used for sorting. f, Flow cytometry plots of cultured fetal bone marrow at day 29: cultured CD34+ fetal bone marrow cells (top) and cultured CD34+CD19− fetal bone marrow cells (bottom). Percentages correspond to the number of events in the gated population relative to the total number of events in the selected upstream population. S, indicates the sorted population or the gate used for sorting. g, Dot plot showing log-transformed, min-max normalised expression of markers shown in ‘Fig. 4d’. Indicated number (n) of cells per cell state. h, Dot plot showing log-transformed, min-max normalised expression of IL7R and CRLF2 (TSLPR) in fetal and adult bone marrow. HSC, hematopoietic stem cell; MPP, multipotent progenitor; LMPP, lympho-myeloid primed progenitor; ELP, early lymphoid progenitor; CLP, common lymphoid progenitor; Eo, eosinophil; Baso, basophil; ILC, innate lymphoid cell; NK, natural killer.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig14_ESM.webp?md5=b07860915818cbf4d93593704927b206",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig15",
+            "label": "Extended Data Fig. 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Feeder-free hiPSC-B cell differentiation.a, Sorted fetal bone marrow pre-B (CD19+CD10+IgM−) cells cultured for 21 days in either a feeder-free or feeder system. Representative flow cytometry plots are shown. Numbers indicate the frequency of populations within the parent gate. Cells were sequentially gated on total cells, singlets, live cells, CD45+CD29− cells and CD10+CD38+ cells. b, Frequency of immature B cells (CD19+IgM+) as percentage of CD10+CD38+ cells in feeder-free and feeder systems. Each dot represents biological replicate. Cells were sequentially gated on total cells, singlets, live cells, CD45+CD29− cells and CD10+CD38+ cells. c, Flow cytometry plots for days 27 and 41 of culture showing two independent experiments. Numbers indicate the frequency of populations within the parent gate. Cells were sequentially gated on total cells, singlets, live cells and CD33− cells. d, Dot plot showing log-transformed, min-max normalised expression of B cell-related genes (left) and seven genes involved in the rearrangement of the B cell receptor and immunoglobulin recombination (right) across early progenitors, ELP/CLP, proB cells (preProB, earlyProB and lateProB) and preB cells (largePreB and smallPreB) from fetal and adult bone marrow, and hiPSC-differentiated preB cells (largePreB and smallPreB) under feeder and feeder-free conditions. e, Box plots showing the mean gene expression level per donor for key genes involved in B cell development, including CD79A, VPREB1 and FOXO1, across B cell differentiation in fetal and adult bone marrow donors. Each point represents one donor sample (n = 13 fetal bone marrow, except for earlyProB to preNaive B, n = 12; n = 14 adult bone marrow, except for smallPreB and immature B, n = 13). Boxes capture the first to third quartiles and whiskers span a further 1.5X interquartile range on each side of the box. f, Dot plot showing log-transformed, min-max normalised expression of selected genes implicated in leukemia and immunodeficiency during fetal and adult bone marrow B cell differentiation and hiPSC-differentiation. BM, bone marrow; hiPSC, human induced pluripotent stem cell; diff., differentiated; ELP, early lymphoid progenitor; CLP, common lymphoid progenitor.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_Fig15_ESM.webp?md5=03e2f99929f932627891a4828addfeef",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02836-z",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.. DOI: 10.1038/s41588-026-02836-z. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_MOESM1_ESM.pdf?md5=0a57787a13c2cc11b805fce08c02d78d",
+            "license": "CC BY",
+            "sha256": "74fe1d8dcd88ef0503dabd18925482e4f89813932da61cb69cd8b1faa5f65ffa",
+            "status": "downloaded_private",
+            "bytes": 4378186,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 36,
+              "identityEvidence": "原文 DOI 出现在前3页"
+            }
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_MOESM2_ESM.pdf?md5=8851801590d2dfb07fe5d9cc30ac8855",
+            "license": "CC BY",
+            "sha256": "9ad2add49b283c7864df8c08157645e737fd834287c278533c631a5bf325bb23",
+            "status": "downloaded_private",
+            "bytes": 455138,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 4,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_MOESM3_ESM.xlsx?md5=641efffd73d5c8aa31c29eb820e96742",
+            "license": "CC BY",
+            "sha256": "439115a8d267a8dd53b03fa3e8d5466838d9de46f9ccb773eeda6af6844cc78d",
+            "status": "downloaded_private",
+            "bytes": 4305091,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13851979.1/41588_2026_2836_MOESM4_ESM.xlsx?md5=ab4ecd0a74798284f649e1ddc8c36b2a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-13T05:28:08.294265+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Roser Vilarrasa-Blasi; Seungjoon Kim; Jakov Korzhenevich; Franziska M. Schmidt; J. Patrick Pett; Batuhan Cakir; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "25.5",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-13T05:28:14Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-13T05:28:14Z",
+        "url": "https://openalex.org/W4414000922",
+        "cited_by_count": 4,
+        "fwci": 2.8428,
+        "citation_normalized_percentile": 0.88640868,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "differential",
+        "integration"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-13T05:28:14Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-13T05:28:14Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-14T05:28:14Z"
+        }
+      },
+      "selectionScore": {
+        "total": 66.4320434,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 4.4320433999999995,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-13T05:29:44Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-5ec159270f3788c5",
+      "paper": "S100A8/A9 Promotes Neutrophil Activation and Inflammation Exacerbating Aging-Associated Hepatic Ischemia-Reperfusion Injury.",
+      "doi": "10.1111/acel.70887",
+      "journal": "Aging cell",
+      "date": "2026-12-01",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1111/acel.70887",
+      "pmcid": "PMC13855660",
+      "pmid": "43167237",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1474-9718",
+      "eissn": "1474-9726",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-13",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "dcc53a46ca03dc6d716dfe69c830e4bdc39971003324f4e35136011dea41f243"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855660.1/PMC13855660.1.xml?md5=a3bf630bdc2f8fe72c09703488b4157e",
+        "figures": [
+          {
+            "id": "acel70887-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Aging mice exhibit aggravated liver injury and inflammatory responses after HIRI. (A) Schematic illustration of the murine partial warm HIRI model. (B) Serum ALT and AST levels in young and aging mice after HIRI. (C) Serum IL‐6, TNF‐α, and IL‐1β concentrations at 6 h after reperfusion. (D) Hepatic mRNA expression levels of Il6, Il1b, and Tnf. (E) Representative hematoxylin and eosin (H&E) staining images and corresponding Suzuki scores of liver tissues. (F) Gene set enrichment analysis (GSEA) of apoptosis and inflammatory response‐related gene sets in liver tissues from Aging HIRI versus Young HIRI mice. In GSEA plots, p values displayed as 0 indicate values below the reporting resolution, rather than exact zeros. (G) Volcano plot of differentially expressed genes (DEGs) between Aging HIRI and Young HIRI groups. (H) GO enrichment analysis of upregulated and downregulated DEGs. (I) KEGG pathway enrichment analysis of DEGs. (J) Heatmap of representative genes associated with inflammatory responses, apoptosis, and oxidative stress. Quantitative data are presented as mean ± SEM. Significance: *p < 0.05; **p < 0.01; ***p < 0.001; ****p < 0.0001; ns, not statistically significant. Scale bars are shown in the images.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855660.1/ACEL-25-e70887-g003.webp?md5=23f9f0cbfae69dea7c05fe173446dc05",
+            "articleURL": "https://doi.org/10.1111/acel.70887",
+            "asset": "assets/pmc13855660-0109f1374cb31e5e.webp",
+            "sha256": "0109f1374cb31e5ee780f6b03a9ee0346886efd8fbd02bcadc601e283dc1ff82",
+            "width": 1064,
+            "height": 1500,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Simeng Lei; Hanwen Yang; Bo Zhang; Yangkai Fu; Jiantao Kou; Dong Zhang; et al.. S100A8/A9 Promotes Neutrophil Activation and Inflammation Exacerbating Aging-Associated Hepatic Ischemia-Reperfusion Injury.. DOI: 10.1111/acel.70887. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "0109f1374cb31e5ee780f6b03a9ee0346886efd8fbd02bcadc601e283dc1ff82",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "acel70887-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "S100A8/A9 is markedly upregulated in aging HIRI and is closely associated with liver injury. (A) Venn diagram of differentially expressed genes related to oxidative stress, apoptosis, and immune response in liver tissue. (B) Liver S100a8 and S100a9 mRNA expression in young and aging mice. (C) Serum S100A8 and S100A9 protein levels in young and aging mice. (D) HIRI‐induced proportional changes in S100A8 and S100A9. (E) Correlation analysis between liver S100a8/a9 mRNA levels and serum ALT levels in mice. (F) Correlation analysis between serum S100A8/A9 protein levels and serum ALT levels in mice. Bar charts are presented as mean ± SEM. Significance indicators, *p < 0.05; **p < 0.01; ***p < 0.001; ****p < 0.0001; ns, no statistically significant difference.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855660.1/ACEL-25-e70887-g002.webp?md5=c6be78e731e3da1f8b18261dc36de2c9",
+            "articleURL": "https://doi.org/10.1111/acel.70887",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Simeng Lei; Hanwen Yang; Bo Zhang; Yangkai Fu; Jiantao Kou; Dong Zhang; et al.. S100A8/A9 Promotes Neutrophil Activation and Inflammation Exacerbating Aging-Associated Hepatic Ischemia-Reperfusion Injury.. DOI: 10.1111/acel.70887. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70887-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "S100A8/A9 is associated with neutrophil activation and amplifies proinflammatory responses in aging HIRI. (A) UMAP plot of the public liver single‐cell RNA‐seq dataset and feature plots of Tlr4 and Ager. (B) Heatmap showing representative marker genes and the distribution of Tlr4 and Ager across annotated cell clusters. (C) Representative flow cytometry plots and quantitative analysis of hepatic neutrophils, macrophages, and Kupffer cells in young and aging sham and HIRI mice, with relative proportion analysis shown for the HIRI groups only. Percentages in representative plots are relative to the parent gates, whereas quantified cell proportions are calculated among CD45+ hepatic immune cells. (D) Representative Ly6G immunohistochemistry images and quantification of Ly6G+ cells per field. (E) Correlation analysis between hepatic neutrophil proportions among CD45+ cells and serum S100A8 and S100A9 concentrations in HIRI mice. (F) In vitro test flowchart. The Control group consisted of unstimulated dHL‐60 cells following DMSO‐induced differentiation. (G) Quantification of apoptotic dHL‐60 cells by Annexin V flow cytometry. (H) mRNA expression levels of IL6, TNF, IL1B, and CXCL2. (I) Quantification of intracellular ROS production in dHL‐60 cells. (J) Relative MFI quantification of CD11b, IL‐6, TNF‐α, and ROS in primary bone marrow neutrophils from young and aging mice under Control, LPS, and LPS + rmS100A8/A9 stimulation conditions. Relative mRNA expression and ROS MFI in dHL‐60 cells were normalized to the corresponding Control group. Bar charts are presented as mean ± SEM. Significance indicators, *p < 0.05; **p < 0.01; ***p < 0.001; ****p < 0.0001; ns, no statistically significant difference. Scale bars are shown in the figure.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855660.1/ACEL-25-e70887-g005.webp?md5=1b2a8c2471bdcd1cf4134efcff3bb11f",
+            "articleURL": "https://doi.org/10.1111/acel.70887",
+            "asset": "assets/pmc13855660-3c0179e7401b3b65.webp",
+            "sha256": "3c0179e7401b3b65f7519250475f3ffafe00d1afa0930efb8c416fcb1b0572e6",
+            "width": 1064,
+            "height": 1505,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Simeng Lei; Hanwen Yang; Bo Zhang; Yangkai Fu; Jiantao Kou; Dong Zhang; et al.. S100A8/A9 Promotes Neutrophil Activation and Inflammation Exacerbating Aging-Associated Hepatic Ischemia-Reperfusion Injury.. DOI: 10.1111/acel.70887. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "3c0179e7401b3b65f7519250475f3ffafe00d1afa0930efb8c416fcb1b0572e6",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "acel70887-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "p38 MAPK signaling contributes to S100A8/A9‐enhanced inflammatory activation and ROS accumulation. (A) Venn diagram of genes upregulated or downregulated after LPS + rhS100A8/A9 stimulation and genes showing opposite expression changes after ABR treatment. (B) GO enrichment analysis of the overlapping upregulated genes. (C) KEGG enrichment analysis of the overlapping upregulated genes. (D) Heatmap of representative genes associated with inflammatory activation, oxidative stress, and cell survival/apoptosis. (E) Representative flow cytometry histograms and MFI quantification of p‐p38. (F) Representative flow cytometry histograms and mean fluorescence intensity (MFI) quantification of ROS. “Isotype” indicates a negative control without DCFH‐DA staining. (G) mRNA expression levels of IL6 and TNF. Bar charts are presented as mean ± SEM. SB, SB203580. Significance indicators, *p < 0.05; **p < 0.01; ***p < 0.001; ****p < 0.0001; ns, no statistically significant difference.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855660.1/ACEL-25-e70887-g001.webp?md5=b405688f7805cb050b64619de1b0fcf9",
+            "articleURL": "https://doi.org/10.1111/acel.70887",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Simeng Lei; Hanwen Yang; Bo Zhang; Yangkai Fu; Jiantao Kou; Dong Zhang; et al.. S100A8/A9 Promotes Neutrophil Activation and Inflammation Exacerbating Aging-Associated Hepatic Ischemia-Reperfusion Injury.. DOI: 10.1111/acel.70887. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70887-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "ABR alleviates liver injury in aging HIRI and attenuates inflammation, apoptosis‐ and oxidative stress‐related transcriptional signatures in liver tissue. (A) Schematic illustration of the in vivo ABR treatment protocol. (B) Serum ALT and AST levels. (C) Representative H&E staining images of liver tissues. (D) Suzuki scores and comparison of the HIRI/HIRI + ABR Suzuki score ratios between young and aging mice. (E) GSEA plots showing changes in apoptosis, inflammatory response, and TNFA signaling via NFKB gene sets in whole‐liver transcriptomes after ABR treatment. In GSEA plots, p values displayed as 0 indicate values below the reporting resolution, rather than exact zeros. (F) Volcano plot of differentially expressed genes in liver tissues from aging HIRI + ABR and aging HIRI mice. (G) GO enrichment analysis of differentially expressed genes between aging HIRI + ABR and aging HIRI groups (H) KEGG enrichment analysis of differentially expressed genes between aging HIRI + ABR and aging HIRI groups. (I) Heatmap of representative genes associated with cytokines, immune response, and apoptosis. Bar charts are presented as mean ± SEM. Significance indicators, *p < 0.05; **p < 0.01; ***p < 0.001; ns, no statistically significant difference. Scale bars are shown in the figure.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855660.1/ACEL-25-e70887-g004.webp?md5=7158670fe87335ef417882f17104211b",
+            "articleURL": "https://doi.org/10.1111/acel.70887",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Simeng Lei; Hanwen Yang; Bo Zhang; Yangkai Fu; Jiantao Kou; Dong Zhang; et al.. S100A8/A9 Promotes Neutrophil Activation and Inflammation Exacerbating Aging-Associated Hepatic Ischemia-Reperfusion Injury.. DOI: 10.1111/acel.70887. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70887-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "ABR attenuates inflammatory responses and remodels liver immune cell composition in aging HIRI. (A) Liver mRNA expression levels of Il6, Il1b, Tnf, S100a8, and S100a9 after ABR treatment in young and aging HIRI mice. (B) Representative flow cytometry plots of liver neutrophils, macrophages, Kupffer cells, CD3+ T cells, NK cells, and NKT cells. Percentages displayed in representative plots are relative to their respective parent gates. (C) Quantification of the proportions of liver neutrophils, macrophages, Kupffer cells, CD3+ T cells, NK cells, and NKT cells among CD45+ hepatic immune cells. (D) Quantification of the absolute numbers of immune cell subsets. (E) Representative flow cytometry plots and quantification of TNF‐α+ neutrophils. Bar charts are presented as mean ± SEM. Significance indicators: *p < 0.05; **p < 0.01; ***p < 0.001; ****p < 0.0001; ns, no statistically significant difference.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855660.1/ACEL-25-e70887-g007.webp?md5=1ef1f86ca525d46b72c9cb8e5d81355c",
+            "articleURL": "https://doi.org/10.1111/acel.70887",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Simeng Lei; Hanwen Yang; Bo Zhang; Yangkai Fu; Jiantao Kou; Dong Zhang; et al.. S100A8/A9 Promotes Neutrophil Activation and Inflammation Exacerbating Aging-Associated Hepatic Ischemia-Reperfusion Injury.. DOI: 10.1111/acel.70887. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "acel70887-supitem-0001",
+            "label": "Data S1: acel70887‐sup‐0001‐FigureS1‐S7‐TableS1.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855660.1/ACEL-25-e70887-s001.docx?md5=f15a8171bc0f1608920ac2b66bec743f",
+            "license": "CC BY",
+            "sha256": "7dd6c21c3bf6ff56bc0db75d4658b2313e9583991f8ec0347f8591ff164382cb",
+            "status": "downloaded_private",
+            "bytes": 5659950,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-13T05:28:33.624163+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Simeng Lei; Hanwen Yang; Bo Zhang; Yangkai Fu; Jiantao Kou; Dong Zhang; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "7.7",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-13T05:28:38Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-13T05:28:38Z",
+        "url": "https://openalex.org/W7250361791",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-13T05:28:38Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-13T05:28:38Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-14T05:28:38Z"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-13T05:29:46Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-4900279b78c77611",
+      "paper": "Cycling transcriptomic patterns in non-healing chronic diabetic foot ulcers: A prospective longitudinal study.",
+      "doi": "10.1371/journal.pmed.1005300",
+      "journal": "PLoS medicine",
+      "date": "2026-12-10",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1371/journal.pmed.1005300",
+      "pmcid": "PMC13854929",
+      "pmid": "43165490",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article",
+        "Observational Study"
+      ],
+      "issn": "1549-1277",
+      "eissn": "1549-1676",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-13",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "44839f564ec0c40368341a0a8db215624d9f82b2f3232ed985894953bb71e6f2"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC0",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/PMC13854929.1.xml?md5=7d0f21e60d5693989168b9db8c128797",
+        "figures": [
+          {
+            "id": "pmed.1005300.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Chronic wound gene expression analysis.A. Tissue samples from diabetic foot ulcer wounds were collected approximately weekly (with some skipped weeks) and analyzed via RNAseq; the clinical outcome at week 12 determined if the wounds were classified as either healed or non-healed. B. Several clusters of genes were identified based on correlated expression dynamics. C. Hypothesis of non-healing wound dynamics: chronic non-healing wounds pass through classical wound stages and oscillate between inflammation and proliferation. D. Examples of expression of two main gene clusters related to inflammation and proliferation in healing (top) and non-healing (bottom) wounds.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g001.webp?md5=2ba4d45e86e92a423adc1bac3748b6a6",
+            "articleURL": "https://doi.org/10.1371/journal.pmed.1005300",
+            "asset": "assets/pmc13854929-9b5390a758f639ba.webp",
+            "sha256": "9b5390a758f639ba4c136428923a1c37727b1293557756781ab15bf241254b7a",
+            "width": 1600,
+            "height": 1506,
+            "license": "CC0",
+            "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Ksenia Zlobina; Manasa Kesapragada; Hsin-Ya Yang; Mirabel Dafinone; Rawlings Lyle; Janmesh D. Patel; et al.. Cycling transcriptomic patterns in non-healing chronic diabetic foot ulcers: A prospective longitudinal study.. DOI: 10.1371/journal.pmed.1005300. Source: NLM PMC OA Cloud. License: CC0.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "9b5390a758f639ba4c136428923a1c37727b1293557756781ab15bf241254b7a",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pmed.1005300.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Cluster-to-cluster scatterplot.The axes represent \"mean cluster expression\" (see equations (1) and (2)) for the Proliferative Cluster (key gene KRT6B) and Inflammatory Cluster (key gene IL1B). Each point represents one sample from a healing or non-healing wound. The plane is divided into three regions (white, pink, and yellow), explained in the text.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g002.webp?md5=6657e7af3815b72df010e351737b622a",
+            "articleURL": "https://doi.org/10.1371/journal.pmed.1005300",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC0",
+            "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Ksenia Zlobina; Manasa Kesapragada; Hsin-Ya Yang; Mirabel Dafinone; Rawlings Lyle; Janmesh D. Patel; et al.. Cycling transcriptomic patterns in non-healing chronic diabetic foot ulcers: A prospective longitudinal study.. DOI: 10.1371/journal.pmed.1005300. Source: NLM PMC OA Cloud. License: CC0.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pmed.1005300.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Scheme of transitions between three states and probabilities of the transitions for healers and non-healers.Small number at the arrow denotes the probability of corresponding transition.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g003.webp?md5=50852a48fd5627d08f530af063cd99d2",
+            "articleURL": "https://doi.org/10.1371/journal.pmed.1005300",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC0",
+            "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Ksenia Zlobina; Manasa Kesapragada; Hsin-Ya Yang; Mirabel Dafinone; Rawlings Lyle; Janmesh D. Patel; et al.. Cycling transcriptomic patterns in non-healing chronic diabetic foot ulcers: A prospective longitudinal study.. DOI: 10.1371/journal.pmed.1005300. Source: NLM PMC OA Cloud. License: CC0.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pmed.1005300.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Scatterplots of cluster values with proliferation cluster-2.Each point represents one sample from either healer or non-healer. A. Proliferative cluster-2 vs. inflammation. B. Proliferative cluster 1 vs. proliferative cluster 2. Axes represent “mean cluster expression” (see equations (1) and (2)).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g004.webp?md5=90c0a60b35cb66ac71a3f6d607813186",
+            "articleURL": "https://doi.org/10.1371/journal.pmed.1005300",
+            "asset": "assets/pmc13854929-852f747443f92974.webp",
+            "sha256": "852f747443f929745a158b3500f5c64a343205928687672bedf7ca47e1b97bb3",
+            "width": 1600,
+            "height": 737,
+            "license": "CC0",
+            "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Ksenia Zlobina; Manasa Kesapragada; Hsin-Ya Yang; Mirabel Dafinone; Rawlings Lyle; Janmesh D. Patel; et al.. Cycling transcriptomic patterns in non-healing chronic diabetic foot ulcers: A prospective longitudinal study.. DOI: 10.1371/journal.pmed.1005300. Source: NLM PMC OA Cloud. License: CC0.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "852f747443f929745a158b3500f5c64a343205928687672bedf7ca47e1b97bb3",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pmed.1005300.g005",
+            "label": "Fig 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Sample selection for model validation with qPCR.A cluster-to-cluster scatterplot from Fig 2 is shown, with the samples selected for validation highlighted. The samples are grouped as follows: Group S1: Samples D429, D447, and D418—proliferative stage (yellow region). Group S2: Samples D413, D416, and D410—inflammation stage (white region). Group S3: Samples D351, D444, and D3525—impaired inflammation stage (pink region). Sample D431 is a “transitory” sample—although it belongs to the yellow region, it is located near the boundary with the white region.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g005.webp?md5=6343fde8197ce0ffaf8d8df8262befb9",
+            "articleURL": "https://doi.org/10.1371/journal.pmed.1005300",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC0",
+            "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Ksenia Zlobina; Manasa Kesapragada; Hsin-Ya Yang; Mirabel Dafinone; Rawlings Lyle; Janmesh D. Patel; et al.. Cycling transcriptomic patterns in non-healing chronic diabetic foot ulcers: A prospective longitudinal study.. DOI: 10.1371/journal.pmed.1005300. Source: NLM PMC OA Cloud. License: CC0.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pmed.1005300.g006",
+            "label": "Fig 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Validation with qPCR.Gene expression levels were estimated using RNAseq and qPCR for 10 samples assigned to different states along the healing trajectory. Samples from group S1 represent the proliferative stage, S2 corresponds to the inflammatory stage, and S3 represents the impaired inflammation stage. Sample D431 belongs to a transitional state—it is formally classified as proliferative but lies on the path between the inflammatory and proliferative stages.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g006.webp?md5=9d1a843e575ce78c4e57a60ef6521799",
+            "articleURL": "https://doi.org/10.1371/journal.pmed.1005300",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC0",
+            "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Ksenia Zlobina; Manasa Kesapragada; Hsin-Ya Yang; Mirabel Dafinone; Rawlings Lyle; Janmesh D. Patel; et al.. Cycling transcriptomic patterns in non-healing chronic diabetic foot ulcers: A prospective longitudinal study.. DOI: 10.1371/journal.pmed.1005300. Source: NLM PMC OA Cloud. License: CC0.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pmed.1005300.g007",
+            "label": "Fig 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Comparison of RNA-seq and qPCR results on planes.The axes represent the expression of genes representing each of the three clusters: IL1B from the inflammatory cluster, KRT6B from the proliferative cluster, and KRT10 from the proliferative-2 cluster. The top row displays RNA-seq results, with samples selected for qPCR validation highlighted with black circles and labeled. The bottom row shows qPCR results for the 10 validation samples. Expression levels are presented on logarithmic scales: RNA-seq uses a log2(1 + expression) scale, while qPCR uses a log(expression) scale.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g007.webp?md5=bf73378c11cdf8c5dd2e9019b3209443",
+            "articleURL": "https://doi.org/10.1371/journal.pmed.1005300",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC0",
+            "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Ksenia Zlobina; Manasa Kesapragada; Hsin-Ya Yang; Mirabel Dafinone; Rawlings Lyle; Janmesh D. Patel; et al.. Cycling transcriptomic patterns in non-healing chronic diabetic foot ulcers: A prospective longitudinal study.. DOI: 10.1371/journal.pmed.1005300. Source: NLM PMC OA Cloud. License: CC0.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pmed.1005300.s001",
+            "label": "S1 Checklist",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s001.pdf?md5=c050584f592b307001d1a413d8536bce",
+            "license": "CC0",
+            "sha256": "e2b5608361548641bb0ea81badcd05881a78b17822c309ec0f4d0757300c0854",
+            "status": "downloaded_private_identity_unconfirmed",
+            "bytes": 168091,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "identity_unconfirmed",
+              "page_count": 10,
+              "identityEvidence": "PDF 可解析；前3页未找到论文/补充材料身份标志，需人工核查"
+            }
+          },
+          {
+            "id": "pmed.1005300.s002",
+            "label": "S1 Appendix",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s002.docx?md5=9b2cdfb83ef8de4b36b8f803ae3299f5",
+            "license": "CC0",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "pmed.1005300.s003",
+            "label": "S1 Text",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s003.docx?md5=f6b5f5745a11a46e12c9996d83a2a16f",
+            "license": "CC0",
+            "sha256": "df6340d5ba8808ccf0967dc97038ad404580f68c44ea96186841dd3eeb08b67a",
+            "status": "downloaded_private",
+            "bytes": 29421,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s004",
+            "label": "S1 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s004.xlsx?md5=9b508049e100024fa7cb251b85717eaf",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s005",
+            "label": "S2 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s005.xlsx?md5=ca709dc5f132062ff3dc48b038a768b8",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s006",
+            "label": "S3 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s006.xlsx?md5=c1317b2c849344583fa366f7387a3bea",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s007",
+            "label": "S4 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s007.xlsx?md5=8e00c0ad867b95505bfeccc3ba41741f",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s008",
+            "label": "S5 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s008.xlsx?md5=26394d6d94ead63615b209aeaed49c7a",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s009",
+            "label": "S6 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s009.xlsx?md5=b3960724b7a91fdd146364bc1ddb0fee",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s010",
+            "label": "S7 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s010.xlsx?md5=4ef4dcf362ed4c5eb110010606efab8a",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s011",
+            "label": "S8 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s011.xlsx?md5=b33fbbca41c0c4a04f4d43c04bfd4dc1",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s012",
+            "label": "S9 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s012.xlsx?md5=c5ee574c6393b8037d64adfebc158972",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s013",
+            "label": "S10 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s013.xlsx?md5=b4799d0deba122c88e222d5d346f134a",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s014",
+            "label": "S11 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s014.xlsx?md5=832e27fb09f3325d99579d2477bdd96b",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s015",
+            "label": "S12 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s015.xlsx?md5=58e51284d662d1cf42de018ecfa5610f",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s016",
+            "label": "S13 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s016.xlsx?md5=6d7c7f165a0e432f1ef685e11018f1c7",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s017",
+            "label": "S14 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s017.xlsx?md5=d8e0b685b6688518d324c419f31be0a9",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s018",
+            "label": "S15 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s018.xlsx?md5=a554b695515b4c11313bc236ad132303",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s019",
+            "label": "S16 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s019.xlsx?md5=7a693bc759e1ef3f907c2d66bdb91775",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pmed.1005300.s020",
+            "label": "S17 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.s020.xlsx?md5=e1414ac8d793a0101606ea555b212d1f",
+            "license": "CC0",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/kspom/Chronic_Wound_Data_Processing"
+        ],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-13T05:29:12.802513+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/kspom/Chronic_Wound_Data_Processing",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/PMC13854929.1.xml?md5=7d0f21e60d5693989168b9db8c128797"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "authorCredit": "Ksenia Zlobina; Manasa Kesapragada; Hsin-Ya Yang; Mirabel Dafinone; Rawlings Lyle; Janmesh D. Patel; et al."
+      },
+      "repository": {
+        "status": "inspected",
+        "url": "https://github.com/kspom/Chronic_Wound_Data_Processing",
+        "commit": "bfa98273561079b12c6346a52912a70101d7690f",
+        "license": "MIT",
+        "scripts": [
+          {
+            "path": "R_DE_reanalysis/01_reconcile_samples.R",
+            "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/01_reconcile_samples.R",
+            "sha256": "41f99f151c8ae1c421ca8c7efba9122f54c2dc0a28b51e4231fe9507197fc86d",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "S4_Table_Chronic_Wound_Metadata.xlsx",
+                "reader": "read_excel",
+                "line": 8,
+                "status": "literal_path",
+                "format": "xlsx",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "healed",
+                "line": 9,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 8,
+                "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/01_reconcile_samples.R#L8"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "R_DE_reanalysis/02_import_originalT2G.R",
+            "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/02_import_originalT2G.R",
+            "sha256": "5c8004f18d39913f095dc224c2b64bbeb399d7a3b89640f3a9b64fd6e5ed29bc",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "converted_transcripts_to_genes.csv",
+                "reader": "read.csv",
+                "line": 13,
+                "status": "literal_path",
+                "format": "csv",
+                "readerOptions": {}
+              },
+              {
+                "path": "S4_Table_Chronic_Wound_Metadata.xlsx",
+                "reader": "read_excel",
+                "line": 21,
+                "status": "literal_path",
+                "format": "xlsx",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "ensembl_transcript_id",
+                "line": 15,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ensembl_gene_id",
+                "line": 16,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "healed",
+                "line": 22,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample",
+                "line": 31,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "counts",
+                "line": 51,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "abundance",
+                "line": 54,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "length",
+                "line": 55,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "external_gene_name",
+                "line": 76,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GENEID",
+                "line": 78,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 13,
+                "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/02_import_originalT2G.R#L13"
+              },
+              {
+                "type": "io_reference",
+                "line": 21,
+                "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/02_import_originalT2G.R#L21"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "R_DE_reanalysis/03_DE_three_schemes.R",
+            "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/03_DE_three_schemes.R",
+            "sha256": "3d776ccb5a0aeb84b345c4db6cd0601248e97a2ef137e1b11a7fc54e1fcedb66",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "counts",
+                "line": 18,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "abundance",
+                "line": 24,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "length",
+                "line": 25,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GENEID",
+                "line": 27,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "padj",
+                "line": 35,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "lfc",
+                "line": 35,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "log2FoldChange",
+                "line": 36,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "batch",
+                "line": 60,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "pb_id",
+                "line": 89,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "patient",
+                "line": 89,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 112,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "SYMBOL",
+                "line": 113,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "up",
+                "line": 129,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "dn",
+                "line": 130,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "R_DE_reanalysis/04_qc_depth.R",
+            "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/04_qc_depth.R",
+            "sha256": "d88c3389c592f7a07ac9489f88279a3724b81df79579f8bf47c04f3369ce2fc1",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "mapped_reads",
+                "line": 15,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "counts",
+                "line": 15,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "detected_genes",
+                "line": 16,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "batch",
+                "line": 50,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "outcome",
+                "line": 52,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "statistic",
+                "line": 54,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p.value",
+                "line": 54,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "R_DE_reanalysis/05_treatment_covariate.R",
+            "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/05_treatment_covariate.R",
+            "sha256": "36c29b6120ccf2711dc1f842a09a6d2640d22eed68d04c1ad58cca991fe9a12e",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "counts",
+                "line": 19,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "abundance",
+                "line": 22,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "length",
+                "line": 23,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GENEID",
+                "line": 25,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "padj",
+                "line": 32,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "lfc",
+                "line": 32,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "log2FoldChange",
+                "line": 33,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "pb_id",
+                "line": 56,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "patient",
+                "line": 56,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "batch",
+                "line": 56,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "treatment",
+                "line": 67,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 90,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "SYMBOL",
+                "line": 91,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "R_DE_reanalysis/06_sample_quality_figure.R",
+            "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/06_sample_quality_figure.R",
+            "sha256": "6542c578451336c124d4ea1ab5623985c4514010f44b4618b5ca3cc005e4dd63",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "S1_Table_Sample_Quality.xlsx",
+                "reader": "read_excel",
+                "line": 39,
+                "status": "literal_path",
+                "format": "xlsx",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "counts",
+                "line": 21,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "estimate",
+                "line": 52,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p.value",
+                "line": 52,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_genes_raw_k",
+                "line": 75,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_genes_raw",
+                "line": 75,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_genes_filt_k",
+                "line": 76,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_genes_filt",
+                "line": 76,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 39,
+                "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/06_sample_quality_figure.R#L39"
+              }
+            ],
+            "lineScope": "source file"
+          }
+        ],
+        "inputs": [
+          {
+            "name": "S4_Table_Chronic_Wound_Metadata.xlsx",
+            "path": "",
+            "reader": "read_excel",
+            "format": "xlsx",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "healed",
+                "line": 9,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/01_reconcile_samples.R",
+            "line": 8,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "converted_transcripts_to_genes.csv",
+            "path": "converted_transcripts_to_genes.csv",
+            "reader": "read.csv",
+            "format": "csv",
+            "status": "repository_file_found",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "ensembl_transcript_id",
+                "line": 15,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ensembl_gene_id",
+                "line": 16,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "healed",
+                "line": 22,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample",
+                "line": 31,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "counts",
+                "line": 51,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "abundance",
+                "line": 54,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "length",
+                "line": 55,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "external_gene_name",
+                "line": 76,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GENEID",
+                "line": 78,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/02_import_originalT2G.R",
+            "line": 13,
+            "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/converted_transcripts_to_genes.csv",
+            "readerOptions": {}
+          },
+          {
+            "name": "S4_Table_Chronic_Wound_Metadata.xlsx",
+            "path": "",
+            "reader": "read_excel",
+            "format": "xlsx",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "ensembl_transcript_id",
+                "line": 15,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ensembl_gene_id",
+                "line": 16,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "healed",
+                "line": 22,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample",
+                "line": 31,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "counts",
+                "line": 51,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "abundance",
+                "line": 54,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "length",
+                "line": 55,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "external_gene_name",
+                "line": 76,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GENEID",
+                "line": 78,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/02_import_originalT2G.R",
+            "line": 21,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "S1_Table_Sample_Quality.xlsx",
+            "path": "",
+            "reader": "read_excel",
+            "format": "xlsx",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "counts",
+                "line": 21,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "estimate",
+                "line": 52,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "p.value",
+                "line": 52,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_genes_raw_k",
+                "line": 75,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_genes_raw",
+                "line": 75,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_genes_filt_k",
+                "line": 76,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_genes_filt",
+                "line": 76,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/06_sample_quality_figure.R",
+            "line": 39,
+            "url": "",
+            "readerOptions": {}
+          }
+        ],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "9.9",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-13T05:29:21Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-13T05:29:21Z",
+        "url": "https://openalex.org/W7250276067",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "partial",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "inspected",
+          "metrics": "matched",
+          "ai": "generated"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-13T05:29:21Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-13T05:29:21Z",
+          "lastOutcome": "automatic_complete",
+          "nextAttemptAt": "2026-12-14T05:29:21Z"
+        }
+      },
+      "selectionScore": {
+        "total": 47,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 12,
+          "usability": 25,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-13T05:29:47Z",
+      "ai": {
+        "status": "generated",
+        "title_zh": "非愈合性慢性糖尿病足溃疡的转录组循环模式:一项前瞻性纵向研究",
+        "summary_zh": "该研究为前瞻性观察队列,对44例慢性糖尿病足溃疡患者进行每周伤口活检,12周时按是否完全上皮闭合分为愈合组(17例)与非愈合组(27例),批量RNA测序共获436份纵向样本,分两批、在两处设施用不同建库化学处理。研究以IL1B和KRT6B为锚定基因定义炎症与增殖共表达簇,用平均簇表达的阈值将样本划为炎症、增殖、损伤三种状态,并对两组分别拟合马尔可夫链状态转移模型。图注显示非愈合伤口在炎症与增殖间反复振荡,从炎症进入损伤态的概率在愈合组为0.00(95%CI [0.00,0.18]),非愈合组为0.16(95%CI [0.10,0.26])。作者提出愈合向非愈合的转变可能对应从正常愈合轨迹转向持续振荡动力学的假设,并称与数学模型中的Hopf分岔定性一致。",
+        "learning_points": [
+          "以IL1B和KRT6B为锚定基因构建炎症簇与增殖簇,并用平均簇表达的经验阈值划分三种伤口状态(Fig 2)。",
+          "Fig 1展示研究设计:约每周取样(部分周缺失)、12周临床结局分组,以及非愈合伤口在经典愈合阶段间振荡的假设示意。",
+          "Fig 3以状态转移示意图和箭头上的转移概率呈现愈合组与非愈合组马尔可夫链模型的差异。",
+          "Fig 4用增殖簇2与炎症、增殖簇1与增殖簇2的散点图展示样本分布,每点代表一个愈合或非愈合样本。",
+          "静态查看的R脚本显示读取S4_Table_Chronic_Wound_Metadata.xlsx元数据与converted_transcripts_to_genes.csv转录本-基因映射文件,可作为理解数据组织方式的线索(未运行)。"
+        ],
+        "limitations": [
+          "队列规模小、单中心,且43男1女,性别构成极不均衡。",
+          "对清创组织做批量RNA测序,缺乏细胞类型分辨率。",
+          "三种伤口状态由经验表达阈值定义,阈值选择的影响未知。",
+          "两批样本在不同设施用不同建库化学处理,批次效应处理方式在给定证据中未说明。",
+          "样本采集约每周一次但存在跳周,采样间隔不规律对状态转移估计的影响未知。",
+          "作者代码未执行,静态检查不构成复现验证,不能宣称结果已复现或与原文一致。",
+          "输入数据尺度、图号与代码的对应关系未明示,相关细节保持未知。",
+          "Hopf分岔一致性仅为定性表述,未提供定量验证证据。",
+          "期刊指标、许可等信息未在证据中给出,均属未知。",
+          "作者代码未运行；静态检查不等于图形复现或结果验证。"
+        ],
+        "evidence_ids": [
+          "publication",
+          "inspection-boundary",
+          "figure-0",
+          "figure-1",
+          "figure-2",
+          "figure-3",
+          "script-0",
+          "script-1",
+          "script-2",
+          "script-3"
+        ],
+        "review_required": true,
+        "author_code_executed": false,
+        "generated_at": "2026-12-13T05:29:51Z",
+        "model": "deepseek-flash",
+        "source_fingerprint": "e5359948646a0a760ca0f1ff61f1e3a0dbc2ae01fc962fefb73368d9c9148973",
+        "summary_fingerprint": "f76376b38858470ec97c701c3255cb99a1a5c8c4221a968e356e950676895585",
+        "ai_attempts": 1,
+        "max_ai_attempts": 3,
+        "retry_success_count": 0
+      }
+    },
+    {
+      "id": "doi-f0cf9b34f2f11299",
+      "doi": "10.1016/j.isci.2026.116136",
+      "paper": "Exercise order in school-based concurrent training for adolescents with obesity.",
+      "journal": "iScience",
+      "date": "2026-07-06",
+      "year": "2026",
+      "pmcid": "PMC13355818",
+      "pmid": "42436981",
+      "paperURL": "https://doi.org/10.1016/j.isci.2026.116136",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2589-0042",
+      "eissn": "2589-0042",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing"
+        ],
+        "topicMatches": [
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "3a8983a38191fea389ae89b059b88e138c7075d136d510375604c7d4352d8bf0"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/PMC13355818.1.xml?md5=be1971ed2c7b8d64e344a79ec2fbd141",
+        "figures": [
+          {
+            "id": "undfig1",
+            "label": "Unlabelled figure (JATS id: undfig1)",
+            "labelStatus": "unresolved",
+            "reference": null,
+            "caption": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/ga1.jpg?md5=2d5a0acfbc8f966a71423ff7a7e74e75",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.116136",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Yuhang Gao; Chunyan Dai; Jiahui Ke; Xiaodong Wang; Ti Zhang; Meng Cao; et al.. Exercise order in school-based concurrent training for adolescents with obesity.. DOI: 10.1016/j.isci.2026.116136. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig1",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Study design and timeline of the 12-week school-based exercise trialThe figure summarizes baseline assessment, randomization, the 12-week intervention period, post-intervention assessment, and the main outcome domains, including cardiorespiratory fitness, body composition, bone-related variables, functional fitness, and physiological measures.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/gr1.jpg?md5=2b43cd606959949a954b61aff5765740",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.116136",
+            "asset": "assets/pmc13355818-5f2054c91ebfcdba.jpg",
+            "sha256": "5f2054c91ebfcdba9df9a6a41b3f2a29acec02828e9c7e3e48a4f4da2f01451c",
+            "width": 726,
+            "height": 411,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Yuhang Gao; Chunyan Dai; Jiahui Ke; Xiaodong Wang; Ti Zhang; Meng Cao; et al.. Exercise order in school-based concurrent training for adolescents with obesity.. DOI: 10.1016/j.isci.2026.116136. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "5f2054c91ebfcdba9df9a6a41b3f2a29acec02828e9c7e3e48a4f4da2f01451c",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "fig2",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "CONSORT flow diagram of participant progress through the trialThe diagram shows participant screening, exclusion, randomization, allocation to the CON, CRS, and CSR groups, withdrawal during follow-up, and final inclusion in the analyses.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/gr2.jpg?md5=39a557febc78aa2fa227c3be68e76b10",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.116136",
+            "asset": "assets/pmc13355818-d884d9f317b4bf2a.jpg",
+            "sha256": "d884d9f317b4bf2a0cc5da587943cca5766ef8815051c971adf636415ef9bfa0",
+            "width": 748,
+            "height": 421,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Yuhang Gao; Chunyan Dai; Jiahui Ke; Xiaodong Wang; Ti Zhang; Meng Cao; et al.. Exercise order in school-based concurrent training for adolescents with obesity.. DOI: 10.1016/j.isci.2026.116136. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "d884d9f317b4bf2a0cc5da587943cca5766ef8815051c971adf636415ef9bfa0",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "fig3",
+            "label": "Figure 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Group differences in change scores for selected primary and secondary outcomesValues represent change from baseline to post-intervention. Error bars indicate 95% confidence intervals. CON, control group; CRS, bodyweight resistance exercise followed by repeated sprint exercise; CSR, repeated sprint exercise followed by bodyweight resistance exercise.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/gr3.jpg?md5=3afd0ec01849dcda08bffb9eba9044df",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.116136",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Yuhang Gao; Chunyan Dai; Jiahui Ke; Xiaodong Wang; Ti Zhang; Meng Cao; et al.. Exercise order in school-based concurrent training for adolescents with obesity.. DOI: 10.1016/j.isci.2026.116136. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "undfig2",
+            "label": "Unlabelled figure (JATS id: undfig2)",
+            "labelStatus": "unresolved",
+            "reference": null,
+            "caption": "Within-session exercise order in the CRS and CSR groupsThe CRS group performed bodyweight resistance exercise followed by repeated sprint exercise, whereas the CSR group performed repeated sprint exercise followed by bodyweight resistance exercise. Both groups completed the same exercise components, frequency, and overall session duration.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/fx1.jpg?md5=95bd56057851f6f29aa8b854620a1973",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.116136",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Yuhang Gao; Chunyan Dai; Jiahui Ke; Xiaodong Wang; Ti Zhang; Meng Cao; et al.. Exercise order in school-based concurrent training for adolescents with obesity.. DOI: 10.1016/j.isci.2026.116136. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "mmc1",
+            "label": "Document S1. Tables S1 and S2",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/mmc1.pdf?md5=0cb9665b4d33f54ee90bfddc08cac9ec",
+            "license": "CC BY",
+            "sha256": "4114919d0122e2ea4f14bf5e5d6c5a28441ff40ca0ed7790644be3b6c46ffdea",
+            "status": "downloaded_private",
+            "bytes": 105579,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 3,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "mmc2",
+            "label": "Document S2. CONSORT checklist",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/mmc2.pdf?md5=60f94f4e9c892e4d560e793a4ed5d6a9",
+            "license": "CC BY",
+            "sha256": "33132f02f94ad831a215e0275a8acf8e2aebf62b6a02b62e3987e803d6f25dc9",
+            "status": "downloaded_private_identity_unconfirmed",
+            "bytes": 747461,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "identity_unconfirmed",
+              "page_count": 2,
+              "identityEvidence": "PDF 可解析；前3页未找到论文/补充材料身份标志，需人工核查"
+            }
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-13T05:27:47.667619+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+        "authorCredit": "Yuhang Gao; Chunyan Dai; Jiahui Ke; Xiaodong Wang; Ti Zhang; Meng Cao; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "4.5",
+        "jcr": "Q1",
+        "cas": "综合性期刊2区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-13T05:27:52Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-13T05:27:52Z",
+        "url": "https://openalex.org/W7167505117",
+        "cited_by_count": 1,
+        "fwci": 3.0012,
+        "citation_normalized_percentile": 0.82982617,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-13T05:27:52Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-13T05:27:52Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-14T05:27:52Z"
+        }
+      },
+      "selectionScore": {
+        "total": 19.14913085,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 0,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 4.149130850000001,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-13T05:29:52Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-8d24b2758123b51e",
+      "paper": "GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.",
+      "doi": "10.7554/elife.110437",
+      "journal": "eLife",
+      "date": "2026-12-11",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.7554/elife.110437",
+      "pmcid": "PMC13862447",
+      "pmid": "43170263",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2050-084X",
+      "eissn": "2050-084X",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-13",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "938eaa4686f34e0af98907b2bc516870cda68575dd0e3aa9cd314a8d4dfa3609"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/PMC13862447.1.xml?md5=37db5951d7534f24530e559a3cd93f8d",
+        "figures": [
+          {
+            "id": "fig1",
+            "label": "Figure 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Elevated and localized granulocyte–macrophage colony-stimulating factor (GM-CSF) expression in inflamed Crohn’s disease ileums with stable M-CSF and G-CSF levels.(A) Ileal Crohn’s disease tissue sections (inflamed and uninvolved regions) were profiled using 10X Xenium. Transcript density maps for M-CSF, GM-CSF, and G-CSF are color-coded: yellow (high), purple (intermediate), and black (none). Scale bar, 2000 µm. (B) Bar graph quantifying the percentage of cells expressing each CSF per Xenium slide from 10 patients (10 inflamed and 10 uninvolved slides). (C) Bar graph compares CSF expressions between inflamed and uninvolved regions (N=10, **p<0.01). (D) Heat map of CSF expression per cell cluster (yellow: high, green: medium, purple/black: low/none). (E) Images of CSF with markers: TPSAB1 (mast cells), IL7R (T/ILC), and CD34 (endothelial cells). Scale bar, 20 μm. (F) Bar graphs of ligand–receptor interactions in inflamed vs. uninvolved ileal sections. The significant Spot to N spot sample ratio was calculated as the number of ligand–receptor interactions in the same grid (Spot) relative to the total spots in the full mucosa area (10 uninvolved slides and 8 inflamed slides). **p<0.01. Figure 1—source data 1.Cell-type-specific expression frequencies of colony-stimulating factors (CSFs) in Crohn’s disease ileal tissue.The tables display the percentage of cells expressing M-CSF (CSF1), G-CSF (CSF3), and GM-CSF (CSF2) in each annotated cell cluster. Four pairs of inflamed and uninvolved ileal resection tissues were analyzed.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig1.webp?md5=5aec24ac5abe837e1b4d4737c11ac83d",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "assets/pmc13862447-4fe4c7d02735b43b.webp",
+            "sha256": "4fe4c7d02735b43b6a5750d3e3e755906e9fd0ed88ff52cfa80fc07645fdc4c6",
+            "width": 1600,
+            "height": 2660,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "4fe4c7d02735b43b6a5750d3e3e755906e9fd0ed88ff52cfa80fc07645fdc4c6",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "fig1s1",
+            "label": "Figure 1—figure supplement 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "supplementary",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Validation of colony-stimulating factor (CSF) source and target cells using published single-cell RNA sequencing data from Martin et al.(A) Source cells expressing M-CSF (left), GM-CSF (middle), and G-CSF (right) in ex vivo inflamed versus uninvolved Crohn’s disease (CD) ileum. (B) Target cells expressing CSF2RA (left) and CSF2RB (right). (C) Representative Xenium spatial transcriptomic images showing the localization of CSF ligands and receptors in paired uninvolved and inflamed CD ileal tissue. Top panels: CSF1 (green), CSF2/GM-CSF (red), and CSF3 (yellow) transcript distribution. Bottom panels: CSF1R (green), CSF2RA (red), and CSF2RB (orange) transcript distribution. Scale bar, 500 μm.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig1-figsupp1.webp?md5=c351ced39c5cf442928b0ebed16cf768",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig2",
+            "label": "Figure 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Human granulocyte–macrophage colony-stimulating factor (GM-CSF) prevents injury in zebrafish dextran sodium sulfate (DSS) model of intestinal injury through Csf2rb signaling.(A) Diagram of strategies on zebrafish treatments and data collections. (B) Bar graph of intestinal length relative to total body length for WT (blue, N=12–19/condition) and csf2rb-/- (yellow, N=10–19/condition) larval zebrafish treated with DSS and GM-CSF. *p<0.05; **p<0.01. (C) Bar graph of neutral red staining in the zebrafish intestine relative to genotype-matched controls for WT (blue, N=28–70/condition) and csf2rb-/- (yellow, N=25–68/condition) larval zebrafish treated with DSS and GM-CSF. ****p<0.0001. (D) Quantification of RNA foci of RNAscope images for the proinflammatory cytokines tnfα, il1b, and osm in larval zebrafish intestines treated with DSS and human GM-CSF (N=5, six images per larval gut). **p<0.01; ****p<0.0001. (E) RNAscope detection of csf2rb transcripts (green) in Tg(mpeg1:mCherry) larval zebrafish, in which macrophages are labeled with mCherry (red). Representative csf2rb-positive mpeg1:mCherry-positive macrophages in the retina, intestine, and midbody are highlighted by arrows and magnified in the boxed insets. Additional csf2rb-positive cells lacking mpeg1:mCherry signal are also present, indicating that csf2rb expression is not restricted to macrophages. Scale bar, 100 µm. (F) Immunostaining of phospho-STAT5 (red) and nuclei (blue, DAPI) with wildtype larval zebrafish treated with DSS and GM-CSF. Scale bar: 50 µm. Quantification of relative intensity of phospho-STAT5 per larval zebrafish gut. N=10 per treatment conditions. **p<0.01; ***p<0.001; ****p<0.0001. Created in BioRender.com.Chuang, L. (2026).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig2.webp?md5=fdc732a416baa32657bc67918edd9351",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig2s1",
+            "label": "Figure 2—figure supplement 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "supplementary",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Knockout of zebrafish csf2rb using CRISPR-CAS9.(A) Images of embryos with fluorescently-labeled trans-activating CRISPR RNA. Scale bar: 500 µm. (B) Human CAS9 protein and fluorescent-labeled gRNA (Atto488 tracrRNA) were co-microinjected into one-cell zebrafish embryos (N=600). The genomic DNA of atto488 tracrRNA positive embryos were collected for T7E1 assay to confirm CAS9 cutting. The F0 mosaics were incrossed for transmitting germline mutations. F1 were genotyped and the heterozygous mutants were incrossed for homozygous mutant carriers. The mutation was identified as a single-nucleotide (G) insertion in exon three and leads to a frameshift and early termination of Csf2rb. Created in BioRender.com Morrison, J. (2026). Figure 2—figure supplement 1—source data 1.Original uncropped gel image for validation of CRISPR/Cas9-mediated csf2rb mutagenesis in zebrafish.ZIP archive containing the full, unannotated gel image from the T7 endonuclease I (T7E1) assay used to evaluate CRISPR/Cas9-mediated mutagenesis of csf2rb in zebrafish embryos. The image includes the molecular weight ladder and all sample lanes. Figure 2—figure supplement 1—source data 2.Annotated uncropped gel image of CRISPR/Cas9-mediated csf2rb mutagenesis.ZIP archive containing the full T7E1 digestion gel shown in Figure 2—figure supplement 1B, with labeled WT controls, csf2rb crRNA-injected samples, digestion conditions (+/−), and molecular weight markers. The red rectangle highlights the relevant DNA bands.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig2-figsupp1.webp?md5=f0142df1d6663d3b666dd7a7d33abf3d",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig2s2",
+            "label": "Figure 2—figure supplement 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "supplementary",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "RNAscope analysis of inflammatory cytokine expression and negative controls in zebrafish intestinal tissue.(A) Representative RNAscope in situ hybridization images showing expression of rorc, tnfa, il1b, and osm in wild-type and csf2rb−/− zebrafish intestines. No-probe negative controls for tbx21, rorc, tnfa, il1b, and osm are also shown. Scale bar, 50 µm. (B) Representative no-probe negative-control image for csf2rb RNAscope in situ hybridization. Scale bar, 50 µm.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig2-figsupp2.webp?md5=5119eabf743b89e2c49ad4a1f941454f",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig3",
+            "label": "Figure 3.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Single-cell transcriptomic profiling reveals conserved innate lymphoid cells (ILCs) and marker signatures in the larval zebrafish intestine.(A) Diagram of strategies on isolation and single-cell analysis of ILCs (N=200 larval guts/condition). (B) Uniform Manifold Approximation and Projection (UMAP) of lck-positive ILCs from larval zebrafish intestine. (C) Dot plot generated from the scRNA-seq dataset of FACS-isolated intestinal lck:GFP+lymphocytes from larval zebrafish, showing expression of conserved ILC3 markers (rorc and il23r), previously reported zebrafish ILC markers (il7r, nitr4a, nitr5, nitr9, and ccl20a.3), and the proliferation marker mki67 across the identified ILC clusters. (D) Top differentially expressed genes for zebrafish proliferative ILCs (top bar, green), ILC1s (top bar, blue), and ILC3s (top bar, orange) in no treatment control (bottom bar, red), granulocyte–macrophage colony-stimulating factor (GM-CSF) (bottom bar, blue), dextran sodium sulfate (DSS) (bottom bar, yellow), and DSS GM-CSF cotreatment (bottom bar, green). The yellow rectangle highlights the induction of putative ILC1 gene module by DSS treatment in proliferative ILCs and ILC3s, while the green rectangle indicates the reversal of the putative ILC1 gene module upon cotreatment with human GM-CSF. (E) Heatmap of conserved ILC1 (top panel) and ILC3 (bottom panel) marker genes in zebrafish intestine, human ileum, and human rectum. (F) Venn diagram of conserved transcriptional regulators predicted by Ingenuity Pathway Analysis (IPA) for ILC1s (top panel) and ILC3s (bottom panel) across human ileum and rectum, and larval zebrafish intestine. Created in BioRender.com Morrison, J. (2026).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig3.webp?md5=24e15d4082540c6db95d7ef187efc513",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig4",
+            "label": "Figure 4.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Granulocyte–macrophage colony-stimulating factor (GM-CSF) represses ILC1 activity and boosts the tissue repair function of ILC3s in intestinal inflammation.(A) Zebrafish ILC proportions from scRNA-seq dataset. (B) RNAscope images showing TBX21 probe staining in WT and csf2rb-/- zebrafish intestines treated with dextran sodium sulfate (DSS) and GM-CSF. Scale bar, 50 µm. (C) Quantification of RNA foci for ILC markers tbx21 (ILC1) and rorc (ILC3) (N=5 zebrafish, six images per gut). *p<0.05; **p<0.01; ****p<0.0001. (D) Expression of the putative ILC1-like transcriptional module in proliferative ILCs, putative ILC3-like cells, and putative ILC1-like cells under control, GM-CSF, DSS, and DSS+GM-CSF conditions (red: control, blue: GM-CSF, yellow: DSS, green: DSS+GM-CSF). Module scores were calculated using differentially expressed genes enriched in the putative ILC1-like cluster identified in the zebrafish scRNA-seq dataset (Figure 3D). ****p<0.0001; *p<0.05. (E) RNAscope images with il22 probe staining of zebrafish intestines treated with DSS and GM-CSF. Scale bar: 100 µm. (F) Quantification of il22 RNA foci (N=6–7, one image per gut). ***p<0.001. (G) RNAscope images with ifng1-1 probe staining of zebrafish intestines treated with DSS and GM-CSF. Scale bar, 100 µm. (H) Quantification of ifng1-1 RNA foci (N=6–7, one image per gut). **p<0.01; *p<0.05. ILC, innate lymphoid cell.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig4.webp?md5=223f70d7a74c0fde1b4bc369f4d5a49e",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "assets/pmc13862447-4425a31693500e21.webp",
+            "sha256": "4425a31693500e21ed71f7f5e866d199521e29d0a4851d630cffe9f05161ba24",
+            "width": 1600,
+            "height": 2265,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "4425a31693500e21ed71f7f5e866d199521e29d0a4851d630cffe9f05161ba24",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "fig4s1",
+            "label": "Figure 4—figure supplement 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "supplementary",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Intestinal il7r expression and RNAscope negative controls.(A) Quantification of il7r RNA foci in zebrafish intestinal tissue. (B) Representative no-probe negative-control image for il7r, il22, and ifng1.1. Scale bar, 50 µm.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig4-figsupp1.webp?md5=cb82e0cfabe9fa18f1121a3cfa23c5a0",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig5",
+            "label": "Figure 5.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Plasticity of intestinal innate lymphoid cells (ILCs).(A) Unspliced (red) to spliced transcript (blue) ratio of intestinal ILC and enterocytes in control (top left panel), granulocyte–macrophage colony-stimulating factor (GM-CSF) (bottom-left panel), dextran sodium sulfate (DSS) (top-right panel), and DSS with GM-CSF co-treated (bottom right panel) larval zebrafish determined by single-cell velocity analysis. (B) Unspliced to spliced transcript ratios of proliferative ILC marker gene, hmgn2 in control (top row, blue punctation), GM-CSF (second row, purple punctation), DSS (third row, red punctation), and DSS with GM-CSF co-treated (bottom row, pink punctation) larval zebrafish (N=15/data point). (C) Proportion of unspliced relative to spliced transcripts for the indicated gene module. The y-axis provides the quantitative measure of unspliced transcript abundance, while the color scale visualizes the corresponding transcriptional state, with higher relative levels of unspliced transcripts indicating a more transcriptionally active state. *p<0.05. (D) Quantification of relative ILC1 and ILC3 cell proportion in inflamed and uninvolved mucosa of human ileal tissue. *p<0.05. Figure 5—source data 1.Raw spliced and unspliced transcript counts and corresponding ratios for selected proliferative innate lymphoid cell (ILC) marker genes.Excel file containing raw spliced and unspliced transcript counts and corresponding ratios for selected proliferative ILC marker genes across control, GM-CSF, DSS, and DSS+GM-CSF treatment conditions in zebrafish.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig5.webp?md5=59a91701270e0f4fad3f7b908e84f564",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig5s1",
+            "label": "Figure 5—figure supplement 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "supplementary",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Spatial identification of intestinal ILC1 and ILC3 populations in Crohn’s disease tissue.(A) Representative Xenium spatial transcriptomic image showing ILC1s (IL7R+KLRB1+TBX21+) and ILC3s (IL7R+KLRB1+RORC+), distinguished from T cells and NK cells based on their annotated cellular identities and marker expression.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig5-figsupp1.webp?md5=30e9bdf4c71a39dab76f142eb1413fad",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig6",
+            "label": "Figure 6.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Spatial activation of phospho-STAT5 signaling pathway surrounding proinflammatory macrophage aggregates.(A) H&E image of inflamed CD section with non-ulcerated mucosa (white), ulcer exudate (pink), and granulation (yellow). Scale bar, 200 μm. (B) Xenium images of inflamed CD section with non-ulcerated mucosa (white), ulcer exudate (pink), and granulation tissue (yellow). Green cells represent the epithelial compartment and are distinct from the CD14-positive macrophage aggregates within the ulcer exudate. Scale bar, 500 μm. (C–E) Quantification of ulcerative epithelial disruptions identified by loss or disruption of the epithelial barrier in pathologist-classified inflamed and uninvolved tissue sections. Ulcer numbers, macrophage adjacency, and macrophage density quantifications. *p<0.05; ****p<0.0001. N=4 patients with paired inflamed and uninvolved sections. (F) Granulocyte–macrophage colony-stimulating factor (GM-CSF) and cytokine (IL1B, TNF, OSM) density map. Scale bar, 5000 μm. (G) Expression map of GM-CSF (red), IL1B (light blue), OSM (yellow), and TNF (green) showing IL1B and OSM enrichment in macrophage aggregates at ulcer exudate. Scale bar, 250 μm. (H) Bar graphs of cytokine and CD14 transcript density in non-ulcered mucosa, ulcer exudate, and granulation tissue. *p<0.05. N=4 patients with paired inflamed and uninvolved sections. (I) Schematic of M-CSF, GM-CSF, and G-CSF signaling through pERK, pSTAT5, pSTAT3/pERK, respectively. (J) Bar graph showing the Pearson correlation coefficient from averaging five macrophage aggregate regions per inflamed ileal section. (K) Representative images of inflamed ileal tissue with co-immunostaining for DAPI, CD14, GM-CSF, p-STAT5, p-STAT3, and p-ERK1/2 (top panel). Scale bar, 5000 μm. Zoomed-in regions of macrophage aggregates show DAPI, CD14, GM-CSF, p-STAT5, p-STAT3, and p-ERK1/2 (bottom panel). Scale bar, 250 μm. CD, Crohn’s disease. Created in BioRender.com Chuang, L. (2026).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig6.webp?md5=d0a8d6280daf36a2d82ed8bbe9f70fc4",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig6s1",
+            "label": "Figure 6—figure supplement 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "supplementary",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Spatial distribution of macrophage aggregates, inflammatory cytokines, and immunostaining controls in Crohn’s disease (CD) ileal tissue.(A) H&E staining of inflamed CD tissue sections highlights macrophage aggregates in ulcer exudate (red-circled regions) adjacent to granulation tissue (green-circled regions). (B) Macrophage aggregates in ulcer exudate were identified through cell clustering and the macrophage marker CD14. Scale bar, 500 µm for macrophages. Scale bar, 5000 µm for density map. (C) Granulocyte–macrophage colony-stimulating factor (GM-CSF) co-localizes with the expression of inflammatory cytokines IL-1β, OSM, and TNF (arrow) in the inflamed ileum. Scale bar, 10000 µm. (D) No staining control (without primary antibodies) for immunostaining of DAPI, CD14, GM-CSF, pSTAT5, pSTAT3, and pERK1/2. Scale bar, 5000 μm.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig6-figsupp1.webp?md5=0236123ae31446b9fa70f1c70d0ee6a6",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig6s2",
+            "label": "Figure 6—figure supplement 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "supplementary",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Conserved macrophage transcriptional programs induced by granulocyte–macrophage colony-stimulating factor (GM-CSF) signaling.Heatmaps summarizing selected macrophage-associated genes across three complementary analyses: (left: GM-CSF response) zebrafish macrophages following DSS+GM-CSF versus DSS alone (middle: csf2rb dependent) WT versus csf2rb−/− macrophages following DSS and GM-CSF treatment, and (right: human STAT5-high macrophages) human STAT5-high versus STAT5-low macrophages from Crohn’s disease intestine. Genes are grouped according to biological function, including GM-CSF signaling, regulatory/tissue-remodeling macrophage programs, and macrophage pathways associated with the establishment of an ILC3-supportive tissue niche. Gray boxes indicate genes that were not detected in the corresponding dataset.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig6-figsupp2.webp?md5=f8eff478442bd0136c6b4c655aa44b33",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig7",
+            "label": "Figure 7.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Granulocyte–macrophage colony-stimulating factor (GM-CSF) in ulceration modulates innate lymphoid cell (ILC) state and proinflammatory cytokines.Model illustrating the roles of M-CSF, GM-CSF, and G-CSF during intestinal homeostasis and Crohn’s disease inflammation. Figure was created with BioRender.com.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig7.webp?md5=50b4602e0e968675c3aa319a52522064",
+            "articleURL": "https://doi.org/10.7554/elife.110437",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al.. GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.. DOI: 10.7554/elife.110437. Copyright holder: Morrison et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "fig1sdata1",
+            "label": "Figure 1—source data 1.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig1-data1.xlsx?md5=d19e4e54310159c897576396455f0959",
+            "license": "CC BY",
+            "sha256": "db868f05152deea0cd2d1db57146bb079daa92d937b7d4b16649b9d17f78065f",
+            "status": "downloaded_private",
+            "bytes": 13616,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "fig2s1sdata1",
+            "label": "Figure 2—figure supplement 1—source data 1.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig2-figsupp1-data1.zip?md5=ee80365c5dd8a324552d3741372cba4f",
+            "license": "CC BY",
+            "sha256": "1bb55f707b46d5aaed8c13676dad1a3bbaaf930e9c41d8e5dfd7a1bedded4af1",
+            "status": "downloaded_private",
+            "bytes": 2434911,
+            "format": "zip",
+            "privatePath": ""
+          },
+          {
+            "id": "fig2s1sdata2",
+            "label": "Figure 2—figure supplement 1—source data 2.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig2-figsupp1-data2.zip?md5=80c5429d9dacd391905554ea2b2d6191",
+            "license": "CC BY",
+            "sha256": "226dadc7c8dccfd46938f61011076196f6ab5a878a147e7803020a2ffa420f82",
+            "status": "downloaded_private",
+            "bytes": 761866,
+            "format": "zip",
+            "privatePath": ""
+          },
+          {
+            "id": "fig5sdata1",
+            "label": "Figure 5—source data 1.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-fig5-data1.xlsx?md5=75e7a772804120eeeecb749a46ba4b8e",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "supp1",
+            "label": "Supplementary file 1.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-supp1.xlsx?md5=7831fb674537e6d9bbd51507a24d3bc5",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "mdar",
+            "label": "MDAR checklist",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13862447.1/elife-110437-mdarchecklist1.docx?md5=16ec6dc1fabf22885c8c245eb5e30d4e",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-13T05:29:37.833060+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Joshua K Morrison; Ksenija Sabic; Neha Maskey; Sayali Talware; Nai-yun Hsu; Colleen Chasteau; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "",
+        "jcr": "",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-13T05:29:43Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "doi_mismatch"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-13T05:29:43Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-13T05:29:43Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-14T05:29:43Z"
+        }
+      },
+      "selectionScore": {
+        "total": 45,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-13T05:29:53Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -308065,6 +310950,247 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-d1e52561a18c50bd": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-5ec159270f3788c5": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-4900279b78c77611": {
+      "tree": "S4_Table_Chronic_Wound_Metadata.xlsx\nconverted_transcripts_to_genes.csv\nS4_Table_Chronic_Wound_Metadata.xlsx\nS1_Table_Sample_Quality.xlsx",
+      "shape": "方向/单位待核",
+      "status": "静态输入候选；未执行",
+      "files": [
+        {
+          "name": "S4_Table_Chronic_Wound_Metadata.xlsx",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "xlsx",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/01_reconcile_samples.R；读取行 8；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/01_reconcile_samples.R",
+          "observedFieldReferences": [
+            {
+              "name": "healed",
+              "line": 9,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "converted_transcripts_to_genes.csv",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "csv",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/02_import_originalT2G.R；读取行 13；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/converted_transcripts_to_genes.csv",
+          "observedFieldReferences": [
+            {
+              "name": "ensembl_transcript_id",
+              "line": 15,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ensembl_gene_id",
+              "line": 16,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "healed",
+              "line": 22,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sample",
+              "line": 31,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "counts",
+              "line": 51,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "abundance",
+              "line": 54,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "length",
+              "line": 55,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "external_gene_name",
+              "line": 76,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "GENEID",
+              "line": 78,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "S4_Table_Chronic_Wound_Metadata.xlsx",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "xlsx",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/02_import_originalT2G.R；读取行 21；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/02_import_originalT2G.R",
+          "observedFieldReferences": [
+            {
+              "name": "ensembl_transcript_id",
+              "line": 15,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ensembl_gene_id",
+              "line": 16,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "healed",
+              "line": 22,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sample",
+              "line": 31,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "counts",
+              "line": 51,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "abundance",
+              "line": 54,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "length",
+              "line": 55,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "external_gene_name",
+              "line": 76,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "GENEID",
+              "line": 78,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "S1_Table_Sample_Quality.xlsx",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "xlsx",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/06_sample_quality_figure.R；读取行 39；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/kspom/Chronic_Wound_Data_Processing/blob/bfa98273561079b12c6346a52912a70101d7690f/R_DE_reanalysis/06_sample_quality_figure.R",
+          "observedFieldReferences": [
+            {
+              "name": "counts",
+              "line": 21,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "estimate",
+              "line": 52,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "p.value",
+              "line": 52,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "n_genes_raw_k",
+              "line": 75,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "n_genes_raw",
+              "line": 75,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "n_genes_filt_k",
+              "line": 76,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "n_genes_filt",
+              "line": 76,
+              "kind": "code_field_reference"
+            }
+          ]
+        }
+      ]
+    },
+    "doi-f0cf9b34f2f11299": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-8d24b2758123b51e": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -309683,7 +312809,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-12T00:55:41Z",
+  "generatedAt": "2026-12-13T05:29:54Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -309917,18 +313043,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-13T05:25:18Z",
-    "updatedAt": "2026-12-13T05:25:26Z",
+    "updatedAt": "2026-12-13T05:30:03Z",
     "batchCount": 1,
-    "requests": 0,
-    "aiAttempts": 0,
+    "requests": 66,
+    "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 5,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"

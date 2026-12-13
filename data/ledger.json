@@ -507,9 +507,48 @@
         "10.1080/15592294.2026.2714582",
         "10.1371/journal.pone.0356501"
       ]
+    },
+    "2026-12-13": {
+      "newDOIs": [
+        "10.1016/j.isci.2026.116136",
+        "10.1038/s41588-026-02836-z",
+        "10.1111/acel.70887",
+        "10.1371/journal.pmed.1005300",
+        "10.7554/elife.110437"
+      ]
     }
   },
   "candidates": {
+    "10.7554/elife.110437": {
+      "checkedAt": "2026-12-13T05:29:43Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1371/journal.pmed.1005300": {
+      "checkedAt": "2026-12-13T05:29:21Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "作者代码声明和可读脚本已定位"
+    },
+    "10.1111/acel.70887": {
+      "checkedAt": "2026-12-13T05:28:38Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1038/s41588-026-02836-z": {
+      "checkedAt": "2026-12-13T05:28:14Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1016/j.isci.2026.116136": {
+      "checkedAt": "2026-12-13T05:27:52Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
     "10.1016/j.isci.2026.116418": {
       "checkedAt": "2026-12-12T00:55:30Z",
       "status": "source_confirmed",
@@ -6188,61 +6227,6 @@
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
     },
-    "10.1016/j.isci.2026.116136": {
-      "checkedAt": "2026-10-16T07:02:00Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1016/j.isci.2026.116136",
-        "metadataHash": "24d2db11094660318bb14ce5cfa7869b11b6ad74dfbb4c048083266076a7f84c",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/PMC13355818.1.xml?md5=be1971ed2c7b8d64e344a79ec2fbd141",
-          "license": "CC BY",
-          "figures": [
-            {
-              "asset": "assets/pmc13355818-5f2054c91ebfcdba.jpg",
-              "assetSHA256": "5f2054c91ebfcdba9df9a6a41b3f2a29acec02828e9c7e3e48a4f4da2f01451c",
-              "license": "CC BY",
-              "id": "fig1",
-              "sha256": "5f2054c91ebfcdba9df9a6a41b3f2a29acec02828e9c7e3e48a4f4da2f01451c",
-              "height": 411,
-              "label": "Figure 1",
-              "width": 726,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/gr1.jpg?md5=2b43cd606959949a954b61aff5765740",
-              "captionHash": "2bea338654b51c08b25f2c89c22faaa59e36e13b76b2e0de0ccd2a97eff10256"
-            },
-            {
-              "asset": "assets/pmc13355818-d884d9f317b4bf2a.jpg",
-              "assetSHA256": "d884d9f317b4bf2a0cc5da587943cca5766ef8815051c971adf636415ef9bfa0",
-              "license": "CC BY",
-              "id": "fig2",
-              "sha256": "d884d9f317b4bf2a0cc5da587943cca5766ef8815051c971adf636415ef9bfa0",
-              "height": 421,
-              "label": "Figure 2",
-              "width": 748,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13355818.1/gr2.jpg?md5=39a557febc78aa2fa227c3be68e76b10",
-              "captionHash": "4e265df5051c79128a25ad97499d1e111177b4f0bd09bbf744496dea21b5d5bb"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-f0cf9b34f2f11299",
-          "doi": "10.1016/j.isci.2026.116136",
-          "paper": "Exercise order in school-based concurrent training for adolescents with obesity.",
-          "journal": "iScience",
-          "date": "2026-07-06",
-          "year": "2026",
-          "pmcid": "PMC13355818",
-          "pmid": "42436981",
-          "paperURL": "https://doi.org/10.1016/j.isci.2026.116136"
-        },
-        "updatedAt": "2026-10-16T07:02:00Z"
-      }
-    },
     "10.1038/s41467-026-75224-0": {
       "checkedAt": "2026-10-16T07:01:56Z",
       "status": "pending",
@@ -9787,26 +9771,21 @@
   },
   "dailyCollectionSession": {
     "status": "active",
-    "requests": 0,
+    "requests": 66,
     "maxRequests": 1800,
     "version": 1,
     "batchCount": 1,
     "uncertainRequests": 0,
-    "dailyNewCount": 0,
-    "elapsedSeconds": 9,
-    "updatedAt": "2026-12-13T05:25:26Z",
+    "dailyNewCount": 5,
+    "elapsedSeconds": 286,
+    "updatedAt": "2026-12-13T05:30:03Z",
     "maxAiAttempts": 165,
-    "aiAttempts": 0,
+    "aiAttempts": 1,
     "date": "2026-12-13",
     "maxBatches": 36,
     "uncertainAiAttempts": 0,
     "endReason": "",
     "startedAt": "2026-12-13T05:25:18Z",
-    "maxSeconds": 2700,
-    "inFlight": {
-      "startedAt": "2026-12-13T05:25:26Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "maxSeconds": 2700
   }
 }
