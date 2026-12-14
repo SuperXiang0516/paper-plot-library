@@ -516,9 +516,47 @@
         "10.1371/journal.pmed.1005300",
         "10.7554/elife.110437"
       ]
+    },
+    "2026-12-14": {
+      "newDOIs": [
+        "10.1038/s42255-026-01543-7",
+        "10.1371/journal.pgen.1012387",
+        "10.3390/ijms272310911",
+        "10.70962/jhi.20260128"
+      ]
     }
   },
   "candidates": {
+    "10.70962/jhi.20260128": {
+      "checkedAt": "2026-12-14T04:46:07Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "作者代码声明和可读脚本已定位"
+    },
+    "10.1371/journal.pgen.1012387": {
+      "checkedAt": "2026-12-14T04:45:46Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.3390/ijms272310911": {
+      "checkedAt": "2026-12-14T04:45:29Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1126/sciadv.aei2799": {
+      "checkedAt": "2026-12-14T04:45:21Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1038/s42255-026-01543-7": {
+      "checkedAt": "2026-12-14T04:45:10Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
     "10.7554/elife.110437": {
       "checkedAt": "2026-12-13T05:29:43Z",
       "status": "source_confirmed",
@@ -6233,61 +6271,6 @@
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
     },
-    "10.1038/s42255-026-01543-7": {
-      "checkedAt": "2026-10-16T07:01:54Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1038/s42255-026-01543-7",
-        "metadataHash": "c005f4e23a90d2deac02077533e5249ec9c4837b201cbf1dd23cdd089d08fe6d",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400313.1/PMC13400313.1.xml?md5=f175aef8fb92bac10c8fded036dfc24a",
-          "license": "CC BY",
-          "figures": [
-            {
-              "asset": "assets/pmc13400313-1a9099e710937b93.jpg",
-              "assetSHA256": "1a9099e710937b93673951271b76717b0577c673f9778493be9d73f5e0890dc6",
-              "license": "CC BY",
-              "id": "Fig1",
-              "sha256": "1a9099e710937b93673951271b76717b0577c673f9778493be9d73f5e0890dc6",
-              "height": 663,
-              "label": "Fig. 1",
-              "width": 727,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400313.1/42255_2026_1543_Fig1_HTML.jpg?md5=d36f525a2f1c9792fa5a05e0ae43b92f",
-              "captionHash": "fecd1018f83bdbba3e50d684754ddc44903ab656fbdb2565db4c30ce47799a0a"
-            },
-            {
-              "asset": "assets/pmc13400313-c4d3c41f6ee892b6.jpg",
-              "assetSHA256": "c4d3c41f6ee892b68cd050b66eac77ec15bc848b6926acf1ba060bb6aa53c7ad",
-              "license": "CC BY",
-              "id": "Fig5",
-              "sha256": "c4d3c41f6ee892b68cd050b66eac77ec15bc848b6926acf1ba060bb6aa53c7ad",
-              "height": 651,
-              "label": "Fig. 5",
-              "width": 719,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400313.1/42255_2026_1543_Fig5_HTML.jpg?md5=7e5178729b4983d2154cbdb74b42b932",
-              "captionHash": "26059088f487335139503a94b41247be4537b3e7c9b39e49ef3374cc6bcbd6cd"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-63bf6f2005c8396a",
-          "doi": "10.1038/s42255-026-01543-7",
-          "paper": "A data-driven framework reconstructs the molecular continuum of human MASLD progression.",
-          "journal": "Nature metabolism",
-          "date": "2026-07-14",
-          "year": "2026",
-          "pmcid": "PMC13400313",
-          "pmid": "42448794",
-          "paperURL": "https://doi.org/10.1038/s42255-026-01543-7"
-        },
-        "updatedAt": "2026-10-16T07:01:53Z"
-      }
-    },
     "10.1038/s41588-026-02654-3": {
       "checkedAt": "2026-10-16T07:01:49Z",
       "status": "pending",
@@ -9771,26 +9754,21 @@
   },
   "dailyCollectionSession": {
     "maxRequests": 1800,
-    "updatedAt": "2026-12-14T04:39:54Z",
+    "updatedAt": "2026-12-14T04:46:34Z",
     "maxBatches": 36,
     "date": "2026-12-14",
     "version": 1,
     "startedAt": "2026-12-14T04:39:43Z",
     "endReason": "",
-    "elapsedSeconds": 12,
-    "requests": 0,
+    "elapsedSeconds": 411,
+    "requests": 62,
     "maxSeconds": 2700,
     "status": "active",
-    "dailyNewCount": 0,
+    "dailyNewCount": 4,
     "batchCount": 1,
     "uncertainAiAttempts": 0,
-    "aiAttempts": 0,
+    "aiAttempts": 1,
     "uncertainRequests": 0,
-    "maxAiAttempts": 165,
-    "inFlight": {
-      "startedAt": "2026-12-14T04:39:54Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "maxAiAttempts": 165
   }
 }
