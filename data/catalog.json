@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -250538,6 +250538,891 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-6f75a8729a255e48",
+      "doi": "10.1038/s41588-026-02654-3",
+      "paper": "Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.",
+      "journal": "Nature genetics",
+      "date": "2026-07-20",
+      "year": "2026",
+      "pmcid": "PMC13447106",
+      "pmid": "42477112",
+      "paperURL": "https://doi.org/10.1038/s41588-026-02654-3",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "Meta-Analysis",
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1061-4036",
+      "eissn": "1546-1718",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "7488bb992c37cf3eeefc57eb8dfc3e22a184bceb1064985e3f722664200d9859"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/PMC13447106.1.xml?md5=545ef3741064f3f4ccc634edeae6dc29",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Schematic overview of the GWAS of BPD.A total of 17 studies providing individual-level data (analyzed in five datasets) and ten studies providing summary statistics were included in the discovery meta-analysis. Genetic associations were tested at the single-variant and gene level. Gene enrichment analyses were applied to test for enrichment in gene sets and tissue-specific gene expression data from 54 human tissues (GTEx), comprising 29 different ages and 11 general developmental stages (BrainSpan), single-cell-based cell types and drug-target gene sets. PGS were calculated to assess the prediction of BPD case–control status in the analyzed datasets with available individual-level data and to test the association of the genetic liability for BPD in phenome-wide association studies with phecodes in two biobanks (BioVU, UKB). Genetic correlations were calculated between the results of the GWAS of BPD and the GWAS of 50 disorders and traits of interest.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig1_HTML.jpg?md5=09d88f87a5ee782326c470da6cd57f97",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Manhattan plot of the GWAS of BPD.The two-sided −log10P value for each SNP in the discovery GWAS (inverse-variance-weighted meta-analysis; ncases = 12,339; ncontrols = 1,041,717) is indicated on the y axis (chromosomal position shown on the x axis). The red horizontal line indicates genome-wide significance (P < 5 × 10−8). Index SNPs representing independent genome-wide significant associations either in the discovery GWAS or the combined analysis (ncases = 13,024; ncontrols = 1,149,467) are highlighted (upward-pointing blue triangle, increased significance in combined analysis; downward-pointing red triangle, reduced significance in combined analysis). Combined P values are plotted for lead loci, and vertical lines indicate the P value change from the discovery to the combined analysis.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig2_HTML.jpg?md5=1ec94c03cfa9660d08700b87c057de28",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "PGS analysis.a, The proportion of variance in case–control status explained by the PGS on the liability scale (y axis; Liability R2). b, OR for BPD by PGS deciles, with decile 1 as reference. Leave-one-out PGS were calculated for the datasets with available individual-level genotype, including Germany (ncases = 993; ncontrols = 1,539), Central Europe (ncases = 1,285; ncontrols = 1,332), Spain 1 (ncases = 306; ncontrols = 759), Norway 1 (ncases = 57; ncontrols = 700) and Norway 2 (ncases = 64; n = 270 controls), and for two independent replication (rep) datasets: Spain 2 (replication; ncases = 46; ncontrols = 435) and All of Us (replication; ncases = 639 cases; ncontrols = 107,315) (Supplementary Tables 1 and 2) using PRS-CS. For each prediction, the respective dataset was excluded from the used discovery GWAS meta-analysis (ncases = 12,339; ncontrols = 1,041,717), while the full sample size was used for the two replication datasets (blue circles, 2026 meta-GWAS). To visualize the increase in variance explained by the PGS, we also calculated PGS based on the first published BPD GWAS, consisting of the Germany sample (green triangles, 2017 GWAS; ncases = 993; ncontrols = 1,539)18. In a, two-sided P values shown above each upper error bar were obtained from logistic regression assessing the associations between PGS and BPD case–control status. Nagelkerke’s pseudo-R2 was computed by comparing the full model (including PGS and ancestry principal components) with a reduced (covariate-only) model. The explained variance was converted to the liability scale of the population, assuming a lifetime disease risk of 1.5%. Error bars in a, s.e.m. of the proportion of variance in liability (Liability R2) explained by the PGS. The analysis presented in b excluded the All of Us dataset, as its individual-level data could not be merged with the other datasets owing to data protection regulations. Error bars in b, 95% CI.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig3_HTML.jpg?md5=9b2515cabd630eac7df676363b5bb545",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "assets/pmc13447106-3bf9e508fc2cc9ba.jpg",
+            "sha256": "3bf9e508fc2cc9ba469359d07873d64b85b2a45a8cfdb8b47dc4f56ad1f72db3",
+            "width": 702,
+            "height": 942,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "3bf9e508fc2cc9ba469359d07873d64b85b2a45a8cfdb8b47dc4f56ad1f72db3",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Genetic correlations of BPD with other phenotypes.Genetic correlations of BPD (total ncases = 12,339; ncontrols = 1,041,717) with 50 disorders and traits: within each group, disorders and traits are sorted by their genetic correlation. Data are presented as point estimates (genetic correlations) with error bars indicating 95% CIs. Two-sided significance of the genetic correlation is indicated by a white dot (P < 0.05) or a white star (P < 0.001; 0.05/50 tested correlations). Source and sample size of the used GWAS, as well as the exact P values of the tested genetic correlations, are listed in Supplementary Table 22. SES, socioeconomic status. AUDIT, Alcohol Use Disorders Identification Test; BMI, body mass index; CTS, Childhood Trauma Screener.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig4_HTML.jpg?md5=694a715a54363636bfb01186e8d6ce34",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "PheWAS of BPD-PGS.a,b, Association of BPD-PGS with 1,431 tested phecodes in BioVU (a) and 1,250 Hospital Episode Statistics phecodes in UKB (b). The two-sided statistical significance (−log10P) from the logistic regression models is plotted on the y axis, and diagnoses are grouped by category. The red line indicates the Bonferroni-corrected significance threshold for the tested phecodes (BioVU: P < 3.49 × 10−5 (0.05/1,431); UKB: P < 4.00 × 10−5 (0.05/1,250 )). The top 15 associations of each PheWAS are annotated. Upward-pointing triangles indicate positive associations, and downward-pointing triangles indicate negative associations. The size of the triangles indicates the effect size (β).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig5_HTML.jpg?md5=d50769908535135d57aa297ea084519a",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "assets/pmc13447106-c6db793fd96ff636.jpg",
+            "sha256": "c6db793fd96ff636eb9b09d96871bb5aef0cf4cb3c9805464071fb5855d1b9de",
+            "width": 753,
+            "height": 1207,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "c6db793fd96ff636eb9b09d96871bb5aef0cf4cb3c9805464071fb5855d1b9de",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig6",
+            "label": "Extended Data Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Manhattan plot of the gene-based analysis (ncases = 12,339, ncontrols = 1,041,717).The two-sided –log10 P-value of the MAGMA gene-based test (SNP-wise mean model) for each gene is indicated on the y-axis (chromosomal position shown on the x-axis). The red line indicates significance after correction for multiple testing (P < 0.05/19,843 = 2.5×10−6). Gene names are given for significant genes. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig6_ESM.jpg?md5=aae7e92a005e34955cc55b320fea17ec",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Extended Data Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Female subset Manhattan plot of the GWAS meta-analysis (ncases = 10,025, ncontrols = 547,333).The two-sided –log10 P-value for each single-nucleotide polymorphism (SNP) in the inverse variance weighted GWAS meta-analysis is indicated on the y-axis (chromosomal position shown on the x-axis). The red line indicates genome-wide significance (P < 5×10−8). Index SNPs representing independent genome-wide significant associations are highlighted as diamonds, and SNPs in linkage disequilibrium with the index SNPs are highlighted in green.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig7_ESM.jpg?md5=23dcdd652ceafef3b975cdb1db0587bf",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Extended Data Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Female subset Manhattan plot of the gene-based analysis (ncases = 10,025, ncontrols = 547,333).The two-sided –log10 P-value of the MAGMA gene-based test (SNP-wise mean model) for each gene is indicated on the y-axis (chromosomal position shown on the x-axis). The red line indicates significance after correction for multiple testing (P < 0.05/19,844 = 2.5×10−6). Gene names are given for significant genes. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig8_ESM.jpg?md5=35dd9bbe7375843fe9c1cc55d0569e38",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Extended Data Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Male subset Manhattan plot of the GWAS meta-analysis (ncases = 2,260, ncontrols = 485,444).The two-sided –log10 P-value for each single-nucleotide polymorphism (SNP) in the inverse variance weighted GWAS meta-analysis is indicated on the y-axis (chromosomal position shown on the x-axis). The red line indicates genome-wide significance (P < 5×10−8). Index SNPs representing independent genome-wide significant associations are highlighted as diamonds, and SNPs in linkage disequilibrium with the index SNPs are highlighted in red.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig9_ESM.jpg?md5=0be0cfb63efda0fe66c22664302c85b9",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig10",
+            "label": "Extended Data Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Male subset Manhattan plot of the gene-based analysis (ncases = 2,260, ncontrols = 485,444).The two-sided –log10 P-value of the MAGMA gene-based test (SNP-wise mean model) for each gene is indicated on the y-axis (chromosomal position shown on the x-axis). The red line indicates significance after correction for multiple testing (P < 0.05/19,856 = 2.5×10−6). Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig10_ESM.jpg?md5=df176d53a909b2eafd7cff4ed8c1bbf8",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Extended Data Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Comparison of the effect sizes of the six GWAS lead SNPs.Odds ratio (OR) estimates from the inverse variance weighted GWAS meta-analyses with error bars indicating 95% confidence intervals are presented for the main meta-analysis, the sex-stratified analyses, and the sensitivity analysis excluding cases with comorbidity of schizophrenia or bipolar disorder from the cohorts providing summary statistics. OR, odds ratio; 95% CI, 95% confidence interval; SNP, single nucleotide polymorphism. Main analysis: ncases = 12,339, ncontrols = 1,041,717; female subset: ncases = 10,025, ncontrols = 547,333; male subset: ncases = 2,260, ncontrols = 485,444; sensitivity analysis: ncases = 8,618, ncontrols = 1,027,690. Detailed results can be found in Supplementary Table 12. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig11_ESM.jpg?md5=8c4acb0bef1ae80997e0b1e1c6113004",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Extended Data Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Sensitivity analysis Manhattan plot of the GWAS meta-analysis of BPD excluding individuals with schizophrenia or bipolar disorder (ncases = 8,618, ncontrols = 1,027,690).The two-sided –log10 P-value for each single-nucleotide polymorphism (SNP) in the inverse variance weighted GWAS meta-analysis is indicated on the y-axis (chromosomal position shown on the x-axis). The red line indicates genome-wide significance (P < 5×10−8). Index SNPs representing independent genome-wide significant associations are highlighted as diamonds, and SNPs in linkage disequilibrium with the index SNPs are highlighted in red.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig12_ESM.jpg?md5=f14a73427e4729bab1c6bf8639bc43c6",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig13",
+            "label": "Extended Data Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Sensitivity analysis Manhattan plot of the gene-based analysis in the subset excluding individuals with schizophrenia or bipolar disorder (ncases = 8,618, ncontrols = 1,027,690).The two-sided –log10 P-value of the MAGMA gene-based test (SNP-wise mean model) for each gene is indicated on the y-axis (chromosomal position shown on the x-axis). The red line indicates significance after correction for multiple testing (P < 0.05/19,842 = 2.5×10−6). Gene names are given for significant genes. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig13_ESM.jpg?md5=cc56bd7f15fd458b005e4e613e8b3cd3",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig14",
+            "label": "Extended Data Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Quantile–quantile plot of the PheWAS analysis in BioVU (n = 66,325), stratified by phecode category (1,431 tested phecodes).Observed two-sided –log10 P-values obtained from the logistic regression analysis are shown on the y-axis, and expected –log10 P-values are shown on the x-axis. Detailed results can be found in Supplementary Table 24.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig14_ESM.jpg?md5=3380beb444cb64262c2f6cadd454fdf6",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig15",
+            "label": "Extended Data Fig. 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Quantile–quantile plot of the PheWAS analysis in UKB (n = 316,635), stratified by phecode category (1,250 tested phecodes).Observed two-sided –log10 P-values obtained from the logistic regression analysis are shown on the y-axis, and expected –log10 P-values are shown on the x-axis. Detailed results can be found in Supplementary Table 25.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_Fig15_ESM.jpg?md5=dbf9299bddb4c14ebab40af1d4e27d87",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02654-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al.. Genome-wide association analyses of borderline personality disorder identify 11 loci and highlight shared risk with mental and somatic disorders.. DOI: 10.1038/s41588-026-02654-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM1_ESM.pdf?md5=7afe7d7eac2279b63fefee0293e653c4",
+            "license": "CC BY",
+            "sha256": "19b89e3b94d8627c6b6770d187fb46f794f860353bd391d56a61441e26582c8f",
+            "status": "downloaded_private",
+            "bytes": 5157153,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 120,
+              "identityEvidence": "原文 DOI 出现在前3页"
+            }
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM2_ESM.pdf?md5=e85b68042823b22b24109c90cd775791",
+            "license": "CC BY",
+            "sha256": "4001da0118e786ae942e352249069a2658d47fb74426ccb86662ffff1b6740fb",
+            "status": "downloaded_private",
+            "bytes": 57611,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 3,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM3_ESM.pdf?md5=66300f32fae823ab7ae441d9963d00c4",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM4_ESM.xlsx?md5=d57e1d1f4215a9edfee883cad6f16202",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM5_ESM.xlsx?md5=7bf5a0f8ef5f6a17fd7bdcf3ead388a5",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM6_ESM.xlsx?md5=f67a79113b5d97b43b5c0a80ad74aa63",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM7_ESM.xlsx?md5=e3fc00b58c2944d06c7b78a91966460b",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM8",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM8_ESM.xlsx?md5=d698d9a7ba3225220602b6815d9a4ddc",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM9",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM9_ESM.xlsx?md5=e953adff9c375f1d5f957e5ca905d84e",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM10",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM10_ESM.xlsx?md5=a536f148246a62d267d9f669fcfb7a70",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM11",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM11_ESM.xlsx?md5=1a1f7158822be1be89af9c377855b140",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM12",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13447106.1/41588_2026_2654_MOESM12_ESM.xlsx?md5=7a8ea2c6cb98abd670ff572286d81df5",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-15T04:09:47.510527+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Fabian Streit; Swapnil Awasthi; Alisha S. M. Hall; Alice Braun; Maria Niarchou; Eirini Marouli; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "25.5",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-15T04:09:53Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-15T04:09:53Z",
+        "url": "https://openalex.org/W7169808269",
+        "cited_by_count": 21,
+        "fwci": 12.8022,
+        "citation_normalized_percentile": 0.99403943,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-15T04:09:53Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-15T04:09:53Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-16T04:09:53Z"
+        }
+      },
+      "selectionScore": {
+        "total": 27.97019715,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 8,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 4.97019715,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-15T04:12:20Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-5a746640d15f7bdc",
+      "paper": "Polygenic risk and family history of lung diseases and diabetes in relation to hospital-diagnosed influenza and COVID-19: a population-based cohort study.",
+      "doi": "10.1186/s12931-026-04024-3",
+      "journal": "Respiratory research",
+      "date": "2026-12-08",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1186/s12931-026-04024-3",
+      "pmcid": "PMC13857195",
+      "pmid": "43173427",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1465-9921",
+      "eissn": "1465-993X",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-15",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes",
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "406f6f63cbc6a1f2de124263c58701a2fde4e1b2d6135f0990172f137dbf47e7"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857195.1/PMC13857195.1.xml?md5=808f247fc046e47deea95d087b2de708",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Cohort selection for influenza and COVID-19 analyses. The source cohort contained 30 446 unique participants. Both outcome cohorts derive from that population. Influenza entry was MDCS enrollment; COVID-19 entry was 31 January 2020. *other entry/follow-up exclusions were six participants with missing essential information and one with no positive follow-up for influenza, and one with no positive follow-up for COVID-19. Clinical covariates were age, sex, BMI, alcohol, smoking and education. PRS eligibility required COPD, asthma and T2D scores and PCs 1–4; BMI scores were available in the same final cohorts. FH eligibility excluded unknown family availability or inconsistent records. Retained participants born before 1932 required informative offspring data and contributed offspring history only. Events are qualifying hospital diagnoses. MDCS, Malmö Diet and Cancer Study; PRS, polygenic risk score; PC, principal component; FH, family history; BMI, body mass index",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857195.1/12931_2026_4024_Fig1_HTML.webp?md5=8363c1cfd2c3b95357c93d3018aa2e60",
+            "articleURL": "https://doi.org/10.1186/s12931-026-04024-3",
+            "asset": "assets/pmc13857195-5e5ac0a1e1902a8e.webp",
+            "sha256": "5e5ac0a1e1902a8e6a2bba29cdd6e316d51d8836772adb0346988a3519c8cae9",
+            "width": 1600,
+            "height": 1709,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ahmad Zwawi; Per Swärd; Bengt Zöller; Olle Melander; Peter M. Nilsson; Rashmi B. Prasad; et al.. Polygenic risk and family history of lung diseases and diabetes in relation to hospital-diagnosed influenza and COVID-19: a population-based cohort study.. DOI: 10.1186/s12931-026-04024-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "5e5ac0a1e1902a8e6a2bba29cdd6e316d51d8836772adb0346988a3519c8cae9",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Polygenic risk and family history in relation to hospital-diagnosed infections. Points and intervals show HRs and 95% CIs from fully adjusted models. PRS effects are per one rank-based inverse-normal-transformed unit; FH effects compare affected kinship categories with none. Categories comprise parents, siblings and children; lung FH combines asthma and COPD. Models adjusted for age at outcome entry, sex, enrollment BMI, enrollment alcohol and smoking, education and PCs 1–4; FH models additionally adjusted for childlessness and siblinglessness. Influenza FH was time-updated through 2019; COVID-19 FH was fixed at 31 December 2019. Cohort sizes are shown above each panel. PRS, polygenic risk score; FH, family history; COPD, chronic obstructive pulmonary disease; HR, hazard ratio; CI, confidence interval; BMI, body mass index; PC, principal component",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857195.1/12931_2026_4024_Fig2_HTML.webp?md5=b9b5d4c1fda2ae12dbec1c463d67dd7f",
+            "articleURL": "https://doi.org/10.1186/s12931-026-04024-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ahmad Zwawi; Per Swärd; Bengt Zöller; Olle Melander; Peter M. Nilsson; Rashmi B. Prasad; et al.. Polygenic risk and family history of lung diseases and diabetes in relation to hospital-diagnosed influenza and COVID-19: a population-based cohort study.. DOI: 10.1186/s12931-026-04024-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Hospital-diagnosed infection associations across polygenic risk score quintiles. Panels show COPD (A–B), asthma (C–D), T2D (E–F) and BMI (G–H) scores for influenza (left) and COVID-19 (right). Quintiles were defined once in the source population with an available score. Q1 is the lowest quintile and reference (HR = 1; no CI); Q5 is the highest. Points and whiskers show HRs and 95% CIs adjusted for age at outcome entry, sex, enrollment BMI, enrollment alcohol and smoking, education and PCs 1–4. P for trend is a two-sided Wald test for the ordered index 1–5, not an individual-quintile or nonlinearity test. These analyses are exploratory. Influenza: n = 26 952, 566 events; COVID-19: n = 14 833, 886 events. Full estimates and cut points appear in Supplementary Table S18. PRS, polygenic risk score; COPD, chronic obstructive pulmonary disease; T2D, type 2 diabetes; BMI, body mass index; HR, hazard ratio; CI, confidence interval; PC, principal component",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857195.1/12931_2026_4024_Fig3_HTML.webp?md5=347f1263018932b71535662087e860e4",
+            "articleURL": "https://doi.org/10.1186/s12931-026-04024-3",
+            "asset": "assets/pmc13857195-2a2a6bd19366873d.webp",
+            "sha256": "2a2a6bd19366873dbd9d1726b3b24733ccca0c4f8bcddf3c5444823e96182a35",
+            "width": 1600,
+            "height": 1775,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ahmad Zwawi; Per Swärd; Bengt Zöller; Olle Melander; Peter M. Nilsson; Rashmi B. Prasad; et al.. Polygenic risk and family history of lung diseases and diabetes in relation to hospital-diagnosed influenza and COVID-19: a population-based cohort study.. DOI: 10.1186/s12931-026-04024-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "2a2a6bd19366873dbd9d1726b3b24733ccca0c4f8bcddf3c5444823e96182a35",
+            "checkpointAssetReused": true
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857195.1/12931_2026_4024_MOESM1_ESM.docx?md5=d2e92859425c9cec18ac6e0709956641",
+            "license": "CC BY",
+            "sha256": "5335cdf27464b902b556a2e234bf4335d55a6e17d390705488c4ee4740b55e34",
+            "status": "downloaded_private",
+            "bytes": 103187,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-15T04:11:23.138935+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Ahmad Zwawi; Per Swärd; Bengt Zöller; Olle Melander; Peter M. Nilsson; Rashmi B. Prasad; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "5.7",
+        "jcr": "Q1",
+        "cas": "医学2区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-15T04:11:26Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-15T04:11:26Z",
+        "url": "https://openalex.org/W7248781463",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-15T04:11:26Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-15T04:11:26Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-16T04:11:26Z"
+        }
+      },
+      "selectionScore": {
+        "total": 14,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 4,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-15T04:12:21Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -332640,6 +333525,18 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-6f75a8729a255e48": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-5a746640d15f7bdc": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -334258,7 +335155,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-14T04:49:41Z",
+  "generatedAt": "2026-12-15T04:12:23Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -334492,18 +335389,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-15T04:04:55Z",
-    "updatedAt": "2026-12-15T04:05:06Z",
+    "updatedAt": "2026-12-15T04:12:36Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 39,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 2,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
