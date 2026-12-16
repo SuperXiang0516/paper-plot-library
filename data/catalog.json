@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-16",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -252421,6 +252421,1074 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-c5f97e5bc9f772f6",
+      "paper": "Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.",
+      "doi": "10.1111/acel.70884",
+      "journal": "Aging cell",
+      "date": "2026-12-01",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1111/acel.70884",
+      "pmcid": "PMC13869239",
+      "pmid": "43186078",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1474-9718",
+      "eissn": "1474-9726",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-16",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "multiomics",
+          "omics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "8f1376e165bde4e4f477286e141cd4effb79eff595518e76e880b53aa47f35cf"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/PMC13869239.1.xml?md5=3fd368c5314223081c9fbea7422d4f99",
+        "figures": [
+          {
+            "id": "acel70884-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Genetic architecture and common‐factor GWAS of gResilience. (A) Genetic correlation matrix among five aging‐ and longevity‐related traits: Lifespan, parental lifespan, longevity, morbidity, and frailty. The color gradient indicates the direction and magnitude of genetic correlations, with orange denoting positive correlations and steel blue denoting negative correlations. Genetic correlation coefficients are shown within cells, and asterisks indicate statistical significance. (B) Genomic Structural Equation Model (Genomic SEM) defining the latent factor gResilience. The central latent construct captures shared genetic variance across the five GWAS summary statistics. Straight, single‐headed arrows indicate standardized factor loadings, with standard errors shown in parentheses. Curved, double‐headed arrows indicate residual variances not explained by the latent factor. Negative loadings for morbidity and frailty reflect their adverse direction relative to gResilience. (C) Manhattan plot showing the common‐factor GWAS results for gResilience. The x‐axis shows chromosomal position and the y‐axis shows −log10(p) for each SNP. Standardized estimates are shown in the Genomic SEM path diagram. gResilience represents a genomic latent factor derived from multiple aging‐ and longevity‐related traits. Morbidity reflects the hazard of first chronic disease onset estimated using a Cox proportional hazards model. Values in parentheses indicate standard errors.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g005.webp?md5=ae8cc33b586a6e74a79d12945cbdf5a6",
+            "articleURL": "https://doi.org/10.1111/acel.70884",
+            "asset": "assets/pmc13869239-c178c5eb5ecf9cf5.webp",
+            "sha256": "c178c5eb5ecf9cf5c2b3f01e369e7333cc155265a23f4ed9c9a26073707887df",
+            "width": 1064,
+            "height": 829,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rui Qiang Li; Rui Hang Zhang; Yu Hui Lin; Ting Yu Lu; Jiao Wang; Lin Xu. Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.. DOI: 10.1111/acel.70884. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "c178c5eb5ecf9cf5c2b3f01e369e7333cc155265a23f4ed9c9a26073707887df",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "acel70884-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Comprehensive MTWAS profiling delineates the pan‐tissue landscape of gResilience. (A) Circular visualization of Multi‐Tissue Transcriptome‐Wide Association Study (MTWAS) results across 47 GTEx v8 tissues. The outer track displays gene‐level MTWAS Z‐scores for individual gene–tissue associations, with colors indicating both direction and magnitude of association with gResilience: Strong positive (Z > 5, dark orange), positive (0 < Z ≤ 5, light orange), negative (−5 ≤ Z < 0, light blue), and strong negative (Z < −5, dark blue). The middle green ring shows the minimum Bonferroni‐adjusted MTWAS p value observed within each tissue. The innermost tan bar plot indicates the number of significant MTWAS genes identified in each tissue. (B) Miami plot showing the global distribution of gResilience‐associated MTWAS signals across tissues. Each point represents a gene–tissue association. The y‐axis denotes the MTWAS Z‐score, with positive associations shown in orange and negative associations shown in blue. Points with |Z| ≥ 4 were visually highlighted, and the top 15 gene–tissue associations ranked by absolute MTWAS Z‐score, including HYKK, LPA, HTT, RNF123 and TMPRSS5, were annotated. Background gray zebra stripes distinguish different GTEx tissues. MTWAS analyses were performed using GTEx v8 expression prediction models. After quality control, 47 tissues with sample size > 100 were retained from the available GTEx v8 tissue resources. Significant MTWAS associations were defined as Bonferroni‐corrected TWAS p < 0.05, expression prediction model accuracy pred_r2 > 0.01 and model prediction p value pred_pv < 0.05. Gene symbols for the most robust cross‐tissue signals are italicized.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g002.webp?md5=f25d74310b47a0861614a2c9309bd5e1",
+            "articleURL": "https://doi.org/10.1111/acel.70884",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rui Qiang Li; Rui Hang Zhang; Yu Hui Lin; Ting Yu Lu; Jiao Wang; Lin Xu. Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.. DOI: 10.1111/acel.70884. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70884-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Integrative gene prioritization and directional effect analysis for gResilience. (A) Genome‐wide priority landscape of candidate genes ranked by Polygenic Priority Score (PoPS). Each point represents a gene, and the PoPS score reflects the extent to which its biological features resemble those of genes implicated by gResilience‐associated genetic signals. The left shaded region and dashed vertical line denote the top 1% priority threshold. High‐priority candidate genes identified by PoPS, including APOE, are highlighted. (B) Directional visualization of prioritized candidate genes. Genes were first classified as positive‐ or negative‐direction candidates according to the sign of the PoPS model response variable Y, and then ranked within each direction by PoPS score. Bars show signed PoPS scores, calculated as PoPS_Score × sign(Y), such that bar magnitude reflects biological priority and bar orientation reflects the direction of association with gResilience. Positive‐direction genes are shown in red and negative‐direction genes are shown in blue. Positive and negative groups were ranked separately, with the highest‐priority genes positioned at the two outer edges and progressively lower‐ranked genes descending toward the center. Numeric labels indicate absolute PoPS scores.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g003.webp?md5=98849df201b7cb4eecf18285b0fd8d58",
+            "articleURL": "https://doi.org/10.1111/acel.70884",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rui Qiang Li; Rui Hang Zhang; Yu Hui Lin; Ting Yu Lu; Jiao Wang; Lin Xu. Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.. DOI: 10.1111/acel.70884. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70884-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Transcriptomic alterations and functional enrichment analysis across fasting interventions. (A–C) Volcano plots showing differentially expressed genes under distinct fasting interventions. (A) Chronic intermittent fasting for 6 months. (B) Chronic intermittent fasting for 12 months. (C) Acute fasting for 26 h. Differentially expressed genes were defined using a uniform threshold of nominal p < 0.05 and |log2 fold change| > 0.5 across all fasting comparisons. Dashed vertical lines denote |log2 fold change| = 0.5, and dashed horizontal lines denote nominal p = 0.05. Red dots indicate upregulated genes, blue dots indicate downregulated genes and gray dots indicate genes that did not meet the DEG criteria. (D–F) Bar plots showing Gene Ontology Biological Process enrichment analysis of DEGs from (D), chronic intermittent fasting for 6 months, (E), chronic intermittent fasting for 12 months and (F), acute fasting for 26 h. Bar length indicates the number of DEGs enriched in each pathway, and the color gradient represents the adjusted p value.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g007.webp?md5=c6bbec15d73920aca496d93cc95fff6b",
+            "articleURL": "https://doi.org/10.1111/acel.70884",
+            "asset": "assets/pmc13869239-ef0f1396bda012d8.webp",
+            "sha256": "ef0f1396bda012d8ee3563a5ae40ca28ac4fda6773e131a42105d59dec96a846",
+            "width": 1064,
+            "height": 554,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rui Qiang Li; Rui Hang Zhang; Yu Hui Lin; Ting Yu Lu; Jiao Wang; Lin Xu. Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.. DOI: 10.1111/acel.70884. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "ef0f1396bda012d8ee3563a5ae40ca28ac4fda6773e131a42105d59dec96a846",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "acel70884-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Synergistic genetic and transcriptomic landscape reveals tissue‐specific targets of the fasting–gResilience axis. (A) Integrative landscape mapping fasting‐induced transcriptomic changes against genetically predicted effects on gResilience. The x‐axis represents the fasting‐induced transcriptomic effect size, measured as log2 fold change, and the y‐axis shows the MTWAS Z‐score from the gResilience analysis. The direction of the MTWAS Z‐score was aligned such that positive values indicate genetically predicted higher expression associated with higher gResilience, whereas negative values indicate genetically predicted higher expression associated with lower gResilience. Genes are color‐coded according to directional concordance between fasting response and genetic association. Red points denote synergistic targets for which fasting upregulates genes genetically associated with higher gResilience, such as ADH1B and SEMA3F. Blue points denote synergistic targets for which fasting downregulates genes genetically associated with lower gResilience, such as ZNRF3 and SLC22A3. Brown points indicate directionally discordant genes, for which fasting‐induced transcriptional changes oppose the genetically predicted direction of gResilience association. (B) Cross‐tissue matrix of prioritized fasting–gResilience candidate genes. The heatmap shows GTEx tissue categories in which prioritized genes exhibited significant gResilience MTWAS associations. Rows represent prioritized genes and columns represent human tissue categories collapsed from GTEx tissue labels for visualization. Colored tiles indicate significant gene–tissue associations, with colors matching the directional concordance categories defined in (A). Light gray tiles indicate no significant MTWAS association for that gene–tissue pair. This cross‐tissue profiling distinguishes broadly pleiotropic gResilience MTWAS signals, such as SLC22A3 across multiple tissue categories, from more tissue‐restricted associations, such as FADS3 in brain and liver tissues.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g006.webp?md5=77c2da62ca862bebb7a7e31a597bdffd",
+            "articleURL": "https://doi.org/10.1111/acel.70884",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rui Qiang Li; Rui Hang Zhang; Yu Hui Lin; Ting Yu Lu; Jiao Wang; Lin Xu. Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.. DOI: 10.1111/acel.70884. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "acel70884-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Regional colocalization of the ADH1B protein signal and gResilience across three independent proteogenomic resources. (A–C) Regional association plots comparing gResilience GWAS signals (top, cyan‐blue) and ADH1B cis‐pQTL signals (bottom, coral red) at the ADH1B locus using data from the UK Biobank Pharma Proteomics Project (A), deCODE Genetics (B), and the Fenland study (C). The functional coding variant rs1229984 is highlighted in deep crimson, with the vertical dashed line indicating its genomic position. The posterior probability for a shared causal variant (PP.H4) is indicated for each proteogenomic resource. Genomic positions are based on GRCh37.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g001.webp?md5=4c11045b2068207bf851a3dddd454154",
+            "articleURL": "https://doi.org/10.1111/acel.70884",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rui Qiang Li; Rui Hang Zhang; Yu Hui Lin; Ting Yu Lu; Jiao Wang; Lin Xu. Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.. DOI: 10.1111/acel.70884. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "acel70884-supitem-0001",
+            "label": "Data S1: acel70884‐sup‐0001‐Supinfo1.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-s002.docx?md5=9dfc7095bda0d178a2df5d657623f1fe",
+            "license": "CC BY",
+            "sha256": "89140e17212c1a89e2500e1de92e31507fbe5cc131b1489971de3369fce81ae7",
+            "status": "downloaded_private",
+            "bytes": 31877,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "acel70884-supitem-0002",
+            "label": "Data S2: acel70884‐sup‐0002‐DataS1.xlsx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-s001.xlsx?md5=3b5e7c3b41beec6fc04cd2bb4a518e06",
+            "license": "CC BY",
+            "sha256": "c0e4f037b2330c3b5eaed3952f2409cf2744d6ac13e9bcc9fd7b4664ffe7c870",
+            "status": "downloaded_private",
+            "bytes": 4650142,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "acel70884-supitem-0003",
+            "label": "Supplementary Figure 1: Quantile–quantile plot of the gResilience common‐factor GWAS. Supplementary Figure 2: Phenome‐wide MR profile of gResilience. ",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-s003.docx?md5=e2e9244f606e0214c9de704eb3d78f6b",
+            "license": "CC BY",
+            "sha256": "390466b0b746ad6aa4fc24c7c5379eb0c3c310d0bb17c585a1442fd75f2aa03b",
+            "status": "downloaded_private",
+            "bytes": 1368991,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-16T03:20:20.018216+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Rui Qiang Li; Rui Hang Zhang; Yu Hui Lin; Ting Yu Lu; Jiao Wang; Lin Xu"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "7.7",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-16T03:20:25Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-16T03:20:25Z",
+        "url": "https://openalex.org/W7251950541",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-16T03:20:25Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-16T03:20:25Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-17T03:20:25Z"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-16T03:20:37Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-f6722511ceaef490",
+      "doi": "10.1038/s42255-026-01539-3",
+      "paper": "A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.",
+      "journal": "Nature metabolism",
+      "date": "2026-06-08",
+      "year": "2026",
+      "pmcid": "PMC13303089",
+      "pmid": "42260119",
+      "paperURL": "https://doi.org/10.1038/s42255-026-01539-3",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2522-5812",
+      "eissn": "2522-5812",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "e9187e2d0fb760fe874c32c05f37419ebbcaebe9bf7b325c781269d62b1ad6fe"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/PMC13303089.1.xml?md5=6020db89bf8eaf167cf1a25c73e083eb",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Single-cell transcriptomics cross-species atlas of the DVC.a, Overview of the in vivo study with acute and subchronic treatment of DIO rats and mice, plus untreated macaques. b, UMAP plot of all 229,129 neurons coloured by cell population. c, Proportions of each neuronal cell population contributing to the total number of neurons per species are plotted as corresponding bar graphs. Chat, cholinergic; GABA, GABAergic; Glu, glutamatergic. d, UMAP plot of the neurons coloured by species (macaque = 10,111; mouse = 100,354; rat = 118,664). e, UMAP of the 301,278 glial cells coloured by species (macaque = 35,618; mouse = 96,062; rat = 169,598). OPCs, oligodendrocyte progenitor cells; VLMCs, vascular and leptomeningeal cells.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig1_HTML.jpg?md5=ca432a562c2aeeeba7f49990f14c751f",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Spatial transcriptomics atlas of the rat DVC.a, Overview of experimental set-up for sagittal and coronal sectioning of the rat caudal hindbrain and schematic cell segmentation with transcript annotation. b, Overview of raw transcriptomic data with detected transcripts plotted over scanned brain sections. Eleven coronal sections cover a wide range of the DVC and surrounding areas, accompanied by two sagittal sections near the midline. c, Detailed view of the cell segmentation process: DAPI staining (blue) and poly(T) staining (green) give a background signal for DNA and RNA in the tissue. The channels are merged and the resulting stack undergoes automated cell segmentation. The transcripts detected through Molecular Cartography are then plotted over it and assigned to each segmented cell. d, Left, Spatial enrichment plot showing significant presence of each of the 34 identified DVC cell populations across the AP, NTS and DMV after Fisher’s exact test. Right, Calcr expression specificity (CELLEX-based ESμ, ranging from zero (low) to one (high)) across the three species. e, Violin plots showing (1) expression of genes marking all neuronal populations in which Calcr was specifically expressed in at least one species, and (2) Calcr expression.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig2_HTML.jpg?md5=607b9bc38e5559e3f492aafc664d6d7c",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Conservation of cell populations across mice, rats and macaques, and spatial location of Calcr-positive cell populations in the rat.a, Expression of Calcr and Ramp3 (the components of the heterodimeric Amy3R) and Glp1r across conserved Calcr-expressing neuronal cell populations. Only cell populations expressing Calcr with high confidence (ESµ > 0.8) in all species and successfully mapped to the rat spatial atlas are included. b, Frequency of each given cell population through varying bregma levels based on data derived from the 11 coronal sections in the rat spatial atlas. c, Upper panel shows a DAPI+PolyT scan with detected Calcr, Ramp3, Glp1r, Gfral and Gipr transcripts plotted to represent the raw spatial transcriptomics data (Resolve Polylux plugin to ImageJ). Lower panel shows a segmented, digitalized and annotated spatial dataset representing the previously identified three cell population annotations transferred from the single-cell atlas. Plot from the RShiny Ratlas (coronal section bregma −13.92). d, Alluvial diagram mapping Calcr-positive cells to our previous DVC atlas. e, Representative images for RNAScope multiplexed in situ hybridization data for Prlh, Calcr and Glp1r in rat (top), macaque (middle) and human (bottom) brain tissue. Right panels show digital zooms of boxed regions in left panels. Calcr, calcitonin receptor; Ramp3, Receptor activity modifying protein 3; Glp1r, glucagon-like peptide-1 receptor, Gfral, GDNF family receptor alpha like; Gipr, gastric inhibitory polypeptide receptor.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig3_HTML.jpg?md5=cf89730a94d730199122d73832968a04",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Cagrilintide activates NTS Prlh-expressing neurons and promotes their expression of Prlh in rats but not in mice.a, Change in activity of Fos-regulated genes in conserved Calcr neurons in mice and rats between exposure to cagrilintide and vehicle control followed by snRNA-seq of the DVC. Values are the mean estimate ± s.e. *P < 0.05 versus vehicle; linear mixed-effects model with sample included as covariates (mice n = 6; rat cagrilintide subchronic and vehicle acute n = 10; rat cagrilintide acute and weight-matched subchronic n = 11), followed by a Benjamini–Hochberg (BH)-adjusted two-tailed least-squares means t-test. b, Overview of the rat and mouse in vivo studies used for bulk RNA-seq. c, Number of differentially expressed (DE) genes between cagrilintide-administered and control animals in the acute (4 h) and subchronic (7 day) groups in the bulk RNA-seq experiment. d, Accuracy of regularized logistic regression classifiers to discriminate between cagrilintide-administered and control animals. e, Cell population-specific differential gene expression in mice and rats under the same experimental paradigm of cagrilintide treatment versus vehicle. f, Volcano plot of differentially expressed genes for subchronically cagrilintide-administered and weight-matched control rats. Statistical significance for the treatment effect was assessed using two-tailed Wald tests. P values were adjusted for multiple comparisons using the BH false discovery rate (FDR) method. Red colour indicates a log2 fold change > 0.5 and BH-adjusted DESeq2 P < 0.05. Five data points with a log2 fold change > 3 were omitted from this graph to avoid compressing most results along the x axis. g, Feature plot of normalized Prlh expression in the extended DVC atlas (Fig. 1b; cluster 65) marking a specific cell population. Calcr feature plot of the magnified UMAP region is shown as well. h, Expression of Prlh in Glu8.2 (Calcr/Prlh) neurons from rats in the acute (vehicle n = 8; cagrilintide n = 5) and subchronic cagrilintide treatment (n = 5) groups. Acute correlations: vehicle (min., 0.5; max., 20.8; median, 5.4) and cagrilintide (min., 0.2; max., 8.6; median, 2.6). Subchronic correlations: vehicle (min., 0.7; max., 4.4; median, 2.2) and cagrilintide (min., 0.6; max., 13.0; median, 7.4). *P < 0.05 versus vehicle; two-tailed Wald test. DE, differential expression; NS, not significant.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig4_HTML.jpg?md5=b9fd1378b7e2b0630b81fd78073e9b5e",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "assets/pmc13303089-2f64d8baf0050104.jpg",
+            "sha256": "2f64d8baf00501041d260904d6d807a2c964708f4d9dc9c381e3a97b8eb3a0d4",
+            "width": 722,
+            "height": 815,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "2f64d8baf00501041d260904d6d807a2c964708f4d9dc9c381e3a97b8eb3a0d4",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "DREADD-mediated activation of rat AP CalcrCre neurons acutely decreases food intake but fails to mediate the long-term suppression of body weight or food intake.a, Schematic showing stereotaxic injections of activating DREADD virus into the AP. b, Representative image of the DVC of a CNO-treated CalcrAP-Dq rat showing DsRed (mCherry)-IR (red, left), FOS-IR (green, middle) and merged images (right). Arrowheads indicate examples of colocalized cells. Scale bar, 200 μm. Right panels show digital zooms of the boxed areas in the left panels. c, CalcrAP-Dq rats were treated with saline or CNO 30 min before gavage with acetaminophen (ACE) in saline. Blood was collected 15 min later and assayed for ACE (n = 7 per group). d, CalcrAP-Dq rats were treated with saline or CNO (1 mg per kg body weight, i.p.) 30 min before the onset of the dark cycle and food intake was measured at the indicated times thereafter. Food intake for each animal was normalized to their 24-h intake following saline administration (n = 8 per group). e, Rats were exposed to saccharine in drinking water 2 h before the administration of liraglutide or CNO (control rats) or CNO (CalcrAP-Dq rats). Two days later the animals were given a choice between water and saccharine in water and the consumption of each was measured for 4 h. Ratio of saccharine to water consumed is plotted for each animal. All values are plotted as the mean ± s.e.m. (nliraglutide = 12, nCNO = 7, nhM3Dq-CNO = 6). f,g, Food intake and body weight were measured each day during 3 days of saline injection (i.p., twice daily), followed by treatment with (shaded area): CNO (1 mg per kg body weight, i.p., twice daily) for control and CalcrAP-Dq rats and saline (morning) and liraglutide (evening, 100 μg per kg body weight, i.p.) and cagrilintide (evening, 10 nmol per kg body weight) for 3 days. Body weight and food intake are shown normalized to average values for each animal during the initial 3 days of saline treatment (nliraglutide = 14, nCNO = 8, nhM3Dq-CNO = 8, ncagrilintide = 19; two-way analysis fo variance (ANOVA) with Sidak’s multiple-comparisons test with values in the mean ± s.e.m.). c, *P = 0.0167 by a two-tailed t-test, no error bars. d, Two-way ANOVA with values in the mean ± s.e.m., followed by Sidak’s multiple-comparisons test. *P < 0.05; **P < 0.01; ***P < 0.001; ****P < 0.0001. e, One-way ANOVA, P < 0.0001 versus liraglutide. f,g, ‘a, b, c’ notations indicate significantly different data points at each x-axis value, P < 0.05 after Tukey’s multiple-comparisons test. ACE, acetaminophen; DREADD, designer receptors activated only by designer drugs; hM3Dq, human M3 muscarinic DREADD, Gq-coupled signalling.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig5_HTML.jpg?md5=83124ef9535f8c59504cd890cedcfcb9",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "assets/pmc13303089-15972bb05cd65f03.jpg",
+            "sha256": "15972bb05cd65f030e2763a9c5da0d49e038bac5ea1525796f1a1a8fae46567f",
+            "width": 722,
+            "height": 819,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "15972bb05cd65f030e2763a9c5da0d49e038bac5ea1525796f1a1a8fae46567f",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Prlh knockdown in the rat NTS attenuates cagrilintide-induced body weight loss.a, Schematic of AAV-shPrlh knockdown strategy. b, DVC Prlh normalized to control gene expression in shPrlh and control rats (shPrlh n = 5; control n = 5), expressed in arbitrary units or a.u., two-sided t-test. c,d, Body weight and cumulative food intake (normalized to presurgical baseline) during the first 5 weeks after surgery (shPrlh n = 9; control n = 12). e, shPrlh or control rats (shPrlh n = 9; control n = 12) were treated with vehicle, cagrilintide (10 nmol per kg body weight, i.p.) or semaglutide (10 nmol per kg body weight, i.p.) 30 min before the onset of the dark cycle, and food intake was measured at the indicated times thereafter. f,g, Body weight and averaged cumulative food intake during subchronic treatment with vehicle, cagrilintide (10 nmol per kg body weight, i.p., once daily) or semaglutide (10 nmol per kg body weight, i.p., once daily) in control rats and shPrlh rats. h, Schematic summary of findings and model showing mediators of cagrilintide action. e–g, Data are shown normalized to average values for each animal over the 3 days before treatment (shPrlhvehicle n = 9; shPrlhcagrilintide n = 9; shPrlhsemaglutide n = 5; ctrlvehicle n = 12; ctrlcagri n = 12; ctrlsema n = 5). All values are plotted as the mean ± s.e.m. b, *P = 0.0147 by a two-tailed t-test with Welch’s correction. c,d, *P < 0.05; **P < 0.01; ***P < 0.001; ****P < 0.0001 after two-way ANOVA with Sidak’s multiple-comparisons test. e–g, ‘a, b, c’ notations indicate significantly different data points at each x-axis value, P < 0.05 after two-way ANOVA with Tukey’s multiple-comparisons test.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig6_HTML.jpg?md5=0fc2fccb2543a9bf1dca0ba6a854125d",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Extended Data Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Canonical neurotransmitter marker expression across DVC neuronal populations.a, Violin plot showing GABAergic (Gad1), glutamatergic (Slc17a6), cholinergic (Chat) and serotonergic (Slc6a4) marker genes across all neuronal cell populations.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig7_ESM.jpg?md5=382d943577cb2461aff901fb365df65e",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Extended Data Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "UMAP of neuronal populations split by species.a, UMAP of all neuronal clusters colored by cell type and split across each species. Abbreviations: UMAP, uniform manifold approximation and projection.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig8_ESM.jpg?md5=87d9cc62368145d4b95b1dde1bfae00d",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Extended Data Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "UMAP of glial cell populations split by species.a, UMAP of all glia clusters colored by cell type and split across each species. Abbreviations: UMAP, uniform manifold approximation and projection.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig9_ESM.jpg?md5=822aca5baff6c16f93ae2481fb92c657",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig10",
+            "label": "Extended Data Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Integration of the previously published mouse DVC atlas into the expanded neuronal atlas.a, UMAP of the mouse single-nucleus transcriptomics data from (Ludwig et al. 12) included in this atlas plotted over the entire neuronal atlas. Newly discovered regions are colored in grey, clusters from the old atlas are colored in and denoted by their new identity. Abbreviations: UMAP, uniform manifold approximation and projection.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig10_ESM.jpg?md5=7d6373e36fe0a3ffd28738dcea0c34d6",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Extended Data Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Mapping of DVC neuronal cell populations across anatomical regions to a previously published atlas.a, Sankey plot of all neuronal cell types in the DVC mapping to the single cell atlas from Ludwig et al.12 across each anatomical region (AP, area postrema; NTS, nucleus of the solitary tract; DMV, Dorsal motor nucleus of the vagus).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig11_ESM.jpg?md5=85c1e77ce42f89262fb4cefd32fa8c36",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Extended Data Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Cross-species expression of key neuropeptide and receptor genes across DVC cell populations.a, Expression of Bdnf, Mc4r, Cck, Cckbr, Cckar, Lepr, Gipr, Ramp3, Calcr, Gfral and Glp1r across DVC cell populations in mouse, rat and macaque, represented by predicted expression specificity ESmu28. Gcg was not expressed in macaque and has been omitted. Bottom panel shows the anatomical regions of each cell population.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig12_ESM.jpg?md5=5043d690df32998bf9d86c9a505f47be",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig13",
+            "label": "Extended Data Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Expression of Ramp1 across DVC neuronal cell populations.a, Violin plot showing expression of Ramp1 across all DVC neuronal cell populations in mouse, rat, and macaque.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig13_ESM.jpg?md5=dee916f6b3810960022c4310852cba22",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig14",
+            "label": "Extended Data Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Cross-species expression of Ramp2 across DVC neuronal cell populations.a, Violin plot showing expression of Ramp2 across all DVC neuronal cell populations in mouse, rat, and macaque.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig14_ESM.jpg?md5=b77160732ae3d5aadce97f01e82cb125",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig15",
+            "label": "Extended Data Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Cross-species expression of Ramp3 across DVC neuronal cell populations.a, Violin plot showing expression of Ramp3 across all DVC neuronal cell populations in mouse, rat, and macaque.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig15_ESM.jpg?md5=04a145ee1cb68383d5538a48c8a2f7b5",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig16",
+            "label": "Extended Data Fig. 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Cross-species expression of Ramp1, Ramp2 and Ramp3 across DVC glial cell populations.a, Violin plot showing expression of Ramp1/2/3 across all DVC glia cell populations in mouse, rat, and macaque.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_Fig16_ESM.jpg?md5=be58b8555060ec7d91d4c3fe22c67897",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01539-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al.. A cross-species atlas of the dorsal vagal complex reveals neural mediators of the effects of cagrilintide on energy balance.. DOI: 10.1038/s42255-026-01539-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM1_ESM.pdf?md5=8a7fb0b76da1330da1861177d6b6dec9",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM2_ESM.pdf?md5=6dbf28e335b55271d9eb4acf6b5a76cc",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "ValueError"
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM3_ESM.xlsx?md5=f80d37ea8d5e34164738f1877791c41e",
+            "license": "CC BY",
+            "sha256": "65db32bd38ef76e2a3447f008271ed6dec59ce29ad40bab45f2b4f8413903b85",
+            "status": "downloaded_private",
+            "bytes": 8218,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM4_ESM.xlsx?md5=0564265980f74d790158dd52c46190bd",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM5_ESM.xlsx?md5=b03954cf70358c0b8c4ef9e796c7f493",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM6_ESM.xlsx?md5=77d5f8173c908d16da048093f65e1cab",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM7_ESM.xlsx?md5=7b7c6d6f2dc8bb98e00ccecb4c746b0c",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM8",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM8_ESM.xlsx?md5=b3ad123073309308b2432428d86d1bc5",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM9",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM9_ESM.xlsx?md5=c4961f57a4bc2e0fb35b95c7ce512dd8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM10",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM10_ESM.xlsx?md5=d35e1203cc07de9ea4a856dc81870cf3",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM11",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM11_ESM.xlsx?md5=269556e56d2d73aae63a5e69d3c5d567",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM12",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM12_ESM.xlsx?md5=2f63fc61a00cc88217c100fe3aa62578",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM13",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM13_ESM.xlsx?md5=73dcd769e484ad8c83d5dbdde1a1d436",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM14",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM14_ESM.xlsx?md5=8afdbf40575d164de188cae8ef239b5d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM15",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM15_ESM.xlsx?md5=c49a80f499e6d2807b14ad3e89413686",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM16",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM16_ESM.xlsx?md5=d79ce1d1990ae4eb8024149af7e99077",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM17",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM17_ESM.xlsx?md5=ef4f35e9752bf8614a3b1c1c78313200",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM18",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM18_ESM.xlsx?md5=99ae4000785eefe54bfa9703cb5b6bc9",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM19",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13303089.1/42255_2026_1539_MOESM19_ESM.xlsx?md5=47cad441b82c6307277ae16a5570687a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-16T03:18:49.533118+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Mette Q. Ludwig; Bernd Coester; Desiree Gordian; Shad Hassan; Abigail J. Tomlinson; Mouhamadoul Habib Toure; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "27.5",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-16T03:18:53Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-16T03:18:54Z",
+        "url": "https://openalex.org/W7163898574",
+        "cited_by_count": 22,
+        "fwci": 25.5365,
+        "citation_normalized_percentile": 0.9984127,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "differential",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-16T03:18:54Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-16T03:18:54Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-17T03:18:54Z"
+        }
+      },
+      "selectionScore": {
+        "total": 54.9920635,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 4.9920635,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-16T03:20:38Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -334553,6 +335621,18 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-c5f97e5bc9f772f6": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-f6722511ceaef490": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -336171,7 +337251,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-15T04:20:20Z",
+  "generatedAt": "2026-12-16T03:20:39Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -336405,18 +337485,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-16T03:14:04Z",
-    "updatedAt": "2026-12-16T03:14:13Z",
+    "updatedAt": "2026-12-16T03:20:49Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 41,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 2,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
