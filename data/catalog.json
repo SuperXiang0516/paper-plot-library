@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-18",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -255248,6 +255248,1906 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-b587babc56b10c79",
+      "doi": "10.1016/j.isci.2026.117560",
+      "paper": "Protective &lt;i&gt;IFIH1&lt;/i&gt; variant reduces islet stress and dysfunction in a type 1 diabetes genetic background.",
+      "journal": "iScience",
+      "date": "2026-09-17",
+      "year": "2026",
+      "pmcid": "PMC13602225",
+      "pmid": "42787837",
+      "paperURL": "https://doi.org/10.1016/j.isci.2026.117560",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2589-0042",
+      "eissn": "2589-0042",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "74a29d518b2c3cb874a86a41b52eca6b5b349b7ffc62fa013674dd865ff1d83a"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/PMC13602225.1.xml?md5=825fc5ad41a7d28fbdad3d1f799abfe3",
+        "figures": [
+          {
+            "id": "undfig1",
+            "label": "Unlabelled figure (JATS id: undfig1)",
+            "labelStatus": "unresolved",
+            "reference": null,
+            "caption": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/ga1.webp?md5=ac02e0236f94bcd93b817675f673991d",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.117560",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Daniel A. Veronese-Paniagua; Cameron Banks; Kameron Bradley; Noyonika Mukherjee; Sarah E. Gale; Kate E. Hinshaw; et al.. Protective &lt;i&gt;IFIH1&lt;/i&gt; variant reduces islet stress and dysfunction in a type 1 diabetes genetic background.. DOI: 10.1016/j.isci.2026.117560. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig1",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/gr1.webp?md5=7b99fb65aebea5be37f825c22cde21e9",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.117560",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Daniel A. Veronese-Paniagua; Cameron Banks; Kameron Bradley; Noyonika Mukherjee; Sarah E. Gale; Kate E. Hinshaw; et al.. Protective &lt;i&gt;IFIH1&lt;/i&gt; variant reduces islet stress and dysfunction in a type 1 diabetes genetic background.. DOI: 10.1016/j.isci.2026.117560. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "link_only",
+            "downloadStatus": "not_permitted_or_unresolved",
+            "limitations": []
+          },
+          {
+            "id": "fig2",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "scRNA-seq of SC-islets reveals transcriptional differences between MDA5 variants following stress treatments(A) Workflow schematic for treatment processing of SC-islets.(B) Harmony UMAP of cell populations identified following scRNA-seq data integration.(C) Heatmaps depicting the Z score of genetic marker expression per cluster for each time point.(D) Stacked bar plots depicting the proportion of cells found in SC-islets derived from each MDA5 variant and treated with various stressors for 48 h.(E–J) Volcano plots show transcriptional differences when comparing (E) MDA5946T Ctrl vs. IFNα 48 h (total variables = 1920), (F) MDA5946T Ctrl vs. poly(I:C) 48 h (total variables = 769), (G) MDA5946T Ctrl vs. CVB3 48 h (total variables = 3326), (H) MDA5627∗ Ctrl vs. IFNα 48 h (total variables = 1700), (I) MDA5627∗ Ctrl vs. poly(I:C) 48 h (total variables = 1083), and (J) MDA5627∗ Ctrl vs. CVB3 48 h (total variables = 1815).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/gr2.webp?md5=c4374b80f023f14bcc7906a740b226d5",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.117560",
+            "asset": "assets/pmc13602225-9bbe9bf9be885b06.webp",
+            "sha256": "9bbe9bf9be885b06b76509cff6c0eff9ac0ce7a4c9cbd028398ce30bb70cda3a",
+            "width": 1600,
+            "height": 2091,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Daniel A. Veronese-Paniagua; Cameron Banks; Kameron Bradley; Noyonika Mukherjee; Sarah E. Gale; Kate E. Hinshaw; et al.. Protective &lt;i&gt;IFIH1&lt;/i&gt; variant reduces islet stress and dysfunction in a type 1 diabetes genetic background.. DOI: 10.1016/j.isci.2026.117560. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "9bbe9bf9be885b06b76509cff6c0eff9ac0ce7a4c9cbd028398ce30bb70cda3a",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "fig3",
+            "label": "Figure 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "scRNA-seq of SC-islets reveals major cell type-specific transcriptional differences between SC-endocrine cells and MDA5 variants(A and B) Bar graphs show the number of differentially expressed genes (DEGs) for each cell type found in (A) MDA5946T and (B) MDA5627∗ SC-islets.(C–E) Venn diagrams compare DEGs from both time points for SC-α, -β, and -δ cells from each MDA5 variant treated with either (C) IFNα, (D) poly(I:C), or (E) CVB3.(F–H) Heatmaps show log2 fold change of DEGs unique to (F) SC-α, (G) SC-β, and (H) SC-δ cells from each MDA5 variant following stress treatments.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/gr3.webp?md5=47b009c891ab15902c06503af9b77e17",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.117560",
+            "asset": "assets/pmc13602225-fb82fede280ddf5c.webp",
+            "sha256": "fb82fede280ddf5cc0351639803901bff74fd5f0add9a94027d705d674bb4bbe",
+            "width": 1600,
+            "height": 2085,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Daniel A. Veronese-Paniagua; Cameron Banks; Kameron Bradley; Noyonika Mukherjee; Sarah E. Gale; Kate E. Hinshaw; et al.. Protective &lt;i&gt;IFIH1&lt;/i&gt; variant reduces islet stress and dysfunction in a type 1 diabetes genetic background.. DOI: 10.1016/j.isci.2026.117560. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "fb82fede280ddf5cc0351639803901bff74fd5f0add9a94027d705d674bb4bbe",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "fig4",
+            "label": "Figure 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Gene ontology (GO) and PROGENy analyses of SC-islets reveal differences in cell signaling transcriptional signatures across cell types and MDA5 variants(A–F) GO analyses of pathways enriched in SC-α. -β, and -δ cells across both variants when comparing stress-treated cells to control. Time points were combined.(G–I) PROGENy analysis depicts the activity scores of 14 major pathways across time points and treatments in (G) SC-α, (H) SC-β, and (I) SC-δ cells (negative values = decreased activity; positive values = increased activity).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/gr4.webp?md5=964aed631f90be91cc8bde98b3b3b63e",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.117560",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Daniel A. Veronese-Paniagua; Cameron Banks; Kameron Bradley; Noyonika Mukherjee; Sarah E. Gale; Kate E. Hinshaw; et al.. Protective &lt;i&gt;IFIH1&lt;/i&gt; variant reduces islet stress and dysfunction in a type 1 diabetes genetic background.. DOI: 10.1016/j.isci.2026.117560. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig5",
+            "label": "Figure 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "scRNA-seq reveals a dampened response to stress treatment in MDA5627∗ SC-islets(A and B) Heatmaps depicting log2 fold change of (A) NF-κB signaling-associated and (B) type 1 IFN-associated DEGs across SC-α, -β, and -δ cells when comparing the corresponding IFNα treatment to control or stress-treated MDA5 variants to each other. Positive fold change values (red) in variant-to-variant comparisons correspond to upregulation in MDA5946T cells when compared to their MDA5627∗ counterparts.(C–E) rt-qPCR of type 1 IFN-associated genes (n = 3). Data are represented as mean ± s.e.m. ∗∗ = Brown-Forsythe and Welch ANOVA tests followed by Dunnett’s T3 multiple comparisons test.(F) Heatmap depicts log2 fold chance of apoptosis-associated DEGs across SC-α, -β, and -δ cells when comparing the corresponding stress treatment to control or stress-treated MDA5 variants to each other. Positive fold change values (red) in variant-to-variant comparisons correspond to upregulation in MDA5946T cells when compared to their MDA5627∗ counterparts.(G) Apoptosis assay measures caspase 3/7 activity normalized to cell viability (n = 3). Data are represented as mean ± s.e.m. ∗∗ = ordinary two-way ANOVA followed by Sidak’s multiple comparisons test.(H) rt-qPCR of viral genome expression in CVB3-infected SC-islets (n = 3). Data are represented as mean ± s.e.m. ∗∗ = unpaired t test.(I) Intracellular viral titer in SC-islets following 48 h of CVB3 infection (n = 3). Data are represented as mean ± s.e.m. ∗∗ = Welch’s unpaired t test. Outlier identified in infected MDA5627∗ SC-islet samples using the Grubbs’ method. ∗ = p-value ≤ 0.05; ∗∗ = p-value ≤ 0.01; ∗∗∗ = p-value ≤ 0.001; ∗∗∗∗ = p-value ≤ 0.0001; ns = p-value > 0.05.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/gr5.webp?md5=92e57d5d335845cc8c0c11d9d41982c1",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.117560",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Daniel A. Veronese-Paniagua; Cameron Banks; Kameron Bradley; Noyonika Mukherjee; Sarah E. Gale; Kate E. Hinshaw; et al.. Protective &lt;i&gt;IFIH1&lt;/i&gt; variant reduces islet stress and dysfunction in a type 1 diabetes genetic background.. DOI: 10.1016/j.isci.2026.117560. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig6",
+            "label": "Figure 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "The MDA5627∗ variant dampens stress-mediated mitochondrial and insulin secretion dysfunction in SC-islets(A) Heatmap depicts log2 fold chance of mitochondria-associated DEGs across SC-α, -β, and -δ cells when comparing CVB3-infected cells to control or stress-treated MDA5 variants to each other. Positive fold change values (red) in variant-to-variant comparisons correspond to upregulation in MDA5946T cells when compared to their MDA5627∗ counterparts.(B and C) Plots show normalized mitochondrial oxygen consumption rate in SC-islets following 48 h stress treatment before and after injection of Oligomycin, FCCP, and antimycin A/rotenone (n = 2). Data normalized to DNA content. Data are represented as mean ± s.e.m.(D and E) Static glucose-stimulated insulin secretion of SC-islets treated with various stressors for 48 h. Normalized to KCl-stimulated insulin secretion (n = 4). Data are represented as mean ± s.e.m. ∗∗ = RM two-way ANOVA followed by Dunnett’s multiple comparisons test.(F and G) Intracellular insulin content measurements following SC-islet treatment with various stressors for 48 h (n = 3). Data are represented as mean ± s.e.m. ∗∗ = Ordinary one-way ANOVA with Dunnett’s multiple comparisons test. ∗ = p-value ≤ 0.05; ∗∗ = p-value ≤ 0.01; ∗∗∗ = p-value ≤ 0.001; ∗∗∗∗ = p-value ≤ 0.0001; ns = p-value > 0.05.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/gr6.webp?md5=fc716cf61ab55c6d64d79d91a985c79b",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.117560",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Daniel A. Veronese-Paniagua; Cameron Banks; Kameron Bradley; Noyonika Mukherjee; Sarah E. Gale; Kate E. Hinshaw; et al.. Protective &lt;i&gt;IFIH1&lt;/i&gt; variant reduces islet stress and dysfunction in a type 1 diabetes genetic background.. DOI: 10.1016/j.isci.2026.117560. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "mmc1",
+            "label": "Document S1. Figures S1–S6",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc1.pdf?md5=6a402c7c22f0a1d163fb49f115a7a983",
+            "license": "CC BY",
+            "sha256": "44e7f03cffa75b08ec2a5c61201d8850aea1a29da20cbf10a2423e919d4ee35a",
+            "status": "downloaded_private",
+            "bytes": 1244423,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 10,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "mmc2",
+            "label": "Data S1. CRISPR-Cas9 reagents and parameters",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc2.xlsx?md5=4a1065ee06f2cf28d8397c80b397a2e9",
+            "license": "CC BY",
+            "sha256": "9cebaa61c987209d21a5410a44f0143ec38f16a275e2b60ebe1123fb49978bda",
+            "status": "downloaded_private",
+            "bytes": 12575,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc3",
+            "label": "Data S2. Materials used for human pluripotent stem cell differentiation as well as PCR primer sequences",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc3.xlsx?md5=fa19366201f566ea31debdb66561580b",
+            "license": "CC BY",
+            "sha256": "def97d55544a7ad296ac0d6055a01b7656d7236f3098d45d4cbc8a01d855d4cb",
+            "status": "downloaded_private",
+            "bytes": 20371,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc4",
+            "label": "Data S3. Cell numbers and proportions used to generate Figure 2D",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc4.xlsx?md5=960aef8c668b31247b264a1d0b50d589",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc5",
+            "label": "Data S4. Differentially expressed genes from pseudo-bulk analysis used to generate Figures 2E-2J and Figures S4C-S4I",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc5.xlsx?md5=315885d29120b71370ca1212f455a122",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc6",
+            "label": "Data S5. Differentially expressed genes from MDA5946T cell types",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc6.xlsx?md5=cc3efd46c7b142435eeb031b312e37e4",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc7",
+            "label": "Data S6. Differentially expressed genes from MDA5627∗ cell types",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc7.xlsx?md5=234edafd43bae795ed8e78c32f6a2345",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc8",
+            "label": "Data S7. Tables of differentially expressed genes corresponding to Figures 3C-3E Venn diagrams",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc8.xlsx?md5=e94d2b50cecb9f62cc73814f80566fdf",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc9",
+            "label": "Data S8. Differentially expressed genes unique to α, β, and δ cells following various stress treatments corresponding to Figures 3F-3H",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc9.xlsx?md5=3a1fd945080144dfd835980c58091b79",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc10",
+            "label": "Data S9. EnrichR gene ontology analysis corresponding to Figures 4A-4F",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc10.xlsx?md5=e9f76a6df983a1c0d023f592a29ae6c0",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc11",
+            "label": "Data S10. PROGENy activity scores corresponding to Figures 4G-4I",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc11.xlsx?md5=f7b76881643cc71e8914f46d90f84a78",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "mmc12",
+            "label": "Data S11. Differentially expressed genes unique to cellular pathways and functions found in Figures 5A, 5B, 5F, and 6A",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13602225.1/mmc12.xlsx?md5=1d1bc62791e2762afb88af9e0a9c38c5",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-18T07:18:07.344707+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+        "authorCredit": "Daniel A. Veronese-Paniagua; Cameron Banks; Kameron Bradley; Noyonika Mukherjee; Sarah E. Gale; Kate E. Hinshaw; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "4.5",
+        "jcr": "Q1",
+        "cas": "综合性期刊2区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-18T07:18:10Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-18T07:18:10Z",
+        "url": "https://openalex.org/W7213518179",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "differential",
+        "integration"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-18T07:18:10Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-18T07:18:10Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-19T07:18:10Z"
+        }
+      },
+      "selectionScore": {
+        "total": 50,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-18T07:18:44Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-035fed95a3630be9",
+      "paper": "Diagnosis of sialuria in two young adult brothers and possible association with intrahepatic cholangiocarcinoma - a case report.",
+      "doi": "10.1186/s12876-026-05664-x",
+      "journal": "BMC gastroenterology",
+      "date": "2026-12-14",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1186/s12876-026-05664-x",
+      "pmcid": "PMC13866204",
+      "pmid": "43188047",
+      "publicationTypes": [
+        "Journal Article",
+        "case-report"
+      ],
+      "issn": "1471-230X",
+      "eissn": "1471-230X",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-18",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing"
+        ],
+        "topicMatches": [
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "66a6ef4724b07b0f9bfb5dfe81846b7ba3a91951ce347c8cc9591ca56c64d56c"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866204.1/PMC13866204.1.xml?md5=41bcf46af4ca61e3258b1933b16d7ddd",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Schematic presentation of the pathomechanism underlying sialuria. A mutation in the GNE-gene, encoding for the enzyme UDP-N-acetylglucosamine-2-epimerase (UDP-GlcNAc-2-Epimerase) results in defective feedback inhibition of the enzyme by its downstream product cytidine monophosphate-N-acetylneuraminic acid (CMP-Neu5Ac, sialic acid). Unregulated activity of UDP-GlcNAc-2-Epimerase thereby results in overproduction of free sialic acid and intracellular accumulation. Created in https://BioRender.com",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866204.1/12876_2026_5664_Fig1_HTML.webp?md5=f98f7517ecbb18701f4fa008de8feaa7",
+            "articleURL": "https://doi.org/10.1186/s12876-026-05664-x",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Katharina Moll; Dzhoy Papingi; Ludwig Jesse Horst; Anne-Marie Schäfer; Leonie von Elsner; Dorothee Schwinge; et al.. Diagnosis of sialuria in two young adult brothers and possible association with intrahepatic cholangiocarcinoma - a case report.. DOI: 10.1186/s12876-026-05664-x. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "a Family pedigree. Non-consanguineous parents. Healthy father (I-1) and mother (I-2). Our patient 1 (II-2) and his similarly affected deceased brother (patient 2, II-1). b Patient 1 with multiple dysmorphic features including mildly coarse facial features with midface hypoplasia, hypertelorism, narrow palpebral fissures, broad nasal bridge, upturned nose with narrow nares, deep-set, slightly posteriorly rotated ears and (c) an asthenic habitus. d Brother at age 25 and (e) in early childhood, showing mildly coarse facial features, midface hypoplasia, slightly upslanted palpebral fissures, mild hypertelorism, broad nasal bridge, and a thin upper lip",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866204.1/12876_2026_5664_Fig2_HTML.webp?md5=e5d747c772dff50e5cc08de5d3115ab4",
+            "articleURL": "https://doi.org/10.1186/s12876-026-05664-x",
+            "asset": "assets/pmc13866204-cbea49e949d642cd.webp",
+            "sha256": "cbea49e949d642cd51415ec44d06765de843c5fb8a6737ac0d25c6fb9f658515",
+            "width": 1349,
+            "height": 892,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Katharina Moll; Dzhoy Papingi; Ludwig Jesse Horst; Anne-Marie Schäfer; Leonie von Elsner; Dorothee Schwinge; et al.. Diagnosis of sialuria in two young adult brothers and possible association with intrahepatic cholangiocarcinoma - a case report.. DOI: 10.1186/s12876-026-05664-x. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "cbea49e949d642cd51415ec44d06765de843c5fb8a6737ac0d25c6fb9f658515",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "a Schematic representation of the GNE transcript NM_005476.7. Exons are shown as boxes: blue boxes indicate the coding region, grey boxes the untranslated regions. The variant c.797 G > A [p.(Arg266Gln)] is marked by a red arrow below the exons. b Sanger sequencing chromatograms showing the heterozygous G > A substitution at position c.797 in patient 1 and patient 2, with unremarkable findings in the parents",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13866204.1/12876_2026_5664_Fig3_HTML.webp?md5=d94f006e003734893852df9aabda1ed0",
+            "articleURL": "https://doi.org/10.1186/s12876-026-05664-x",
+            "asset": "assets/pmc13866204-8a3d041f3fbadb47.webp",
+            "sha256": "8a3d041f3fbadb4763363729c5cdef2304ee4c01ffffec8b80bb6829cee1d1bf",
+            "width": 1449,
+            "height": 1120,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Katharina Moll; Dzhoy Papingi; Ludwig Jesse Horst; Anne-Marie Schäfer; Leonie von Elsner; Dorothee Schwinge; et al.. Diagnosis of sialuria in two young adult brothers and possible association with intrahepatic cholangiocarcinoma - a case report.. DOI: 10.1186/s12876-026-05664-x. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "8a3d041f3fbadb4763363729c5cdef2304ee4c01ffffec8b80bb6829cee1d1bf",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          }
+        ],
+        "supplements": [],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-18T07:18:33.621218+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Katharina Moll; Dzhoy Papingi; Ludwig Jesse Horst; Anne-Marie Schäfer; Leonie von Elsner; Dorothee Schwinge; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "3.2",
+        "jcr": "Q2",
+        "cas": "医学3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-18T07:18:36Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-18T07:18:36Z",
+        "url": "https://openalex.org/W7252282085",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-18T07:18:36Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-18T07:18:36Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-19T07:18:36Z"
+        }
+      },
+      "selectionScore": {
+        "total": 30,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-18T07:18:45Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-8b6472777727725b",
+      "paper": "Bayesian Calibration of Condition-Aware Enzyme Kinetic Priors Yields Patient-Specific Effective Tumor Kinetics.",
+      "doi": "10.1002/advs.79273",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-16",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/advs.79273",
+      "pmcid": "PMC13874914",
+      "pmid": "43194683",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2198-3844",
+      "eissn": "2198-3844",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-18",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "fb54419492ba2f45960449a996536b596616550b98c96a70c613d8f82d13df96"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874914.1/PMC13874914.1.xml?md5=d06b05fec6985fc76d175ef1f31c22b0",
+        "figures": [
+          {
+            "id": "advs79273-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "From measured enzyme kinetics to context‐specific estimates in tumors. Module 1, KinBench combines enzyme‐kinetic measurements from BRENDA [13], SABIO‐RK [12] and the published CatPred [9] and TurNuP [8] datasets. Curated records are assigned to training, validation and test sets by MMseqs2 protein sequence cluster [15]. Module 2, EnzCast encodes protein sequences with ESM‐2 [33] and LoRA [34], protein structures with an equivariant graph neural network [35], and substrate chemistry with a graph isomorphism network [37] and a transformer. Substrate–structure cross‐attention and gated fusion integrate these features, with scaling informed by reaction conditions. Separate single‐task models predict the Michaelis constant (K m) and inhibition constant (K i). A multi‐task model predicts turnover (k cat) and catalytic efficiency (k cat/K m). Each output specifies a mean and variance on the log10 scale. Module 3, IsoKin combines EnzCast catalytic priors with branch expression derived from single‐cell transcriptomes [17] and Recon3D gene–protein–reaction rules [10]. The branch‐rate model interpolates between catalytic efficiency at low substrate availability and turnover at high availability. Branch rates are summed for each reaction, and branch kinetics are fitted by variational inference [11] under a soft stoichiometric balance constraint. Within each patient and cell type, a branch's share of total expression for its reaction determines its weight in the effective kinetic estimate.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874914.1/ADVS-9999-e79273-g004.webp?md5=edd48d0301f278f6a7da6e5e6936b760",
+            "articleURL": "https://doi.org/10.1002/advs.79273",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xuechen Mu; Yan Yang; Qingyu Wang; Zimin Chen; Bizhe Luo; Zhenyu Huang; et al.. Bayesian Calibration of Condition-Aware Enzyme Kinetic Priors Yields Patient-Specific Effective Tumor Kinetics.. DOI: 10.1002/advs.79273. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79273-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Coverage and composition of the four KinBench prediction tasks. (a) Counts of KinBench measurement records and unique enzyme–substrate–organism triplets, alongside record counts for the largest comparison dataset listed for each task in Table S1. Fold labels compare KinBench triplets with records in the corresponding dataset. b, Percentage of records with reported pH and the percentage with reported temperature, by task. c, Distributions of log10‐transformed measurements of turnover, catalytic efficiency, inhibition constant and Michaelis constant, from left to right. Violin widths indicate density. Boxes span the interquartile range, white lines mark medians and whiskers extend to the most extreme values within 1.5 interquartile ranges of the box. Sample sizes and medians use all records for each task. d, the bottom row shows record counts by Enzyme Commission class (left) and for the 15 most frequently represented organisms (right).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874914.1/ADVS-9999-e79273-g007.webp?md5=ef5d50db2b6024019e27cdad6ca0fefc",
+            "articleURL": "https://doi.org/10.1002/advs.79273",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xuechen Mu; Yan Yang; Qingyu Wang; Zimin Chen; Bizhe Luo; Zhenyu Huang; et al.. Bayesian Calibration of Condition-Aware Enzyme Kinetic Priors Yields Patient-Specific Effective Tumor Kinetics.. DOI: 10.1002/advs.79273. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79273-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "EnzCast prediction accuracy on held‐out KinBench sequence clusters. (a–d) Michaelis constant (K m, a), turnover number (k cat, b), catalytic efficiency (k cat/K m, c) and inhibition constant (K i, d). In each panel, the left plot compares EnzCast predictions with measured values on the log10 scale. Colour intensity indicates the number of records per hexagon, and the dashed diagonal marks equality. R 2 and root mean squared error (RMSE) use all test records, including those outside the plotted range (41 of 18,915 in a, 25 of 10,235 in b, 16 of 4,063 in c and 10 of 3,777 in d). On the right, points show the difference in R 2 between EnzCast and each comparator on identical test records (EnzCast minus comparator). Horizontal lines give pointwise 95% intervals from 1000 paired sequence‐cluster bootstrap samples. Darker marks indicate intervals that exclude zero. Filled circles denote the comparator's native tasks and open squares denote extensions. CatPred (10) denotes the ten‐model ensemble evaluated on the subset of test records supported by its sequence encoder. Table S3 gives the common‐record counts and metrics for each comparison.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874914.1/ADVS-9999-e79273-g001.webp?md5=cb0df93c47f37eb88be0b077d422c24c",
+            "articleURL": "https://doi.org/10.1002/advs.79273",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xuechen Mu; Yan Yang; Qingyu Wang; Zimin Chen; Bizhe Luo; Zhenyu Huang; et al.. Bayesian Calibration of Condition-Aware Enzyme Kinetic Priors Yields Patient-Specific Effective Tumor Kinetics.. DOI: 10.1002/advs.79273. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79273-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Recovery of effective kinetic shifts and comparison with independent functional measurements. (a) Direction agreement and Spearman correlation (ρ) between estimated and true nonzero catalytic‐efficiency shifts. Bars average five simulations per scenario. Legend ranges span scenario means for robustness tests (A0–A6) and imposed isoform shifts (P0–P3). (b) Left, counts of significant turnover or efficiency increases and decreases in selected pathways in malignant versus epithelial colorectal cancer (CRC) profiles (two‐sided Mann–Whitney U tests, Benjamini–Hochberg (BH) q < 0.05 within each parameter). Right, lines join epithelial and malignant estimates of effective efficiency for the IMPDH2‐associated IMPD reaction within patients (n = 20). (c) Each point represents one multibranch reaction (n = 497). Differences in branch composition (total variation) and absolute log10 efficiency differences were averaged across 20 malignant–epithelial pairs. The line and band show the linear fit and 95% confidence interval on the square‐root vertical scale. The interval for ρ uses patient‐pair resampling. (d) Direction and rank agreement between primary and independent CRC cohorts (20 and 12 patients), using EnzCast priors or kinetics fitted in the primary cohort. Of 1016 eligible reactions, each comparison included those with a nonzero shift in either cohort. (e) Predicted capacity versus measured activity for six enzymes across 54–59 NCI‐60 cell lines per enzyme. Lines show pointwise 95% cell‐line bootstrap intervals for Spearman ρ. Filled squares indicate intervals above zero. (f) Within‐patient log2 tumor‐to‐adjacent changes in predicted glycolytic capacity and measured pyruvate M+3/glucose M+6 labelling (20 lung cancer patients). The BH q value accounts for 25 tracer endpoints. (g) Spearman correlations of prior and fitted hexokinase rates with fluorodeoxyglucose standardised uptake value (FDG SUV) in 84 triple‐negative breast tumors. Each pair of bars represents one fitting seed.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874914.1/ADVS-9999-e79273-g005.webp?md5=19e1f4a0123c7214f0866bebd17ef534",
+            "articleURL": "https://doi.org/10.1002/advs.79273",
+            "asset": "assets/pmc13874914-0e265b2d9a971f6d.webp",
+            "sha256": "0e265b2d9a971f6d06faef8223326f9af8cd219783ae23a81b987ff78e718e26",
+            "width": 820,
+            "height": 727,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xuechen Mu; Yan Yang; Qingyu Wang; Zimin Chen; Bizhe Luo; Zhenyu Huang; et al.. Bayesian Calibration of Condition-Aware Enzyme Kinetic Priors Yields Patient-Specific Effective Tumor Kinetics.. DOI: 10.1002/advs.79273. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "0e265b2d9a971f6d06faef8223326f9af8cd219783ae23a81b987ff78e718e26",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79273-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Predicted changes in catalytic parameters under pH and temperature perturbations. (a) Forest plot of per‐pI‐bin mean Δlog10(k cat/K m) and bootstrap 95% CI under extracellular acidification (pH 7.4→6.5) for secreted/plasma‐membrane‐anchored enzymes, with per‐bin BH‐adjusted Wilcoxon P and Cohen's d. (b) Corresponding forest plot under intracellular alkalinisation (pH 7.0→7.4) for cytoplasmic enzymes. (c) Empirical cumulative distributions under intracellular alkalinisation for xenobiotic‐metabolism enzymes and the metabolic background, annotated with the four‐metric‐family Mann–Whitney BH P and Cohen's d. (d) Per‐enzyme scatter of intracellular versus extracellular Δlog10(k cat) for the same 166 secreted or plasma‐membrane‐anchored enzymes. Colours show pI and the dashed line shows the linear fit. (e) Mean log1p single‐cell expression of the genes encoding mitochondrial uncoupling proteins UCP4 and UCP5 in malignant versus epithelial cells from the CRC cohort [17]. The expression ratios are ratios of arithmetic means on the log1p scale. Two‐sided Mann–Whitney tests compared 37 315 malignant cells with 39 514 epithelial cells pooled across patients. (f) Histogram of Δlog10(k cat) from 37○C to 40○C at intracellular pH 7.3. (g) Box plots of Δlog10(k cat/K m) from 37○C to 40○C contrasting non‐energy enzymes with energy‐production pathways (combined energy pathways, glycolysis/gluconeogenesis, tricarboxylic acid (TCA) cycle and oxidative phosphorylation).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874914.1/ADVS-9999-e79273-g002.webp?md5=d100408a5afd4cb7113dd2590839a608",
+            "articleURL": "https://doi.org/10.1002/advs.79273",
+            "asset": "assets/pmc13874914-9fad49f60ac4ad27.webp",
+            "sha256": "9fad49f60ac4ad272648a1b95c3b17b63914908491729c3a7074c4aad741ebde",
+            "width": 820,
+            "height": 774,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xuechen Mu; Yan Yang; Qingyu Wang; Zimin Chen; Bizhe Luo; Zhenyu Huang; et al.. Bayesian Calibration of Condition-Aware Enzyme Kinetic Priors Yields Patient-Specific Effective Tumor Kinetics.. DOI: 10.1002/advs.79273. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "9fad49f60ac4ad272648a1b95c3b17b63914908491729c3a7074c4aad741ebde",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79273-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Effective reaction kinetics in colorectal and thyroid cancers. (a) Malignant‐minus‐epithelial difference in effective log10 turnover, averaged across 17 sialic‐acid degradation reactions, plotted against the malignant‐cell epithelial–mesenchymal transition (EMT) score. Each point represents one of 20 patients with colorectal cancer (CRC). The line is a linear fit. The Spearman p value was adjusted across the EMT and reactive oxygen species (ROS) scores by the Benjamini–Hochberg (BH) method. (b) Partial Pearson correlations of the same turnover difference with each score, controlling for the other. (c,d) Proportions of proton‐producing and proton‐consuming reactions with higher effective turnover (c) or catalytic efficiency (d) in malignant CRC profiles than the corresponding mean across all non‐malignant CRC profiles. Producer and consumer labels follow the stored reaction equations. Counts exclude reactions with zero shift. OR denotes the odds ratio from each contingency table. P values are from one‐sided Fisher's exact tests. (e) Distributions of absolute deviations in log10 turnover and catalytic efficiency from the reaction‐specific mean for 21 normal thyroid epithelial profiles. For each parameter, half‐violins pool 1842 reactions across 37 papillary thyroid carcinoma (PTC) profiles or 23 anaplastic thyroid carcinoma (ATC) profiles. Horizontal lines mark medians. Cohen's d compares the pooled ATC and PTC means. (f) Differences in mean log10 catalytic efficiency for hexokinase (HEX1), phosphofructokinase (PFK) and pyruvate kinase (PYK). CRC compares malignant with epithelial profiles. Thyroid carcinoma (THCA) compares pooled PTC and ATC profiles with normal thyroid epithelium.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874914.1/ADVS-9999-e79273-g006.webp?md5=0597877d0d7df32a80fcf2653ba6d2f1",
+            "articleURL": "https://doi.org/10.1002/advs.79273",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xuechen Mu; Yan Yang; Qingyu Wang; Zimin Chen; Bizhe Luo; Zhenyu Huang; et al.. Bayesian Calibration of Condition-Aware Enzyme Kinetic Priors Yields Patient-Specific Effective Tumor Kinetics.. DOI: 10.1002/advs.79273. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "advs79273-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79273-supitem-0001",
+            "label": "Supporting File: advs79273‐sup‐0001‐SuppMat.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874914.1/ADVS-9999-e79273-s001.docx?md5=f152efc6760ca5b20737f90d9592267a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/Mxc666/EnzCast"
+        ],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-18T07:18:39.090747+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/Mxc666/EnzCast",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13874914.1/PMC13874914.1.xml?md5=d06b05fec6985fc76d175ef1f31c22b0"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Xuechen Mu; Yan Yang; Qingyu Wang; Zimin Chen; Bizhe Luo; Zhenyu Huang; et al."
+      },
+      "repository": {
+        "status": "inspected",
+        "url": "https://github.com/Mxc666/EnzCast",
+        "commit": "2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83",
+        "license": "MIT",
+        "scripts": [
+          {
+            "path": "isokin/enzcast_isokin/config.py",
+            "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/isokin/enzcast_isokin/config.py",
+            "sha256": "5cb669640dd19becc0c0d34a7d4db82f79110cd243a95ccd7bf3ccb4c5a18150",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "isokin/tests/test_config_and_priors.py",
+            "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/isokin/tests/test_config_and_priors.py",
+            "sha256": "8c9a12a96bd8312d624c028c43f22ae6c70eb74b0429e5d637f3617465b874f8",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "parameter",
+                "line": 86,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "prior_mu_iso",
+                "line": 105,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "match_type",
+                "line": 106,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "enzcast/__init__.py",
+            "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/__init__.py",
+            "sha256": "b6da698a1b9425456983607d6b6587376c3788bded166399c1bcabe55e1102e6",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "enzcast/dataset.py",
+            "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/dataset.py",
+            "sha256": "dba4f3ee967974da871a25e421a1efa7e70fbee825f73f72d3fe7fc11f308661",
+            "language": "Python",
+            "inputs": [
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 90,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {}
+              },
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 133,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "stats_int",
+                "line": 45,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Task_ID",
+                "line": 94,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Log10_Value",
+                "line": 97,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "EnzymeType",
+                "line": 161,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Type_ID",
+                "line": 162,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ec_to_id",
+                "line": 261,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "map",
+                "line": 263,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "UniProt_ID",
+                "line": 196,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "SMILES",
+                "line": 200,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "mean",
+                "line": 231,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "std",
+                "line": 231,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "organism_maps",
+                "line": 262,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "unknown_id",
+                "line": 264,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Model_Input_Sequence",
+                "line": 185,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "input_ids",
+                "line": 193,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "attention_mask",
+                "line": 194,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "pH",
+                "line": 210,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Temperature_C",
+                "line": 212,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 215,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ph",
+                "line": 410,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "temp",
+                "line": 412,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "species",
+                "line": 414,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "type",
+                "line": 415,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ec_id",
+                "line": 416,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fp",
+                "line": 417,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "stats",
+                "line": 45,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "EC_Number",
+                "line": 207,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ph_mask",
+                "line": 411,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "temp_mask",
+                "line": 413,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "PDB_Path",
+                "line": 295,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Task",
+                "line": 94,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "EC_Number_Recon",
+                "line": 139,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 90,
+                "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/dataset.py#L90"
+              },
+              {
+                "type": "io_reference",
+                "line": 133,
+                "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/dataset.py#L133"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "enzcast/evaluate_kinbench.py",
+            "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/evaluate_kinbench.py",
+            "sha256": "78022b70377f3f58245afb3e955a2185e313a438c843f0699a57f2a765c82602",
+            "language": "Python",
+            "inputs": [
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 128,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {}
+              },
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 132,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "n",
+                "line": 62,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "nll",
+                "line": 63,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "task",
+                "line": 89,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "calibration",
+                "line": 90,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "variance_scale_a",
+                "line": 91,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Log10_Value",
+                "line": 88,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "a",
+                "line": 154,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "tasks",
+                "line": 154,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Task",
+                "line": 78,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 128,
+                "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/evaluate_kinbench.py#L128"
+              },
+              {
+                "type": "io_reference",
+                "line": 132,
+                "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/evaluate_kinbench.py#L132"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "enzcast/featurize.py",
+            "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/featurize.py",
+            "sha256": "f5e48bbdab28c7f4e7615f0130fbe4ecb8c7ebcb27d4f4cb7e87061035b3ec89",
+            "language": "Python",
+            "inputs": [
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 263,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 263,
+                "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/featurize.py#L263"
+              }
+            ],
+            "lineScope": "source file"
+          }
+        ],
+        "inputs": [
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "stats_int",
+                "line": 45,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Task_ID",
+                "line": 94,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Log10_Value",
+                "line": 97,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "EnzymeType",
+                "line": 161,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Type_ID",
+                "line": 162,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ec_to_id",
+                "line": 261,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "map",
+                "line": 263,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "UniProt_ID",
+                "line": 196,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "SMILES",
+                "line": 200,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "mean",
+                "line": 231,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "std",
+                "line": 231,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "organism_maps",
+                "line": 262,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "unknown_id",
+                "line": 264,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Model_Input_Sequence",
+                "line": 185,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "input_ids",
+                "line": 193,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "attention_mask",
+                "line": 194,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "pH",
+                "line": 210,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Temperature_C",
+                "line": 212,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 215,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ph",
+                "line": 410,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "temp",
+                "line": 412,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "species",
+                "line": 414,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "type",
+                "line": 415,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ec_id",
+                "line": 416,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fp",
+                "line": 417,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "stats",
+                "line": 45,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "EC_Number",
+                "line": 207,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ph_mask",
+                "line": 411,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "temp_mask",
+                "line": 413,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "PDB_Path",
+                "line": 295,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Task",
+                "line": 94,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "EC_Number_Recon",
+                "line": 139,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/dataset.py",
+            "line": 90,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "stats_int",
+                "line": 45,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Task_ID",
+                "line": 94,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Log10_Value",
+                "line": 97,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "EnzymeType",
+                "line": 161,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Type_ID",
+                "line": 162,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ec_to_id",
+                "line": 261,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "map",
+                "line": 263,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "UniProt_ID",
+                "line": 196,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "SMILES",
+                "line": 200,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "mean",
+                "line": 231,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "std",
+                "line": 231,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "organism_maps",
+                "line": 262,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "unknown_id",
+                "line": 264,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Model_Input_Sequence",
+                "line": 185,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "input_ids",
+                "line": 193,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "attention_mask",
+                "line": 194,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "pH",
+                "line": 210,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Temperature_C",
+                "line": 212,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 215,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ph",
+                "line": 410,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "temp",
+                "line": 412,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "species",
+                "line": 414,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "type",
+                "line": 415,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ec_id",
+                "line": 416,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fp",
+                "line": 417,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "stats",
+                "line": 45,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "EC_Number",
+                "line": 207,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ph_mask",
+                "line": 411,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "temp_mask",
+                "line": 413,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "PDB_Path",
+                "line": 295,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Task",
+                "line": 94,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "EC_Number_Recon",
+                "line": 139,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/dataset.py",
+            "line": 133,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "n",
+                "line": 62,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "nll",
+                "line": 63,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "task",
+                "line": 89,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "calibration",
+                "line": 90,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "variance_scale_a",
+                "line": 91,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Log10_Value",
+                "line": 88,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "a",
+                "line": 154,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "tasks",
+                "line": 154,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Task",
+                "line": 78,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/evaluate_kinbench.py",
+            "line": 128,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "n",
+                "line": 62,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "nll",
+                "line": 63,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "task",
+                "line": 89,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "calibration",
+                "line": 90,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "variance_scale_a",
+                "line": 91,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Log10_Value",
+                "line": 88,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "a",
+                "line": 154,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "tasks",
+                "line": 154,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Task",
+                "line": 78,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/evaluate_kinbench.py",
+            "line": 132,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [],
+            "scriptURL": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/featurize.py",
+            "line": 263,
+            "url": "",
+            "readerOptions": {}
+          }
+        ],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": true
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "14.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-18T07:18:43Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-18T07:18:43Z",
+        "url": "https://openalex.org/W7160188237",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "partial",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "inspected",
+          "metrics": "matched",
+          "ai": "generated"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-18T07:18:43Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-18T07:18:43Z",
+          "lastOutcome": "automatic_complete",
+          "nextAttemptAt": "2026-12-19T07:18:43Z"
+        }
+      },
+      "selectionScore": {
+        "total": 75,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 25,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-18T07:18:47Z",
+      "ai": {
+        "status": "generated",
+        "title_zh": "条件感知酶动力学先验的贝叶斯校准产生患者特异性有效肿瘤动力学",
+        "summary_zh": "该论文提出 EnzCast-IsoKin 框架:KinBench 提供经序列聚类划分、控制泄漏的四类动力学参数基准;EnzCast 结合蛋白序列、结构与底物化学特征生成条件感知的动力学先验;IsoKin 在软通量平衡模型下用单细胞转录组校准先验,并按表达比例加权共享同工酶动力学,得到各肿瘤背景下的有效反应级参数。摘要报告在 359,652 条记录的 KinBench 基准上,Km、Ki、kcat 与 kcat/Km 的 R2 分别为 0.416、0.459、0.220 和 0.113,校准后的 95% 预测区间覆盖 94.3%–95.5% 的支持测试测量;在 20 例结直肠癌队列中识别出与同工酶组成变化相关的有效催化参数偏移,并报告跨队列一致性及与独立酶活性、同位素示踪和成像测量的相关性。",
+        "learning_points": [
+          "将动力学先验生成(EnzCast)与基于单细胞转录组的贝叶斯校准(IsoKin)分离为两个模块,先验来自体外测量数据,校准在软通量平衡模型下进行。",
+          "KinBench 按 MMseqs2 蛋白序列聚类划分训练、验证与测试集,以控制序列相似性导致的泄漏;图 3 的对比在相同测试记录上进行,并用 1000 次配对序列聚类自助法给出 R2 差的 95% 区间。",
+          "EnzCast 融合 ESM-2/LoRA 序列编码、等变图神经网络结构编码与底物化学图网络/Transformer,通过底物–结构交叉注意力和门控融合整合特征,并由反应条件调节尺度;每个输出在 log10 尺度给出均值与方差。",
+          "按表达比例对共享同工酶动力学加权,得到反应级有效参数,使同工酶组成变化可映射为有效催化效率或周转数的偏移。",
+          "图 4 用模拟场景(A0–A6、P0–P3)评估有效动力学偏移的方向一致性与 Spearman 相关,并在 20 例结直肠癌患者中比较恶性与上皮细胞的有效效率,采用双侧 Mann–Whitney U 检验与 BH 校正。",
+          "图 2 展示了四类任务的数据覆盖与组成(记录数、唯一酶–底物–生物体三元组、pH/温度报告比例、log10 测量分布、EC 类别与高频生物体),提示条件信息在数据中的可得性差异。",
+          "摘要报告校准后 95% 预测区间覆盖 94.3%–95.5% 的支持测试测量,可作为区间校准的参考指标。"
+        ],
+        "limitations": [
+          "作者代码未执行,静态检查不构成复现验证;输入尺度与图号对应关系未明示处保持未知。",
+          "摘要报告的 R2 中 kcat/Km 仅 0.113、kcat 为 0.220,催化效率与周转数的预测精度相对较低。",
+          "图 3 指出部分测试记录超出绘图范围(如 Km 任务 18,915 条中 41 条),指标基于全部测试记录计算,但可视化仅覆盖部分范围。",
+          "图 4 的模拟恢复结果基于每场景五次模拟,且图注文本在跨队列比较处被截断,独立队列的具体规模与细节未知。",
+          "图 1 图注在分支速率模型描述处被截断,高底物可用性下的插值细节未完整给出。",
+          "摘要中“首个框架”的表述为作者主张,未在提供证据中独立验证。",
+          "期刊指标、许可与数据可用性未在提供证据中给出,均属未知。",
+          "作者代码未运行；静态检查不等于图形复现或结果验证。"
+        ],
+        "evidence_ids": [
+          "publication",
+          "inspection-boundary",
+          "figure-0",
+          "figure-1",
+          "figure-2",
+          "figure-3",
+          "script-0",
+          "script-1",
+          "script-2",
+          "script-3"
+        ],
+        "review_required": true,
+        "author_code_executed": false,
+        "generated_at": "2026-12-18T07:18:54Z",
+        "model": "deepseek-flash",
+        "source_fingerprint": "b7ec289b65fc688cf4419f8dec7b7fa7f1ee3bda41e193bbf21b866b9289a465",
+        "summary_fingerprint": "3a4cb59b3e39aaffc082e7b674af30cb0e0cd84ea25a0c452a893c7697036489",
+        "ai_attempts": 1,
+        "max_ai_attempts": 3,
+        "retry_success_count": 0
+      }
     }
   ],
   "inputSpecs": {
@@ -337741,6 +339641,534 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-b587babc56b10c79": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-035fed95a3630be9": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-8b6472777727725b": {
+      "tree": "dynamic input path\ndynamic input path\ndynamic input path\ndynamic input path\ndynamic input path",
+      "shape": "方向/单位待核",
+      "status": "静态输入候选；未执行",
+      "files": [
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/dataset.py；读取行 90；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/dataset.py",
+          "observedFieldReferences": [
+            {
+              "name": "stats_int",
+              "line": 45,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Task_ID",
+              "line": 94,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Log10_Value",
+              "line": 97,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "EnzymeType",
+              "line": 161,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Type_ID",
+              "line": 162,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ec_to_id",
+              "line": 261,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "map",
+              "line": 263,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "UniProt_ID",
+              "line": 196,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "SMILES",
+              "line": 200,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "mean",
+              "line": 231,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "std",
+              "line": 231,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "organism_maps",
+              "line": 262,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "unknown_id",
+              "line": 264,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Model_Input_Sequence",
+              "line": 185,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "input_ids",
+              "line": 193,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "attention_mask",
+              "line": 194,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "pH",
+              "line": 210,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Temperature_C",
+              "line": 212,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Organism",
+              "line": 215,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ph",
+              "line": 410,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "temp",
+              "line": 412,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "species",
+              "line": 414,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "type",
+              "line": 415,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ec_id",
+              "line": 416,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fp",
+              "line": 417,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "stats",
+              "line": 45,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "EC_Number",
+              "line": 207,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ph_mask",
+              "line": 411,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "temp_mask",
+              "line": 413,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "PDB_Path",
+              "line": 295,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Task",
+              "line": 94,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "EC_Number_Recon",
+              "line": 139,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/dataset.py；读取行 133；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/dataset.py",
+          "observedFieldReferences": [
+            {
+              "name": "stats_int",
+              "line": 45,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Task_ID",
+              "line": 94,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Log10_Value",
+              "line": 97,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "EnzymeType",
+              "line": 161,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Type_ID",
+              "line": 162,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ec_to_id",
+              "line": 261,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "map",
+              "line": 263,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "UniProt_ID",
+              "line": 196,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "SMILES",
+              "line": 200,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "mean",
+              "line": 231,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "std",
+              "line": 231,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "organism_maps",
+              "line": 262,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "unknown_id",
+              "line": 264,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Model_Input_Sequence",
+              "line": 185,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "input_ids",
+              "line": 193,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "attention_mask",
+              "line": 194,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "pH",
+              "line": 210,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Temperature_C",
+              "line": 212,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Organism",
+              "line": 215,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ph",
+              "line": 410,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "temp",
+              "line": 412,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "species",
+              "line": 414,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "type",
+              "line": 415,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ec_id",
+              "line": 416,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fp",
+              "line": 417,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "stats",
+              "line": 45,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "EC_Number",
+              "line": 207,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ph_mask",
+              "line": 411,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "temp_mask",
+              "line": 413,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "PDB_Path",
+              "line": 295,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Task",
+              "line": 94,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "EC_Number_Recon",
+              "line": 139,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/evaluate_kinbench.py；读取行 128；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/evaluate_kinbench.py",
+          "observedFieldReferences": [
+            {
+              "name": "n",
+              "line": 62,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "nll",
+              "line": 63,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "task",
+              "line": 89,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "calibration",
+              "line": 90,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "variance_scale_a",
+              "line": 91,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Log10_Value",
+              "line": 88,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "a",
+              "line": 154,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "tasks",
+              "line": 154,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Task",
+              "line": 78,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/evaluate_kinbench.py；读取行 132；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/evaluate_kinbench.py",
+          "observedFieldReferences": [
+            {
+              "name": "n",
+              "line": 62,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "nll",
+              "line": 63,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "task",
+              "line": 89,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "calibration",
+              "line": 90,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "variance_scale_a",
+              "line": 91,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Log10_Value",
+              "line": 88,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "a",
+              "line": 154,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "tasks",
+              "line": 154,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Task",
+              "line": 78,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/featurize.py；读取行 263；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/Mxc666/EnzCast/blob/2c5b26fbccf2b94ffcc9d6efb818aae63d4dab83/enzcast/featurize.py",
+          "observedFieldReferences": []
+        }
+      ]
     }
   },
   "taxonomy": {
@@ -339359,7 +341787,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-17T08:32:34Z",
+  "generatedAt": "2026-12-18T07:18:54Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -339593,18 +342021,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-18T07:14:44Z",
-    "updatedAt": "2026-12-18T07:14:55Z",
+    "updatedAt": "2026-12-18T07:19:06Z",
     "batchCount": 1,
-    "requests": 0,
-    "aiAttempts": 0,
+    "requests": 55,
+    "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
