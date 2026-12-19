@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -257948,6 +257948,1144 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-09d1f87d4e5c33e0",
+      "doi": "10.1038/s41588-026-02738-0",
+      "paper": "Cancer treatment alters mutant selection in normal esophagus.",
+      "journal": "Nature genetics",
+      "date": "2026-09-11",
+      "year": "2026",
+      "pmcid": "PMC13649571",
+      "pmid": "42728384",
+      "paperURL": "https://doi.org/10.1038/s41588-026-02738-0",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1061-4036",
+      "eissn": "1546-1718",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "f97ed62d4d3d4c6323b5aaa80f1394cfd32ee4503a502fdb1ee5dfd8936fbbbf"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/PMC13649571.1.xml?md5=d3956a3bea3e975c5b80c36dd65c7b79",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Mutational burden and signature analysis.a, Representation of mutant clone patchwork in normal esophagus and hypothesized changes after chemotherapy or radiotherapy. Circles of different colors represent clones carrying different mutations. b, Treatment schedules received by each group of patients; the details of drugs in each regime are shown in Supplementary Table 1. ECX n = 17 patients, EOX n = 14 patients, FLOT n = 7 patients, CROSS n = 11 patients, no treatment (NT) n = 21 patients. c, Sequencing protocol. Esophageal epithelium was peeled away from the submucosa and cut into a gridded array of 2-mm2 samples. Each 2-mm2 sample was sequenced at more than 250× coverage using a targeted bait panel. Mutations were called using ShearwaterML and mutations spanning adjacent grids merged. A single 2-mm2 sample per patient was sequenced using duplex sequencing (NanoSeq). Smaller 0.25-mm diameter punch samples from a subset of patients were also whole-genome sequenced. d, Substitutions per megabase (Mb) for all treatment groups. UK normal: normal esophagus from patients without cancer (data from King et al.3). P values were determined using a Kruskal–Wallis test with Dunn’s multiple-comparisons test. e, Average signature for each treatment group. Average number of mutations per Mb from a de novo signature analysis (Methods and Extended Data Figs. 2 and 3) or from a deconvolved COSMIC SBS mutational signature analysis (Extended Data Fig. 4) were determined for each treatment group; the size of the circle represents the proportion of mutations attributed to that signature. f, Burden of indels per Mb from NanoSeq for each patient. UK normal: normal esophagus from patients without cancer (data from King et al.3). P values were determined using a Kruskal–Wallis test with Dunn’s multiple-comparisons test. Patients treated with CROSS are shown in black (n = 11), ECX pink (n = 17), EOX, purple (n = 13), FLOT orange (n = 7) and NT in blue (n = 21).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig1_HTML.webp?md5=7e40441a74bdb04e736404d84d1566a4",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Chemoradiation expands TP53 and PPM1D mutant clones.a, Mutant selection across groups. The blue shading indicates genes under positive selection according to the dN-to-dScv ratio (Methods). Only genes selected in all or a single treatment group and with q < 0.01 are shown. (The full list of genes under selection is shown in Supplementary Tables 9–13 and Methods.) The presence of ticks (✓) indicates significant 1D clustering of missense mutants according to NMC. Details of the numbers of clusters and amino acid location are shown in a GitHub repository80. b,c, Average percentage mutant epithelia for TP53 (b) and PPM1D (c) across all patients within a treatment group. The upper and lower bounds allow for uncertainty in copy number and nested mutations. The lower bound shows the result of biallelic mutation of the gene in all mutant cells with copy neutral loss of heterozygosity or compound heterozygous mutations. The upper limit corresponds to one mutant allele per cell at a diploid locus. CROSS n = 11, ECX n = 17, EOX n = 14, FLOT n = 7, NT n = 21 patients. P values were calculated by comparing the lower bound values from each patient using a Kruskal–Wallis test with Dunn’s multiple-comparisons test. d, TP53 clone size (summed VAF) in each of the treatment groups. The median in each group is shown with a red line. CROSS n = 468, ECX n = 114, EOX n = 72, FLOT n = 204, NT n = 209 clones. P values were determined using a Kruskal–Wallis test with Dunn’s multiple-comparisons test. e, PPM1D clone size (summed VAF) in each of the treatment groups. The median in each group is shown with a red line. CROSS n = 110, ECX n = 38, EOX n = 26, FLOT n = 48, NT n = 70. P values were determined using a Kruskal–Wallis test with Dunn’s multiple-comparisons test.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig2_HTML.webp?md5=e6caaa64cc03d99e29b3a3f727faf3f4",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "TP53 and PPM1D mutations.a, Proportion of PPM1D mutations showing frameshift, missense or nonsense mutations. Others include mutations from ECX, EOX, FLOT and NT patients. b, Location of PPM1D mutation according to exon. Others include mutations from ECX, EOX, FLOT and NT patients. CROSS n = 110, others n = 182. c, CRISPR–Cas9 protocol. Epithelioid cultures were established from the esophageal epithelium of transgenic mice expressing Cas9. Cultures were transduced with a gRNA lentiviral library. Time point 0 (T0) DNA was collected 4 days later. Cultures were treated with either 5-FU or irradiation or untreated; DNA was collected after 3 weeks of treatment (T1) and gRNA was sequenced. d,e, log fold change of gRNA targeting exon 1 (d) or exon 6 (e) of Ppm1d at T1 relative to T0. The dots indicate gRNAs; all ten guide RNAs from each of the four biological replicates are shown. The central line shows the median; the box indicates the quartiles; and the bars indicate the minimum and maximum. Thresholds of depleted (d) and enriched (e) guides are shown by dotted lines and inferred from control guides (Methods). P values represent the significance of guides being depleted (d) or enriched (e) via a one-sided t-test with Benjamini–Hochberg multiple test correction.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig3_HTML.webp?md5=ae454014581e6cf013ef3bdb7e2f46c7",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Selected mutations and CNAs in CROSS patients.a, Average fraction of the genome carrying CNAs. Each dot represents a patient. The median is represented by a red line. CROSS n = 10, ECX n = 17, EOX n = 14, FLOT n = 7, NT n = 21 patients. P = 0.069, Kruskal–Wallis test. b, Percentage of 2-mm2 samples carrying copy number events affecting the TP53 locus (chr17:7571731–7580757) in each treatment group; Pvalues from a two-tailed Fisher’s exact test with Benjamini–Hochberg multiple test correction. c, Selection of HLA mutants. Types of HLA mutations cm−2 in CROSS patients and all other treatment groups (others) (P = 5.3 × 10−7 Freeman–Halton–Fisher test). d, Percentage of 2-mm2 grids carrying copy number events covering the HLA locus (chr6:29691116–31373046); P values from a two-tailed Fisher’s exact test with Benjamini–Hochberg multiple test correction. e, Overview of all samples from patient PD47501. Each square is a 2-mm2 grid sample. The spatial location of adjacent 2-mm2 samples is shown; disconnected groups of samples were from the same area but were not physically joined. Copy number events at 6p are denoted by diagonal strikethrough. Nonsynonymous mutations are indicated by the blue shading; depth of color indicates the VAF. Eleven independent HLA-B mutant clones were detected in this patient. f, Structure of SPOP. The MATH domain with ligand bound is shown, with mutations in CROSS patients highlighted in black. g, Change in ligand binding energy (ΔΔG binding) for mutations observed in each condition compared to an expected distribution. Also included are known LOF mutations in SPOP observed in prostate cancer. The P value represents a two-tailed Monte Carlo test applied to mean ΔΔG binding for observed mutations versus the computed neutral distribution. The box plot central line shows the median; the box indicates the quartiles. Whiskers extend to the furthest data point within 1.5 times the interquartile range (IQR) of each box edge.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig4_HTML.webp?md5=2651409807e74063419a102f81881165",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "assets/pmc13649571-187307f4f504fe65.webp",
+            "sha256": "187307f4f504fe6519e19f8631dfb886a8dd30b750a7f289eac5a9e5d2ee2773",
+            "width": 1600,
+            "height": 2363,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "187307f4f504fe6519e19f8631dfb886a8dd30b750a7f289eac5a9e5d2ee2773",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "WGS reveals CNAs in CROSS patients.a–d, Examples of allele-specific copy number analysis of tumors (ASCAT) profiles showing copy number changes in typical clones from NT (a) and CROSS groups (b–d), ranging from small focal LOH events (b) to whole-chromosome gains (c) and, in occasional cases, multiple complex events (d). Decomposed signatures are shown below the ASCAT profile along with potential driver mutations and associated VAF. Depicted chromosome lengths are linearly scaled according to the number of usable heterozygous single-nucleotide polymorphisms (SNPs).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig5_HTML.webp?md5=0a80c6629b37a64d5073be2a1c85ab30",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "RAC1 mutations with increased affinity for GTP are selected in the FLOT group.a, 3D structure of RAC1 highlighting the Switch domains (Extended Data Fig. 10). GTP in the binding pocket is shown. b, Observed number of mutations in the hinge regions in each treatment group compared to an expected distribution. Pvalues were determined using a two-tailed analysis of variance. c, Distance of mutational sites to GTP in each condition. The Pvalue represents a two-tailed Monte Carlo test applied to the median distance versus an expected distribution given the mutational signature. d, Change in energy of GTP binding (ΔΔG binding) for mutations observed in each condition versus an expected distribution. EOX mutations were too far from GTP to calculate the binding energy. The Pvalue represents a two-tailed Monte Carlo test applied to mean ΔΔG binding for observed mutations versus an expected distribution based on the mutational signature. e, Molecular dynamic simulations showing mean fluctuation of mutant structures compared to WT. f, Comparison of root mean squared function between all mutant structures and WT. P = 0.05 is indicated by a dashed line. Flexibility of the Switch domain is significantly increased in all mutant structures. g, Clustering of molecular dynamic simulation frames according to mutant type. Mutant structures are significantly different from the WT (P < 10−30, chi-squared statistic = 33355). The box plot central line shows the median; the box indicates the quartiles. Whiskers extend to the furthest data point within 1.5 times the IQR of each box edge.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig6_HTML.webp?md5=cc40c3466a30cabee12aa5aae122d3ab",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "assets/pmc13649571-8f82e8de46609012.webp",
+            "sha256": "8f82e8de46609012f5fea11a1e71205ff4385c446bc671150e3aaa842749163f",
+            "width": 1600,
+            "height": 2434,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "8f82e8de46609012f5fea11a1e71205ff4385c446bc671150e3aaa842749163f",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Positive selection of MTOR mutants in patients undergoing FLOT treatment.a, Lollipop plot of mutations in MTOR observed in patients exposed to FLOT. 1D clusters were calculated using NMC; the top 100 significant (Padj < 0.05) clusters are plotted. b, Distance of mutational sites to the MTOR kinase domain in each condition. P represents a two-tailed Monte Carlo test applied to median distance versus an in silico expected distribution of mutations given the mutational signature. c, Structure of the MTOR kinase domain. Known GOF mutations are labeled. P represents a two-tailed Monte Carlo test applied to the median distance from the kinase domain versus an expected distribution given the mutational signature for the FLOT treatment group. d, Percentage of mutations in each condition that are known GOF mutations. P represents a two-tailed binomial test versus an expected distribution given the mutational signature. e, Clone size distribution (summed VAF) of missense mutations within and outside the kinase domain. The kinase domain is defined as amino acids 2,181–2,441. All conditions are pooled. The P value was calculated using a two-tailed Wilcoxon rank-sum test (n = 163 mutations). f, Number of MTOR missense mutations mm−2 of epithelia sequenced. Mutations are divided into those within the kinase domain and those outside (others). Two-tailed Fisher’s exact test with Benjamini–Hochberg multiple test correction. g, Changes in binding energy (ΔΔG binding) for rapamycin for every mutation observed in patients exposed to FLOT. The box plot central line shows the median; the box indicates the quartiles. Whiskers extend to the furthest data point within 1.5 times the IQR of each box edge.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig7_HTML.webp?md5=c23cd007e36138b6db0715c6d87787a0",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Extended Data Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "NanoSeq of normal esophageal epithelium from treated and untreated patients.a A typical surgical resection of the esophagus. Tissue was cut into approx. 1 cm strips before separating the epithelium from the underlying mucosa. b Representative confocal image of 10 peeled normal esophageal epithelium samples. The basal layer contains proliferating cells (stained with Ki67- red), in upper (Suprabasal) layers proliferation is confined to the papillae (P)27. Cell membranes are stained with Wheat Germ Agglutinin (WGA – green) and nuclei with Topro3 (blue). Scale bar = 40 µm. c Duplex coverage for all NanoSeq samples. d Mutational burden from Nanoseq versus age. e-f Insertion (e) and deletion (f) burden/Mb across treatment groups. g Indel burden from Nanoseq versus age. Indel burden is unrelated to age (ANOVA p = 0.48). h Indel:SBS ratio for each patient within all treatment groups. P-values determined by Kruskal-Wallis with Dunn’s multiple comparison test. Panels c-h Patients treated with CROSS represented by black points (n = 11), ECX by pink point (n = 17), EOX by purple points (n = 13), FLOT by orange points (n = 7) and no treatment (NT) by blue points (n = 21). Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig8_ESM.webp?md5=38f14cfec1a215ffea572fdcd27fb3ff",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Extended Data Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "De novo signature analysis of nanoseq sequencing of all samples.Results of a de novo mutational signature analysis of all Nanoseq samples. Two de novo signatures, SBS288A and SBS288B were identified.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig9_ESM.webp?md5=7164a226174c24bd8f1bb993ad115fdf",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig10",
+            "label": "Extended Data Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "De novo analysis of nanoseq sequencing for each patient.De novo (SBS288A, SBS288B) mutations/Mb from normal esophageal epithelium from 69 patients. Age, sex and smoking status are shown below the bar plot. Samples are grouped by treatment regime. Asterisk indicates patients with squamous cell carcinoma, all other patients had adenocarcinoma. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig10_ESM.webp?md5=d7c6a5314440dbade2761d48830a9dbc",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Extended Data Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Deconvolved mutational signature analysis of nanoseq data for each patient.Deconvolved (SBS1, SBS5, SBS16 and SBS40a) mutations/Mb from normal oesophageal epithelium from 69 patients. Age, sex and smoking status are shown below the bar plot. Samples are grouped by treatment regime. Asterisk indicates patients with squamous cell carcinoma, all other patients had adenocarcinoma. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig11_ESM.webp?md5=a439fb69067b880e722d9e07a967650a",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Extended Data Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Targeted sequencing of esophageal epithelium from all groups.a On-target sequence coverage for each 2mm2 grid sample. Median is depicted by a red line. Grids with an average sequence coverage >800x or <250x coverage (depicted with dotted lines) were excluded from further analysis. CROSS n = 715, ECX n = 260, EOX n = 163, FLOT n = 401, No treatment (NT) n = 456. b Average number of mutations per mm2. Each point represents a patient (CROSS n = 11, ECX n = 17, EOX n = 14, FLOT n = 7, NT n = 21). P-values determined by Kruskal-Wallis with Dunn’s multiple comparison test. c Proportion of the types of mutations in each treatment group. Percentage of mutation types are similar across treatment groups (p = 0.00077 Kendall concordance test) d Proportion of single base (SBS), double base (DBS) and insertion/ deletions (indel) in each treatment group from targeted sequencing. Percentages are similar across treatment groups (p = 0.007, Kendall’s concordance test) For c and d CROSS n = 7984, ECX n = 2701, EOX n = 1831, FLOT n = 5028, NT n = 6148 Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig12_ESM.webp?md5=e60890f4d2b0c18c36acaed4f95bf982",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig13",
+            "label": "Extended Data Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "TP53 and PPM1D mutant clones cover a greater proportion of the epithelium in CROSS patients.a Average percentage mutant epithelia of genes under positive selection using dN/dScv (q < 0.01) in all treatment groups. Average calculated from CROSS n = 11, ECX n = 16, EOX n = 14, FLOT n = 7, NT n = 21 patients. P-values calculated by comparing lower bound values from each patient using Kruskal-Wallis test with Benjamini Hochberg multiple test correction (Extended Data Table 15). b-c Percentage epithelia carrying mutations in TP53 (b) and PPM1D (c) in each patient plotted against age. a-c In all cases upper and lower bounds allow for uncertainty in copy number and nested mutations. Lower bound shows the result of biallelic mutation of the gene in all mutant cells with copy neutral loss of heterozygosity or compound heterozygous mutations. Upper bound corresponds to one mutant allele per cell at a diploid locus. d Non-synonymous clone size distribution (VAF) across all sequenced genes excluding TP53 and PPM1D. Red bar indicates median CROSS n = 6139, ECX n = 2112, EOX n = 1439, FLOT n = 4003, NT n = 4902. P value (two-tailed ANOVA) = 1.82e-9 however effect size is practically insignificant (eta-squared=0.0025). In all panels data from patients receiving CROSS shown as black bars/points, ECX as pink bars/points, EOX as purple bars/ points, FLOT by orange bars/ points and no treatment (NT) as blue bars/ points. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig13_ESM.webp?md5=7397dfd7cdccc34893137802bd83f146",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig14",
+            "label": "Extended Data Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Copy number alterations detected by targeted sequencing.a Percentage of 2mm2 samples carrying copy number events covering the NOTCH1 locus (chr9: 139388885- 139407300). CROSS n = 610, ECX n = 260, EOX n = 163, FLOT n = 401, NT n = 456. P-values derived from two-tailed Fisher’s exact test with Benjamini-Hochberg multiple test correction. Examples of altered copy number at the NOTCH1 locus (b), TP53 locus (c) and HLA locus (d). Panels b-d depicted chromosome lengths are linearly scaled according to the number of usable heterozygous SNPs. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig14_ESM.webp?md5=b2f48968cc80beb332eb0fcba13caa8f",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig15",
+            "label": "Extended Data Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "SPOP mutations in CROSS patients.a Lollipop plot of mutations in SPOP in observed in patients exposed to CROSS. 1D clusters are calculated using NMC (Methods). b Distance from mutations to ligand in SPOP compared to an expected distribution. P value represents Monte Carlo test applied to median distance from ligand vs an expected distribution given the mutational signature. c Change in SPOP protein stability compared to an expected distribution. P value represents two-tailed Monte Carlo test applied to observed change in protein stability versus expected distribution given the mutational signatures within each treatment group. d 3D structure of SPOP showing mutations in all treatment groups and those observed in prostate cancer. Box plot central line shows median and box indicates quartiles. Whiskers extend to furthest data point within 1.5 x inter quartile range of each box edge.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig15_ESM.webp?md5=85a0bd4a4ee9c1dfc1deaacc26286ce2",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig16",
+            "label": "Extended Data Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "NFE2L2 mutations.a Lollipop plot showing 1D clustering based on NMC (Methods) for NFE2L2 using missense mutations in the FLOT group. b Binding DDG of NFE2L2 for amino acids 71–87 involved in KEAP1 binding for each treatment cohort. c. Number of NFE2L2 mutations/cm2 of epithelia tissue in each of the treatment groups. CROSS n = 21, ECX n = 10, EOX n = 6, FLOT n = 23, NT n = 17 c Number of mutations/cm2 localized in the KEAP1 binding domain (defined as amino acids 17–82) and elsewhere (Others) NFE2L2 in each of the treatment groups CROSS n = 15, ECX n = 9, EOX n = 6, FLOT n = 23, NT n = 16. P values determined by two-tailed Fisher’s exact test. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig16_ESM.webp?md5=38b50c1664003c23853725c57e5e3739",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig17",
+            "label": "Extended Data Fig. 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Effects of RAC1 mutations.Elastic network modelling of RAC1 structure. The first eigenvector (a) describes the hinging of the protein through its center. The second eigenvector (b) identifies hinge amino acids (marked with dots) linking higher flexibility regions altering the ease/ restriction of GTP binding. c Distance of mutations to the Switch domains compared to expected distribution. P-value represents two-tailed Monte Carlo test applied to observed mutation distance vs an expected distribution based on the mutational signature for each treatment group. d 3D structure of RAC1 showing mutations in each treatment group. Box plot central line shows median and box indicates quartiles. Whiskers extend to furthest data point within 1.5 x inter quartile range of each box edge.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_Fig17_ESM.webp?md5=600c9c80dc5ee389042ea38263f6f613",
+            "articleURL": "https://doi.org/10.1038/s41588-026-02738-0",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al.. Cancer treatment alters mutant selection in normal esophagus.. DOI: 10.1038/s41588-026-02738-0. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM1_ESM.pdf?md5=de1147ad4be3b62070ce6a2e28780a28",
+            "license": "CC BY",
+            "sha256": "071df54dfe339f93e10a367cc9ffcc111e15c40f9b71b3a5b197ea3daf01ceef",
+            "status": "downloaded_private",
+            "bytes": 444036,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 7,
+              "identityEvidence": "原文 DOI 出现在前3页"
+            }
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM2_ESM.pdf?md5=daef2b8f4bbf887afd597ff5f167bb2a",
+            "license": "CC BY",
+            "sha256": "2916d56b71651c5c0abd4f2f39eea0c7a97abce6a3d9e20a12a88376e323e43c",
+            "status": "downloaded_private",
+            "bytes": 423222,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 3,
+              "identityEvidence": "补充材料/报告标题标志出现；来源由精确 DOI JATS 附件及哈希绑定"
+            }
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM3_ESM.pdf?md5=88ae712315aca45ec0bac0db111a2947",
+            "license": "CC BY",
+            "sha256": "24748b2e13e8f5e297b0ba30e206da8b6fb6d073d66e6ce82441a9fe3a3fd906",
+            "status": "downloaded_private",
+            "bytes": 2558056,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 61,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM4_ESM.xlsx?md5=5d32d548e490122a3d460fb73d085360",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM5_ESM.xlsx?md5=35e9712e2c8c51f746add23608b885f8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM6_ESM.xlsx?md5=171c02354f289341e7d98a31c8bded70",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM7_ESM.xlsx?md5=92e097a7a05aef41cb8c635ce08e6c57",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM8",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM8_ESM.xlsx?md5=8ea41a8d3fcf63a28698529984ac987f",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM9",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM9_ESM.xlsx?md5=f3342e37ed647b2aafb2c605a403adc2",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM10",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM10_ESM.xlsx?md5=9daaae59ff2c96fe11dc2ec054bcde86",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM11",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM11_ESM.xlsx?md5=69d1ae8547e3a6997f48dd1b2c325416",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM12",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM12_ESM.xlsx?md5=0f997fec0384c33c1517f79f6be11397",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM13",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM13_ESM.xlsx?md5=f018cb81e1dc6bad7e728b19854d2efb",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM14",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM14_ESM.xlsx?md5=2f1502709fa20a0bf74d2d53913885f0",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM15",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM15_ESM.xlsx?md5=9ebbd684124e0193d1c2891946f87fa8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM16",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM16_ESM.xlsx?md5=c10570b19aff177c057ab03192703b4f",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM17",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13649571.1/41588_2026_2738_MOESM17_ESM.xlsx?md5=f105932325b5d9e4cb67872dbb89a0dc",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-19T07:29:50.701190+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Joanna C. Fowler; Giuseppina Arbore; Roshan K. Sood; Irina Abnizova; Luca Albarello; Oliver Pickering; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "25.5",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-19T07:29:57Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-19T07:29:57Z",
+        "url": "https://openalex.org/W7212221117",
+        "cited_by_count": 1,
+        "fwci": 1.2747,
+        "citation_normalized_percentile": 0.72783441,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-19T07:29:57Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-19T07:29:57Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-20T07:29:57Z"
+        }
+      },
+      "selectionScore": {
+        "total": 50.63917205,
+        "components": {
+          "topic": 12,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 3.63917205,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-19T07:30:19Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-ca07d053191a69c9",
+      "paper": "PanWSGA: A Web-Based Platform for Rapid Reference-Guided Pangenome Contextualization of Bacterial Genomes.",
+      "doi": "10.1002/advs.79327",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-16",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/advs.79327",
+      "pmcid": "PMC13878264",
+      "pmid": "43200668",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2198-3844",
+      "eissn": "2198-3844",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-19",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "f6744b035d5355f582d54ed6d353fe418696b162fbc2f7838527e3c050b99f95"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/PMC13878264.1.xml?md5=485fcb23f5bd4c18932ad24ca2195e7a",
+        "figures": [
+          {
+            "id": "advs79327-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of existing pangenome resources and the PanWSGA workflow. (A) Existing pangenome resources grouped by functional roles: pangenome construction, accessibility and exploration, and precomputed pangenome resources. (B) PanWSGA integrates these capabilities to contextualize a single query genome within a species‐level reference pangenome, followed by genome classification, validation, and functional characterization.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-g003.webp?md5=969db3d795742917dab6c3b63d9d6ac7",
+            "articleURL": "https://doi.org/10.1002/advs.79327",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ghulam Muhammad Sami Ullah Asif; Amna Chudhary; Pascal Boireau; Shengguo Zhao; Jia li; Anrui Liu; et al.. PanWSGA: A Web-Based Platform for Rapid Reference-Guided Pangenome Contextualization of Bacterial Genomes.. DOI: 10.1002/advs.79327. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79327-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "System architecture and analytical workflow of the PanWSGA platform. (A) Users upload assembled bacterial genomes in FASTA format through the PanWSGA web interface. (B) Submitted genomes undergo quality validation and standardized annotation using Prokka, followed by hierarchical gene assignment against a species‐specific reference pangenome database. Gene classification is performed through sequential k‐mer screening, nucleotide‐level alignment, and protein‐level homology comparison, enabling categorization of genes as core, accessory, low‐frequency accessory, or unique relative to the reference dataset. (C)The reference pangenome database serves as a supporting component of the platform and is independently generated from curated RefSeq/GenBank genomes using standardized quality‐control, annotation, and gene clustering workflows. (D) Functional annotation is conducted using eggNOG‐mapper, and results are delivered through the GeneEye visualization interface, along with downloadable FASTA files, tabular outputs, and summary reports.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-g001.webp?md5=1cf774e377409e07959616df5fae5081",
+            "articleURL": "https://doi.org/10.1002/advs.79327",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ghulam Muhammad Sami Ullah Asif; Amna Chudhary; Pascal Boireau; Shengguo Zhao; Jia li; Anrui Liu; et al.. PanWSGA: A Web-Based Platform for Rapid Reference-Guided Pangenome Contextualization of Bacterial Genomes.. DOI: 10.1002/advs.79327. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79327-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Web interface and user interaction modules of the PanWSGA platform. (A) Homepage of the PanWSGA platform showing the main navigation interface and introduction. (B) Dashboard interface displaying system overview, analysis status, and genome FASTA upload options. (C) “About the Platform” page summarizing the platform capabilities and key features. (D) Species Catalog page presenting available bacterial species and associated genome statistics. (E) Demo Data page providing preloaded genomes for testing and demonstration purposes. (F) The Tools page showing the Unique Gene Finder module used for the identification and annotation of unique genes from uploaded genome assemblies. (G) Genome upload and species selection interface showing FASTA file submission and pan‐genome reference selection. (H) Comparison setup and execution page displaying annotation parameters, processing stages, and visualization options.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-g005.webp?md5=56d2746577ffcc422f8c01a9ece1ddbe",
+            "articleURL": "https://doi.org/10.1002/advs.79327",
+            "asset": "assets/pmc13878264-26ad703aa9087efe.webp",
+            "sha256": "26ad703aa9087efe8d501e6c3b1d0b88942b33036596ac6cdd1cfd70840c2fe8",
+            "width": 820,
+            "height": 992,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ghulam Muhammad Sami Ullah Asif; Amna Chudhary; Pascal Boireau; Shengguo Zhao; Jia li; Anrui Liu; et al.. PanWSGA: A Web-Based Platform for Rapid Reference-Guided Pangenome Contextualization of Bacterial Genomes.. DOI: 10.1002/advs.79327. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "26ad703aa9087efe8d501e6c3b1d0b88942b33036596ac6cdd1cfd70840c2fe8",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79327-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "PanWSGA genome analysis workflow and result generation. (A) Comparison execution page showing the running genome comparison pipeline, selected processing options, and analysis progress. (B) Results dashboard summarizing total genes, core genes, accessory genes, and unique genes identified in the uploaded genome. (C) COG classification and download results page showing the horizontal bar chart of core gene COG functional categories and access to categorized gene outputs, annotations, visualizations, and configuration files. (D) Vertical bar chart displaying unique gene counts for different COG functional categories. (E) Pie chart representing the proportional distribution of accessory gene COG categories. (F) Radar chart visualizing core gene COG category abundance across functional groups. (G) User Guide section containing step‐by‐step instructions for genome upload and analysis workflow. (H) Frequently Asked Questions (FAQ) page addressing common user queries regarding data input and platform usage.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-g002.webp?md5=0df7236cced47a9414adb867c492b556",
+            "articleURL": "https://doi.org/10.1002/advs.79327",
+            "asset": "assets/pmc13878264-d69b62fbfeba0503.webp",
+            "sha256": "d69b62fbfeba0503f5077749b292b7b59cbbfc698cd1e15a97b15b605674b370",
+            "width": 820,
+            "height": 993,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ghulam Muhammad Sami Ullah Asif; Amna Chudhary; Pascal Boireau; Shengguo Zhao; Jia li; Anrui Liu; et al.. PanWSGA: A Web-Based Platform for Rapid Reference-Guided Pangenome Contextualization of Bacterial Genomes.. DOI: 10.1002/advs.79327. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "d69b62fbfeba0503f5077749b292b7b59cbbfc698cd1e15a97b15b605674b370",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79327-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Comparative benchmarking of PanWSGA against Roary, Panaroo, and PPanGGOLiN using representative genomes from (A) Staphylococcus aureus, (B) Escherichia coli, and (C) Brucella suis. Heatmaps summarize predicted counts of core, accessory, and unique genes across genomes and tools. (D) Violin plots illustrate the distribution of gene category predictions across benchmarking datasets. PanWSGA demonstrates consistent core genome estimation and reduced false‐positive unique gene prediction through hierarchical nucleotide‐ and protein‐level validation.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-g004.webp?md5=b925125d04416b63ff241893fc69880a",
+            "articleURL": "https://doi.org/10.1002/advs.79327",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ghulam Muhammad Sami Ullah Asif; Amna Chudhary; Pascal Boireau; Shengguo Zhao; Jia li; Anrui Liu; et al.. PanWSGA: A Web-Based Platform for Rapid Reference-Guided Pangenome Contextualization of Bacterial Genomes.. DOI: 10.1002/advs.79327. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "advs79327-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0001",
+            "label": "Supporting File 1: advs79327‐sup‐0001‐Figure.S1.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s003.docx?md5=7b1ec7ed06e82bb6baf0a987969ff653",
+            "license": "CC BY",
+            "sha256": "bf1eeed23df428768e41a093c944bd154dde50f728bfac65e9be3729f477c8a3",
+            "status": "downloaded_private",
+            "bytes": 909805,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0002",
+            "label": "Supporting File 2: advs79327‐sup‐0002‐Figure.S2.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s001.docx?md5=47b7f8314b30720a09978676200921f4",
+            "license": "CC BY",
+            "sha256": "ca476f1bb8735cc399864e0be2f4b59669b09d96afd4a1c07533b8a8c8c372a2",
+            "status": "downloaded_private",
+            "bytes": 919183,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0003",
+            "label": "Supporting File 3: advs79327‐sup‐0003‐TableS1.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s002.docx?md5=bafe9e0e9310172376db2085eea6d71b",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0004",
+            "label": "Supporting File 4: advs79327‐sup‐0004‐TableS2.xlsx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s008.xlsx?md5=d94e700b237b68cb7ce0d435ab360a9f",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0005",
+            "label": "Supporting File 5: advs79327‐sup‐0005‐TableS3.xlsx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s005.xlsx?md5=c06053ec437439d02f0229af3c50b182",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0006",
+            "label": "Supporting File 6: advs79327‐sup‐0006‐TableS4.xlsx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s010.xlsx?md5=310271bffc339dff703777c08419351a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0007",
+            "label": "Supporting File 7: advs79327‐sup‐0007‐TableS5.xlsx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s007.xlsx?md5=d232de36a3b83cfc82312f8883ebf3af",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0008",
+            "label": "Supporting File 8: advs79327‐sup‐0008‐TableS6.xlsx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s009.xlsx?md5=76fada8ed5f76de5f6e09744fff778a8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0009",
+            "label": "Supporting File 9: advs79327‐sup‐0009‐TableS7.xlsx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s004.xlsx?md5=bb239036e0cc356a07cea539d9de974f",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79327-supitem-0010",
+            "label": "Supporting File 10: advs79327‐sup‐0010‐Data.zip.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878264.1/ADVS-9999-e79327-s006.zip?md5=ccec779f13be4592ef6403de32f4e10c",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-19T07:30:14.774861+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Ghulam Muhammad Sami Ullah Asif; Amna Chudhary; Pascal Boireau; Shengguo Zhao; Jia li; Anrui Liu; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "14.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-19T07:30:18Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-19T07:30:19Z",
+        "url": "https://openalex.org/W7252682388",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-19T07:30:19Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-19T07:30:19Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-20T07:30:19Z"
+        }
+      },
+      "selectionScore": {
+        "total": 50,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-19T07:30:20Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -340981,6 +342119,18 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-09d1f87d4e5c33e0": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-ca07d053191a69c9": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -342599,7 +343749,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-18T07:21:43Z",
+  "generatedAt": "2026-12-19T07:30:21Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -342833,18 +343983,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-19T06:59:33Z",
-    "updatedAt": "2026-12-19T06:59:42Z",
+    "updatedAt": "2026-12-19T07:30:30Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 36,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 2,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
