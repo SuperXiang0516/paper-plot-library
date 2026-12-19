@@ -559,11 +559,44 @@
     "2026-12-19": {
       "newDOIs": [
         "10.1002/advs.79327",
-        "10.1038/s41588-026-02738-0"
+        "10.1016/j.isci.2026.118291",
+        "10.1038/s41588-026-02738-0",
+        "10.1038/s43587-026-01207-x",
+        "10.1111/acel.70906"
       ]
     }
   },
   "candidates": {
+    "10.1242/jcs.264998": {
+      "checkedAt": "2026-12-19T07:32:27Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1126/sciadv.aei7580": {
+      "checkedAt": "2026-12-19T07:32:24Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1016/j.isci.2026.118291": {
+      "checkedAt": "2026-12-19T07:32:16Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1111/acel.70906": {
+      "checkedAt": "2026-12-19T07:32:04Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1038/s43587-026-01207-x": {
+      "checkedAt": "2026-12-19T07:31:58Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "作者代码声明和可读脚本已定位"
+    },
     "10.1002/advs.79327": {
       "checkedAt": "2026-12-19T07:30:19Z",
       "status": "source_confirmed",
@@ -593,12 +626,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.1242/jcs.264998": {
-      "checkedAt": "2026-12-18T07:21:39Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
     },
     "10.1136/bmjdrc-2026-006591": {
       "checkedAt": "2026-12-18T07:21:34Z",
@@ -4436,61 +4463,6 @@
           "paperURL": "https://doi.org/10.1007/s11060-026-05885-w"
         },
         "updatedAt": "2026-12-15T04:20:15Z"
-      }
-    },
-    "10.1038/s43587-026-01207-x": {
-      "checkedAt": "2026-12-17T07:52:26Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1038/s43587-026-01207-x",
-        "metadataHash": "09ff1807d778686dd881ebe4004387ac6a66f9c286444e8f6ca99519a4cdaea1",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13577902.1/PMC13577902.1.xml?md5=1bff2c9d1a91d2f7fcd110ddb2ab2927",
-          "license": "CC BY",
-          "figures": [
-            {
-              "asset": "assets/pmc13577902-4e7a29ef4e3cb3cf.webp",
-              "assetSHA256": "4e7a29ef4e3cb3cfe93c50ed4154e41aa18f906431459c149327d25f64dc1c0c",
-              "license": "CC BY",
-              "id": "Fig1",
-              "sha256": "4e7a29ef4e3cb3cfe93c50ed4154e41aa18f906431459c149327d25f64dc1c0c",
-              "height": 1418,
-              "label": "Fig. 1",
-              "width": 1599,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13577902.1/43587_2026_1207_Fig1_HTML.webp?md5=62be547db967fc2266d5f190b7d9f8e7",
-              "captionHash": "7b3c7ce574790c3da463d20301fc9188d3739fdcbb9095ca0e1e8c93a4449993"
-            },
-            {
-              "asset": "assets/pmc13577902-d7aac3c9ec21933d.webp",
-              "assetSHA256": "d7aac3c9ec21933d763586fa9ccd4260ff71d644ade4c5eea0fa8ec02714dbb5",
-              "license": "CC BY",
-              "id": "Fig2",
-              "sha256": "d7aac3c9ec21933d763586fa9ccd4260ff71d644ade4c5eea0fa8ec02714dbb5",
-              "height": 1139,
-              "label": "Fig. 2",
-              "width": 1599,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13577902.1/43587_2026_1207_Fig2_HTML.webp?md5=c51543ecf46dbb5d4aa40a722fb70937",
-              "captionHash": "55eae8530298b5d00e5c2b3207e25f3b8138a825c61f4c587380d807db586819"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-1ebbaa2dd2d62786",
-          "doi": "10.1038/s43587-026-01207-x",
-          "paper": "A microprotein atlas of the human frontal cortex in Alzheimer's disease.",
-          "journal": "Nature aging",
-          "date": "2026-09-14",
-          "year": "2026",
-          "pmcid": "PMC13577902",
-          "pmid": "42736449",
-          "paperURL": "https://doi.org/10.1038/s43587-026-01207-x"
-        },
-        "updatedAt": "2026-10-16T06:29:15Z"
       }
     },
     "10.1186/s13059-026-04245-1": {
@@ -9665,13 +9637,13 @@
     }
   },
   "dailyCollectionSession": {
-    "updatedAt": "2026-12-19T07:30:42Z",
+    "updatedAt": "2026-12-19T07:32:42Z",
     "status": "active",
     "startedAt": "2026-12-19T06:59:33Z",
     "maxRequests": 1800,
     "maxBatches": 36,
-    "dailyNewCount": 2,
-    "aiAttempts": 0,
+    "dailyNewCount": 5,
+    "aiAttempts": 1,
     "version": 1,
     "maxSeconds": 2700,
     "date": "2026-12-19",
@@ -9680,12 +9652,7 @@
     "maxAiAttempts": 165,
     "uncertainAiAttempts": 0,
     "uncertainRequests": 0,
-    "requests": 36,
-    "elapsedSeconds": 1870,
-    "inFlight": {
-      "startedAt": "2026-12-19T07:30:42Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "requests": 84,
+    "elapsedSeconds": 1989
   }
 }
