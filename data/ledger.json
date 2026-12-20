@@ -566,10 +566,91 @@
       ]
     },
     "2026-12-20": {
-      "newDOIs": []
+      "newDOIs": [
+        "10.1111/acel.70892"
+      ]
     }
   },
   "candidates": {
+    "10.1186/s13619-026-00307-8": {
+      "checkedAt": "2026-12-20T07:15:36Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1111/acel.70892": {
+      "checkedAt": "2026-12-20T07:14:59Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1126/sciadv.aei2799": {
+      "checkedAt": "2026-12-20T07:14:28Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1038/s41467-026-80513-9": {
+      "checkedAt": "2026-12-20T07:14:04Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.3390/ijms27188261": {
+      "checkedAt": "2026-12-20T07:13:52Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全",
+      "checkpoint": {
+        "version": 1,
+        "doi": "10.3390/ijms27188261",
+        "metadataHash": "836f7e9dcb99c351338aecdcc7de877387f36666ed692354d8c6f94a9d8c151c",
+        "article": {
+          "status": "inspected",
+          "version": "1",
+          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/PMC13607853.1.xml?md5=23af9b6796b821ae93f43b4fa9d6daae",
+          "license": "CC BY",
+          "figures": [
+            {
+              "asset": "assets/pmc13607853-c9b8fc20a7e35d20.webp",
+              "assetSHA256": "c9b8fc20a7e35d208d2b7b8866eca406f026a45a2f85df5f122d9c13971d8b12",
+              "license": "CC BY",
+              "id": "ijms-27-08261-f001",
+              "sha256": "c9b8fc20a7e35d208d2b7b8866eca406f026a45a2f85df5f122d9c13971d8b12",
+              "height": 914,
+              "label": "Figure 1",
+              "width": 1600,
+              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g001.webp?md5=03f21adc634cf20f9fb4a8fa0bc24096",
+              "captionHash": "e1ccdc9167d7738a199e18cc0337c74f976183fa6fd7c643e91992f7220bcb9e"
+            },
+            {
+              "asset": "assets/pmc13607853-31f2ce5e2c17ca90.webp",
+              "assetSHA256": "31f2ce5e2c17ca90af3628f6df4a40dda1dd6a94b3cb2445281e41e131fc3a9b",
+              "license": "CC BY",
+              "id": "ijms-27-08261-f003",
+              "sha256": "31f2ce5e2c17ca90af3628f6df4a40dda1dd6a94b3cb2445281e41e131fc3a9b",
+              "height": 1430,
+              "label": "Figure 3",
+              "width": 1599,
+              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g003.webp?md5=da7dc120747890e590f0f20418571480",
+              "captionHash": "2185931e3f32bfe2aeaa67c45c93fc91e0b7b94ea9020c7193053d01fbd7c22e"
+            }
+          ]
+        },
+        "seed": {
+          "id": "doi-1806e2df186542ff",
+          "doi": "10.3390/ijms27188261",
+          "paper": "Sample-Specific Generalized Cross-Validation for Gene Network Analysis of Cytarabine Response in Cancer Cell Lines.",
+          "journal": "International journal of molecular sciences",
+          "date": "2026-09-16",
+          "year": "2026",
+          "pmcid": "PMC13607853",
+          "pmid": "42794689",
+          "paperURL": "https://doi.org/10.3390/ijms27188261"
+        },
+        "updatedAt": "2026-10-16T06:45:09Z"
+      }
+    },
     "10.1038/s41467-026-74675-9": {
       "checkedAt": "2026-12-20T07:10:59Z",
       "status": "pending",
@@ -1146,18 +1227,6 @@
     },
     "10.18240/ijo.2026.12.04": {
       "checkedAt": "2026-12-19T07:30:10Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1126/sciadv.aei2799": {
-      "checkedAt": "2026-12-19T07:30:03Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1038/s41467-026-80513-9": {
-      "checkedAt": "2026-12-19T07:29:59Z",
       "status": "pending",
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
@@ -5006,61 +5075,6 @@
         "updatedAt": "2026-12-15T04:20:15Z"
       }
     },
-    "10.3390/ijms27188261": {
-      "checkedAt": "2026-12-17T07:49:09Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.3390/ijms27188261",
-        "metadataHash": "836f7e9dcb99c351338aecdcc7de877387f36666ed692354d8c6f94a9d8c151c",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/PMC13607853.1.xml?md5=23af9b6796b821ae93f43b4fa9d6daae",
-          "license": "CC BY",
-          "figures": [
-            {
-              "asset": "assets/pmc13607853-c9b8fc20a7e35d20.webp",
-              "assetSHA256": "c9b8fc20a7e35d208d2b7b8866eca406f026a45a2f85df5f122d9c13971d8b12",
-              "license": "CC BY",
-              "id": "ijms-27-08261-f001",
-              "sha256": "c9b8fc20a7e35d208d2b7b8866eca406f026a45a2f85df5f122d9c13971d8b12",
-              "height": 914,
-              "label": "Figure 1",
-              "width": 1600,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g001.webp?md5=03f21adc634cf20f9fb4a8fa0bc24096",
-              "captionHash": "e1ccdc9167d7738a199e18cc0337c74f976183fa6fd7c643e91992f7220bcb9e"
-            },
-            {
-              "asset": "assets/pmc13607853-31f2ce5e2c17ca90.webp",
-              "assetSHA256": "31f2ce5e2c17ca90af3628f6df4a40dda1dd6a94b3cb2445281e41e131fc3a9b",
-              "license": "CC BY",
-              "id": "ijms-27-08261-f003",
-              "sha256": "31f2ce5e2c17ca90af3628f6df4a40dda1dd6a94b3cb2445281e41e131fc3a9b",
-              "height": 1430,
-              "label": "Figure 3",
-              "width": 1599,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g003.webp?md5=da7dc120747890e590f0f20418571480",
-              "captionHash": "2185931e3f32bfe2aeaa67c45c93fc91e0b7b94ea9020c7193053d01fbd7c22e"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-1806e2df186542ff",
-          "doi": "10.3390/ijms27188261",
-          "paper": "Sample-Specific Generalized Cross-Validation for Gene Network Analysis of Cytarabine Response in Cancer Cell Lines.",
-          "journal": "International journal of molecular sciences",
-          "date": "2026-09-16",
-          "year": "2026",
-          "pmcid": "PMC13607853",
-          "pmid": "42794689",
-          "paperURL": "https://doi.org/10.3390/ijms27188261"
-        },
-        "updatedAt": "2026-10-16T06:45:09Z"
-      }
-    },
     "10.1186/s13059-026-04274-w": {
       "checkedAt": "2026-12-17T07:49:01Z",
       "status": "pending",
@@ -5442,12 +5456,6 @@
     },
     "10.1631/jzus.b2600335": {
       "checkedAt": "2026-12-09T00:25:33Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1186/s13619-026-00307-8": {
-      "checkedAt": "2026-12-09T00:25:29Z",
       "status": "pending",
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
@@ -9643,24 +9651,19 @@
     "maxRequests": 1800,
     "uncertainRequests": 0,
     "status": "active",
-    "dailyNewCount": 0,
+    "dailyNewCount": 1,
     "batchCount": 3,
     "date": "2026-12-20",
     "maxAiAttempts": 165,
     "startedAt": "2026-12-20T07:07:28Z",
     "uncertainAiAttempts": 0,
-    "updatedAt": "2026-12-20T07:11:25Z",
+    "updatedAt": "2026-12-20T07:15:51Z",
     "version": 1,
-    "elapsedSeconds": 238,
+    "elapsedSeconds": 503,
     "aiAttempts": 0,
     "maxSeconds": 2700,
     "endReason": "",
-    "requests": 48,
-    "maxBatches": 36,
-    "inFlight": {
-      "startedAt": "2026-12-20T07:11:25Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "requests": 84,
+    "maxBatches": 36
   }
 }
