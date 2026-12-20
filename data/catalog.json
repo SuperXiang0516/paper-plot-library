@@ -262287,6 +262287,416 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-8e5b104b0b082e16",
+      "paper": "Targeting CDC42 with CASIN reprograms cell-type-specific transcriptomes and MAPK-driven transcription factor networks in the aging brain",
+      "doi": "10.1186/s12964-026-03380-3",
+      "journal": "Cell communication and signaling : CCS",
+      "date": "2026-11-24",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1186/s12964-026-03380-3",
+      "pmcid": "PMC13798853",
+      "pmid": "43086895",
+      "publicationTypes": [
+        "journal-article"
+      ],
+      "issn": "1478-811X",
+      "eissn": "1478-811X",
+      "metadataSource": "Crossref",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-20",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "2b3e09e7891dd742493726ff08a0363065e58eb9d71ea5b2337054ea92c500fb"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/PMC13798853.1.xml?md5=d55300743b14aaa5a9c836afa8c18eba",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Single nucleus transcriptomics enables cell type specific analysis of CASIN treatment related transcriptomic alterations. a, Cell types were annotated in a hierarchical manner by first annotating the major cell types followed by more granular annotation of neuronal subtypes. The dendrogram on the left shows similarity of annotated major cell types based on the harmony [45] embeddings. Heatmaps on the right visualize separation of cell types based on chosen markers. Expression of marker genes is normalized and scaled. b, Number of every cell type across conditions visualized as a proportion of all cells. c, Schematic of how the PD signature and rescued PD signature were defined. d, Comparing number of PD signature DEGs to the nUMI per cell type. GABA-Rgs9 and Oligodendrocyte obtained more DEGs than other cell types with similar nUMI amount. Grey area represents the 95% confidence interval of the regression line. Number of replicate samples used for DEG analysis were as follows: Three for synON 16 M with and without CASIN, synOFF 24 M, synOFF 16 M CASIN; two for synON 24 M CASIN and the rest had four. The replicate samples per condition represents 4 mice except for syn OFF 16 M CASIN in which replicate samples represent 5 mice. e, Size of PD signature and Rescued PD signature across cell types. Only GABA-Rgs9 showed high number of genes in both signatures",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_Fig1_HTML.webp?md5=71e9b200a0be738fc76fbca4808d054b",
+            "articleURL": "https://doi.org/10.1186/s12964-026-03380-3",
+            "asset": "assets/pmc13798853-fb1062796eca3967.webp",
+            "sha256": "fb1062796eca3967a177fee277fb65d197ed5bafb5f78f4e971b50347bb1e8ec",
+            "width": 1489,
+            "height": 1715,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jaehyun LeeBae; Verena Bopp; Bettina Möhrle; Julia Kühlwein; Veselin Grozdanov; Martin Kiechle; et al.. Targeting CDC42 with CASIN reprograms cell-type-specific transcriptomes and MAPK-driven transcription factor networks in the aging brain. DOI: 10.1186/s12964-026-03380-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "fb1062796eca3967a177fee277fb65d197ed5bafb5f78f4e971b50347bb1e8ec",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "PD related transcriptional changes can be partly reversed by CASIN treatment. a, Rescued PD signature was clustered based on their expression pattern using the DEGreport package methodology [46]. Each connected dot represents one gene. Most of the genes followed the pattern visualized here: High upregulation in synON24M while CASIN treatment reduced the amount of upregulation. This is based on these replicate sample numbers: synOFF 24 M: 3; synON 24 M and synOFF 24 M CASIN: 4; synON 24 M CASIN: 2. All replicate samples of one condition represented 4 mice. b, KEGG and GO: Molecular Function term enrichment using the clustered genes from the rescued PD signature. Significance was set at FDR < 0.05. Visualized terms are representative terms of clusters of similar terms. Representatives were chosen based on Fold Enrichment values. We obtained enrichment in PD and CASIN relevant terms. c, Transcription factors (TFs) were enriched using the decoupleR [37] architecture with the rescued PD signature. Visualized are only TFs that showed reversed activity between synON24M vs. synOFF24M and synON24M CASIN vs. synON24M with an absolute score of at least 0.5, according to decoupleR. d, We did the same for pathways via decoupleR wrapper for progeny [47]",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_Fig2_HTML.webp?md5=8e0c637e3b3fa10df2aff478d132fa9e",
+            "articleURL": "https://doi.org/10.1186/s12964-026-03380-3",
+            "asset": "assets/pmc13798853-4764114d78821acb.webp",
+            "sha256": "4764114d78821acbe44f85eabe20d542e50bb07c916046e999279165a30cc4c1",
+            "width": 1489,
+            "height": 1170,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jaehyun LeeBae; Verena Bopp; Bettina Möhrle; Julia Kühlwein; Veselin Grozdanov; Martin Kiechle; et al.. Targeting CDC42 with CASIN reprograms cell-type-specific transcriptomes and MAPK-driven transcription factor networks in the aging brain. DOI: 10.1186/s12964-026-03380-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "4764114d78821acbe44f85eabe20d542e50bb07c916046e999279165a30cc4c1",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "CASIN treatment affects communication between Cdc42 and MAPK pathway. a, Gene-gene interaction network based on rescued PD signature in synOFF24M transcriptional data (4 replicate sample; 4 mice) and computed by PIDC [48]. Network is filtered for genes with a direct connection to Cdc42 according to the PIDC computation and/or public interaction databases [40, 41]. Genes present in the rescued PD signature and in a relevant pathway are visualized as representatives for the pathways. b, Network based on synON24M (4 replicate samples; 4 mice) in the same way as in a. Most connections are conserved from synOFF24M but the connection through C1qtnf4 from Cdc42 to MAPK pathway was not obtained in synON24M. c, Same as a and b but with synON24M CASIN (2 replicate samples; 4 mice). The C1qtnf4 connection was present again",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_Fig3_HTML.webp?md5=489d0cffaac5e2ab566980e1bd6aee42",
+            "articleURL": "https://doi.org/10.1186/s12964-026-03380-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jaehyun LeeBae; Verena Bopp; Bettina Möhrle; Julia Kühlwein; Veselin Grozdanov; Martin Kiechle; et al.. Targeting CDC42 with CASIN reprograms cell-type-specific transcriptomes and MAPK-driven transcription factor networks in the aging brain. DOI: 10.1186/s12964-026-03380-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "CASIN treatment affected Cdc42-interactors are associated with PD. a-d, Using STRINGdb [41], omnipath [40], and gene-gene interactions based on our transcriptional data with PIDC [48] we filtered for genes/TFs that had a direct interaction with Cdc42. We used this filtered gene set to test for association scores from the OpenTargetPlatform (OTP) [44]. OTP have annotated association scores for genes/proteins with diseases based on published studies on Europe PMC. We also included a random signature by randomly iterating the same number of genes as the Cdc42 interactors 10,000 times. The average of the 10,000 iterations were chosen as the final random signature score. We compared for four relevant diseases: Neurodegenerative Disease, Lewy Body Dementia, Parkinson Disease, and Synucleinopathy",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_Fig4_HTML.webp?md5=6463c3e05611729df36dbd939f388c06",
+            "articleURL": "https://doi.org/10.1186/s12964-026-03380-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jaehyun LeeBae; Verena Bopp; Bettina Möhrle; Julia Kühlwein; Veselin Grozdanov; Martin Kiechle; et al.. Targeting CDC42 with CASIN reprograms cell-type-specific transcriptomes and MAPK-driven transcription factor networks in the aging brain. DOI: 10.1186/s12964-026-03380-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "CASIN attenuates aging related transcriptional changes at 16M partly through the MAPK-PI3K-p53 pathway interactions. a, Rescued aging signature was clustered based on their expression pattern using the DEGreport package [46] as in Fig. 2a. Most of the genes followed the pattern of rapid downregulation at 16 M during normal aging which stays down also at 24 M. CASIN treatment alleviates the downregulation at 16 M but has no effect at 24 M. This is based on these replicate sample numbers: Four for synOFF 6 M with and without CASIN, synOFF 16 M, and synOFF 24 M CASIN; Three for synOFF 24 M and synOFF 16 M CASIN. All replicate samples in one condition represented four mice, except for synOFF 16 M CASIN which represents five mice. b, Significant representative KEGG and GO: Molecular Function terms like for Fig. 2b. Terms related to aging and/or Cdc42 were obtained c, Using the rescued aging signature TFs were enriched using the decoupleR [37] architecture. Visualized are only TFs that showed alleviated activity between synOFF16M vs. synOFF6M (Aging) and synOFF16M CASIN vs. synOFF16M (Aging CASIN) with an absolute score of at least 0.5. d, We did the same for pathways via decoupleR wrapper for progeny [47]. e-f, Network of gene-gene interactions based on the transcriptional profile of the rescued aging signature at synOFF16M and synOFF16M CASIN. Network is filtered for Cdc42 interactors like in Fig. 3",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_Fig5_HTML.webp?md5=ca7edd414f1917e25320da277063a271",
+            "articleURL": "https://doi.org/10.1186/s12964-026-03380-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jaehyun LeeBae; Verena Bopp; Bettina Möhrle; Julia Kühlwein; Veselin Grozdanov; Martin Kiechle; et al.. Targeting CDC42 with CASIN reprograms cell-type-specific transcriptomes and MAPK-driven transcription factor networks in the aging brain. DOI: 10.1186/s12964-026-03380-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Predicted TF activity changes through CDC42 inhibition in human interactome. a, Visualization of filtered connections between CDC42 and chosen TFs. Coloring of the edges show the annotated effect of the connection. Text color shows the pathway grouping. b, Bar plots show aggregated scores for each TF based on a. Left bar plot includes all pathways while the right bar plot only includes scores from MAPK pathway players",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_Fig6_HTML.webp?md5=40006effb7f8fa8c96dae8c5b67a388d",
+            "articleURL": "https://doi.org/10.1186/s12964-026-03380-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jaehyun LeeBae; Verena Bopp; Bettina Möhrle; Julia Kühlwein; Veselin Grozdanov; Martin Kiechle; et al.. Targeting CDC42 with CASIN reprograms cell-type-specific transcriptomes and MAPK-driven transcription factor networks in the aging brain. DOI: 10.1186/s12964-026-03380-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM1_ESM.xlsx?md5=c1fa7841d3edd1832067555b669826e3",
+            "license": "CC BY",
+            "sha256": "302f7070ae7f6193363868596f50139841e6a3f668005c0723b74bdf39d29772",
+            "status": "downloaded_private",
+            "bytes": 12315,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM2_ESM.xlsx?md5=c6aed9573e924a58181326a6fb541842",
+            "license": "CC BY",
+            "sha256": "4bcc134bc9200540dd3af46f0f1ddfcde52958816da530ab5c654560f8a5eeb9",
+            "status": "downloaded_private",
+            "bytes": 6889,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM3_ESM.xlsx?md5=e430656429abff870cb07536b45e263b",
+            "license": "CC BY",
+            "sha256": "4c2c5a75fcf211c3d265963528732a5ebc0729ef1ed16a7e349cbd7d1737cc25",
+            "status": "downloaded_private",
+            "bytes": 10154,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM4_ESM.xlsx?md5=3f2944e37a4063cd3f74c1f2d2a7f16e",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM5_ESM.xlsx?md5=e1f8565ab8081dee4ca31c5e4cc9edd4",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM6_ESM.xlsx?md5=6e65b328014232c7b9d71611bb66e138",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM7_ESM.pdf?md5=821a2a6dbce12d83adc3814aa77e112c",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM8",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM8_ESM.xlsx?md5=5432abeb042e51af6de9a16a3b58379b",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM9",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM9_ESM.pdf?md5=1455fd55a6c49d9a4ad13b4c5e3106b3",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM10",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798853.1/12964_2026_3380_MOESM10_ESM.pdf?md5=ac2b1393839dbb7b0ea015b3f2254808",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-20T07:30:32.235371+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Jaehyun LeeBae; Verena Bopp; Bettina Möhrle; Julia Kühlwein; Veselin Grozdanov; Martin Kiechle; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "error",
+        "if": "",
+        "jcr": "",
+        "cas": "",
+        "source": "EasyScholar",
+        "retrieved_at": "",
+        "metric_year": "unknown",
+        "error_reason": "metrics_rank_shape_invalid"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-20T07:30:36Z",
+        "url": "https://openalex.org/W7202373815",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "error",
+          "ai": "missing_evidence"
+        },
+        "errors": [
+          "metrics: error"
+        ],
+        "lastCheckedAt": "2026-12-20T07:30:36Z",
+        "repairSchedule": {
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-20T07:30:36Z",
+          "lastOutcome": "failure"
+        }
+      },
+      "selectionScore": {
+        "total": 47,
+        "components": {
+          "topic": 12,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-20T07:30:41Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -345610,6 +346020,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-8e5b104b0b082e16": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -347228,7 +347644,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-20T07:29:02Z",
+  "generatedAt": "2026-12-20T07:30:43Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -347462,18 +347878,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-20T07:07:28Z",
-    "updatedAt": "2026-12-20T07:29:30Z",
+    "updatedAt": "2026-12-20T07:30:55Z",
     "batchCount": 12,
-    "requests": 293,
+    "requests": 326,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 4,
+    "dailyNewCount": 5,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
