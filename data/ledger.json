@@ -567,6 +567,7 @@
     },
     "2026-12-20": {
       "newDOIs": [
+        "10.1111/acel.70857",
         "10.1111/acel.70872",
         "10.1111/acel.70892",
         "10.3390/nu18234000"
@@ -574,6 +575,85 @@
     }
   },
   "candidates": {
+    "10.1002/advs.78978": {
+      "checkedAt": "2026-12-20T07:29:00Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.26508/lsa.202603947": {
+      "checkedAt": "2026-12-20T07:28:55Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1101/gr.281858.126": {
+      "checkedAt": "2026-12-20T07:28:50Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1111/acel.70857": {
+      "checkedAt": "2026-12-20T07:28:45Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1371/journal.pcbi.1014848": {
+      "checkedAt": "2026-12-20T07:28:39Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全",
+      "checkpoint": {
+        "version": 1,
+        "doi": "10.1371/journal.pcbi.1014848",
+        "metadataHash": "8bc300e50b4901c3c97e4476225a37845d3a32b0fbc67ce06fafd457a2dcb972",
+        "article": {
+          "status": "inspected",
+          "version": "1",
+          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/PMC13652320.1.xml?md5=55f8037841430e73081af8f337a0a4db",
+          "license": "CC BY",
+          "figures": [
+            {
+              "id": "pcbi.1014848.g002",
+              "sha256": "6264eccb3cb87f8f1d7af8c283411390b91a67103731e5c848c02fa59f547ed1",
+              "height": 1530,
+              "assetSHA256": "6264eccb3cb87f8f1d7af8c283411390b91a67103731e5c848c02fa59f547ed1",
+              "asset": "assets/pmc13652320-6264eccb3cb87f8f.webp",
+              "width": 1600,
+              "license": "CC BY",
+              "label": "Fig 2",
+              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g002.webp?md5=6665368335826cc0fad29b8fd992ace1",
+              "captionHash": "74f376718d7c510f63ef99147058796182fa54560736a662edd16a88356ab1ca"
+            },
+            {
+              "id": "pcbi.1014848.g003",
+              "sha256": "3032873f111013b3f219859696c9f732e79f8570068a2791e484dd6bc838bdac",
+              "height": 1838,
+              "assetSHA256": "3032873f111013b3f219859696c9f732e79f8570068a2791e484dd6bc838bdac",
+              "asset": "assets/pmc13652320-3032873f111013b3.webp",
+              "width": 1600,
+              "license": "CC BY",
+              "label": "Fig 3",
+              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g003.webp?md5=05db6ee6a3943b69c37f015776cb6845",
+              "captionHash": "3c14c953397e84ee110c6db584f0c3d4f8998f2d2c436c43a07c0f90d4b60230"
+            }
+          ]
+        },
+        "seed": {
+          "id": "doi-19b84084da93690e",
+          "doi": "10.1371/journal.pcbi.1014848",
+          "paper": "DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.",
+          "journal": "PLoS computational biology",
+          "date": "2026-10-05",
+          "year": "2026",
+          "pmcid": "PMC13652320",
+          "pmid": "42832579",
+          "paperURL": "https://doi.org/10.1371/journal.pcbi.1014848"
+        },
+        "updatedAt": "2026-10-17T06:19:44Z"
+      }
+    },
     "10.1111/acel.70863": {
       "checkedAt": "2026-12-20T07:27:24Z",
       "status": "pending",
@@ -1827,61 +1907,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.1371/journal.pcbi.1014848": {
-      "checkedAt": "2026-12-17T08:29:20Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1371/journal.pcbi.1014848",
-        "metadataHash": "8bc300e50b4901c3c97e4476225a37845d3a32b0fbc67ce06fafd457a2dcb972",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/PMC13652320.1.xml?md5=55f8037841430e73081af8f337a0a4db",
-          "license": "CC BY",
-          "figures": [
-            {
-              "id": "pcbi.1014848.g002",
-              "sha256": "6264eccb3cb87f8f1d7af8c283411390b91a67103731e5c848c02fa59f547ed1",
-              "height": 1530,
-              "assetSHA256": "6264eccb3cb87f8f1d7af8c283411390b91a67103731e5c848c02fa59f547ed1",
-              "asset": "assets/pmc13652320-6264eccb3cb87f8f.webp",
-              "width": 1600,
-              "license": "CC BY",
-              "label": "Fig 2",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g002.webp?md5=6665368335826cc0fad29b8fd992ace1",
-              "captionHash": "74f376718d7c510f63ef99147058796182fa54560736a662edd16a88356ab1ca"
-            },
-            {
-              "id": "pcbi.1014848.g003",
-              "sha256": "3032873f111013b3f219859696c9f732e79f8570068a2791e484dd6bc838bdac",
-              "height": 1838,
-              "assetSHA256": "3032873f111013b3f219859696c9f732e79f8570068a2791e484dd6bc838bdac",
-              "asset": "assets/pmc13652320-3032873f111013b3.webp",
-              "width": 1600,
-              "license": "CC BY",
-              "label": "Fig 3",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g003.webp?md5=05db6ee6a3943b69c37f015776cb6845",
-              "captionHash": "3c14c953397e84ee110c6db584f0c3d4f8998f2d2c436c43a07c0f90d4b60230"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-19b84084da93690e",
-          "doi": "10.1371/journal.pcbi.1014848",
-          "paper": "DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.",
-          "journal": "PLoS computational biology",
-          "date": "2026-10-05",
-          "year": "2026",
-          "pmcid": "PMC13652320",
-          "pmid": "42832579",
-          "paperURL": "https://doi.org/10.1371/journal.pcbi.1014848"
-        },
-        "updatedAt": "2026-10-17T06:19:44Z"
-      }
     },
     "10.1093/bioadv/vbag266": {
       "checkedAt": "2026-12-17T08:28:13Z",
@@ -9797,24 +9822,19 @@
     "maxRequests": 1800,
     "uncertainRequests": 0,
     "status": "active",
-    "dailyNewCount": 3,
+    "dailyNewCount": 4,
     "batchCount": 11,
     "date": "2026-12-20",
     "maxAiAttempts": 165,
     "startedAt": "2026-12-20T07:07:28Z",
     "uncertainAiAttempts": 0,
-    "updatedAt": "2026-12-20T07:27:54Z",
+    "updatedAt": "2026-12-20T07:29:15Z",
     "version": 1,
-    "elapsedSeconds": 1227,
+    "elapsedSeconds": 1308,
     "aiAttempts": 0,
     "maxSeconds": 2700,
     "endReason": "",
-    "requests": 263,
-    "maxBatches": 36,
-    "inFlight": {
-      "startedAt": "2026-12-20T07:27:54Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "requests": 293,
+    "maxBatches": 36
   }
 }
