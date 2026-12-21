@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-21",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -262697,6 +262697,882 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-9cdedc2a2f391404",
+      "paper": "Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.",
+      "doi": "10.1126/sciadv.aed7154",
+      "journal": "Science advances",
+      "date": "2026-12-18",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1126/sciadv.aed7154",
+      "pmcid": "PMC13885343",
+      "pmid": "43210875",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2375-2548",
+      "eissn": "2375-2548",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-21",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "epigenetic_profile",
+          "regulatory_network",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "a16376d9f5580dd2e83650bcb7b1c6419058523f02ffc20ac6c90d437821ef11"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/PMC13885343.1.xml?md5=059f549320611171540ac85e41721d0e",
+        "figures": [
+          {
+            "id": "F1",
+            "label": "Fig. 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Experimental model to examine somatic cell response to germ cell absence.(A) Hypothesis that a feedback system exists between pro–germ cell factors produced by somatic cells and inhibition from germ cells and that when germ cells are absent somatic cells will up-regulate pro–germ cell factors because of the lack of negative feedback. (B) Experimental model: infertile Wv mice were used as recipients (age ∼7 days) and one testis was injected with GFP (fertile) spermatogonia and the other vehicle. (C) Sufficient spermatogonia were transplanted to regenerate spermatogenesis and recover fertility. (D) Offspring originated from the transplanted cells, 50% of which carried the GFP transgene. (E) Testis weights after 4+ months. (F) Gross appearance of representative testes (top) and GFP fluorescence (bottom). Scale bar, 2 mm. (G) Model of the seminiferous tubules by condition showing the key somatic cells. (H) Histology of seminiferous tubules stained with hematoxylin and eosin (H&E) from fertile and infertile testes. Scale bar, 10 μm. (I) Experimental design. Testes were dissociated and then sorted into GFP− and GFP+ fractions. No GFP+ cells were detected in infertile testes. Each sorted fraction was encapsulated for scRNA-seq and snMultiome and sequenced. RNA and chromatin differences were analyzed, comparing each somatic cell type from infertile testes against their counterpart in the fertile testes. Gene and chromatin accessibility differences were used to generate a GRN linking TFs to regulatory regions and regions to downstream genes, particularly focusing on those ligands/cytokines with receptors expressed on germ cells.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/sciadv.aed7154-f1.webp?md5=b6335edc7b8d993335af0db0977bf258",
+            "articleURL": "https://doi.org/10.1126/sciadv.aed7154",
+            "asset": "assets/pmc13885343-9dc3db001f85f7f1.webp",
+            "sha256": "9dc3db001f85f7f107231f5d85130aa1d99d9ee0ce12d5ec9fb02502d39d1ad9",
+            "width": 1600,
+            "height": 2036,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Eoin C. Whelan; John J. Swain; Antonia Rotolo; Jonathan H. Sussman; Mingyue Guo; Nicolae A. Leu; et al.. Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.. DOI: 10.1126/sciadv.aed7154. Copyright holder: The Authors. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "9dc3db001f85f7f107231f5d85130aa1d99d9ee0ce12d5ec9fb02502d39d1ad9",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "F2",
+            "label": "Fig. 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Cell types found in fertile and infertile testes.(A) UMAP of somatic cell types identified by sc/snRNAseq on the basis of RNA modality. (B) UMAP of germ cells identified. (C) Proportional cell composition from sorted cell populations. (D) Somatic cell types split by fertile and infertile testis of origin. (E) Germ cell types split by fertile and infertile testis of origin. (F) Somatic cell marker genes based on both, size = percent expressed, color = average gene expression. (G) Marker genes of germ cells. (H) Number of DEGs between fertile and infertile testes by cell type, using cutoffs of average log2 fold change > 1 and adjusted P value < 0.05. (I) Number of DARs between fertile and infertile testes, using cutoffs of average log2 fold change > 1 and adjusted P value < 0.05.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/sciadv.aed7154-f2.webp?md5=4ac1e8d349498c7e52e408ea64f92c92",
+            "articleURL": "https://doi.org/10.1126/sciadv.aed7154",
+            "asset": "assets/pmc13885343-2886ca03ac507894.webp",
+            "sha256": "2886ca03ac507894b2e722389b8f95dad52f0896b580fcebc9450260f4422b2a",
+            "width": 1600,
+            "height": 1998,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Eoin C. Whelan; John J. Swain; Antonia Rotolo; Jonathan H. Sussman; Mingyue Guo; Nicolae A. Leu; et al.. Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.. DOI: 10.1126/sciadv.aed7154. Copyright holder: The Authors. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "2886ca03ac507894b2e722389b8f95dad52f0896b580fcebc9450260f4422b2a",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "F3",
+            "label": "Fig. 3.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Differences between infertile and fertile somatic testes.(A) DEGs between infertile and fertile testes by cell type. Select genes of interest are highlighted. X axis represents log2 fold change between infertile (positive) and fertile (negative), with cutoffs of +/− 1 indicated. Y axis indicates the adjusted P value (cutoff of 0.05 indicated) with −log10 transformation applied. (B) Violin plots of gene expression in Sertoli cells of select factors known to promote SSC self-renewal. (C) Number of pathways up-regulated/down-regulated via IPA. Positive indicates higher z-score in infertile relative to fertile. (D) Pathways up/down-regulated on the basis of DEGs from (A). Color indicates z-score (red, up-regulated in infertile; blue, down-regulated) and x axis indicates −log10 P value, with the sign flipped for negative z-scores. (E) DAPs organized by cell type depending on the proximity to the nearest promoter/gene.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/sciadv.aed7154-f3.webp?md5=85cf615d4bdc933ed6ad4db19c3aa8d3",
+            "articleURL": "https://doi.org/10.1126/sciadv.aed7154",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Eoin C. Whelan; John J. Swain; Antonia Rotolo; Jonathan H. Sussman; Mingyue Guo; Nicolae A. Leu; et al.. Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.. DOI: 10.1126/sciadv.aed7154. Copyright holder: The Authors. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "F4",
+            "label": "Fig. 4.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Lack of germ cells induces Sox9 and downstream Dhh expression in Sertoli cells.(A) putative enhancer in the first intron of Dhh containing the SOX9 binding motif. Dhh expression was significantly up-regulated in infertile testes. DHH is a secreted ligand, whose receptor, PTCH1, is found on spermatogonia, promoting enhanced Hedgehog signaling and germ cell survival. Knockout models of the whole gene (Dhh-KO) and intronic region containing the putative enhancer (Dhh-ΔE) were generated as indicated. (B) ISH of fertile (left) and infertile (right) testes from the same animal showing Amhr2, Sox9, and Dhh. Scale bar, 20 μm. (C) Dhh expression measured by scRNA-seq and ISH quantified using fluorescence intensity divided by tubule area, from the tubule edge to the luminal side. Significance assessed by Wilcoxon rank sum test with Bonferroni correction (scRNA-seq data) and t tests (ISH quantification). **P < 0.01, ***P < 0.001. (D) Quantified Sox9 and Dhh expression across tubule stages in WT mice as assayed by ISH. Variation between tubules was not significant (Kruskal-Wallis test). (E) ISH of WT testes showing Ptch1 in rare tubular cells (yellow arrow) localized on the basement membrane (white dotted line) near Dhh expression in Sertoli cells (scale bar, 10 μm). (F) H&E staining of WT, Dhh-KO and Dhh-ΔE testes. Scale bar, 100 μm. (G) UMAP projections of WT (n = 35), Dhh-KO (n = 2) and Dhh-ΔE (n = 1) testis samples, with the same integration and projection as fig. S3A. (H) Sox9 and Dhh expression in WT, Dhh-ΔE and Dhh-KO testes, assayed by quantification of ISH and by scRNA-seq. Significance determined by pairwise Wilcoxon rank sum tests, ***P < 0.001. Sox9/Dhh ISH normalized to Amhr2. (I) Gene expression changes between WT and Dhh-KO Sertoli cells: significant genes ±1 log2 fold change and q < 0.05. (J) Pathways perturbed in Dhh-KO Sertoli cells based on (I).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/sciadv.aed7154-f4.webp?md5=d2ebd1ab492fd61e851831f617772936",
+            "articleURL": "https://doi.org/10.1126/sciadv.aed7154",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Eoin C. Whelan; John J. Swain; Antonia Rotolo; Jonathan H. Sussman; Mingyue Guo; Nicolae A. Leu; et al.. Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.. DOI: 10.1126/sciadv.aed7154. Copyright holder: The Authors. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "F5",
+            "label": "Fig. 5.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "GRNs underpin cellular response to lack of germ cells.(A) Quantification of significant cell-cell interactions between cell types using LIANA. Arrows denote ligand-receptor interactions between cell types, with thicker arrows indicating a greater number of potential pairings. (B) GRN response in fertile versus infertile Sertoli cells. Regulons were selected (i) if the TF showed significant expression difference between infertile and fertile (ii) downstream gene shows significant difference in expression in the same direction as TF and (iii) downstream gene is a ligand/cytokine with a receptor expressed on at least one germ cell type. TF and downstream gene fold-change shown by blue-red color and percentage difference in expression by dot size (left), with TF predicted effect on downstream via intermediate DAR is shown by arrows. Ligand-receptor pairs are denoted by arrows between ligands and receptors and receptor expression is shown by dotplot (center), where size denotes percent expression in that cell type and green-yellow-blue indicates mean expression. Downstream pathways from IPA’s database are shown by arrows (right).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/sciadv.aed7154-f5.webp?md5=7dbae5c6555dee9a11249c4df2aab875",
+            "articleURL": "https://doi.org/10.1126/sciadv.aed7154",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Eoin C. Whelan; John J. Swain; Antonia Rotolo; Jonathan H. Sussman; Mingyue Guo; Nicolae A. Leu; et al.. Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.. DOI: 10.1126/sciadv.aed7154. Copyright holder: The Authors. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "F6",
+            "label": "Fig. 6.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Analysis of gene expression changes in fertile and infertile testes in humans.(A) UMAP of cell types identified using scRNA-seq of human testes. (B) Cell types split between fertile and infertile patient samples. (C) Marker gene expression for cell types express in human testes. (D) Number of DEGs between infertile and fertile patient samples. (E) Gene expression changes for human and mouse showing genes identified in murine GRNs for Sertoli, myoid and mesenchymal cell types. All genes shown are significant q < 0.05, Wilcoxon rank test. (F) Log2 fold change vector of human + mouse gene expression for DEGs identified in human. Inset: Number of overlapping genes from mouse and human DEGs. (G) Comparison of SOX9 and DHH expression Sertoli cells within cryptorchid testis (n = 3) versus prepubertal controls (n = 3). **q < 0.01, ***q < 0.001.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/sciadv.aed7154-f6.webp?md5=dfa12409892754f5fe22908702aee1a8",
+            "articleURL": "https://doi.org/10.1126/sciadv.aed7154",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Eoin C. Whelan; John J. Swain; Antonia Rotolo; Jonathan H. Sussman; Mingyue Guo; Nicolae A. Leu; et al.. Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.. DOI: 10.1126/sciadv.aed7154. Copyright holder: The Authors. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "F7",
+            "label": "Fig. 7.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Model of key players identified in GRNs.Cartoons of each cell type indicated with TFs differentially regulated between infertile and fertile testes in each cell’s nucleus. Secreted factors predicted to affect spermatogonia are shown by blue arrows. Effects of cell types on broader pathways are indicated by pink arrows, the dotted line indicating a potential local perturbation of androgen levels.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/sciadv.aed7154-f7.webp?md5=9dc3402fc3a6c568fe1b2de4a1830a32",
+            "articleURL": "https://doi.org/10.1126/sciadv.aed7154",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Eoin C. Whelan; John J. Swain; Antonia Rotolo; Jonathan H. Sussman; Mingyue Guo; Nicolae A. Leu; et al.. Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.. DOI: 10.1126/sciadv.aed7154. Copyright holder: The Authors. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "supplement-1",
+            "label": "Figs. S1 to S10Legends for tables S1 to S4",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/sciadv.aed7154_sm.pdf?md5=c0c582f537e88c0d93524a6c8f1b8bf5",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "supplement-2",
+            "label": "Tables S1 to S4",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/sciadv.aed7154_tables_s1_to_s4.zip?md5=3d7d7096cb79687a13876a0000886497",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/Eoin-W/somatic"
+        ],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-21T07:58:00.195473+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/Eoin-W/somatic",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885343.1/PMC13885343.1.xml?md5=059f549320611171540ac85e41721d0e"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Eoin C. Whelan; John J. Swain; Antonia Rotolo; Jonathan H. Sussman; Mingyue Guo; Nicolae A. Leu; et al."
+      },
+      "repository": {
+        "status": "no_scripts_found",
+        "url": "https://github.com/Eoin-W/somatic",
+        "commit": "20c63b3a07fc30de3ae08c73e53d202bc48cecec",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed.",
+          "Repository license unverified: link-only, no copied or redistributed annotated author code."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "13.9",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-21T07:58:05Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-21T07:58:05Z",
+        "url": "https://openalex.org/W7252949731",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "no_scripts_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-21T07:58:05Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-21T07:58:05Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-22T07:58:05Z"
+        }
+      },
+      "selectionScore": {
+        "total": 35,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-21T07:58:06Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-5ec5dfa292a66cd9",
+      "doi": "10.1186/s13059-026-04274-w",
+      "paper": "Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.",
+      "journal": "Genome biology",
+      "date": "2026-09-16",
+      "year": "2026",
+      "pmcid": "PMC13579901",
+      "pmid": "42750043",
+      "paperURL": "https://doi.org/10.1186/s13059-026-04274-w",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1474-7596",
+      "eissn": "1474-760X",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "4df393ce92fef0e34943405a8edb0ec22b59c7080aef4c51c323b0821d8fb6f0"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/PMC13579901.1.xml?md5=cfd9000eae84a792d4e0771fa66b0156",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Representative illustration of a user assessing the molecular function of a DNA sequence with a generic query. Left: The conversation between Genolator and the user. Right: A schematic overview of the backend process handling the user’s query and parsing of the provided DNA sequence",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig1_HTML.webp?md5=b7e43a4b217bce5a2b79c40a46e1af9a",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "A Illustration of a sample user interaction with Genolator, in which the user queries whether a sequence of interest is associated with a specific cellular component, and Genolator confirms the association. B Schematic illustration of a user querying Genolator about the involvement of the given sequence in a particular biological process, which is denied by Genolator",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig2_HTML.webp?md5=05c4e013d48238ca72b0bc5cc3dcbf46",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "assets/pmc13579901-85918a860e858d43.webp",
+            "sha256": "85918a860e858d43bb9ff84635a854d260d70b84fffe8b5c2ea745b8283f0b4b",
+            "width": 1600,
+            "height": 794,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "85918a860e858d43bb9ff84635a854d260d70b84fffe8b5c2ea745b8283f0b4b",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Bar plot displaying the Matthews Correlation Coefficient (MCC) achieved by each model across different GO aspects. The x-axis denotes the various models evaluated, while the y-axis indicates the MCC values. Each coloured bar represents a different GO aspect: Green – Biological Process, Dark Blue – Molecular Function, Light Blue – Cellular Component",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig3_HTML.webp?md5=525a9b1a3596f45a14e09af035ddd0cb",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "t-SNE visualization for a selection of biological process GO slim terms [29], generated using the last hidden states from the fine-tuned Llama [33] model. Each subplot represents a different GO term [29], displaying embeddings projected into two dimensions (t-SNE 1 and t-SNE 2 axes). Data points are coloured as follows: green (“Confirmed”) indicates the model associates the corresponding gene with the GO term [29]; burgundy (“Denied”) indicates the model denies the association; blue (“Unclassified”) indicates genes for which no association was queried",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig4_HTML.webp?md5=9b30c7bf464a6426111eb459a15b4777",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Cosine distance heatmap for a selection of biological process GO slim terms as represented in Llama-derived hidden state embeddings. Pairwise cosine distances were computed between embeddings of GO cellular component terms based on the hidden states from the Evo2 + PST model. Darker values represent greater similarity (lower cosine distance), while brighter values indicate greater dissimilarity. The heatmap visually highlights patterns of embedding similarity and potential functional relationships across biological processes",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig5_HTML.webp?md5=451695a40c0cee5ab184530dd7255c62",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "t-SNE [44] visualizations of the confirmation questions, generated from the last hidden states of the fine-tuned Llama model. Each subplot corresponds to one of the three GO aspects [29]. Green points represent datapoints related to relevant (confirmed) questions for the respective GO aspect [29], while blue points denote unrelated datapoints",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig6_HTML.webp?md5=bfb77f273dbe3d023a0ac1c785f13f5a",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Cosine distance heatmap of the top-20 inter-GO aspect term pairs based on mean Llama hidden states from the Evo2 + PST model per GO slim term. Each row and column represents one of the 28 GO slim terms involved in the 20 most similar cross-aspect pairs, grouped by GO aspect (BP, MF, CC). Color intensity reflects cosine distance, where darker values indicate greater similarity between term representations. Only inter-GO aspect pairs were considered in the ranking; intra-aspect distances are included in the heatmap for contextual reference",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig7_HTML.webp?md5=3dd4dc34f0f595ed2e970864ec4291a0",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "t-SNE projection of mean Llama hidden states from the Evo2 + PST model per GO slim term (133 terms total). Each point represents one GO slim term, coloured by GO aspect (green: biological process, burgundy: molecular function, blue: cellular component). Highlighted points (bold outline) indicate the GO slim terms involved in the top-20 most similar inter-GO aspect pairs by cosine distance; connecting lines link each pair. t-SNE was computed on the 133 × 4096 matrix of per-term averaged hidden states",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig8_HTML.webp?md5=aa638ac5f526a2a59df33690ae11e333",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "A Bar plot illustrating the evaluation of open question–answer (QA) samples on slim GO terms [29], comparing generated answers to ground truth annotations. The x-axis shows different fraction types: overlapping GO Terms [29], exact matching GO Terms [29], and no matching GO Term [29] for biological process aspect (green), molecular function aspect (dark blue) and cellular component aspect (light blue). B Bar plot showing the counts of ground truth and generated answers for each GO term [29] within the cellular component aspect. C Bar plot showing the counts of ground truth and generated answers for each GO term [29] within the biological process aspect. D Bar plot showing the counts of ground truth and generated answers for each GO term [29] within the molecular function aspect. For panels B–D each GO [29] term is displayed on the x-axis, with the corresponding sample counts on the y-axis (ranging from 0 to 1200). For each GO term [29], bars are grouped and color-coded: blue represents the ground truth counts and purple represents the Generated answer counts",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig9_HTML.webp?md5=e82b09d751e921ac20a6de135c4c0125",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "assets/pmc13579901-9a14fb0ca985c365.webp",
+            "sha256": "9a14fb0ca985c36535836296f112cb34699041b17ed5a4d2cf77fa5071468f78",
+            "width": 1373,
+            "height": 1858,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "9a14fb0ca985c36535836296f112cb34699041b17ed5a4d2cf77fa5071468f78",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig10",
+            "label": "Fig. 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Layer- and Head-Wise Attention Genolator (Evo2 + ESM2/Full Fine-Tuning). A Mean attention weights to each token group (Evo2, ESM2, prompt, output) across all transformer layers, visualized both as a per-layer heatmap and as per-layer profile plots. This panel illustrates how the model’s attention is distributed among DNA (Evo2) and protein sequence (ESM2) tokens, as well as prompt/output tokens, throughout model depth. B Per-layer, per-head attention heatmaps for Evo2 and ESM2 tokens, revealing patterns of specialization among attention heads. Elevated attention in certain heads indicates that individual attention heads may focus strongly on specific modalities, even when the averaged layer attention is low. Colour scale: Attention values range from 0 (dark blue/purple, low attention) to 1 (yellow, high attention). All results are averaged across the test dataset",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig10_HTML.webp?md5=34817a3cf7196ddaaf0b729064279829",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Fig. 11",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "11",
+              "panel": ""
+            },
+            "caption": "Layer- and Head-Wise Attention Genolator (Evo2 + PST/Full Fine-Tuning). A Mean attention weights to each token group (Evo2, PST, prompt, output) across all transformer layers, visualized both as a per-layer heatmap and as per-layer profile plots. This panel illustrates how the model’s attention is distributed among DNA (Evo2) and structural enriched protein sequence (PST) tokens, as well as prompt/output tokens, throughout model depth. B Per-layer, per-head attention heatmaps for Evo2 and PST tokens, revealing patterns of specialization among attention heads. Elevated attention in certain heads indicates that individual attention heads may focus strongly on specific modalities, even when the averaged layer attention is low. Colour scale: attention values range from 0 (dark blue/purple, low attention) to 1 (yellow, high attention). All results are averaged across the test dataset",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig11_HTML.webp?md5=44306c6692de455de05441ac543e13e4",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Fig. 12",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "12",
+              "panel": ""
+            },
+            "caption": "A Evo2 + ESM2 Model: bars depict the relative increase in test set loss upon removal of individual or both virtual token modalities compared to the full model baseline. Green indicates loss increase from ablating ESM2 tokens, dark blue from ablating Evo2 tokens, and light blue from ablating both modalities together. B Evo2 + PST model: equivalent results for the Evo2 + PST model, with green for PST, dark blue for Evo2, and light blue for both. A greater loss increase indicates higher modality importance for accurate prediction. For comparison: the difference between first and last training validation loss was around 3.6%",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig12_HTML.webp?md5=0b085ee0d75dce4039ed85a12c73e2d5",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig13",
+            "label": "Fig. 13",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "13",
+              "panel": ""
+            },
+            "caption": "QA Dataset creation workflow",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig13_HTML.webp?md5=03441c30a69140aabb2036d788e996d9",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig14",
+            "label": "Fig. 14",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "14",
+              "panel": ""
+            },
+            "caption": "Schematic Illustration of the multimodal fine tuning using feature fusion via token concatenation with tokens derived from genomic as well as protein sequences and protein structures",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig14_HTML.webp?md5=d767735486760c0c4b484552f176ccd1",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig15",
+            "label": "Fig. 15",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "15",
+              "panel": ""
+            },
+            "caption": "Model Evaluation Workflow using the test split of the QA Dataset",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_Fig15_HTML.webp?md5=bf6b7930059a06e42c9e11b70eabfe65",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04274-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al.. Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction.. DOI: 10.1186/s13059-026-04274-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_MOESM1_ESM.docx?md5=9ea0365ae7adcfd2b375ae1b3d027c1d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13579901.1/13059_2026_4274_MOESM2_ESM.xlsx?md5=49e83978637c0afc4b2333a433d93595",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-21T07:57:46.742319+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Martin Danner; Tanhim Islam; Matthias Begemann; Florian Kraft; Miriam Elbracht; Ingo Kurth; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "9.2",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-21T07:57:51Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-21T07:57:51Z",
+        "url": "https://openalex.org/W7213316901",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-21T07:57:51Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-21T07:57:51Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-22T07:57:51Z"
+        }
+      },
+      "selectionScore": {
+        "total": 31,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 16,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-21T07:58:06Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -346026,6 +346902,18 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-9cdedc2a2f391404": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-5ec5dfa292a66cd9": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -347644,7 +348532,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-20T07:30:43Z",
+  "generatedAt": "2026-12-21T07:58:07Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -347878,18 +348766,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-21T07:55:53Z",
-    "updatedAt": "2026-12-21T07:56:02Z",
+    "updatedAt": "2026-12-21T07:58:17Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 38,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 2,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
