@@ -263573,6 +263573,294 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-1806e2df186542ff",
+      "doi": "10.3390/ijms27188261",
+      "paper": "Sample-Specific Generalized Cross-Validation for Gene Network Analysis of Cytarabine Response in Cancer Cell Lines.",
+      "journal": "International journal of molecular sciences",
+      "date": "2026-09-16",
+      "year": "2026",
+      "pmcid": "PMC13607853",
+      "pmid": "42794689",
+      "paperURL": "https://doi.org/10.3390/ijms27188261",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1422-0067",
+      "eissn": "1422-0067",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "regulatory_network",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "e30824df5923f36ea67d1c71d68cffda474d58931e7174b79842ad0ddfcd7c80"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/PMC13607853.1.xml?md5=6d03b4d44e30f3bd2dabaeaf5088e7d1",
+        "figures": [
+          {
+            "id": "ijms-27-08261-f001",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of the doubleS-GCV framework and its application to Cytarabine response-associated gene network analysis. The left panel summarizes the limitations of conventional population-level network analysis and cross-validation, which aggregate molecular relationships and model-evaluation results across samples and require repeated model fitting. The middle panel illustrates the four main steps of doubleS-GCV: (1) input of gene expression, target response, and modulator values; (2) Gaussian-kernel weighting of cell lines according to similarity in Cytarabine LN(IC50); (3) estimation of a kernel-weighted elastic-net varying coefficient model and sample-specific evaluation of 27 hyperparameter combinations using doubleS-GCV; and (4) construction of an optimized sample-specific gene network. The right panel illustrates the comparison of network structures across Cytarabine sensitivity levels and the identification of sensitive-specific, resistant-specific, and shared candidate genes and network patterns.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g001.webp?md5=03f21adc634cf20f9fb4a8fa0bc24096",
+            "articleURL": "https://doi.org/10.3390/ijms27188261",
+            "asset": "assets/pmc13607853-c9b8fc20a7e35d20.webp",
+            "sha256": "c9b8fc20a7e35d208d2b7b8866eca406f026a45a2f85df5f122d9c13971d8b12",
+            "width": 1600,
+            "height": 914,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jooee Oh; Heewon Park. Sample-Specific Generalized Cross-Validation for Gene Network Analysis of Cytarabine Response in Cancer Cell Lines.. DOI: 10.3390/ijms27188261. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "c9b8fc20a7e35d208d2b7b8866eca406f026a45a2f85df5f122d9c13971d8b12",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "ijms-27-08261-f002",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Pairwise overlap of hub genes among 20 cell line-specific gene networks. Cell lines are ordered by increasing Cytarabine half-maximal inhibitory concentration (IC50), from 1 (most sensitive) to 20 (most resistant). Bubble size and color indicate the number of hub genes shared by each pair of networks.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g002.webp?md5=03e1865e612a6aa49220aa5ce1619c15",
+            "articleURL": "https://doi.org/10.3390/ijms27188261",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jooee Oh; Heewon Park. Sample-Specific Generalized Cross-Validation for Gene Network Analysis of Cytarabine Response in Cancer Cell Lines.. DOI: 10.3390/ijms27188261. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ijms-27-08261-f003",
+            "label": "Figure 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Estimated gene networks for Cytarabine-sensitive cell lines (a) 1 and (b) 2, and Cytarabine-resistant cell lines (c) 19 and (d) 20. Cell lines are numbered by increasing Cytarabine half-maximal inhibitory concentration (IC50). Nodes represent genes, and edges represent estimated regulatory relationships.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g003.webp?md5=da7dc120747890e590f0f20418571480",
+            "articleURL": "https://doi.org/10.3390/ijms27188261",
+            "asset": "assets/pmc13607853-31f2ce5e2c17ca90.webp",
+            "sha256": "31f2ce5e2c17ca90af3628f6df4a40dda1dd6a94b3cb2445281e41e131fc3a9b",
+            "width": 1599,
+            "height": 1430,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jooee Oh; Heewon Park. Sample-Specific Generalized Cross-Validation for Gene Network Analysis of Cytarabine Response in Cancer Cell Lines.. DOI: 10.3390/ijms27188261. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "31f2ce5e2c17ca90af3628f6df4a40dda1dd6a94b3cb2445281e41e131fc3a9b",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "ijms-27-08261-f004",
+            "label": "Figure 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "KEGG pathway enrichment analysis of genes in the Cytarabine-sensitive and -resistant networks. The five most significant pathways based on Benjamini–Hochberg-adjusted p-values are shown for each network. The horizontal axis represents −log10 of the adjusted p-value, point size represents the number of genes assigned to each pathway, and blue and red indicate the sensitive and resistant networks, respectively. The dashed line indicates an adjusted p-value of 0.05.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g004.webp?md5=1e73938b630d0fdb3edfbf624021662a",
+            "articleURL": "https://doi.org/10.3390/ijms27188261",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jooee Oh; Heewon Park. Sample-Specific Generalized Cross-Validation for Gene Network Analysis of Cytarabine Response in Cancer Cell Lines.. DOI: 10.3390/ijms27188261. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ijms-27-08261-f005",
+            "label": "Figure 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Gene Ontology enrichment analysis of the 13 unique candidate markers identified in the Cytarabine sensitivity- and resistance-specific gene networks. The five most significant terms, ranked by q-value, are shown for biological process (BP), cellular component (CC), and molecular function (MF). Point size represents the number of genes associated with each GO term, and color represents the corresponding q-value.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g005.webp?md5=afe598074b015a06cb25e2d1ab6e99bb",
+            "articleURL": "https://doi.org/10.3390/ijms27188261",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jooee Oh; Heewon Park. Sample-Specific Generalized Cross-Validation for Gene Network Analysis of Cytarabine Response in Cancer Cell Lines.. DOI: 10.3390/ijms27188261. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ijms-27-08261-f006",
+            "label": "Figure 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Four types of varying coefficient functions β(M) for the crucial variables considered in the simulation study. The horizontal axis represents the modulator value M∈[0,1] for n cell lines, and the vertical axis represents the corresponding coefficient value β(M). Type 1 (Type 3) exhibits monotonically decreasing coefficients β(M) from 3 to 1 (from −1 to −3) as M increases, whereas Type 2 (Type 4) exhibits monotonically increasing coefficients from 1 to 3 (from −3 to −1). Types 1 and 2 correspond to positive coefficients, while Types 3 and 4 correspond to negative coefficients.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607853.1/ijms-27-08261-g006.webp?md5=df76f6a53f9bc5db5a0e9c60193e3e1c",
+            "articleURL": "https://doi.org/10.3390/ijms27188261",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jooee Oh; Heewon Park. Sample-Specific Generalized Cross-Validation for Gene Network Analysis of Cytarabine Response in Cancer Cell Lines.. DOI: 10.3390/ijms27188261. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-21T07:59:39.953642+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Jooee Oh; Heewon Park"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "5.6",
+        "jcr": "Q1",
+        "cas": "生物学3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-21T07:59:42Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-21T07:59:42Z",
+        "url": "https://openalex.org/W7213425903",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-21T07:59:42Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-21T07:59:42Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-22T07:59:42Z"
+        }
+      },
+      "selectionScore": {
+        "total": 46,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 16,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-21T07:59:52Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -346914,6 +347202,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-1806e2df186542ff": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -348532,7 +348826,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-21T07:58:07Z",
+  "generatedAt": "2026-12-21T07:59:53Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -348766,18 +349060,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-21T07:55:53Z",
-    "updatedAt": "2026-12-21T07:58:31Z",
+    "updatedAt": "2026-12-21T08:00:03Z",
     "batchCount": 2,
-    "requests": 38,
+    "requests": 62,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 2,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
