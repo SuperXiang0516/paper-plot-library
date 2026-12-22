@@ -269250,6 +269250,320 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-b757138eb260ce3c",
+      "doi": "10.3390/ijms27188396",
+      "paper": "Functional Annotation of Alzheimer's Disease-Associated SNPs Based on Three-Dimensional Chromatin Structure.",
+      "journal": "International journal of molecular sciences",
+      "date": "2026-09-20",
+      "year": "2026",
+      "pmcid": "PMC13607722",
+      "pmid": "42794823",
+      "paperURL": "https://doi.org/10.3390/ijms27188396",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1422-0067",
+      "eissn": "1422-0067",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "705256670dc9cedbb30a03644a170abb5ccf13b7f90a135768844d9c18c68bc9"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607722.1/PMC13607722.1.xml?md5=a7af6875765aee46015a64944beaa916",
+        "figures": [
+          {
+            "id": "ijms-27-08396-f001",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Our strategy for functional annotation of AD-associated SNPs. Following AD GWAS analysis, lead SNPs were downloaded from the GWAS Catalog database. AD-associated SNPs were identified at linkage disequilibrium threshold of 0.8 across all AD lead SNPs. To elucidate how the noncoding AD SNPs within enhancers and PIRs affect the gene expression levels to predispose AD development, chromatin–chromatin interactions are identified by Hi-C and PCHi-C experiments from brain tissues. PSYCHIC algorithm was performed to predict corresponding candidate effector genes when SNPs are located in enhancer regions via the Hi-C experiment, while significant long-range PIR–target genes promoter interactions were chosen to identify the candidate effector genes corresponding to the SNP via the PCHi-C experiment. Finally, a list of candidate effector genes was generated. Arrows indicate the direction of the analytical workflow and regulatory mapping. Different colors distinguish genomic elements and analytical components; shading in the Hi-C map reflects chromatin contact intensity. Dashed lines outline regulatory regions of interest.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607722.1/ijms-27-08396-g001.webp?md5=495a4d450dc12c229563e3d7c3de6c19",
+            "articleURL": "https://doi.org/10.3390/ijms27188396",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Haitao Li; Zhen Wang; Xin Liu; Xiao Sun. Functional Annotation of Alzheimer's Disease-Associated SNPs Based on Three-Dimensional Chromatin Structure.. DOI: 10.3390/ijms27188396. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ijms-27-08396-f002",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "The general information of AD-associated SNPs and their candidate effector genes. (a) Pie chart depicting distribution of the AD-associated SNPs with ANNOVA according to genomic location. (b) Venn plot showing the overlaps of the regions where the functional annotation AD SNPs are located based on our strategy. (c) the distance between SNPs and the corresponding TSSs of candidate effector genes. (d) Percentage stacked bar chart displaying the distribution of eQTLs p-value of SNP–candidate effector genes pairs identified by our method from GTEx project in brain cortex and hippocampus. (e) The bubble diagram of diseases enrichment analyses of the putative candidate effector genes. In the bubble diagram, dot sizes represent counts of enriched target genes, and dot colors represent negative Log10 (FDR values).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607722.1/ijms-27-08396-g002.webp?md5=c42f492e4f410143699cfa8774951d26",
+            "articleURL": "https://doi.org/10.3390/ijms27188396",
+            "asset": "assets/pmc13607722-7214d6c3373f9c2b.webp",
+            "sha256": "7214d6c3373f9c2b97c5a04cb61edd580851281f75040ccd9b6fcfcb6991bb7c",
+            "width": 1600,
+            "height": 1124,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Haitao Li; Zhen Wang; Xin Liu; Xiao Sun. Functional Annotation of Alzheimer's Disease-Associated SNPs Based on Three-Dimensional Chromatin Structure.. DOI: 10.3390/ijms27188396. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "7214d6c3373f9c2b97c5a04cb61edd580851281f75040ccd9b6fcfcb6991bb7c",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "ijms-27-08396-f003",
+            "label": "Figure 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "The significant pathway crosstalk network. Each vertex is a biological pathway. Each line is crosstalk among each pathway pair. Width of one edge indicates the overlap value with the crosstalk level of a given pathway pair. These pathways could be divided into two major modules by the spectral clustering algorithm. One is neural module (the left module), the other is immune module (the right module). Edge width is proportional to the overlap value between paired pathways, with thicker lines indicating a higher degree of gene sharing. Full overlap values for all pathway pairs are provided in Supplementary File S4.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607722.1/ijms-27-08396-g003.webp?md5=bd03c01a1010b4be683c5b9af91df047",
+            "articleURL": "https://doi.org/10.3390/ijms27188396",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Haitao Li; Zhen Wang; Xin Liu; Xiao Sun. Functional Annotation of Alzheimer's Disease-Associated SNPs Based on Three-Dimensional Chromatin Structure.. DOI: 10.3390/ijms27188396. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ijms-27-08396-f004",
+            "label": "Figure 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "SNP rs2373115 is associated with NARS2 expression. (a) Hi-C experiment from brain cortex showed significant chromatin interaction between rs2373115 and promoters of NARS2 by PSYCHIC. We used the 3D Genome Browser to visualize Hi-C data, and gene structure and chromHMM track defined via 25-state ChromHMM model for ten brain tissues was shown using WashU Epigenome Browser. Color intensity in the Hi-C map represents chromatin contact intensity. ChromHMM track colors correspond to the 25 chromatin states in the legend. The dashed box marks the region of interest. (b) Violin plot showing the effect of the eQTL rs2373115 on NARS2 expression in brain cortex; (c) Predicted effect of rs2373115 on the ZFP57-binding motif based on JASPAR analysis. The top sequence logo shows nucleotide preferences within the motif: letter height represents preference degree, and different colors distinguish nucleotides. Green dashed boxes mark rs2373115 position, and colored bases indicate alternative alleles for comparison.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607722.1/ijms-27-08396-g004.webp?md5=0d8a2ce1f805bb3d4b8e9aadeba44d78",
+            "articleURL": "https://doi.org/10.3390/ijms27188396",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Haitao Li; Zhen Wang; Xin Liu; Xiao Sun. Functional Annotation of Alzheimer's Disease-Associated SNPs Based on Three-Dimensional Chromatin Structure.. DOI: 10.3390/ijms27188396. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ijms-27-08396-f005",
+            "label": "Figure 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "SNP rs6656401 is associated with CR1 expression. (a) Rs6656401 in PIRs interacts with the CR1 promoter from the PCHi-C experiment in brain hippocampus. Ellipse width is proportional to the interaction intensity of CR1 promoter and PIR. (b) Violin plot showing the effect of the eQTL rs6656401 on CR1 expression in brain hippocampus. (c) rs6656401 is located within a putative BRG1-binding region, suggesting that the variant may affect BRG1 binding at this locus. The top sequence logo shows nucleotide preferences of the BRG1-binding motif: letter height indicates the degree of nucleotide preference at each position, and different colors distinguish the four nucleotide bases. The green dashed box marks the position of rs6656401, and the colored bases represent the alternative alleles used for comparison.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607722.1/ijms-27-08396-g005.webp?md5=1aeacf0f35ec8dcb361ad84321d99ad3",
+            "articleURL": "https://doi.org/10.3390/ijms27188396",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Haitao Li; Zhen Wang; Xin Liu; Xiao Sun. Functional Annotation of Alzheimer's Disease-Associated SNPs Based on Three-Dimensional Chromatin Structure.. DOI: 10.3390/ijms27188396. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ijms-27-08396-f006",
+            "label": "Figure 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Multi-layer regulatory evidence linking rs3776011 to ACSL6. (a,b) Brain Hi-C maps showing the 3D genomic organization surrounding rs3776011 in the hippocampus (a) and brain cortex (b). Hi-C maps are shown at 40 kb resolution, with color intensity indicating chromatin interaction strength. Blue triangles indicate putative TADs called by TopDom. (c) PCHi-C evidence showing spatial interaction between the promoter-interacting region containing rs3776011 and the ACSL6 promoter in brain cortex; arcs represent chromatin interactions. (d) GTEx v8 brain eQTL associations between rs3776011 genotype and ACSL6 expression in cortex and hippocampus. (e) Proposed regulatory model integrating chromatin-contact, eQTL, and sequence-based motif evidence. JASPAR analysis predicts an allele-dependent difference in a putative DMRTA2-binding motif; this prediction does not establish allele-specific TF occupancy or altered enhancer–promoter interaction strength. In the model, red marks enhancers, green marks the ACSL6 promoter, and blue marks DMRTF2. Dashed arrows indicate hypothesized regulatory relationships requiring experimental validation.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607722.1/ijms-27-08396-g006.webp?md5=62e1f94cc9db30de7f724f2b4ffed2bb",
+            "articleURL": "https://doi.org/10.3390/ijms27188396",
+            "asset": "assets/pmc13607722-d577cea0a3c03e4c.webp",
+            "sha256": "d577cea0a3c03e4c63800073e63393646ee5bcc4a21151e7fcb4084db8b3d58d",
+            "width": 1600,
+            "height": 1317,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Haitao Li; Zhen Wang; Xin Liu; Xiao Sun. Functional Annotation of Alzheimer's Disease-Associated SNPs Based on Three-Dimensional Chromatin Structure.. DOI: 10.3390/ijms27188396. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "d577cea0a3c03e4c63800073e63393646ee5bcc4a21151e7fcb4084db8b3d58d",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          }
+        ],
+        "supplements": [
+          {
+            "id": "ijms-27-08396-s001",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607722.1/ijms-27-08396-s001.zip?md5=234a387ae59863f065f75879d2a1d5a5",
+            "license": "CC BY",
+            "sha256": "4aab84fd79b3b2ec9df16362fedc75e126a7579bfe4900b3bef062ecd39ebff4",
+            "status": "downloaded_private",
+            "bytes": 919974,
+            "format": "zip",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/wz-ahubio/functional-annotation-of-alzheimers-disease-associated-snps-based-on-3d-chromatin-structure"
+        ],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-22T08:05:35.698045+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/wz-ahubio/functional-annotation-of-alzheimers-disease-associated-snps-based-on-3d-chromatin-structure",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13607722.1/PMC13607722.1.xml?md5=a7af6875765aee46015a64944beaa916"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Haitao Li; Zhen Wang; Xin Liu; Xiao Sun"
+      },
+      "repository": {
+        "status": "no_scripts_found",
+        "url": "https://github.com/wz-ahubio/functional-annotation-of-alzheimers-disease-associated-snps-based-on-3d-chromatin-structure",
+        "commit": "f81915b6c28fb1afdae9d94a9102b453940cf614",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed.",
+          "Repository license unverified: link-only, no copied or redistributed annotated author code."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "5.6",
+        "jcr": "Q1",
+        "cas": "生物学3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-22T08:05:40Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-22T08:05:40Z",
+        "url": "https://openalex.org/W7214000755",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "no_scripts_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-22T08:05:40Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-22T08:05:40Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-23T08:05:40Z"
+        }
+      },
+      "selectionScore": {
+        "total": 50,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-22T08:05:48Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -355348,6 +355662,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-b757138eb260ce3c": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -356966,7 +357286,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-22T08:03:52Z",
+  "generatedAt": "2026-12-22T08:05:49Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -357200,18 +357520,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-22T07:58:31Z",
-    "updatedAt": "2026-12-22T08:04:17Z",
+    "updatedAt": "2026-12-22T08:05:59Z",
     "batchCount": 3,
-    "requests": 86,
+    "requests": 114,
     "aiAttempts": 2,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 3,
+    "dailyNewCount": 4,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
