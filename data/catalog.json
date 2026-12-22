@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -264591,6 +264591,432 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-c94ebf409132fe49",
+      "paper": "PopLDdecay2: A scalable high‐performance framework for linkage disequilibrium decay analysis in large‐scale population genomics",
+      "doi": "10.1002/imt2.70211",
+      "journal": "iMeta",
+      "date": "2026-12-18",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/imt2.70211",
+      "pmcid": "PMC13882726",
+      "pmid": "43214282",
+      "publicationTypes": [
+        "journal-article"
+      ],
+      "issn": "2770-5986",
+      "eissn": "2770-596X",
+      "metadataSource": "Crossref",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-22",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "22f9075ce7732191355c644cb083c9aca92ab20614d69d79041a9ead0f257bd7"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882726.1/PMC13882726.1.xml?md5=30af0792c655fa61d04e164db3c1f91b",
+        "figures": [
+          {
+            "id": "imt270211-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Illustration of VCF workflow in PopLDdecay2. PopLDdecay2 parses VCF header and genotype (GT) information and optionally assigns samples to populations using “‐SubPop.” VCF records are read sequentially or through parallel. All reading paths can use multiple threads (“‐T”) for LD calculation. Indexed workers read, filter, and encode variants and calculate pairwise LD within each task. Variant are filtered by minor allele frequency (MAF), heterozygosity, and missingness. Major, minor and missing alleles are encoded as 00, 01 and 10, respectively. Worker‐local LD summaries are combined in worker order and written to “.stat.gz” files for LD decay visualization. PopLDdecay2 also supports plink and native genotype files. LD, linkage disequilibrium; VCF, variant call format.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882726.1/IMT2-9999-e70211-g002.webp?md5=5b23e783f82c796f03886b2c920735e0",
+            "articleURL": "https://doi.org/10.1002/imt2.70211",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jiayi Da; Weiming He; Jian Yang; Qigang Li; Bin Yu; Baosheng Feng; et al.. PopLDdecay2: A scalable high‐performance framework for linkage disequilibrium decay analysis in large‐scale population genomics. DOI: 10.1002/imt2.70211. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "imt270211-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Benchmarking wall‐clock runtime and memory usage. Performance was evaluated on 1000 Genomes Chromosome 22 (2504 samples; ~1.1 million SNPs). (A) The running time (seconds) for PopLDdecay versus PopLDdecay2 across 1–32 threads. (B) Peak RSS memory usage (MB). Each configuration was run five times. Bars indicate mean wall‐clock time or peak RSS; error bars represent SD. All speedups and memory reductions were calculated related to single‐threaded PopLDdecay v3.45. RSS, resident set size; SNP, single‐nucleotide polymorphism.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882726.1/IMT2-9999-e70211-g003.webp?md5=9fd9f4703f41faa5eb6b64a2fe7eb1a1",
+            "articleURL": "https://doi.org/10.1002/imt2.70211",
+            "asset": "assets/pmc13882726-22f50c774461023c.webp",
+            "sha256": "22f50c774461023c59a090e67ba8fc2557eb1567ffae41b95d5d27dc776906fa",
+            "width": 912,
+            "height": 406,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jiayi Da; Weiming He; Jian Yang; Qigang Li; Bin Yu; Baosheng Feng; et al.. PopLDdecay2: A scalable high‐performance framework for linkage disequilibrium decay analysis in large‐scale population genomics. DOI: 10.1002/imt2.70211. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "22f50c774461023c59a090e67ba8fc2557eb1567ffae41b95d5d27dc776906fa",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "imt270211-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Single‐pass multi‐population LD decay analysis of chromosome 22. Curves show mean pairwise r 2 summarized by physical distance (kb) between SNPs, up to 300 kb, for five 1000 Genomes super‐populations: African (AFR, n = 661), Admixed American (AMR, n = 347), East Asian (EAS, n = 504), European (EUR, n = 503), and South Asian (SAS, n = 489). The main plot shows the full distance range of 0–300 kb, and the inset enlarges the 0–50 kb interval indicated by the dashed rectangle. Both views display the same results. Separate statistics for each super‐population were generated in a single PopLDdecay2 execution using “‐SubPop” and eight threads (“‐T 8”). All unspecified filtering and distance‐binning options were set to the defaults, as documented in the GitHub repository. Colored lines distinguish super‐populations. LD, linkage disequilibrium.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882726.1/IMT2-9999-e70211-g004.webp?md5=62d50e7846f2e3121f494b20bcb0d965",
+            "articleURL": "https://doi.org/10.1002/imt2.70211",
+            "asset": "assets/pmc13882726-8e815184af9cb8cb.webp",
+            "sha256": "8e815184af9cb8cbabde2890767a20ecbc92bcd73bbfa240998919570361148e",
+            "width": 924,
+            "height": 706,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jiayi Da; Weiming He; Jian Yang; Qigang Li; Bin Yu; Baosheng Feng; et al.. PopLDdecay2: A scalable high‐performance framework for linkage disequilibrium decay analysis in large‐scale population genomics. DOI: 10.1002/imt2.70211. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "8e815184af9cb8cbabde2890767a20ecbc92bcd73bbfa240998919570361148e",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          }
+        ],
+        "supplements": [
+          {
+            "id": "imt270211-suppl-0001",
+            "label": "Figure S1: Illustration of compact 2‐bit allele encoding in PopLDdecay2. Figure S2: Example pairwise r 2 outputs from PLINK 2, Haploview 4.2, and PopL",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882726.1/IMT2-9999-e70211-s001.docx?md5=e4e2a8f4ffb4ccb9e61aa17ad2fff981",
+            "license": "CC BY",
+            "sha256": "5ee5456a663b1a25bec3972b07ea517d0eb5256a2aeb560aee4a4692bdf43dbe",
+            "status": "downloaded_private",
+            "bytes": 1217652,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "imt270211-suppl-0002",
+            "label": "Table S1: Agreement of pairwise r 2 estimates with formula‐derived reference values. Table S2: Command‐line options available in PopLDdecay2. Table S3",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882726.1/IMT2-9999-e70211-s002.xlsx?md5=5e772a5c0808dc2b88301b60f830fa49",
+            "license": "CC BY",
+            "sha256": "7a216b444c080143f3b44b91eb8994aabc8d2f670fef8be2f00cf46d593df367",
+            "status": "downloaded_private",
+            "bytes": 20424,
+            "format": "xlsx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/hewm2008/PopLDdecay2"
+        ],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-22T08:01:26.138501+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/hewm2008/PopLDdecay2",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882726.1/PMC13882726.1.xml?md5=30af0792c655fa61d04e164db3c1f91b"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Jiayi Da; Weiming He; Jian Yang; Qigang Li; Bin Yu; Baosheng Feng; et al."
+      },
+      "repository": {
+        "status": "inspected",
+        "url": "https://github.com/hewm2008/PopLDdecay2",
+        "commit": "ceb3c30233d871799f1f77adb3a3141881b75286",
+        "license": "MIT",
+        "scripts": [
+          {
+            "path": "RunTest/03.Fig2Run/plot_performance.r",
+            "url": "https://github.com/hewm2008/PopLDdecay2/blob/ceb3c30233d871799f1f77adb3a3141881b75286/RunTest/03.Fig2Run/plot_performance.r",
+            "sha256": "bd329789ba059641bbfb3b9996c5eed40f35be5608582bf7d79ff63541941b9e",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "old_wall",
+                "line": 50,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "old_wall_sd",
+                "line": 50,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "old_rss",
+                "line": 51,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "old_rss_sd",
+                "line": 51,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "old_n",
+                "line": 56,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "y",
+                "line": 126,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "wall",
+                "line": 126,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sd_y",
+                "line": 129,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sd",
+                "line": 129,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "RunTest/04.Fig3Run/plot_lddecay.r",
+            "url": "https://github.com/hewm2008/PopLDdecay2/blob/ceb3c30233d871799f1f77adb3a3141881b75286/RunTest/04.Fig3Run/plot_lddecay.r",
+            "sha256": "35123047b6e1e07cc02a43dfee48e42efdc4256b55e04ac1430e5e7d97fa0a19",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "Dist",
+                "line": 46,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Mean_r^2",
+                "line": 46,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "pop",
+                "line": 50,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "RunTest/06.Verify/gen_sim_genotype.py",
+            "url": "https://github.com/hewm2008/PopLDdecay2/blob/ceb3c30233d871799f1f77adb3a3141881b75286/RunTest/06.Verify/gen_sim_genotype.py",
+            "sha256": "696c6ffa6c0f3739eaaef812e05430de7e2be7666402ccd532f4d9b24efbd617",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "RunTest/06.Verify/gen_sim_ped.py",
+            "url": "https://github.com/hewm2008/PopLDdecay2/blob/ceb3c30233d871799f1f77adb3a3141881b75286/RunTest/06.Verify/gen_sim_ped.py",
+            "sha256": "9202771c10e04658c3357e0529eb38581d93a53fcf1b89531f3012ba5f22560f",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "RunTest/06.Verify/gen_sim_plink.py",
+            "url": "https://github.com/hewm2008/PopLDdecay2/blob/ceb3c30233d871799f1f77adb3a3141881b75286/RunTest/06.Verify/gen_sim_plink.py",
+            "sha256": "29f8494614495e171ee556317be05a8f5ffdbb97d47d654c57fe8a4dfd13bd86",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "RunTest/06.Verify/gen_sim_vcf.py",
+            "url": "https://github.com/hewm2008/PopLDdecay2/blob/ceb3c30233d871799f1f77adb3a3141881b75286/RunTest/06.Verify/gen_sim_vcf.py",
+            "sha256": "30469d2e1d2745550019ad048cf017a72a4412950cd4bb2b2bef406433a1c359",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          }
+        ],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": true
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "44.4",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-22T08:01:32Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-22T08:01:33Z",
+        "url": "https://openalex.org/W7252921447",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "partial",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "inspected",
+          "metrics": "matched",
+          "ai": "generated"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-22T08:01:33Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-22T08:01:33Z",
+          "lastOutcome": "automatic_complete",
+          "nextAttemptAt": "2026-12-23T08:01:33Z"
+        }
+      },
+      "selectionScore": {
+        "total": 43,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 8,
+          "usability": 25,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-22T08:01:33Z",
+      "ai": {
+        "status": "generated",
+        "title_zh": "PopLDdecay2:面向大规模群体基因组学连锁不平衡衰减分析的可扩展高性能框架",
+        "summary_zh": "该资料介绍 PopLDdecay2 这一用于大规模群体基因组学连锁不平衡(LD)衰减分析的框架。图注显示其支持 VCF 工作流:解析 VCF 头与 GT 信息,可用 -SubPop 将样本分配到群体,按 MAF、杂合度和缺失率过滤变异,将主等位、次等位和缺失等位编码为 00、01、10,并在任务内计算成对 LD,汇总为 .stat.gz 文件用于可视化;同时支持 plink 和原生基因型文件。性能基准在 1000 Genomes 22 号染色体(2504 个样本、约 110 万个 SNP)上比较 PopLDdecay 与 PopLDdecay2 在 1–32 线程下的运行时间和峰值 RSS,每种配置运行五次。多群体示例在单次执行中用 -SubPop 和 8 线程生成五个超级群体的 LD 衰减曲线。",
+        "learning_points": [
+          "PopLDdecay2 的 VCF 工作流会解析 VCF 头和 GT 信息,并可通过 -SubPop 将样本分配到群体。",
+          "变异可按 MAF、杂合度和缺失率过滤,主等位、次等位和缺失等位分别编码为 00、01、10。",
+          "索引工作进程可读取、过滤和编码变异,并在每个任务内计算成对 LD;工作进程本地汇总按工作进程顺序合并后写入 .stat.gz 文件。",
+          "除 VCF 外,PopLDdecay2 还支持 plink 和原生基因型文件。",
+          "性能评估使用 1000 Genomes 22 号染色体(2504 个样本、约 110 万个 SNP),比较 1–32 线程下的运行时间和峰值 RSS,每种配置运行五次。",
+          "多群体 LD 衰减示例在单次 PopLDdecay2 执行中使用 -SubPop 和 8 线程,为五个 1000 Genomes 超级群体生成统计结果。",
+          "图 3 展示 0–300 kb 范围内按物理距离汇总的平均成对 r2,并用插图放大 0–50 kb 区间。"
+        ],
+        "limitations": [
+          "作者代码未执行,静态检查不是复现验证,不能据此宣称已复现或结果一致。",
+          "输入数据尺度、图号与脚本的对应关系在未明示时保持未知。",
+          "摘要为空,无法从摘要获取更多方法或结果信息。",
+          "图注未给出具体过滤阈值和距离分箱参数,仅说明使用 GitHub 仓库记录的默认值。",
+          "性能基准仅描述 1000 Genomes 22 号染色体上的比较,未提供其他数据集或场景的结果。",
+          "未观察到许可、期刊指标或复现结果信息。",
+          "作者代码未运行；静态检查不等于图形复现或结果验证。"
+        ],
+        "evidence_ids": [
+          "publication",
+          "inspection-boundary",
+          "figure-0",
+          "figure-1",
+          "figure-2",
+          "script-0",
+          "script-1",
+          "script-2",
+          "script-3"
+        ],
+        "review_required": true,
+        "author_code_executed": false,
+        "generated_at": "2026-12-22T08:01:38Z",
+        "model": "deepseek-flash",
+        "source_fingerprint": "ff3cd6cccb17a2e8a11a31651e4e220e11b0767f5d30561179d14d293a797af5",
+        "summary_fingerprint": "33661d0cd0cb11aae58356952e38d88112aaf864e9ffa6d68f5a036114d6a297",
+        "ai_attempts": 1,
+        "max_ai_attempts": 3,
+        "retry_success_count": 0
+      }
     }
   ],
   "inputSpecs": {
@@ -347950,6 +348376,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-c94ebf409132fe49": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -349568,7 +350000,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-21T08:02:07Z",
+  "generatedAt": "2026-12-22T08:01:39Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -349802,18 +350234,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-22T07:58:31Z",
-    "updatedAt": "2026-12-22T07:58:40Z",
+    "updatedAt": "2026-12-22T08:01:48Z",
     "batchCount": 1,
-    "requests": 0,
-    "aiAttempts": 0,
+    "requests": 45,
+    "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 1,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
