@@ -591,63 +591,45 @@
         "10.3389/fnmol.2026.1872405",
         "10.3390/ijms27188396"
       ]
+    },
+    "2026-12-23": {
+      "newDOIs": [
+        "10.1002/advs.79097",
+        "10.1002/advs.79129",
+        "10.1371/journal.pone.0364003"
+      ]
     }
   },
   "candidates": {
-    "10.1371/journal.pone.0364003": {
-      "checkedAt": "2026-12-22T08:07:48Z",
+    "10.1002/advs.79097": {
+      "checkedAt": "2026-12-23T07:54:32Z",
       "status": "source_confirmed",
       "retryClass": "transient",
-      "reason": "正文图已验证；代码、输入或注释待补齐",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1371/journal.pone.0364003",
-        "metadataHash": "5c630ad1ff3deba0a866977001c1cad62fd38c5b3bd361dd71e349dba72dbc52",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/PMC13885559.1.xml?md5=f9a0cb29bccd5e41ac6d9a26bab876ac",
-          "license": "CC BY",
-          "figures": [
-            {
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g002.webp?md5=d3e8653467003121f24f3fda1ed1107c",
-              "license": "CC BY",
-              "height": 1208,
-              "width": 1600,
-              "id": "pone.0364003.g002",
-              "asset": "assets/pmc13885559-d87864f7dafaffe5.webp",
-              "assetSHA256": "d87864f7dafaffe59eb3b5f5ecc26094a52c62278ea91f23cc6249f3753c27c5",
-              "sha256": "d87864f7dafaffe59eb3b5f5ecc26094a52c62278ea91f23cc6249f3753c27c5",
-              "label": "Fig 2",
-              "captionHash": "8f12cb1f00064938c6eb127315397ef0e3286b4e1fed1b320e4fe1c3d4bcf5e2"
-            },
-            {
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g003.webp?md5=43a9a8237b3e47f3e8da536be2643b8c",
-              "license": "CC BY",
-              "height": 938,
-              "width": 1600,
-              "id": "pone.0364003.g003",
-              "asset": "assets/pmc13885559-8ff31aca29cb209f.webp",
-              "assetSHA256": "8ff31aca29cb209f8d0032d736f7568fa7ffe09c89bd132aad9845b336d4e303",
-              "sha256": "8ff31aca29cb209f8d0032d736f7568fa7ffe09c89bd132aad9845b336d4e303",
-              "label": "Fig 3",
-              "captionHash": "ea5525217fcad2a069bb508099735cb0fb76504380f2919acffe4ca7bba631ed"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-d2906916f35e801b",
-          "doi": "10.1371/journal.pone.0364003",
-          "paper": "A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.",
-          "journal": "PloS one",
-          "date": "2026-12-18",
-          "year": "2026",
-          "pmcid": "PMC13885559",
-          "pmid": "43210756",
-          "paperURL": "https://doi.org/10.1371/journal.pone.0364003"
-        },
-        "updatedAt": "2026-12-22T08:07:44Z"
-      }
+      "reason": "作者代码声明和可读脚本已定位"
+    },
+    "10.1080/15476286.2026.2773814": {
+      "checkedAt": "2026-12-23T07:54:27Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1126/sciadv.aeh2931": {
+      "checkedAt": "2026-12-23T07:54:25Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1002/advs.79129": {
+      "checkedAt": "2026-12-23T07:54:22Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1371/journal.pone.0364003": {
+      "checkedAt": "2026-12-23T07:54:18Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
     },
     "10.18240/ijo.2026.12.04": {
       "checkedAt": "2026-12-22T08:07:42Z",
@@ -747,12 +729,6 @@
     },
     "10.1038/s41467-026-80513-9": {
       "checkedAt": "2026-12-22T08:01:16Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1126/sciadv.aeh2931": {
-      "checkedAt": "2026-12-22T08:01:11Z",
       "status": "pending",
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
@@ -9756,27 +9732,22 @@
     }
   },
   "dailyCollectionSession": {
-    "aiAttempts": 0,
+    "aiAttempts": 1,
     "maxAiAttempts": 165,
     "maxBatches": 36,
     "maxRequests": 1800,
     "endReason": "",
     "status": "active",
-    "elapsedSeconds": 10,
+    "elapsedSeconds": 143,
     "uncertainRequests": 0,
-    "requests": 0,
+    "requests": 48,
     "date": "2026-12-23",
     "startedAt": "2026-12-23T07:52:32Z",
     "version": 1,
-    "dailyNewCount": 0,
+    "dailyNewCount": 3,
     "maxSeconds": 2700,
     "batchCount": 1,
     "uncertainAiAttempts": 0,
-    "updatedAt": "2026-12-23T07:52:42Z",
-    "inFlight": {
-      "startedAt": "2026-12-23T07:52:42Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "updatedAt": "2026-12-23T07:54:55Z"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-23",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -269749,6 +269749,1470 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-39adc4e0edf5f28a",
+      "paper": "Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m&lt;sup&gt;7&lt;/sup&gt;G Reprogramming.",
+      "doi": "10.1002/advs.79129",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-20",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/advs.79129",
+      "pmcid": "PMC13889633",
+      "pmid": "43218185",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2198-3844",
+      "eissn": "2198-3844",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-23",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "single_cell_profile"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "eeb9522fb005c3462bfe544d50cc93bdf559d8e35309e6785fd0f73a67199c15"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889633.1/PMC13889633.1.xml?md5=c2036a64422b671bc13f45c7f01fb056",
+        "figures": [
+          {
+            "id": "advs79129-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Premature accumulation of senescent fibroblasts defines the EOCRC tumor microenvironment. (A) UMAP projection of scRNA‐seq data showing the cellular composition of tumors from EOCRC (age ≤ 50) and LOCRC (age > 50) patients. (B) Pie charts showing the proportions of major cell types in the tumor microenvironment of EOCRC (top) and LOCRC (bottom) patients. Fibroblasts are more abundant in EOCRC tumors. (C) UMAP plots showing CDKN1A+ cells in EOCRC and LOCRC patients. Red dots represent CDKN1A‐expressing cells, demonstrating substantial enrichment of senescent (CDKN1A+) cells in both CRC groups. (D) Cell‐level quantification of composite senescence profiles across the tumor microenvironment. Whole‐TME UMAP colored by continuous SenMayo UCell scores, with CAFs highlighted as the principal senescent niche (left). High‐resolution CAF zoom colored by signed CellAge scores (right), showing concordance with the SenMayo senescence pole (n = 8199 CAFs; Pearson r = 0.48, p < 0.0001). (E) Bar graphs showing the proportion of senescent cells (CDKN1A+ cells) among different cell types in EOCRC (left) and LOCRC (right) patients. Fibroblasts exhibit marked senescence in both groups. (F) Spearman correlations between fibroblast CDKN1A expression and patient chronological age in EOCRC (r = 0.0153, p = 0.4076) and LOCRC (r = 0.0840, p < 0.0001). (G) Pseudotime trajectory of CAF senescence from early‐lineage precursors (C6) to terminal SenCAFs (C5). SenMayo (r = 0.60, p < 0.0001) and CellAge (r = 0.35, p < 0.0001) scores increase along the differentiation axis (top). Pseudotime density profiles (bottom) show similar terminal SenCAF accumulation in EOCRC and LOCRC (p = 0.093). (H) Representative multiplex immunofluorescence images of p21, α‐SMA, and DAPI in CRC patient samples. (I) Quantification of mIF staining (n = 10 patients per group; multiple fields averaged per patient). The fraction of p21+ cells among all cells and the p21 fluorescence intensity per CAF did not differ significantly between groups, whereas the α‐SMA+ CAF burden was significantly higher in EOCRC (p < 0.01). *** p < 0.001, ** p < 0.01, * p < 0.05; ns, not significant. Scale bar: 100 µm.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889633.1/ADVS-9999-e79129-g006.webp?md5=2a5af9bc6c08c202000ba4593f5f3abd",
+            "articleURL": "https://doi.org/10.1002/advs.79129",
+            "asset": "assets/pmc13889633-1334387a7c812c45.webp",
+            "sha256": "1334387a7c812c45b21f544691521457444a04ff95551b6dd911a20854d5794d",
+            "width": 737,
+            "height": 1001,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingrong Weng; Jinxin Lin; Yingguo Gan; Ze Yuan; Ziye Zhang; Yumo Xie; et al.. Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m&lt;sup&gt;7&lt;/sup&gt;G Reprogramming.. DOI: 10.1002/advs.79129. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "1334387a7c812c45b21f544691521457444a04ff95551b6dd911a20854d5794d",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79129-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Senescent CAFs promote EOCRC progression. (A, B) Transwell invasion assays of SW480 (A) and DLD1 (B) cells cultured with CAF‐derived CM (CM) or SenCAF‐derived CM (S‐CM). (C) Colony formation capacity of CRC cells exposed to SenCAF‐conditioned medium. (D) Wound healing assays showing enhanced migration of CRC cells treated with S‐CM (scale bars: 200 µm). (E) Bright‐field (top) and Calcein AM staining (bottom) images of EOCRC organoids cultured in CM or S‐CM. S‐CM promoted organoid growth, and Calcein‐AM staining indicated retained viability. (F) SA‐β‐gal staining validating H2O2‐induced senescence in CAFs attenuated by Rapamycin (scale bars: 100 µm). (G) Transwell invasion assays showing reduced invasiveness of DLD1 cells treated with conditioned medium from Rapamycin‐treated SenCAFs (Rapamycin attenuates SenCAF‐driven pro‐invasive activity). (H) Representative macroscopic images of peritoneal metastases in nude mice co‐injected intraperitoneally with DLD1 or SW480 cells plus CAFs or SenCAFs (n = 4 per group); red arrows indicate metastatic nodules, with quantification of peritoneal nodule numbers shown alongside. (I) Representative images and endpoint weights of subcutaneous tumors from co‐injection of DLD1 or SW480 cells with SenCAFs or non‐senescent CAFs (n = 4 mice per group). SenCAF co‐injection increased endpoint tumor weight in both models. Data are mean ± SD. (J) SA‐β‐gal staining showing increased senescence in CAFs treated with S‐CM (SenCAF‐conditioned medium), indicating a positive feedback loop. (K) Schematic of the intraperitoneal co‐injection model. Scale bars: 50 µm unless otherwise noted. **** p < 0.0001, *** p < 0.001, ** p < 0.01, * p < 0.05; ns, not significant. All in vitro experiments were performed in three independent biological replicates; in vivo group sizes are indicated in the figure.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889633.1/ADVS-9999-e79129-g001.webp?md5=f13fc00235a2cbfc220a360713d45bba",
+            "articleURL": "https://doi.org/10.1002/advs.79129",
+            "asset": "assets/pmc13889633-20c78d7c3d167f0d.webp",
+            "sha256": "20c78d7c3d167f0d229c5c339868c04452ef0d4bfb458b52627ee92130878a39",
+            "width": 820,
+            "height": 840,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingrong Weng; Jinxin Lin; Yingguo Gan; Ze Yuan; Ziye Zhang; Yumo Xie; et al.. Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m&lt;sup&gt;7&lt;/sup&gt;G Reprogramming.. DOI: 10.1002/advs.79129. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "20c78d7c3d167f0d229c5c339868c04452ef0d4bfb458b52627ee92130878a39",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79129-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Interplay between cellular senescence and METTL1‐dependent RNA m7G modification in CAFs and CRC. (A) Multiplex immunofluorescence staining for METTL1, CK20, α‐SMA, and p21 in EOCRC tumor tissues (left), and quantification of METTL1 expression in tumor cells adjacent to p21‐high versus p21‐low CAFs (right). For donor EOCRC#1, images are from the same section as in figure 1H. For donor EOCRC#2, the high‐senescence field shown here is also presented in Figure S2A with different channel combinations and display settings. Scale bar, 100 µm. METTL1 expression was lower in tumor cells adjacent to p21‐high CAFs. (B) Single‐cell METTL1 expression in malignant cells from the integrated scRNA‐seq cohort, stratified by SASP‐response quartiles. METTL1 expression was lower in tumor cells from the high‐SASP‐responder group than in the low‐SASP‐responder group (p = 0.0069). (C) Western blot images and quantitative analysis of METTL1 protein expression in SW480 and DLD1 cells cultured with S‐CM, CM, conditioned medium from CAF 13 or CAF 17, or conditioned medium derived from Rapamycin‐treated SenCAFs (Rapamycin was applied to CAFs and washed out before conditioned‐medium collection, as described in the Methods). Rapamycin reversed the S‐CM‐induced downregulation of METTL1. (D) m7G dot blot and quantification of global RNA m7G levels in SW480 and DLD1 cells treated with normal medium (NM), CM, S‐CM, or conditioned medium from Rapamycin‐pretreated SenCAFs. Rapamycin treatment of SenCAFs reversed the S‐CM‐induced reduction in m7G modification levels. **** p < 0.0001, ***p < 0.001, ** p < 0.01, * p < 0.05; ns, not significant. All in vitro experiments were performed in three independent biological replicates.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889633.1/ADVS-9999-e79129-g007.webp?md5=9a1c436d60b2822c1c5f82a25f3980a9",
+            "articleURL": "https://doi.org/10.1002/advs.79129",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingrong Weng; Jinxin Lin; Yingguo Gan; Ze Yuan; Ziye Zhang; Yumo Xie; et al.. Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m&lt;sup&gt;7&lt;/sup&gt;G Reprogramming.. DOI: 10.1002/advs.79129. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79129-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "SASP cytokines from senescent CAFs mediate METTL1‐dependent RNA m7G modifications in EOCRC. (A) Heatmap of cytokines and chemokines detected by Luminex assays in conditioned media from CAFs (CM) and SenCAFs (S‐CM). (B) Luminex quantification of selected cytokines that are consistently increased in S‐CM. (C) Venn diagram of cytokines consistently upregulated in S‐CM from all patient‐derived CAF isolates analyzed. (D) Western blots showing that Eotaxin upregulates METTL1, whereas PDGF‐BB and TNF‐α downregulate METTL1 in DLD1 and SW480 cells. (E) Dot blot analysis showing changes in RNA m7G methylation in DLD1 and SW480 cells treated with Eotaxin, PDGF‐BB, and TNF‐α. (F) Western blots showing no consistent regulation of METTL1 by CCL8, CCL20, or IL‐3 in CRC cells. (G) Transwell invasion assays showing that Eotaxin reduces, whereas PDGF‐BB and TNF‐α enhance, CRC cell invasiveness, with a more pronounced effect when PDGF‐BB and TNF‐α are combined. (H) Representative images of peritoneal tumors from mice in peritoneal dissemination models using DLD1 cells, treated intraperitoneally with PBS (control) or a PDGF‐BB+TNF‐α cytokine combination. Red arrows indicate metastatic nodules (n = 4 per group). (I) Representative images and endpoint tumor weights of subcutaneous DLD1 tumors treated with PBS or PDGF‐BB plus TNF‐α (n = 4 mice per group). Data are mean ± SD. (J) Kaplan–Meier analyses of overall survival in CRC cohort, stratified by Eotaxin, PDGFB, or TNF expression. Curves were compared using two‐sided log‐rank tests (Eotaxin: HR = 0.71, p = 7 × 10−4; PDGFB: HR = 1.41, p = 0.0038; TNF: HR = 1.35, p = 0.0074). (K) Western blots demonstrating that PDGF‐BB and TNF‐α inhibitors (Tyrphostin AG1296 and Infliximab) rescue METTL1 expression in EOCRC cells cultured with SenCAF‐derived CM. (L) Schematic of the peritoneal metastasis model used to evaluate PDGF‐BB/TNF‐α inhibition. (M) Transwell assays showing that Tyrphostin AG1296 and Infliximab reverse SenCAF‐induced invasiveness in CRC cells. (N) Reduced peritoneal tumor burden in mice treated with Tyrphostin AG1296 and Infliximab in the metastasis model (n = 4 per group). (O) Representative images and endpoint tumor weights of subcutaneous DLD1–SenCAF co‐injection tumors treated with Tyrphostin AG1296 plus Infliximab (Treatment) or control (n = 4 mice per group). Data are presented as mean ± SD. Scale bars: 50 µm unless otherwise indicated. *** p < 0.001, ** p < 0.01, * p < 0.05; ns, not significant. All in vitro experiments were performed in three independent biological replicates; in vivo group sizes are indicated in the figure.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889633.1/ADVS-9999-e79129-g003.webp?md5=6e58128e13d0bcfe76d284835e2de75e",
+            "articleURL": "https://doi.org/10.1002/advs.79129",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingrong Weng; Jinxin Lin; Yingguo Gan; Ze Yuan; Ziye Zhang; Yumo Xie; et al.. Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m&lt;sup&gt;7&lt;/sup&gt;G Reprogramming.. DOI: 10.1002/advs.79129. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79129-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Epitranscriptomic analyses reveal NF‐κB activation mediates SASP‐induced METTL1 downregulation to accelerate tumor invasion. (A) Pie charts showing the genomic distribution of m7G modification sites in DLD1 cells after METTL1 knockdown. (B) Scatter plot showing the joint distribution of changes in gene expression (x‑axis, log2 fold change of differentially expressed genes) and m7G methylation (y‑axis, log2 fold change of differential m7G peaks) in DLD1 cells after METTL1 knockdown (shMETTL1 vs shNC). Each dot represents one gene. Genes falling into the four quadrants (upregulated or downregulated expression combined with increased or decreased m7G methylation) are color‑coded, and representative genes in each quadrant are labeled. (C) Venn diagram defining a core set of genes at the intersection of SenCAF signaling and METTL1‐mediated epitranscriptomics. The analysis overlaps two independent gene sets: differentially expressed genes (DEGs) induced by the senescent secretome (S‐CM vs. CM) and differentially m7G‐methylated genes (DMGs) resulting from METTL1 loss (shMETTL1 vs. shNC). The overlapping genes represent putative downstream effectors of the SenCAF‐METTL1 axis. (D) GSEA of overlapping genes between DEGs and DMGs indicating enrichment of pathways related to E2F targets, G2M checkpoint, and hypoxia. (E) KEGG pathway enrichment analysis of overlapping DEGs and DMGs indicating enrichment of TNF signaling, NF‐κB signaling, and FoxO signaling pathways. (F) Western blot analysis of METTL1 expression in DLD1 and SW480 cells across seven experimental conditions: (1) CM (control); (2) SASP (PDGF‐BB 20 ng/mL + TNF‐α 10 ng/mL); (3) SASP + NF‐κB inhibitor (BAY 11–7082, 5 µM); (4) SASP + NF‐κB inhibitor + siMETTL1; (5) S‐CM; (6) S‐CM + NF‐κB inhibitor; (7) S‐CM + NF‐κB inhibitor + siMETTL1. Both SASP and S‐CM suppressed METTL1 expression; NF‐κB inhibition restored METTL1 levels; concurrent METTL1 knockdown diminished this effect. β‐Actin was used as a loading control. Quantification of METTL1 expression normalized to β‐Actin is shown on the right (n = 3 independent experiments, mean ± SEM). (G) Transwell invasion assays. NF‐κB inhibition attenuated the pro‐invasive phenotype induced by S‐CM or SASP in CRC cells. Concurrent METTL1 knockdown diminished this attenuation, consistent with METTL1 acting downstream of NF‐κB signaling to mediate invasion. (H) Transwell invasion assays showing that METTL1 knockdown enhances invasion in DLD1 and SW480 cells. (I) Transwell invasion assays showing that METTL1 overexpression suppresses invasion in DLD1 and SW480 cells. (J) Wound healing assays showing enhanced migration in METTL1‐knockdown cells. (K) Representative images (left) and quantitative analysis of tumor weight (right) in subcutaneous xenografts derived from METTL1‐knockdown and control DLD1 cells. (L) Tumor growth curves of subcutaneous xenografts derived from METTL1‐knockdown and control DLD1 cells. (M) Representative H&E, m7G IHC, and Ki‐67 IHC staining of METTL1‐knockdown DLD1 xenograft tumors. METTL1 knockdown led to loss of m7G modification and increased Ki‐67 expression. Scale bars: 50 µm. (N) Western blots and quantitative analysis of METTL1 protein levels in vector‐control and METTL1‐overexpressing DLD1 and SW480 cells cultured with S‐CM. METTL1 overexpression increased METTL1 protein levels in both cell lines. (O) Schematic of the experimental workflow for CM/S‐CM exposure and downstream assays in METTL1‐overexpressing cells. (P) Transwell invasion assays and quantitative rescue analysis across the 4‐condition factorial matrix showing that METTL1 overexpression significantly attenuates the S‐CM‐induced increase in invasion in DLD1 and SW480 cells (p < 0.01). *** p < 0.001, ** p < 0.01, * p < 0.05; ns, not significant. All in vitro experiments were performed in three independent biological replicates.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889633.1/ADVS-9999-e79129-g005.webp?md5=fe56127027a5859d8d4c6bcb9c86874a",
+            "articleURL": "https://doi.org/10.1002/advs.79129",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingrong Weng; Jinxin Lin; Yingguo Gan; Ze Yuan; Ziye Zhang; Yumo Xie; et al.. Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m&lt;sup&gt;7&lt;/sup&gt;G Reprogramming.. DOI: 10.1002/advs.79129. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79129-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Schematic model of the SenCAF‐SASP‐NF‐κB‐METTL1 axis in EOCRC progression. In the proposed model, premature accumulation of SenCAFs in EOCRC generates a pathogenic SASP with enriched PDGF‐BB and TNF‐α, which contribute to METTL1 suppression and reduced m7G RNA modification in adjacent tumor cells through NF‐κB‐associated signaling, thereby promoting invasive and metastatic phenotypes. Building on previous studies, we propose that m7G reader proteins may link altered m7G RNA modification to changes in transcript stability or degradation, thereby reshaping downstream transcriptional programs. Rapamycin attenuated SenCAF‐associated pro‐invasive effects in vitro, whereas dual PDGFR/TNF‐α blockade reduced tumor burden in mouse models.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889633.1/ADVS-9999-e79129-g002.webp?md5=01c2fcb5d37fdbea076dba8dd0e8a32d",
+            "articleURL": "https://doi.org/10.1002/advs.79129",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jingrong Weng; Jinxin Lin; Yingguo Gan; Ze Yuan; Ziye Zhang; Yumo Xie; et al.. Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m&lt;sup&gt;7&lt;/sup&gt;G Reprogramming.. DOI: 10.1002/advs.79129. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "advs79129-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79129-supitem-0001",
+            "label": "Supporting File: advs79129‐sup‐0001‐SuppMat.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889633.1/ADVS-9999-e79129-s001.docx?md5=8e18a392d2d0d12725385da87472e3dd",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-23T07:54:19.519370+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Jingrong Weng; Jinxin Lin; Yingguo Gan; Ze Yuan; Ziye Zhang; Yumo Xie; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "14.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-23T07:54:22Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-23T07:54:22Z",
+        "url": "https://openalex.org/W7253623147",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-23T07:54:22Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-23T07:54:22Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-24T07:54:22Z"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-23T07:54:33Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-e59de7d9c8ac340a",
+      "paper": "Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.",
+      "doi": "10.1002/advs.79097",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-20",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/advs.79097",
+      "pmcid": "PMC13889693",
+      "pmid": "43218273",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2198-3844",
+      "eissn": "2198-3844",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-23",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "omics",
+          "single_cell_profile",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "cd6564e650e315285a5ba5a66b69f9d720eb77a4c6ddc957ed34982191efc685"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889693.1/PMC13889693.1.xml?md5=b35218548eeeeffc53c0a5752911c5c9",
+        "figures": [
+          {
+            "id": "advs79097-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of the PRIME framework for the integration of single‐cell and spatial transcriptomics (ST) data. Input: multi‐batch log‐normalized expression matrices X of highly variable genes (cells × genes) and, for ST data, the tissue sections with their two‐dimensional spot coordinates (e.g., Slice 1 and Slice 2). Ensemble random projection (RP): X is projected 𝑃𝑃 times with independent Gaussian random matrices (1st RP, 2nd RP, …, 𝑃‐th RP), giving 𝑃𝑃 low‐dimensional views of the cells. Consensus MNN: within each view, mutual nearest‐neighbor (MNN) pairs are identified between batches, and the pairs found in at least a fraction 𝜏 of the projections are kept as consensus anchors (by default, 𝑃 = 4 and 𝜏 = 0.4, i.e., at least two of four projections), which form the anchor graph GA. Spatial neighbor graph (ST only): each spot is linked to the nearest spatial neighbors within its section, which forms the spatial graph GS. Propagation: in the scRNA‐seq mode, each anchored cell receives a correction vector v toward its anchor partners; the vectors, stacked in V, are smoothed over the expression neighbor graph with a row‐normalized Gaussian kernel S and added to the input, which gives the corrected embedding X = X + SV. In the ST mode, the corrected embedding Z is the minimizer of 𝐿(Z) =∥ Z − Z 0 ∥F + 𝜆 a tr(Z(L A Z) + 𝜆 s tr(Z(L S Z), where Z 0 is the input embedding, LA and LS are the graph Laplacians of the anchor and spatial graphs, and 𝜆 a and 𝜆 s are their weights; the spatial term is used only for ST data. The two modes share the anchor module but are distinct algorithms. Integration quality is assessed by batch mixing, biological conservation, and spatial consistency, and the corrected embedding supports downstream analyses, including trajectory inference, marker‐gene identification, and perturbation analysis.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889693.1/ADVS-9999-e79097-g003.webp?md5=375958f86e3762191fe993ca152e7c3e",
+            "articleURL": "https://doi.org/10.1002/advs.79097",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xinchao Wu; Xuefei Wang; Jieqiong Wang; Shibiao Wan. Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.. DOI: 10.1002/advs.79097. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79097-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "PRIME achieved strong batch correction while preserving biological structure on the lung adenocarcinoma benchmark. The benchmark is the lung adenocarcinoma subset of a human lung cancer compendium (410,927 cells of 44 cell types from 12 datasets). (A,B) UMAP embeddings produced by PRIME, thirteen other methods (BBKNN, scVI, Scanorama, MNN, RPCA, jPCA, Harmony, ComBat, FastMNN, CCA, CONCORD, sysVI and scGPT) and the unintegrated data, with cells colored by cell type (A) and by dataset (B). (C) scIB benchmark of PRIME, the thirteen other methods and the unintegrated data; scGPT was used zero‐shot, without fine‐tuning. Biological conservation comprises Leiden NMI, Leiden ARI, cLISI and the isolated‐label score, and batch correction comprises BRAS, iLISI, kBET, and principal‐component regression (PCR comparison). All metrics range from 0 to 1 (higher is better); each group score is the mean of its metrics, and the total score is 0.6 × biological conservation + 0.4 × batch correction. Methods are ordered by the total score. UMAP, uniform manifold approximation and projection; scIB, single‐cell integration benchmarking; NMI, normalized mutual information; ARI, adjusted Rand index; cLISI and iLISI, cell‐type and integration local inverse Simpson's index; BRAS, batch‐removal‐adapted silhouette; kBET, k‐nearest‐neighbor batch‐effect test.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889693.1/ADVS-9999-e79097-g007.webp?md5=854bffa2efa5bd49d353a4866304ad47",
+            "articleURL": "https://doi.org/10.1002/advs.79097",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xinchao Wu; Xuefei Wang; Jieqiong Wang; Shibiao Wan. Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.. DOI: 10.1002/advs.79097. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79097-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "PRIME preserved hematopoietic lineage structure and lineage‐specific gene dynamics after batch correction. (A) scIB benchmark of PRIME, thirteen other methods and the unintegrated data on the human immune benchmark (33,506 cells from 10 batches); scGPT was used zero‐shot; the metrics, group scores and total score are defined as in Figure 2C. (B,C) Monocle 3 trajectory learned on the UMAP of the PRIME‐corrected embedding, with cells colored by pseudotime (B) and cell type (C); the root was assigned to the hematopoietic stem and progenitor cells (HSPCs), from which the erythroid and myeloid/monocyte branches extend toward lineage‐committed cells. (D) Expression of representative marker genes along pseudotime in the erythrocyte lineage (MECOM, EPOR, HBB and HBA1) and the monocyte lineage (FCER1A, LST1, S100A9 and S100A8). (E,F) Conservation of pseudotime‐associated gene–gene correlations of lineage gene modules (number of genes in brackets) in the erythrocyte (E) and monocyte (F) lineages, summarized by the mean and median Spearman and Kendall correlations.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889693.1/ADVS-9999-e79097-g004.webp?md5=f3022ccabccc0baaadd574fc7027399f",
+            "articleURL": "https://doi.org/10.1002/advs.79097",
+            "asset": "assets/pmc13889693-12d8eb7c5e5258c6.webp",
+            "sha256": "12d8eb7c5e5258c6a8927456890393fa926062769a08722e987aceaa41267fa4",
+            "width": 652,
+            "height": 990,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xinchao Wu; Xuefei Wang; Jieqiong Wang; Shibiao Wan. Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.. DOI: 10.1002/advs.79097. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "12d8eb7c5e5258c6a8927456890393fa926062769a08722e987aceaa41267fa4",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79097-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Integrative single‐cell analysis of anemia‐associated HSPC remodeling. (A) Workflow for integration of public scRNA‐seq datasets from aplastic anemia (AA), Diamond–Blackfan anemia (DBA), sickle cell anemia (SCA), and β‐thalassemia (BT), comprising 108,622 cells from 25 samples after preprocessing and quality control. (B) UMAP of the integrated atlas colored by harmonized cell type or sample. (C) Canonical marker‐gene expression across harmonized cell types. Dot size indicates the fraction of expressing cells and color indicates scaled average expression. (D) Integration benchmark for PRIME, scVI, Harmony and the unintegrated (raw) embedding using the dataset same neighbor score and dataset entropy; scVI and Harmony are also shown with one alternative setting each. Lower same‐neighbor scores and higher entropy indicate better dataset mixing. (E) HSPC‐state composition across samples. Asterisks in sample labels denote samples with fewer than 20 HSPCs. (F) Normalized disease‐control E‐distance for the overall HSPC compartment and HSPC subtypes, calculated against dataset‐matched controls. Grey boxes indicate insufficient sample support; asterisks indicate E‐distance FDR < 0.05. (G) Disease–control signature scores for HSPC‐associated transcriptional programs. Grey boxes indicate insufficient cell support; asterisks indicate FDR < 0.05 and plus signs indicate nominal P < 0.05. (H) Monocle 3 pseudotime projected onto the integrated HSPC embedding. (I) Scaled pseudotime distributions across disease groups within HSPC states. (J) Gene Ontology enrichment of disease‐associated gene programs for the indicated disease–control comparisons. Dot color indicates −log10(q value) and dot size indicates the number of genes. HSPC, hematopoietic stem and progenitor cell; HSC/MPP, hematopoietic stem cell/multipotent progenitor; Ery/MK, erythroid/megakaryocytic; IFN, interferon.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889693.1/ADVS-9999-e79097-g005.webp?md5=db7c7f02bbc4218c12faa332dc87f4fa",
+            "articleURL": "https://doi.org/10.1002/advs.79097",
+            "asset": "assets/pmc13889693-8c1bbb0d902ea17f.webp",
+            "sha256": "8c1bbb0d902ea17f34fa4a2b7f3bb03cfc774c990db718f43653012654765053",
+            "width": 812,
+            "height": 832,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xinchao Wu; Xuefei Wang; Jieqiong Wang; Shibiao Wan. Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.. DOI: 10.1002/advs.79097. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "8c1bbb0d902ea17f34fa4a2b7f3bb03cfc774c990db718f43653012654765053",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79097-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "PRIME integrates multiple DLPFC spatial transcriptomics sections while preserving cortical‐layer architecture. (A,B) UMAP embeddings of PRIME and the other methods, with spots colored by section (A) and manual layer annotation (B). The dorsolateral prefrontal cortex (DLPFC) dataset includes 47,681 spots from 12 sections of three donors. (C) cLISI and the isolated‐label score; batch correction comprises BRAS and iLISI; spatial continuity is measured by the cross‐layer continuity (XLC) score. All metrics range from 0 to 1 (higher is better). The biological‐conservation score is the mean of its five metrics. Methods are ordered by the total score. UMAP, uniform manifold approximation and projection; NMI, normalized mutual information; ARI, adjusted Rand index; cLISI and iLISI, cell‐type and integration local inverse Simpson's index; BRAS, batch‐removal‐adapted silhouette.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889693.1/ADVS-9999-e79097-g002.webp?md5=3ed65b4049833a0bac90112664ba3dde",
+            "articleURL": "https://doi.org/10.1002/advs.79097",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xinchao Wu; Xuefei Wang; Jieqiong Wang; Shibiao Wan. Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.. DOI: 10.1002/advs.79097. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79097-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "PRIME preserved drug‐specific transcriptional signatures in a large‐scale perturbation dataset. (A) Workflow of single‐cell perturbation experiments: cell lines are exposed to drugs, and the perturbed cells are profiled alongside dimethyl sulfoxide (DMSO) controls. The lung‐cancer subset of Tahoe‐100M analyzed here comprises 424,498 cells from 12 samples, 30 drugs and DMSO controls. (B) Batch effects can be confounded with perturbation effects; batch correction should align shared control states across batches while preserving differences in drug response. (C) The energy distance (E distance) quantifies the size of a perturbation effect; a larger E‐distance indicates a stronger separation from control cells. (D) Perturbation‐separation E‐distance (higher is better) and batch‐residual E‐distance (lower is better) of PRIME, Harmony, ComBat, Scanorama, scVI and the unintegrated data (RAW) on the Tahoe‐100M lung‐cancer subset; error bars, s.d. over 5 seeds. (E) Correlation of drug‐induced transcriptional signatures. Correlated signatures of drugs with related mechanisms indicate that mechanism‐related perturbation signals are preserved. Drugs are annotated by mechanism (EGFR/ERBB inhibitor, glucose transporter inhibitor, MEK inhibitor, other, or unclear).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889693.1/ADVS-9999-e79097-g006.webp?md5=78fe84cd6706f45e54117d4ec059a5dc",
+            "articleURL": "https://doi.org/10.1002/advs.79097",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Xinchao Wu; Xuefei Wang; Jieqiong Wang; Shibiao Wan. Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.. DOI: 10.1002/advs.79097. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "advs79097-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79097-supitem-0001",
+            "label": "Supporting File: advs79097‐sup‐0001‐SuppMat.pdf.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889693.1/ADVS-9999-e79097-s001.pdf?md5=f162d63a1148769998e0e7863e82e408",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/wan-mlab/PRIME"
+        ],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-23T07:54:28.151416+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/wan-mlab/PRIME",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889693.1/PMC13889693.1.xml?md5=b35218548eeeeffc53c0a5752911c5c9"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Xinchao Wu; Xuefei Wang; Jieqiong Wang; Shibiao Wan"
+      },
+      "repository": {
+        "status": "inspected",
+        "url": "https://github.com/wan-mlab/PRIME",
+        "commit": "30e85cf96ce02047a0e933eaa6bd25f41c5a55e8",
+        "license": "MIT",
+        "scripts": [
+          {
+            "path": "notebooks/figlib/__init__.py",
+            "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/__init__.py",
+            "sha256": "7c80a4664fe537ebc4a5b74fa0390e70b07475766b08bdb9a38ec90019322996",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "notebooks/figlib/config.py",
+            "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/config.py",
+            "sha256": "d3e70a34a3f9c0dd72d8a9d241d98bc39fc6303d856de12b01d2a851c815cd06",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "figure_dir",
+                "line": 26,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "cache_dir",
+                "line": 32,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "notebooks/figlib/display.py",
+            "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/display.py",
+            "sha256": "206bc14d1f96e7529085c419ae988e1386e5ec7e3057c2f9781dd6f8a29bda22",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "notebooks/figlib/names.py",
+            "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/names.py",
+            "sha256": "b24babfb75e97013f71c9d27dcccc3924aedbfc51e505b7352f4be6db49bfae1",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "notebooks/figlib/robustness.py",
+            "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/robustness.py",
+            "sha256": "1b758184684f03735f6f1a51efbc697d55f7ec3724e05570d903e61cb51532d2",
+            "language": "Python",
+            "inputs": [
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 34,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {}
+              },
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 41,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {
+                  "index_col": 0
+                }
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "mean",
+                "line": 63,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 59,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "subset_id",
+                "line": 37,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Method",
+                "line": 107,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "std",
+                "line": 64,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "metric",
+                "line": 117,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_datasets",
+                "line": 125,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "replicate",
+                "line": 44,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 34,
+                "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/robustness.py#L34"
+              },
+              {
+                "type": "io_reference",
+                "line": 41,
+                "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/robustness.py#L41"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "notebooks/figlib/scib_table.py",
+            "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/scib_table.py",
+            "sha256": "880e7583b9a53c6f15c93ddcff3a638e4bd7efa76e41af6ebfd07f5bc3a85c37",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "Method",
+                "line": 133,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          }
+        ],
+        "inputs": [
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "mean",
+                "line": 63,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 59,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "subset_id",
+                "line": 37,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Method",
+                "line": 107,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "std",
+                "line": 64,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "metric",
+                "line": 117,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_datasets",
+                "line": 125,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "replicate",
+                "line": 44,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/robustness.py",
+            "line": 34,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "mean",
+                "line": 63,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 59,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "subset_id",
+                "line": 37,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Method",
+                "line": 107,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "std",
+                "line": 64,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "metric",
+                "line": 117,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_datasets",
+                "line": 125,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "replicate",
+                "line": 44,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/robustness.py",
+            "line": 41,
+            "url": "",
+            "readerOptions": {
+              "index_col": 0
+            }
+          }
+        ],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": true
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "14.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-23T07:54:22Z",
+        "metric_year": "unknown",
+        "cache_hit": true
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-23T07:54:32Z",
+        "url": "https://openalex.org/W7162195185",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "integration"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "partial",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "inspected",
+          "metrics": "matched",
+          "ai": "generated"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-23T07:54:32Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-23T07:54:32Z",
+          "lastOutcome": "automatic_complete",
+          "nextAttemptAt": "2026-12-24T07:54:32Z"
+        }
+      },
+      "selectionScore": {
+        "total": 75,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 25,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-23T07:54:34Z",
+      "ai": {
+        "status": "generated",
+        "title_zh": "基于 PRIME 的图谱级单细胞与空间转录组数据整合",
+        "summary_zh": "该论文提出 PRIME(Projection-based Robust Integration via Manifold Embedding)集成框架,用于图谱级 scRNA-seq 与空间转录组(ST)数据整合。方法结合随机投影共识锚定、图拉普拉斯校正与空间邻域正则化:在多次随机投影中通过共识投票保留重复出现的互近邻锚点,ST 模式下将表达锚图与坐标空间邻域图耦合于统一图拉普拉斯目标并给出闭式解。摘要与图注报告其在多个基准上于批次校正和生物结构保留方面优于现有方法,并展示造血谱系轨迹、皮层分层结构及扰动图谱中的药物-靶点关系。",
+        "learning_points": [
+          "PRIME 通过多次独立高斯随机投影生成低维视图,并在各视图中识别批次间互近邻(MNN)对,仅保留在至少比例 τ 的投影中重复出现的共识锚点,以降低投影特异性畸变导致的假锚点(默认 P=4、τ=0.4)。",
+          "scRNA-seq 模式下,锚定细胞获得指向锚伙伴的校正向量,向量在表达邻接图上以行归一化高斯核 S 平滑后加回输入。",
+          "ST 模式下,表达锚图 GA 与基于切片内二维 spot 坐标的最近空间邻域图 GS 被耦合进统一图拉普拉斯目标,并具有闭式解,从而同时实现跨批次对齐与局部空间一致性。",
+          "图 2 在肺腺癌基准(410,927 个细胞、44 种细胞类型、12 个数据集)上以 scIB 指标比较 PRIME、13 种方法及未整合数据,总分为 0.6×生物保守 + 0.4×批次校正,各指标范围 0–1 且越高越好。",
+          "图 3 在人类免疫基准(33,506 个细胞、10 个批次)上评估整合,并在 PRIME 校正嵌入的 UMAP 上以 Monocle 3 学习轨迹,根设为 HSPC,展示红系与髓系/单核分支及谱系标记基因随伪时间的表达。",
+          "图 4 展示贫血相关 HSPC 重塑的整合分析流程,涵盖 AA、DBA、SCA、BT 公共数据集,质控后为 108,622 个细胞、25 个样本,并以同邻居分数和数据集熵评估混合程度。",
+          "作者代码仅做静态检查(固定提交 30e85cf96ce02047a0e933eaa6bd25f41c5a55e8 下的 notebooks/figlib 模块),未运行,因此不能视为复现验证。"
+        ],
+        "limitations": [
+          "作者代码未执行,静态检查不构成复现验证,无法确认图注所述结果可复现。",
+          "输入数据尺度、图号与具体代码/数据的对应关系未明示,保持未知。",
+          "图 1 图注文本在传播步骤处被截断,ST 模式校正细节未完整呈现。",
+          "图 4 图注在 E-distance FDR 处被截断,统计阈值与完整结论未知。",
+          "摘要中关于八供体造血图谱、背外侧前额叶皮层 ST 切片及百万细胞扰动图谱的表述未在所提供的图注证据中给出具体数值或图号对应。",
+          "期刊指标、许可信息及数据可用性未在证据中提供,未知。",
+          "各基准中除图注列出的方法外,PRIME 的超参数敏感性、计算成本与可扩展性细节未在证据中说明。",
+          "作者代码未运行；静态检查不等于图形复现或结果验证。"
+        ],
+        "evidence_ids": [
+          "publication",
+          "inspection-boundary",
+          "figure-0",
+          "figure-1",
+          "figure-2",
+          "figure-3",
+          "script-0",
+          "script-1",
+          "script-2",
+          "script-3"
+        ],
+        "review_required": true,
+        "author_code_executed": false,
+        "generated_at": "2026-12-23T07:54:43Z",
+        "model": "deepseek-flash",
+        "source_fingerprint": "d05ef28a9da7b3995ed4f87f192d8c2a34ea3eada00cbd05cb6638547e0ea006",
+        "summary_fingerprint": "3975d975fd674b841ab7c4581ff9be2b83f9e410eeb63ea08f2ac2def84de1cd",
+        "ai_attempts": 1,
+        "max_ai_attempts": 3,
+        "retry_success_count": 0
+      }
+    },
+    {
+      "id": "doi-d2906916f35e801b",
+      "doi": "10.1371/journal.pone.0364003",
+      "paper": "A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.",
+      "journal": "PloS one",
+      "date": "2026-12-18",
+      "year": "2026",
+      "pmcid": "PMC13885559",
+      "pmid": "43210756",
+      "paperURL": "https://doi.org/10.1371/journal.pone.0364003",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1932-6203",
+      "eissn": "1932-6203",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "b482dc4a7f575a5135a9c97a9664c31a2acb8fc5cac8d18bdc3b28786147bdce"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/PMC13885559.1.xml?md5=f9a0cb29bccd5e41ac6d9a26bab876ac",
+        "figures": [
+          {
+            "id": "pone.0364003.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of the computational framework.Single-cell RNA sequencing data are preprocessed and harmonised into a shared gene space. Latent representations are obtained using a pretrained transformer (scGPT) and used for unsupervised ecosystem state inference. These states inform parameterisation of a mechanistic model, enabling simulation of tumour–microenvironment dynamics and intervention scenarios.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g001.webp?md5=878b365ad612da3a0541cbb0318d94ce",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Latent space organisation and mapping to ecosystem states.(A) Low-dimensional embedding of single cells coloured by unsupervised Leiden cluster assignment (ordered clusters). (B) Same embedding coloured by dominant aggregated ecosystem state labels derived from probabilistic state assignment. (C) Mean aggregated ecosystem state probabilities per unsupervised cluster, illustrating the mapping between clusters and ecosystem states. (D) Cluster sizes represented as the number of cells per Leiden cluster.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g002.webp?md5=d3e8653467003121f24f3fda1ed1107c",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "assets/pmc13885559-d87864f7dafaffe5.webp",
+            "sha256": "d87864f7dafaffe59eb3b5f5ecc26094a52c62278ea91f23cc6249f3753c27c5",
+            "width": 1600,
+            "height": 1208,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "d87864f7dafaffe59eb3b5f5ecc26094a52c62278ea91f23cc6249f3753c27c5",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "pone.0364003.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Patient-level ecosystem composition across cohorts.(A) Heatmap of ecosystem composition for individual patients in the discovery cohort (GSE132465), showing relative fractions of ecosystem components. (B) Heatmap of ecosystem composition for individual patients in the validation cohort (GSE144735). (C) Cohort-level mean ecosystem composition across components for discovery and validation cohorts. (D) Grouped ecosystem composition aggregated into malignant, immune, and stromal compartments for both cohorts.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g003.webp?md5=43a9a8237b3e47f3e8da536be2643b8c",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "assets/pmc13885559-8ff31aca29cb209f.webp",
+            "sha256": "8ff31aca29cb209f8d0032d736f7568fa7ffe09c89bd132aad9845b336d4e303",
+            "width": 1600,
+            "height": 938,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "8ff31aca29cb209f8d0032d736f7568fa7ffe09c89bd132aad9845b336d4e303",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "pone.0364003.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Model calibration and parameter adaptation.(A) Distribution of calibration objective values across discovery and validation cohorts. (B) Distribution of terminal steady-state norms across cohorts. (C) Heatmap of parameter shifts for the discovery cohort, defined as calibrated parameter values relative to pathway-informed prior values, shown per patient and parameter.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g004.webp?md5=10f4527bc0d4032ccafd55a3ee20a8b9",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g005",
+            "label": "Fig 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Dynamic trajectories and baseline variability.(A) Representative simulated trajectories of tumour burden B(t) for selected patients. (B) Distribution of baseline biomarker values across patients, including tumour burden, invasion index, resistance index, and immune control.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g005.webp?md5=9191aa16f66f79a0c4fd810768b4590a",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g006",
+            "label": "Fig 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Intervention response and cross-cohort consistency.(A) Heatmap of patient-specific intervention benefit scores across interventions (ICB, TGF-β inhibition, macrophage repolarisation) in the discovery cohort. (B) Mean intervention benefit scores across interventions, with median values indicated. (C) Cross-cohort concordance of median intervention benefit scores between discovery (GSE132465) and validation (GSE144735) cohorts. (D) Distribution of intervention-induced changes in biomarker values relative to baseline across cohorts.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.e128.webp?md5=1830be370b4e63c71ee230720b70aadd",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g007",
+            "label": "Fig 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Cross-cohort validation of model outputs.(A) Cross-cohort concordance between discovery and validation datasets for model-derived quantities, including initial conditions, baseline endpoints, and baseline biomarkers (Spearman correlation shown). (B) Distributional divergence between cohorts quantified using mean Wasserstein distance for initial conditions, baseline endpoints, and baseline biomarkers.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g007.webp?md5=acd799c7d8464b0d36a88dcb07ea2d29",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g008",
+            "label": "Fig 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Baseline biomarker correlation matrix.Spearman correlation matrix between tumour burden, invasion index, resistance index, and immune control at baseline. Values represent correlation coefficients.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g008.webp?md5=2a76256ec8d51aaac1d649778ae3a605",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g009",
+            "label": "Fig 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Parameter–response associations.Spearman correlation between calibrated model parameters and intervention benefit scores across patients. Rows correspond to model parameters and columns to interventions.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g009.webp?md5=84da8d8ae2537b06a8279fe9839e4c74",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g010",
+            "label": "Fig 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Cross-cohort distributions of intervention-induced changes.Distribution of changes in tumour burden, invasion, resistance, and immune control following simulated interventions, compared between discovery and validation cohorts. Boxplots show median and interquartile range; points represent individual patients.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g010.webp?md5=95f6be5d0cf7c8a4d4ac8ff56aa3bc0f",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g011",
+            "label": "Fig 11",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "11",
+              "panel": ""
+            },
+            "caption": "Evidence for patient-specific intervention responses.(A) Patient-specific intervention benefit scores. (B) Comparison of personalised and cohort-level non-personalised responses. (C) Inter-patient variability of intervention effects. (D) Relationship between parameter deviation from the cohort mean and the personalised response component. Spearman correlation coefficient and p-value are shown.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g011.webp?md5=1d1fde5d7663ac23f39082e7041d23c3",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g012",
+            "label": "Fig 12",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "12",
+              "panel": ""
+            },
+            "caption": "Ablation analysis of pathway-informed parameterisation.(A) Heterogeneity of pathway-informed patient-specific prior parameter vectors across patients. (B) Comparison of pathway-informed and cohort-level prior models. (C) Retention of pathway-informed parameter structure after calibration, quantified by Spearman correlation between prior and calibrated parameter vectors. (D) Inter-patient variability of modelled intervention benefit scores under pathway-informed and cohort-level prior models. Removal of pathway-informed priors reduces response variability, supporting their contribution to patient-specific digital twin behaviour.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g012.webp?md5=71c06155607a4f0760e18170600e84e6",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g013",
+            "label": "Fig 13",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "13",
+              "panel": ""
+            },
+            "caption": "Parameter sensitivity analysis of model-derived biomarkers and intervention responses.(A) Spearman correlation coefficients between calibrated model parameters and baseline model-derived biomarkers, including tumour burden, invasion index, resistance index, and immune control. (B) Spearman correlations between calibrated parameters and modelled intervention benefit scores for immune checkpoint blockade (ICB), TGF-β inhibition, and macrophage repolarisation. Positive and negative values indicate increased or decreased output values associated with higher parameter values, respectively.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.e159.webp?md5=1830be370b4e63c71ee230720b70aadd",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0364003.g014",
+            "label": "Fig 14",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "14",
+              "panel": ""
+            },
+            "caption": "Comparison of scGPT and PCA representations.Embedding quality was evaluated using annotated cell-type labels in the discovery (GSE132465) and validation (GSE144735) cohorts. (A) Silhouette scores demonstrating improved separation of biologically distinct cell populations in scGPT-derived embeddings. (B) Calinski–Harabasz scores comparing cluster compactness and separation between scGPT and PCA representations. Overall, scGPT embeddings showed comparable or improved representation quality, particularly in the external validation cohort.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.g014.webp?md5=c8cef90bc18ba1fc6a2fccd19cf22e47",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0364003",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz. A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.. DOI: 10.1371/journal.pone.0364003. Copyright holder: Dzik et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pone.0364003.s001",
+            "label": "Attachment",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.s001.pdf?md5=70edc58b3375bf1d090bd5f4db83386a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "ValueError"
+          },
+          {
+            "id": "pone.0364003.s002",
+            "label": "Attachment",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13885559.1/pone.0364003.s002.docx?md5=e214afbdea0b1e8fc6523ee3d7d278b9",
+            "license": "CC BY",
+            "sha256": "3da8cb90f902c39749f23e113dbfbf19b4bd4947ccdc1221989b2697bee46c69",
+            "status": "downloaded_private",
+            "bytes": 15750,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-23T07:54:14.054692+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Radosław Dzik; Bartosz Lewandowski; Ewaryst J. Tkacz"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "2.8",
+        "jcr": "Q2",
+        "cas": "综合性期刊3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-23T07:54:17Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-23T07:54:18Z",
+        "url": "https://openalex.org/W7252816011",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-23T07:54:18Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-23T07:54:18Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-24T07:54:18Z"
+        }
+      },
+      "selectionScore": {
+        "total": 41,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 16,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-23T07:54:44Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -355859,6 +357323,145 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-39adc4e0edf5f28a": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-e59de7d9c8ac340a": {
+      "tree": "dynamic input path\ndynamic input path",
+      "shape": "方向/单位待核",
+      "status": "静态输入候选；未执行",
+      "files": [
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/robustness.py；读取行 34；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/robustness.py",
+          "observedFieldReferences": [
+            {
+              "name": "mean",
+              "line": 63,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "score",
+              "line": 59,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "subset_id",
+              "line": 37,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Method",
+              "line": 107,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "std",
+              "line": 64,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "metric",
+              "line": 117,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "n_datasets",
+              "line": 125,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "replicate",
+              "line": 44,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/robustness.py；读取行 41；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/wan-mlab/PRIME/blob/30e85cf96ce02047a0e933eaa6bd25f41c5a55e8/notebooks/figlib/robustness.py",
+          "observedFieldReferences": [
+            {
+              "name": "mean",
+              "line": 63,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "score",
+              "line": 59,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "subset_id",
+              "line": 37,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Method",
+              "line": 107,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "std",
+              "line": 64,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "metric",
+              "line": 117,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "n_datasets",
+              "line": 125,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "replicate",
+              "line": 44,
+              "kind": "code_field_reference"
+            }
+          ]
+        }
+      ]
+    },
+    "doi-d2906916f35e801b": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -357477,7 +359080,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-22T08:07:50Z",
+  "generatedAt": "2026-12-23T07:54:45Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -357711,18 +359314,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-23T07:52:32Z",
-    "updatedAt": "2026-12-23T07:52:42Z",
+    "updatedAt": "2026-12-23T07:54:55Z",
     "batchCount": 1,
-    "requests": 0,
-    "aiAttempts": 0,
+    "requests": 48,
+    "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
