@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-24",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -271917,6 +271917,1446 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-8769cbabbdd3cfd1",
+      "doi": "10.1038/s42255-026-01555-3",
+      "paper": "The perineurium integrates leptin with its sympathetic outflow to protect against obesity.",
+      "journal": "Nature metabolism",
+      "date": "2026-07-13",
+      "year": "2026",
+      "pmcid": "PMC13400315",
+      "pmid": "42443582",
+      "paperURL": "https://doi.org/10.1038/s42255-026-01555-3",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2522-5812",
+      "eissn": "2522-5812",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing"
+        ],
+        "topicMatches": [
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "df7976594597d842c526197661412fbab5775736245f82747220f13273c6f925"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/PMC13400315.1.xml?md5=1a74455bab72e08bb69be5cf68377613",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Single-cell transcriptomic data of sympathetic ganglia reveal an endothelial population that highly expresses leptin receptor.a, Schematic workflow of scRNA-seq of mouse sympathetic ganglia. b, UMAP plot of all 73,042 cells from mouse superior cervical and stellate ganglia. c, Violin plots showing the expression of cell-type-specific marker genes. The y axis indicates the log-normalized gene expression value, and the width indicates the number of cells expressing the particular gene. d, Dot plot showing the expression of endothelial markers (Cav1, Vegfr2, Cdh5, Cd31, Emcn) and leptin receptor (Lepr) in the endothelial cell population. The size of the dot corresponds to the percentage of cells expressing the gene in each cluster, and the colour represents the average gene expression level. e, Feature plot showing the expression of Lepr in the endothelial cluster. For visualization, denoised expression data were used (c and e). DC, dendritic cell; EC, endothelial cell; GEMs, gel beads in emulsion; Sc_NM, Schwann cell_non myelinating; Sc_M, Schwann cell_myelinating; Treg cell, regulatory T cell; avg., average; exp., expression; pct., percentage.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig1_HTML.jpg?md5=9400d5bf9eba179e00cd709b65b89546",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "LEPR+ cells surround the sympathetic ganglia and sympathetic nerve bundles in adipose tissue as the perineurial barrier.a, Dot plot showing the expression of perineurial markers (Glut1, Itgb4, Lypd2, Mpzl2, Cldn1) and leptin receptor (Lepr) in the endothelial cell population. The size of the dot corresponds to the percentage of cells expressing the gene in each cluster, and the colour represents the average gene expression level. b, Box plot showing the percentage of cells co-expressing Lepr and Glut1 across indicated cell types from scRNA-seq data of 20 lean mice (10 per experiment). Values were estimated by bootstrap resampling of pooled cells. Boxes indicate median and interquartile range of bootstrap distributions. c, Co-expression of Lepr and Glut1 in different cell clusters observed in our scRNA-seq dataset. The position of the dotted lines is described in Methods. d–f, Immunofluorescence staining of LEPR (YFP), TH and GLUT1 protein in stellate ganglia (d) and sympathetic nerve bundles innervating the BAT (e) and scWAT (f) isolated from 12-week-old LeprCre; LSL-YFP reporter mice. Scale bars, 50 µm (stellate; left) and 10 µm (BAT and scWAT fibre; left). The white box indicates the field of view of the high-resolution images. The super-resolution images were taken at ×40 Airyscan SR mode. Scale bars, 10 µm (stellate; right) and 2 µm (nerve bundles; right).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig2_HTML.jpg?md5=7041f7302bb5c80b245f7294995cbefb",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Adrb2 in SPCs is required for metabolic homeostasis.a, scRNA-seq analysis shows co-expression of Lepr and Adrb2 across cell populations; dotted line positions are described in Methods. b, Box plot showing the percentage of cells co-expressing Lepr and Glut1 across indicated cell types from scRNA-seq data of 20 lean mice (10 per experiment). Values were estimated by bootstrap resampling of pooled cells. Boxes indicate the median and interquartile range of bootstrap distributions. c,d, High-magnification images showing dual labelling of GLUT1 protein and Lepr, Adrb2 mRNA in SCG and stellate ganglia (c) and sympathetic nerve (SN) bundles (d) dissected from WT mice. Scale bars, 50 µm (c, left), 5 µm (c, right), 5 µm (d, left) and 2 µm (d, right). e, Box plots showing the percentage of cell co-expressing Lepr and Adrb2 in the arcuate median eminence (ARC) and sympathetic ganglia. ARC data are derived from the HypoMap scRNA-seq dataset (single cells; cells are not independent biological replicates). Sympathetic nervous system (SNS) data are from our scRNA-seq analysis of sympathetic ganglia of 20 lean mice (10 per experiment); proportions were estimated per mouse using bootstrap resampling of cells. Boxes indicate the median and interquartile range of bootstrap distributions. f, High-magnification images showing dual labelling of NeuN protein and Lepr, Adrb2 mRNA in the hypothalamus of WT mice. Scale bars, 100 µm (first image) and 20 µm (second to fifth images). g, Quantification of Lepr+Adrb2+ neurons in the ARC nucleus of the hypothalamus (n = 5 per group). h, Body weight of normal chow diet (ND)-fed LeprCre; Adrb2fl/fl and Adrb2fl/fl mice. n = (Adrb2fl/fl, 15), (LeprCre: Adrb2fl/fl, 19). i, Food intake of ND-fed LeprCre; Adrb2fl/fl and Adrb2fl/fl mice. n = (Adrb2fl/fl, 15), (LeprCre: Adrb2fl/fl, 19). P values by week: 6 (0.580), 7 (0.023), 8 (0.067), 9 (0.011), 10 (0.012), 11 (0.070), 12 (0.005), 13 (0.003), 14 (<0.001), 15 (0.004), 16 (0.001). j, Body weight of LeprCre; Adrb2fl/fl and Adrb2fl/fl mice challenged with a 12-week HFD. n = (Adrb2fl/fl, 16), (LeprCre; Adrb2fl/fl, 23). P values by week: 0 (0.580629), 1 (0.031367), 2 (0.023843), 3 (0.043335), 4 (0.005867), 5 (0.003517), 6 (0.001536), 7 (0.00082), 8 (0.000255), 9 (0.000762), 10 (0.000774), 11 (0.00062), 12 (0.000333). k, Food intake of LeprCre; Adrb2fl/fl and Adrb2fl/fl mice following HFD challenge. n = (Adrb2fl/fl, 16), (LeprCre; Adrb2fl/fl, 23). l, Body composition measured in 14-week-old ND-fed LeprCre; Adrb2fl/fl and Adrb2fl/fl mice. n = (Adrb2fl/fl, 5), (LeprCre; Adrb2fl/fl, 7). P (0.0481). m, Body composition measured in LeprCre; Adrb2fl/fl and Adrb2fl/fl mice following 10-week HFD challenge. n = (Adrb2fl/fl, 4), (LeprCre; Adrb2fl/fl, 7). P < 0.0001. n, Representative infrared thermal imaging of the interscapular BAT of ND-fed LeprCre; Adrb2fl/fl and Adrb2fl/fl mice. o, Quantification of BAT temperature. Each data point represents the average BAT temperature per mouse. n = (Adrb2fl/fl, 6), (LeprCre: Adrb2fl/fl, 7). P = 0.0194. p, Representative infrared thermal imaging of BAT in HFD-fed LeprCre; Adrb2fl/fl and Adrb2fl/fl mice. q, Quantification of BAT temperature. n = (Adrb2fl/fl, 5), (LeprCre; Adrb2fl/fl, 6). P = 0.025. r, Relative expression levels of thermogenic genes in BAT (ND), with individual data points representing biological replicates. n = (Adrb2fl/fl, 6), (LeprCre: Adrb2fl/fl, 7). P values: Ucp1 (0.016), Elovl3 (0.006), Cidea (0.011), Pgc1α (0.13), Prdm16 (0.0098). s, Relative expression levels of thermogenic genes in BAT (HFD), with individual data points representing biological replicates. n = 6 per group. P values: Ucp1 (0.035), Elovl3 (0.212), Cidea (0.041), Pgc1α (0.142), Prdm16 (0.139). t, Regression plots of energy expenditure (EE) as a function of body weight measured in age-matched (14–16-week-old) ND-fed LeprCre; Adrb2fl/fl and Adrb2fl/fl mice. n = (Adrb2fl/fl, 9) (LeprCre; Adrb2fl/fl, 7). u, Regression plots of EE as a function of body weight measured in 10-week-old HFD-fed LeprCre; Adrb2fl/fl and Adrb2fl/fl mice. n = (Adrb2fl/fl, 11), (LeprCre; Adrb2fl/fl, 9). Data are the mean ± s.e.m. and were analysed using two-way analysis of variance (ANOVA) with Bonferroni post hoc test (h–k), analysis of covariance (ANCOVA; t and u) and two-tailed unpaired Student’s t-test (l, m, o and q–s). *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig3_HTML.jpg?md5=6a65d449a3f86e3ae3ccbc46a2f04cb8",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "assets/pmc13400315-00012d32c21004e1.jpg",
+            "sha256": "00012d32c21004e1e5d348cfe86deb266a06e7a35390bbe10ceda30b2784e93c",
+            "width": 713,
+            "height": 903,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "00012d32c21004e1e5d348cfe86deb266a06e7a35390bbe10ceda30b2784e93c",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Obesity-driven hyperleptinaemia reduces SPCs and destroys the perineurial barrier.a, scRNA-seq of ganglia showing the fraction of endothelial cell population in chow-fed lean and HFD-induced obese WT mice. Fractions were estimated per mouse from scRNA-seq data using bootstrap resampling of cells (lean n = 20; obese n = 10). Boxes indicate median and interquartile range of bootstrap distributions. b, Pie chart shows the percentage of Lepr+ endothelial cells in lean and obese endothelial populations within ganglia. c,d, Representative images of scWAT (c) and BAT (d) nerve bundles from chow-fed lean and HFD-fed obese (Leprcre; LSL-YFP) reporter mice showing the expression of LEPR (YFP) and TH. Scale bars, 50 µm. e, Quantification of LEPR+ SPC barrier in scWAT (P = 0.003) and BAT (P = 0.002) fibres of lean and DIO mice (n = 5 mice per group). f, Quantification of TH+ sympathetic neurons in scWAT (P = 0.001) and BAT (P = 0.002) fibres of lean and DIO mice (n = 5 mice per group). g, Electron micrograph showing the perineurial barrier in scWAT bundles of lean and obese mice with false colouring to highlight the perineurial layers (green). h, Quantification of the perineurial layer in obese and lean scWAT bundles (n = 3 mice per group); P = 3.63 × 10−7. i, Plasma leptin level in lean and DIO mice (n = 7 or 8 mice per group). (Lean n = 8; obese n = 6); P < 0.0001. j, Representative images of scWAT and BAT nerve fibres from chow-fed 10-week-old LeprCre; Adrb2fl/fl and Adrb2fl/fl mice showing the expression of CAV1 and TH. Scale bars, 50 µm. k, Quantification of CAV1+ SPC barrier in obese LeprCre; Adrb2fl/fl and lean Adrb2fl/fl scWAT (P = 0.0009) and BAT (P = 0.002) fibres (n = 5 mice per group). l, Quantification of TH+ sympathetic neurons in chow-fed LeprCre; Adrb2fl/fl and Adrb2fl/fl scWAT (P = 0.006) and BAT (P = 0.016) bundles (n = 5 mice per group). m, Plasma leptin level in 10-week-old chow-fed LeprCre; Adrb2fl/fl (n = 8) and Adrb2fl/fl (n = 7) mice; P = 0.017. n, Noradrenaline (NE) content in scWAT (n = 6 (LeprCre; Adrb2fl/fl) and n = 7 (Adrb2fl/fl); P = 0.019) and BAT (n = 5 per group; P = 0.023) fat pads isolated from 10-week-old chow-fed LeprCre; Adrb2fl/fl and Adrb2fl/fl mice (n = 5 or 6 mice per group). o, NE content in scWAT (n = 5 per mice group; P = 0.0241) and BAT (n = 6 mice per group; P = 0.021) fat pads isolated from 10-week-old HFD-challenged LeprCre; Adrb2fl/fl and Adrb2fl/fl mice. Data were analysed by two-tailed unpaired Student’s t-test and are shown as the mean ± s.e.m. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig4_HTML.jpg?md5=36f37a35fe6edc069da136c086fa9946",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "assets/pmc13400315-93bfc4730cc0d06f.jpg",
+            "sha256": "93bfc4730cc0d06f8645c5cf7afb23933454ae94b14cebdd9cf0a83326f378b7",
+            "width": 700,
+            "height": 902,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "93bfc4730cc0d06f8645c5cf7afb23933454ae94b14cebdd9cf0a83326f378b7",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Obesity-induced hyperleptinaemia drives apoptosis of the SPCs, which is reversed by β2-adrenergic agonism.a, The top 20 enriched KEGG pathways using the DEGs between lean and obese sympathetic endothelial cell populations. b, Volcano plot showing the DEGs between lean and obese sympathetic endothelial cell populations involved in apoptosis. The logarithms of the fold changes of individual genes (x axis) are plotted against the negative logarithm of their P value to base 10 (y axis). Positive log2(fold change) values represent upregulation (red) and negative values represent downregulation (blue) in obese mice. The red vertical lines represent more than 50% of the fold change. c, TNFR1 expression in SCG and scWAT bundles isolated from lean and diet-induced obese mice. Scale bars, 50 µm. (n = 4 mice per group); (P = 0.016). d, Representative images of SCG explant culture showing the expression of CAV1, TH and DAPI following low leptin (10 ng ml−1), high leptin (100 ng ml−1), high leptin (100 ng ml−1) + clenbuterol (10 µg ml−1), high leptin (100 ng ml−1) + clenbuterol (10 µg ml−1) + butoxamine (10 µM) treatment. Scale bars, 100 µm. e, Quantification of CAV1 and TH in SCG explants following different stimulating conditions (n = 8, low leptin; 8, high leptin; 8, high leptin + clenbuterol; 6 mice, high leptin + clenbuterol + butoxamine). CAV1_MFI, P = 0.003 (low lep versus high lep), 0.0002 (high lep versus high lep + clen), 0.001 (high lep + clen versus high lep + clen + butox). TH_MFI, P = 0.01 (low lep versus high lep), 0.003 (high lep versus high lep + clen), 0.04 (high lep + clen versus high lep + clen + butox). f, Scheme of hLep Ab or Ctrl Ab treatment in DIO mice. Body weight gain (P = 0.0006, week 3) and food intake were measured during antibody treatment (n = 7 per group). g, Representative images of scWAT and BAT bundles from obese mice treated with hLep Ab or Ctrl Ab showing the expression of CAV1 and TH. Scale bars, 50 µm. h–k, Quantification of CAV1+ SPC barrier and TH+ sympathetic neurons in scWAT (SPCs, P < 0.0001; TH, P = 0.0004) and BAT (SPCs, P = 0.0005; TH, P = 0.007) fibres from hLep Ab- and Ctrl Ab-treated mice (n = 7 mice per group). a.u., arbitrary units; butox, butoxamine; clen, clenbuterol; lep, leptin; MFI, mean fluorescence intensity. Data are the mean ± s.e.m. and were analysed using two-tailed unpaired Student’s t-test (c and h–k) and one-way ANOVA with Turkey’s multiple-comparison test (e and f). *P < 0.05, **P < 0.01, ***P < 0.001. Schematic in f created in BioRender; Sarker, G. https://biorender.com/aw7m9xh (2026).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig5_HTML.jpg?md5=f55a139ec8c3d72cfb58e533252b3625",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Human SPCs but not adipocytes co-express LEPR and ADRB2.a, Unsupervised clustering of 15,998 nuclei using a resolution of 0.75 and visualized via UMAP. b, Density plots showing the expression patterns of LEPR and ADRB2, and their co-expression across all nuclei. c, High-magnification image showing dual labelling of CAV1 protein and LEPR/ADRB2 mRNA in human stellate ganglia. Scale bar, 2 µm. The experiments were repeated twice with similar results. d,e, Correlograms between LEPR and ADRB2 gene expression in human white (d) and brown (e) adipose tissues. f, Dot plot showing the LEPR/ADRB2 co-expression in different clusters of male and female human SCG and stellate ganglia dataset. The relative co-expression of LEPR and ADRB2 was quantified across cell clusters by calculating the percentage of double-positive cells within each cluster, normalized to the total number of double-positive cells in the dataset. Co-expression levels are represented by the product of normalized gene expression values (LEPR × ADRB2).Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig6_HTML.jpg?md5=4ba6b435865894f8fb23bd870fa1983d",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Graphical illustration of our working model.The Lepr+Adrb2+ SPCs can sense and integrate leptin and NE signalling in adipose tissue that form the afferent and efferent arms of the neuroendocrine loop of leptin action, respectively. In obesity, when leptin signalling exceeds the NE released by sympathetic nerves, SPCs undergo apoptosis, which erodes the neuroprotective perineurial barrier, exposing sympathetic neurons to pro-inflammatory cues. Altogether, this contributes to sympathetic neuropathy and disrupts adipose tissue homeostasis. SAMs, sympathetic-associated macrophages; SPCs, sympathetic perineurial cells; LEPR, leptin receptor; ADRB2, β2-adrenergic receptor. Illustration created in BioRender; Sarker, G. https://biorender.com/oby2bb7 (2026).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig7_HTML.jpg?md5=24d27ad812bf37f6b55ced6246213d57",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Extended Data Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Single-cell transcriptomic data of sympathetic ganglia from lean and obese mice.a, The weekly body weight gain of WT male mice treated with normal chow diet (lean) and a high-fat diet (obese) for 11 weeks (n = 12 per group). p values by week: 0 (3.6 × 10−5), 1 (2.3 × 10−5), 2 (7.69 × 10−4), 3 (0.36618), 4 (0.012173), 5 (2.6 × 10−5), 6 (4.0 × 10−6), 7 ( < 1 × 10−6), 8 ( < 1 × 10−6), 9 ( < 1 × 10−6), 10 ( < 1 × 10−6), 11 ( < 1 × 10−6). b, Uniform manifold approximation and projection (UMAP) plot indicating sample classification as lean and obese. c, Uniform manifold approximation and projection (UMAP) plot indicating sample classification as superior cervical ganglia (SCG) and stellate. d, Bar graph showing the percentage of different cell populations. ECs = Endothelial cells, Sc_NM = Schwann cell_non myelinating, Sc_M = Schwann cell_myelinating, DCs = dendritic cells, Tregs = regulatory T cells. Data were mean ± s.e.m and were analyzed using two-way ANOVA with Turkey’s post-hoc test. **p < 0.01, ***p < 0.001. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig8_ESM.jpg?md5=05f7655db54a754a43cdad0a243820fe",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Extended Data Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Identification of Lepr+ vascular endothelial cell population in sympathetic ganglia.a, Violin plot to show Lyve1 and Prox1 expression in sympathetic endothelial cell population. For visualization, denoised expression data was used. b, Correlogram to show the co-expression of Lepr and Cav1 in different cell populations. c, Box plot showing the percentage of cells co-expressing Lepr and Cav1 in the endothelial cluster from scRNA-seq data of 20 lean mice (10 per experiment). Values were estimated by bootstrap resampling of pooled cells. Boxes indicate median and interquartile range of bootstrap distributions. d, Correlogram to show the co-expression of Lepr and Vegfr2 in different cell populations. e, Correlogram to show the co-expression of Lepr and Cdh5 in different cell populations. f, Box plot showing the percentage of Lepr+Vegfr2+ in the endothelial cell population from scRNA-seq data of 20 lean mice (10 per experiment). Values were estimated by bootstrap resampling of pooled cells. Boxes indicate median and interquartile range of bootstrap distributions. g, Box plot shows the percentage of cells co-expressing Lepr and Cdh5 in the endothelial cluster from scRNA-seq data of 20 lean mice (10 per experiment). Values were estimated by bootstrap resampling of pooled cells. Boxes indicate median and interquartile range of bootstrap distributions. The position of the dotted lines is described in the Methods. ECs = endothelial cells, Sc_NM = Schwann cell_non myelinating, Sc_M = Schwann cell_myelinating, DCs = dendritic cells, Tregs = regulatory T cells. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig9_ESM.jpg?md5=3a8fcead307354d9066a1a2be31e5c4a",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig10",
+            "label": "Extended Data Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Lepr+ sympathetic endothelial cells constitute a thin layer surrounding SCG and sympathetic nerve bundles of scWAT and BAT isolated from 12-week-old LeprCre; LSL-YFP mice.a-c, Co-expression of LEPR (YFP) & CAV1 in the perineurium surrounding the TH+ sympathetic neurons. d, e Co-expression of LEPR (YFP) & VEGFR2 in the perineurium surrounding the TH+ sympathetic neurons. f, g Co-expression of LEPR (YFP) & CDH5 in the perineurium surrounding the TH+ sympathetic neurons. Samples were imaged at 40x MPLX_4Y Airyscan mode (a-g, left panel). Scale bar = SCG (50 µm), nerve bundles (10 µm). The white box indicates the field of view of the high-resolution images. The Super-resolution images were taken at 40x Airyscan SR mode (a-g, right three panels). Scale bar = SCG (10 µm), nerve bundles (2 µm). The experiments were repeated three times with similar results.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig10_ESM.jpg?md5=a5e8e2444e24b4b55abde3e492e32118",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Extended Data Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Immunofluorescence staining of LEPR (YFP), TH, and GLUT1 protein in T11 to L1-L2, SCG isolated from 12-week-old LeprCre; LSL-YFP reporter mice.a-d, The LEPR+ GLUT1+ perineurial barrier surrounding TH+ sympathetic neurons in T11 to L2 sympathetic ganglia that innervate WAT. Scale bar = 50 µm. e, LEPR (YFP) and GLUT1 expression in the perineurium of superior cervical ganglia (SCG). The white box indicates the field of view of the higher-resolution images. Scale bar = top panel (50 µm), lower panels (10 µm). The experiments were repeated three times with similar results.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig11_ESM.jpg?md5=f4b940ecc1a62e555ef4f34484669dfb",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Extended Data Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Lepr+ SPCs express β2 adrenergic (Adrb2) receptor in sympathetic ganglia innervating white and brown adipose tissue.a, Dot plot showing the expression of adrenergic receptors (Adrb1, Adrb2, Adra2a, Adra2b, Adra2c, Adra1a, and Adra1b in our scRNA sympathetic ganglia dataset. The size of the dot corresponds to the percentage of cells expressing the gene in each cluster, and the color represents the average gene expression level. b, Box plot shows the percentage of endothelial cells co-expressing Lepr, Glut1, and Adrb2from scRNA-seq data of 20 lean mice (10 per experiment). Values were estimated by bootstrap resampling of pooled cells. Boxes indicate median and interquartile range of bootstrap distributions. c, High magnification images showing the expression of CAV1 protein and Lepr, Adrb2 mRNA in superior cervical ganglia (SCG) and sympathetic nerve (SN) bundles dissected from WT adult mice. d-g, The dual labelling of GLUT1 protein with IHC and Lepr, Adrb2 mRNA with ISH in the T11 (d), T12 (e), T13 (f) and L1/L2 (g) of wild type mice. The yellow boxes in the left panel (40x) indicate the field of view of the higher resolution (120x) images in the right panel. Scale bar = left panel (50 µm), right panel (5 µm). ECs = endothelial cells, Sc_NM = Schwann cell_non myelinated, Sc_M = Schwann cell_myelinated, DCs = dendritic cells, Tregs = regulatory T cells. (c-g) The experiments were repeated twice with similar results. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig12_ESM.jpg?md5=52bb5761bd22f261a9aeec15c8f69429",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig13",
+            "label": "Extended Data Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Detailed analysis of Tabula Muris Consortium showing no notable co-expression of Lepr and Adrb2 across different cell types in thymus, skin, pancreas, fat, diaphragm, colon, brain, aorta, tongue, and muscle, whereas only endothelial cells in our sympathetic ganglia dataset exhibit substantial co-expression.a, Dot plot showing the percentage of Lepr+ Adrb2+ cells in our sympathetic ganglia dataset. b-l, Dot plot showing the percentage of Lepr+ Adrb2+ cells in different mouse organs documented in Tabula Muris Consortium. M = Microfluidic droplet method. F = FACS-based method. Cells with normalized expression values > 0.75 for both genes were considered positive for co-expression. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig13_ESM.jpg?md5=51d62bf150581267ba97a768aa70cd8e",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig14",
+            "label": "Extended Data Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Detailed analysis of Tabula Muris Consortium showing no notable co-expression of Lepr and Adrb2 across different cell types in marrow, heart, liver, kidney, trachea, and bladder.a-i, Dot plot showing the percentage of Lepr+ Adrb2+ cells in different mouse organs documented in Tabula Muris Consortium. j, Dot plot of the percentage of Lepr+Adrb2+ cells across different cell types in mouse bladder (Yu et al., JASN 2019; PMID: 31462402). M = Microfluidic droplet method. F = FACS-based method. Cells with normalized expression values > 0.75 for both genes were considered positive for co-expression. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig14_ESM.jpg?md5=07db0c3d938556d59afdcda71e50bf04",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig15",
+            "label": "Extended Data Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Lepr+ SPCs express β2 adrenergic (Adrb2) receptor, and other cells in other organs show little or no Lepr and Adrb2 co-expression.a-m, Correlogram showing the expression of Lepr and Adrb2 across different scRNA datasets and tissues. The position of the dotted lines is described in the Methods. n, Bar plot representing the percentage of double-positive Lepr+Adrb2+ endothelial cells across tissues and datasets. ECs = endothelial cells, MCA = Mouse Cell Atlas, versions v1 and v2, TMS = Tabula Muris Senis, TM = Tabula Muris, WAT = white adipose tissue, BAT = brown adipose tissue, DRG = dorsal root ganglia. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig15_ESM.jpg?md5=d76ab887fbfb1913ecfb03c1f2389464",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig16",
+            "label": "Extended Data Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Peripheral organs show low or no co-expression of Lepr and Adrb2.High magnification images showing the expression of Lepr (red) and Adrb2 (green) mRNA in (a) brown adipose tissue (BAT), (b) subcutaneous white adipose tissue (scWAT), (c) visceral adipose tissue (VAT), (d) heart, (e) pancreas, (f) skeletal muscle, (g) liver and (h) small gut of adult wild type mice. Background autofluorescence (Auto_F) was brightened to visualize the tissue architecture (cyan). The boxed areas in the left panels (60x) are shown at higher magnification (120x) on the right. (i-k) High magnification image showing the expression of Lepr mRNA (red) and Adrb2 mRNA (green) in PECAM1+ (white) endothelial cells in trachea (i), bladder (j), and lung (k). Cell nuclei were labelled with DAPI (blue). The boxed areas in the left panels (4x) are shown at higher magnification (40x) at right. Scale bar = left panel (100 µm), right panel (20 µm). The experiments were repeated twice with similar results.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig16_ESM.jpg?md5=ada672fbe7485e8eabed2f6d44295502",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig17",
+            "label": "Extended Data Fig. 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "extended",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Leptin receptor and different adrenergic receptors co-expression analysis in arcuate hypothalamic scRNA dataset extracted from HypoMap.a, UMAP plot to show the major cell populations in the arcuate hypothalamus. b, UMAP plot to show the expression of Lepr and Adrb2 in different cell clusters of the arcuate hypothalamus. c, Correlogram shows the co-expression of Lepr and Adrb2 in the neuronal population of the arcuate hypothalamus. d-e, UMAP plot to show the expression of other adrenergic receptors (Adra1a, Adra1b, Adra2a, Adra2c, Adrb1, and Adrb3) in different cell clusters of the arcuate hypothalamus. f-k, Correlogram to show the co-expression of Lepr and other adrenergic receptors in the neuronal population of the arcuate hypothalamus. The position of the dotted lines is described in the Methods. Source data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_Fig17_ESM.jpg?md5=f3dc95e24ef089827ae0c13dfc12d053",
+            "articleURL": "https://doi.org/10.1038/s42255-026-01555-3",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al.. The perineurium integrates leptin with its sympathetic outflow to protect against obesity.. DOI: 10.1038/s42255-026-01555-3. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM1_ESM.pdf?md5=bf6e70f0191c4b9fea557837109a1964",
+            "license": "CC BY",
+            "sha256": "6912970a958713f9eda44a5dcabe2eecf8ebfda6f1e539e6daa7e11787f04ff2",
+            "status": "downloaded_private",
+            "bytes": 3290674,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 15,
+              "identityEvidence": "原文 DOI 出现在前3页"
+            }
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM2_ESM.pdf?md5=30ad502f21705eda62e25fe782b85969",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "ValueError"
+          },
+          {
+            "id": "MOESM3",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM3_ESM.xlsx?md5=b70ded7b3d753d815146633b02676098",
+            "license": "CC BY",
+            "sha256": "bdeaa0e5968b58c41c74aa03418ef21428cffd4d13ed6d8208aa9d9c8660437f",
+            "status": "downloaded_private",
+            "bytes": 12340,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM4",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM4_ESM.xlsx?md5=33f217f208357eb62e09a591d125722d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM5",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM5_ESM.xlsx?md5=e8db40c6b3e65bc8da009fc347a3cb38",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM6",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM6_ESM.zip?md5=f63204776bffe900b714760d4142f963",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM7",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM7_ESM.xlsx?md5=76cfc3eb9e0ce2601e1cbf0d3bbc158d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM8",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM8_ESM.xlsx?md5=88b49facab3e2223583477e32be88897",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM9",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM9_ESM.xlsx?md5=27aee9820792cce787ae53a302aa162c",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM10",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM10_ESM.xlsx?md5=866de74e8cdf07f6d89eeededdb9cf69",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM11",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM11_ESM.xlsx?md5=8657368fbfacd58c904eac2bb722b282",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM12",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM12_ESM.xlsx?md5=51c45b5ebe329a4e77f54a1769a4bd50",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM13",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM13_ESM.xlsx?md5=543dc157ad553e723703bd19e1e07504",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM14",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM14_ESM.xlsx?md5=cac158192066054751babfb73c735874",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM15",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM15_ESM.xlsx?md5=7bb189d94bd114a3de180d392d2d12bd",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM16",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM16_ESM.xlsx?md5=7ac0d0a509d7d710e4d2c65d04b6eca8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM17",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM17_ESM.xlsx?md5=5c8abc791338559b86f14ad7363a3751",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM18",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM18_ESM.xlsx?md5=0d7727377884af11fe613c5dd962ebfd",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM19",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13400315.1/42255_2026_1555_MOESM19_ESM.xlsx?md5=07785f369ebd231904072dfd5a058f72",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-24T07:55:38.685240+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Gitalee Sarker; Emma Haberman; Anandhakumar Chandran; Thomas Monfeuga; Cyrielle Maroteau; Sofia Lundh; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "27.5",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-24T07:55:42Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-24T07:55:42Z",
+        "url": "https://openalex.org/W7168153812",
+        "cited_by_count": 4,
+        "fwci": 4.5694,
+        "citation_normalized_percentile": 0.92248262,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-24T07:55:42Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-24T07:55:42Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-25T07:55:42Z"
+        }
+      },
+      "selectionScore": {
+        "total": 54.6124131,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 4.6124131,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-24T07:55:54Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-78a5051c2240100d",
+      "paper": "Whole-genome sequencing and polygenic risk scores in early-onset diabetes: A Latvian cohort study.",
+      "doi": "10.1371/journal.pone.0349331",
+      "journal": "PloS one",
+      "date": "2026-12-21",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1371/journal.pone.0349331",
+      "pmcid": "PMC13893110",
+      "pmid": "43222333",
+      "publicationTypes": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1932-6203",
+      "eissn": "1932-6203",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-24",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "4e12fce133d57caeee65f8269a7695e6fc2556f225fe78e9c0f03002f49dcede"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/PMC13893110.1.xml?md5=2ac9e66c8373bee99f4142f4514d3faf",
+        "figures": [
+          {
+            "id": "pone.0349331.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Distribution of PGS002025 T1D-PRS values across study groups.(A) Box-and-jitter plots for controls (CONTR, purple), MODY(+) (blue), MODY(-) (green), and T1D (pink) group PRS values. The white diamonds indicate the group means, and the error bars represent the 95% confidence interval. The Kruskal-Wallis test followed by Dunn’s test were used to assess differences in PRS distributions among the four groups. Significant Holm-adjusted p-values (<0.05) are shown in each image. (B) Density curves of PRSs stratified by the controls (CONTR, purple), MODY(+) (blue), MODY(-) (green), and T1D (pink) groups. The dashed line represents the group's mean PRS value.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.g001.webp?md5=b1c7f623f037851eab11d125b033db84",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0349331",
+            "asset": "assets/pmc13893110-b1bb3ec62fd70747.webp",
+            "sha256": "b1bb3ec62fd70747bbde26d7408daf280b7afa854303ba85df789969d324946e",
+            "width": 1600,
+            "height": 852,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ivanna Atava; Monta Brīvība; Līga Eliņa; Ilze Elbere; Raitis Pečulis; Marija Simona Dombrovska; et al.. Whole-genome sequencing and polygenic risk scores in early-onset diabetes: A Latvian cohort study.. DOI: 10.1371/journal.pone.0349331. Copyright holder: Atava et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "b1bb3ec62fd70747bbde26d7408daf280b7afa854303ba85df789969d324946e",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pone.0349331.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Distribution of genetically confirmed and unconfirmed MODY patients across T1D-PRS quartiles.(A) Proportion of MODY(+) (blue) and MODY(-) (green) patients across increasing T1D-PRS quartiles. (B) Distribution of MODY(-) patients (n = 37) across T1D-PRS quartiles. Quartile thresholds were defined using the control group distribution and were used for descriptive stratification rather than diagnostic classification.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.g002.webp?md5=89cf16445fda43f15c65552ba2e0e288",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0349331",
+            "asset": "assets/pmc13893110-8bb564fb906f7e05.webp",
+            "sha256": "8bb564fb906f7e051a1beb76ae2a1146b2300b882a2ac694ebd25bc4ae8577e4",
+            "width": 1600,
+            "height": 837,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ivanna Atava; Monta Brīvība; Līga Eliņa; Ilze Elbere; Raitis Pečulis; Marija Simona Dombrovska; et al.. Whole-genome sequencing and polygenic risk scores in early-onset diabetes: A Latvian cohort study.. DOI: 10.1371/journal.pone.0349331. Copyright holder: Atava et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "8bb564fb906f7e051a1beb76ae2a1146b2300b882a2ac694ebd25bc4ae8577e4",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pone.0349331.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Distribution of T2D-PRS values across study groups.(A) Box-and-jitter plots for control (CONTR, purple), MODY(+) (blue), MODY(-) (green), and T2D (yellow) group PRS values. The white diamonds indicate the group means, and the error bars represent the 95% confidence interval. The Kruskal-Wallis test followed by Dunn’s test were used to assess differences in PRS distributions among the four groups. Significant Holm-adjusted p-values (<0.05) are shown in each image. (B) Density curves of PRSs stratified by the controls (CONTR, purple), MODY(+) (blue), MODY(-) (green), and T2D (yellow) groups. The dashed line represents the group's mean PRS value.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.g003.webp?md5=ce1f098203780a742b572a0983e24cbd",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0349331",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ivanna Atava; Monta Brīvība; Līga Eliņa; Ilze Elbere; Raitis Pečulis; Marija Simona Dombrovska; et al.. Whole-genome sequencing and polygenic risk scores in early-onset diabetes: A Latvian cohort study.. DOI: 10.1371/journal.pone.0349331. Copyright holder: Atava et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pone.0349331.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Panel (A) shows the T1D-PRS distributions as a violin plot with overlaid boxplots and jittered points among insulin users versus nonusers.Panel (B) depicts Firth’s bias-reduced logistic regression (insulin use ~ T1D-PRS + sex). The line represents the predicted probability for a reference patient, whereas the shaded band represents the 95% Wald CI. The blue circles represent MODY(+) patients, and the green triangles represent MODY(-) patients, with 0% and 100% being insulin nonusers versus users, respectively.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.g004.webp?md5=67989ceb028e196ae3506f3807e1bd1b",
+            "articleURL": "https://doi.org/10.1371/journal.pone.0349331",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Ivanna Atava; Monta Brīvība; Līga Eliņa; Ilze Elbere; Raitis Pečulis; Marija Simona Dombrovska; et al.. Whole-genome sequencing and polygenic risk scores in early-onset diabetes: A Latvian cohort study.. DOI: 10.1371/journal.pone.0349331. Copyright holder: Atava et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pone.0349331.s001",
+            "label": "S1 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.s001.xlsx?md5=0c26135c6a2c145b32d4ef2f64d3af6d",
+            "license": "CC BY",
+            "sha256": "d46348aedab1bad31b755e425e2a85e6adef9f92ac24455e35203b7db173a5f2",
+            "status": "downloaded_private",
+            "bytes": 15472,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0349331.s002",
+            "label": "S2 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.s002.xlsx?md5=420f305e226d1948d918f9e7e46458e5",
+            "license": "CC BY",
+            "sha256": "4b02d464409f1538e24ae91673a64e788ea07853a5d178a6c3c3ae2baf62ad4a",
+            "status": "downloaded_private",
+            "bytes": 17805,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0349331.s003",
+            "label": "S1 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.s003.pdf?md5=6e296559d4920b00574a8f5d67372c56",
+            "license": "CC BY",
+            "sha256": "f9f8034a76d49e3296e8f0e1c193ce42b05ad09475495ac9d49e75ee207a339b",
+            "status": "downloaded_private_identity_unconfirmed",
+            "bytes": 52225,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "identity_unconfirmed",
+              "page_count": 1,
+              "identityEvidence": "PDF 可解析；前3页未找到论文/补充材料身份标志，需人工核查"
+            }
+          },
+          {
+            "id": "pone.0349331.s004",
+            "label": "S2 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.s004.pdf?md5=2c1fb78a852ed5061b03ff4625d8fdcd",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0349331.s005",
+            "label": "S3 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.s005.pdf?md5=bf4204b2572feb88a5b846e55042819c",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0349331.s006",
+            "label": "S4 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.s006.pdf?md5=dbba332594db036276576f00eb7b2584",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0349331.s007",
+            "label": "S5 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.s007.pdf?md5=4b5ce13c17e091662fb1a4652fa779e8",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0349331.s008",
+            "label": "S1 Text",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.s008.docx?md5=3fff6b9482c574cf23bb3bc1983e1bb0",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pone.0349331.s009",
+            "label": "S1 Data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13893110.1/pone.0349331.s009.gz?md5=07b78df5ff7db106ec999c2c5c4656e9",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-24T07:55:48.037413+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Ivanna Atava; Monta Brīvība; Līga Eliņa; Ilze Elbere; Raitis Pečulis; Marija Simona Dombrovska; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "2.8",
+        "jcr": "Q2",
+        "cas": "综合性期刊3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-24T07:55:49Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-24T07:55:50Z",
+        "url": "https://openalex.org/W7253859753",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-24T07:55:50Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-24T07:55:50Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-25T07:55:50Z"
+        }
+      },
+      "selectionScore": {
+        "total": 18,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 8,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-24T07:55:55Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-45d6ef9b89832f36",
+      "paper": "Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis.",
+      "doi": "10.1002/advs.79244",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-20",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/advs.79244",
+      "pmcid": "PMC13889629",
+      "pmid": "43218191",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2198-3844",
+      "eissn": "2198-3844",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-24",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "e2f89b5cd0b3e09b5fe0330c8c871371c40379d455a6ebdaa1cb134203ac0130"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889629.1/PMC13889629.1.xml?md5=c9e814ad415b23b307d5066b0e41352f",
+        "figures": [
+          {
+            "id": "advs79244-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of the ProteoCoro‐Sal pipeline. Schematic illustration of the ProteoCoro‐Sal (a protein corona technology‐based deep proteomics for saliva) workflow. The pipeline integrates particle protein corona enrichment of salivary proteins, high‐resolution mass spectrometry, deep spectral library construction, bioinformatic analysis, and functional validation for noninvasive NPC diagnosis biomarkers (Figure created with BioRender.com).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889629.1/ADVS-9999-e79244-g005.webp?md5=1124cee9ffcd8b59bdf8f1a9716c56ef",
+            "articleURL": "https://doi.org/10.1002/advs.79244",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rongzi Gao; Mengyun Qiang; Chao Jiang; Wenwei Li; Jiahui Gu; Qiuyun Xie; et al.. Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis.. DOI: 10.1002/advs.79244. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79244-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Construction of a deep salivary proteomic spectral library. (a) Workflow for spectral library construction using 15 types of particles and two NPC cell lines (Figure created with BioRender.com). (b) Protein corona formed on 10 µm SiO2 particles compared with untreated saliva. (c) Overlaps between our spectral library and the Human Saliva Proteome (HSP) database. (d) Comparison with the NPC tissue proteomic dataset from Fu. et al. (e–g) Comparison of identified protein groups and peptides between DirectDIA library‐free search and library‐based search across all particle types.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889629.1/ADVS-9999-e79244-g002.webp?md5=cab66c9a02231c2d8a83baab52cac4b9",
+            "articleURL": "https://doi.org/10.1002/advs.79244",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rongzi Gao; Mengyun Qiang; Chao Jiang; Wenwei Li; Jiahui Gu; Qiuyun Xie; et al.. Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis.. DOI: 10.1002/advs.79244. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79244-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Contribution of particle protein corona to salivary proteomic coverage (a) The number of identified proteins, peptides, and FDA‐approved disease biomarker candidates for each type of particle. (b) UpSet plot showing intersections of identified proteins across different particle groups; inset petal plot shows the number of unique proteins per particle. (c) Abundance distribution and summed intensities of the top 20 proteins in each particle group. (d) Violin plots illustrating protein enrichment‐depletion profiles of different particles, Pexp/(Pexp + Praw), Pexp and Praw are the quantity for each protein in protein corona and untreated saliva. (e) Particle similarity dendrogram based on identified protein profiles. (f) Contribution of 10 µm SiO2 particles to total protein and FDA biomarker identification.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889629.1/ADVS-9999-e79244-g004.webp?md5=c2fb8dee958cf5830707e02a161219f7",
+            "articleURL": "https://doi.org/10.1002/advs.79244",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rongzi Gao; Mengyun Qiang; Chao Jiang; Wenwei Li; Jiahui Gu; Qiuyun Xie; et al.. Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis.. DOI: 10.1002/advs.79244. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79244-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Proteomic profiling of saliva from NPC patients and healthy controls. (a) Total peptide mass yielded bySiO2‐derived salivary coronas from NPC patients versus healthy controls (****p < 0.0001, Mann‐Whitney test). (b) The distribution of identified protein numbers for individual samples in the NPC and healthy groups. (c) The overlap of identified proteins between the NPC and healthy groups, with numbers indicating unique and shared protein identifications. (d) Correlation coefficients among all sample groups, including intra‐group correlations (Cancer‐Cancer and Healthy‐Healthy) and inter‐group correlations (Cancer‐Healthy). (e) NPC‐associated protein abundance alterations. The x‐axis represents log2fold change, and the y‐axis represents ‐log10(Adj. p‐value). Up‐regulated proteins are shown in red, down‐regulated proteins in blue, and non‐significant proteins in gray. The dotted lines represent |log2FC| = 1 and ‐log10(Adj. p‐value) = 0.05). (f) Heatmap of normalized median intensities of DEPs between NPC patients and healthy controls. Red indicates high expression and blue indicates low expression. Samples are clustered hierarchically, showing clear separation between the two groups. (g) Gene Ontology (GO) enrichment analysis of DEPs across Biological Process (BP), Cellular Component (CC), and Molecular Function (MF) ontologies. (h) KEGG pathway enrichment analysis of DEPs.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889629.1/ADVS-9999-e79244-g001.webp?md5=ab9c72d2904d188a3492486fc8a00dd5",
+            "articleURL": "https://doi.org/10.1002/advs.79244",
+            "asset": "assets/pmc13889629-d8d377f112921fec.webp",
+            "sha256": "d8d377f112921fec20af1b1c89bfd32938f2c62ec917d6aba2c0d3f57c45d299",
+            "width": 820,
+            "height": 908,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rongzi Gao; Mengyun Qiang; Chao Jiang; Wenwei Li; Jiahui Gu; Qiuyun Xie; et al.. Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis.. DOI: 10.1002/advs.79244. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "d8d377f112921fec20af1b1c89bfd32938f2c62ec917d6aba2c0d3f57c45d299",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79244-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Machine Learning‐based Construction of NPC Diagnostic Model. (a) Top 20 proteins prioritized by discriminatory contribution using random forest algorithm in the training set. (b) Heatmap showing expression levels of the top 20 proteins in NPC patients versus healthy controls. (c) UMAP dimensionality reduction using all 7,047 proteins. (d) UMAP using the top 20 proteins showing clear separation of NPC patients from healthy controls. (e) MS‐based quantification of representative signature proteins (APEX1, NME1, APRT, RALB and STRAP) in cancer versus healthy groups. (f) ROC curves of the diagnostic model in the internal test set (n = 12 NPC vs. 12 healthy controls) and in the independent external validation cohort (n = 16 NPC vs. 16 healthy controls), with the corresponding AUCs. (g) ELISA validation of two representative proteins from the diagnostic panel in clinical saliva samples.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889629.1/ADVS-9999-e79244-g006.webp?md5=e6dceca28bd1c0d98976d7e36f1e0b61",
+            "articleURL": "https://doi.org/10.1002/advs.79244",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rongzi Gao; Mengyun Qiang; Chao Jiang; Wenwei Li; Jiahui Gu; Qiuyun Xie; et al.. Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis.. DOI: 10.1002/advs.79244. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79244-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Functional Validation of NME1 as a Representative Panel‐derived Candidate. (a) Western blot analysis of NME1 protein expression in 6–10B and HONE‐1 cells transfected with siRNA targeting NME1, with GAPDH serving as the loading control. (b‐c) Time‐course curves of cell viability in 6–10B (b) and HONE‐1 (c) cells following transfection. (d‐f) Migration assays of 6–10B (d) and HONE‐1 (f) cells after transfection, with yellow lines representing the knockdown group (NME1‐KD) and blue lines representing the control group (Control). (e) Representative images of wound‐healing assay in 6–10B cells captured by Incucyte live‐cell imaging system. I: Control at 0 h; II: Control at 72 h; III: NME1 KD at 0 h; IV: NME1 KD at 72 h. (g) Representative images of wound‐healing assay in HONE‐1 cells captured by Incucyte live‐cell imaging system. I: Control at 0 h; II: Control at 12 h; III: NME1 KD at 0 h; IV: NME1 KD at 12 h. (h) Protein‐protein interaction (PPI) network and pathway clustering of the top 150 differentially expressed proteins (DEPs) in 6–10B cells following NME1 KD. (i) PPI network and pathway clustering of the top 150 DEPs in HONE‐1 cells following NME1 KD. (j) Ridge plot of enriched pathways based on all DEPs (|log2FC| > 1) in 6–10B cells. (k) Ridge plot of enriched pathways based on all DEPs (|log2FC| > 1) in HONE‐1 cells. Color gradient from red to blue indicates decreasing significance (‐log10P). The peak position reflects the overall activation (> 0) or suppression (< 0) of the pathway.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889629.1/ADVS-9999-e79244-g003.webp?md5=09d9a015e5303b8f208f58190b270018",
+            "articleURL": "https://doi.org/10.1002/advs.79244",
+            "asset": "assets/pmc13889629-1bab21ed96536cad.webp",
+            "sha256": "1bab21ed96536cad0d664932c73cd96c87552f2196b18b239367b6c424a75819",
+            "width": 767,
+            "height": 1020,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Rongzi Gao; Mengyun Qiang; Chao Jiang; Wenwei Li; Jiahui Gu; Qiuyun Xie; et al.. Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis.. DOI: 10.1002/advs.79244. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "1bab21ed96536cad0d664932c73cd96c87552f2196b18b239367b6c424a75819",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          }
+        ],
+        "supplements": [
+          {
+            "id": "advs79244-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79244-supitem-0001",
+            "label": "Supporting File: advs79244‐sup‐0001‐SuppMat.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13889629.1/ADVS-9999-e79244-s001.docx?md5=168b8f6d8b5bce7d5f8fb8e64030b9be",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-24T07:55:51.544441+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Rongzi Gao; Mengyun Qiang; Chao Jiang; Wenwei Li; Jiahui Gu; Qiuyun Xie; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "14.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-24T07:55:53Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-24T07:55:53Z",
+        "url": "https://openalex.org/W7253420647",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-24T07:55:53Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-24T07:55:53Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-25T07:55:53Z"
+        }
+      },
+      "selectionScore": {
+        "total": 35,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-24T07:55:56Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -358178,6 +359618,24 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-8769cbabbdd3cfd1": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-78a5051c2240100d": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-45d6ef9b89832f36": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -359796,7 +361254,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-23T07:56:36Z",
+  "generatedAt": "2026-12-24T07:55:57Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -360030,18 +361488,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-24T07:54:05Z",
-    "updatedAt": "2026-12-24T07:54:15Z",
+    "updatedAt": "2026-12-24T07:56:07Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 43,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
