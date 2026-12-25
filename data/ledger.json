@@ -612,11 +612,44 @@
     },
     "2026-12-25": {
       "newDOIs": [
-        "10.1038/s41477-026-02367-9"
+        "10.1002/cns.71343",
+        "10.1016/j.isci.2026.117307",
+        "10.1038/s41477-026-02367-9",
+        "10.1186/s12864-026-13708-5"
       ]
     }
   },
   "candidates": {
+    "10.1186/s12864-026-13708-5": {
+      "checkedAt": "2026-12-25T08:24:41Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "作者代码声明和可读脚本已定位"
+    },
+    "10.1126/sciadv.aei8903": {
+      "checkedAt": "2026-12-25T08:24:33Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1186/s13619-026-00307-8": {
+      "checkedAt": "2026-12-25T08:24:32Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1002/cns.71343": {
+      "checkedAt": "2026-12-25T08:24:28Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1016/j.isci.2026.117307": {
+      "checkedAt": "2026-12-25T08:24:21Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "作者代码声明和可读脚本已定位"
+    },
     "10.1126/sciadv.aek0631": {
       "checkedAt": "2026-12-25T08:22:01Z",
       "status": "pending",
@@ -839,18 +872,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.1126/sciadv.aei8903": {
-      "checkedAt": "2026-12-22T08:03:35Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1186/s13619-026-00307-8": {
-      "checkedAt": "2026-12-22T08:03:33Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
     },
     "10.3389/fnmol.2026.1872405": {
       "checkedAt": "2026-12-22T08:03:26Z",
@@ -1555,61 +1576,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.1016/j.isci.2026.117307": {
-      "checkedAt": "2026-12-20T07:09:33Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1016/j.isci.2026.117307",
-        "metadataHash": "73d82ed2d97e8440b7209c16e2274ec46dd6bb11302c9337eec45480e318065f",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13524729.1/PMC13524729.1.xml?md5=97456615d50d3b9ea5e0553cc5aeb988",
-          "license": "CC BY",
-          "figures": [
-            {
-              "asset": "assets/pmc13524729-c55312bbc6a3af72.webp",
-              "assetSHA256": "c55312bbc6a3af72857668a3dea40437e4cfe2b9ea4bf265e828e364688a790e",
-              "license": "CC BY",
-              "id": "fig1",
-              "sha256": "c55312bbc6a3af72857668a3dea40437e4cfe2b9ea4bf265e828e364688a790e",
-              "height": 1926,
-              "label": "Figure 1",
-              "width": 1600,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13524729.1/gr1.webp?md5=1b16fa85836dd2adbb016edea5f382b0",
-              "captionHash": "e0de3821bcc25aebafe35d21baeaba72565e0d7884de22c447dbd22c862f2f83"
-            },
-            {
-              "asset": "assets/pmc13524729-3d0e2c0684d21e2e.webp",
-              "assetSHA256": "3d0e2c0684d21e2ee2c2fbdd120c92b1d8bb5a85684cdf2f4f29d3f56228b4ef",
-              "license": "CC BY",
-              "id": "fig4",
-              "sha256": "3d0e2c0684d21e2ee2c2fbdd120c92b1d8bb5a85684cdf2f4f29d3f56228b4ef",
-              "height": 1715,
-              "label": "Figure 4",
-              "width": 1600,
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13524729.1/gr4.webp?md5=a075227a317ccd71bfe243fe7846238d",
-              "captionHash": "23e1219d181b571ede3f1b6551124e038109d06cd50fe5e6cda7be23a66c0c42"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-7b960e3172be7de6",
-          "doi": "10.1016/j.isci.2026.117307",
-          "paper": "Bacterial stress rewires diatom chronobiology and ecosystem function.",
-          "journal": "iScience",
-          "date": "2026-08-24",
-          "year": "2026",
-          "pmcid": "PMC13524729",
-          "pmid": "42668638",
-          "paperURL": "https://doi.org/10.1016/j.isci.2026.117307"
-        },
-        "updatedAt": "2026-10-16T06:33:08Z"
-      }
     },
     "10.1186/s13059-026-04245-1": {
       "checkedAt": "2026-12-20T07:09:28Z",
@@ -9594,21 +9560,16 @@
     "maxBatches": 36,
     "maxSeconds": 2700,
     "date": "2026-12-25",
-    "aiAttempts": 0,
+    "aiAttempts": 2,
     "startedAt": "2026-12-25T08:08:23Z",
-    "updatedAt": "2026-12-25T08:22:36Z",
+    "updatedAt": "2026-12-25T08:25:13Z",
     "uncertainAiAttempts": 0,
     "endReason": "",
-    "dailyNewCount": 1,
+    "dailyNewCount": 4,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "requests": 53,
-    "elapsedSeconds": 853,
-    "batchCount": 3,
-    "inFlight": {
-      "startedAt": "2026-12-25T08:22:36Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "requests": 104,
+    "elapsedSeconds": 1010,
+    "batchCount": 3
   }
 }
