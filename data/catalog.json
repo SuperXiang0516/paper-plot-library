@@ -276812,6 +276812,345 @@
         "max_ai_attempts": 3,
         "retry_success_count": 0
       }
+    },
+    {
+      "id": "doi-f57cb3ed14f56cda",
+      "doi": "10.1186/s13059-026-04245-1",
+      "paper": "Determinants of mutation susceptibility along the genome are largely invariant across human tissues.",
+      "journal": "Genome biology",
+      "date": "2026-08-22",
+      "year": "2026",
+      "pmcid": "PMC13501610",
+      "pmid": "42638110",
+      "paperURL": "https://doi.org/10.1186/s13059-026-04245-1",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1474-7596",
+      "eissn": "1474-760X",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "dd4cf311f4d3330a35add0a0c698878eb735539c95a641971e643d5f184d8449"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/PMC13501610.1.xml?md5=4349883405183e1952f278225bfd81dc",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Creating a model predicting somatic mutation susceptibility along the exome. A Schematic representation of the modeling approach: Genomic features were used to differentiate mutated (TP) from non-mutated (TN) positions using random forest (RF) based on tissue-specific predictors where applicable. The RF model was then used to predict single-basepair mutation susceptibility along the exome. This process was repeated for each of the ten tissues. Tissue-specificity of mutations, predictors and models are represented by tissue colors. Non-tissue specific predictors are depicted as grey. B Model performance (area under the ROC curve, AUC) for random forest (RF), generalized linear model (GLM) and stability selection (SL). C RF model performance with relation to training data size. Error bars represent the standard deviation of the AUC estimates across CWCV folds while the dots represent the estimate based on concatenated predictions",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/13059_2026_4245_Fig1_HTML.webp?md5=a904224b8338c81194fb713ca9229f4b",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04245-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Corinna Lewis Schmalohr; Yashna Paul; Nina Bundschuh; Andreas Beyer. Determinants of mutation susceptibility along the genome are largely invariant across human tissues.. DOI: 10.1186/s13059-026-04245-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Random Forest feature importance across tissues. A Heatmap of Gini importances values, scaled across tissues. Each row represents one genomic feature that acted as a predictor in our models. Grey fields represent predictors whose measurements were not available for a tissue. B Pearson correlation of predictor importance (scaled Gini importance; Panel A) across the 10 tissues shows that the same genomic features tend to be predictive of mutation rate across tissues",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/13059_2026_4245_Fig2_HTML.webp?md5=358b14264ca3274e5637da83b13e834f",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04245-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Corinna Lewis Schmalohr; Yashna Paul; Nina Bundschuh; Andreas Beyer. Determinants of mutation susceptibility along the genome are largely invariant across human tissues.. DOI: 10.1186/s13059-026-04245-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Cross-tissue application of the Random Forest models. A Model performance (AUC based on CWCV, fill color) of RF models trained per tissue (x-axis) to the data of all other tissues (y-axis). The schematic above the heatmap visualizes the approach for one example field, where the lung model was applied to kidney data. For each tissue, we row-wise ranked the AUC values of models trained on predictors from the 10 tissues, assigning ranks from 1 to 10, with lower ranks indicating better performance (numbers in the heatmap fields). B Each tissue-specific model (x-axis) was applied to predict mutations in the tissue indicated on the y-axis, but using predictors originating from the same tissue that the model was trained on (x-axis). For example, (see schematic) the lung model was applied to differentiate kidney TPs and TNs, but using lung predictors. The model performance using the ‘wrong’ features is not substantially worse compared to using the correct features (compare Panel A). The horizontal color bands indicate that the model performance is mostly dependent on the tissue in which the mutations occur. C Analogous to (B), models from each tissue were applied to positions from the same tissue (x-axis), but using predictors from another tissue (y-axis). Contrary to A and B, the numbers in the heatmap fields indicate the column-wise rank of the AUC value. For example (see schematic), the lung model was used to differentiate lung TPs and TNs, but using predictors from the kidney. The vertical color bands further support the notion that the source of the predictors does not majorly determine model performance",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/13059_2026_4245_Fig3_HTML.webp?md5=17789662ac75265290cd6eae4f0caa02",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04245-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Corinna Lewis Schmalohr; Yashna Paul; Nina Bundschuh; Andreas Beyer. Determinants of mutation susceptibility along the genome are largely invariant across human tissues.. DOI: 10.1186/s13059-026-04245-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Effect of mutation type on model performance. A Relative frequency of substitution types present in each tissue. B Each tissue-specific model (trained on entire data) was tested on the subset of positions corresponding to the indicated substitution type (AUC, fill color). C Relationship between the prediction performance shown in (B) with the proportion of mutations that the substitution type makes up in each tissue shown in (A). Points outside the lower left quadrant (grey dashed line) were considered tissue-substitution type pairs that might be related to exceptional predictability of some tissues. D Analogously to the cross-tissue analysis in Fig. 3A, we applied RF models trained on one tissue (x-axis) to the data of all other tissues (y-axis), respectively. Model performance (AUC, fill color, based on CWCV) was stratified by substitution type",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/13059_2026_4245_Fig4_HTML.webp?md5=ef6a3ee664c879efd419f6aa4c0fe9eb",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04245-1",
+            "asset": "assets/pmc13501610-bdd8ec382ca8980b.webp",
+            "sha256": "bdd8ec382ca8980bb89ec4c6e2a23f8b419909421996940d9399aff398d5cdfe",
+            "width": 1417,
+            "height": 1938,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Corinna Lewis Schmalohr; Yashna Paul; Nina Bundschuh; Andreas Beyer. Determinants of mutation susceptibility along the genome are largely invariant across human tissues.. DOI: 10.1186/s13059-026-04245-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "bdd8ec382ca8980bb89ec4c6e2a23f8b419909421996940d9399aff398d5cdfe",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Universal all-tissue model A RF gini importance values of the predictors in the tissue-specific models, compared to the all-tissue universal model. B Prediction performance of the universal all-tissue model on each tumor tissue, compared to the respective tissue-specific models. C Performance (AUC) of the universal all-tissue model and the tissue-specific models on mutation data from healthy (non-tumor) tissues. The dashed grey line indicates the performance of a random classifier",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/13059_2026_4245_Fig5_HTML.webp?md5=a0f5d30ae6c14284d18c3ebe2d99b5b9",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04245-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Corinna Lewis Schmalohr; Yashna Paul; Nina Bundschuh; Andreas Beyer. Determinants of mutation susceptibility along the genome are largely invariant across human tissues.. DOI: 10.1186/s13059-026-04245-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Predicting somatic mutations along the whole genome. A Comparison of CWCV-based performance between RF and logistic regression (GLM). B Comparison between test and training data performance of the RF whole genome model. C Dependency between model performance of each tissue and available data size. D We applied the whole genome model to the exome data and vice versa and computed prediction performance. For comparison, we also display AUC values achieved by each of the two models on the training data (with CWCV). E Performance (AUC) of the universal all-tissue model and the tissue-specific models on mutation data from healthy (non-tumor) tissues. The dashed grey line indicates the performance of a random classifier",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/13059_2026_4245_Fig6_HTML.webp?md5=dd2850dc9e73027f59d4c926d04aeef6",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04245-1",
+            "asset": "assets/pmc13501610-7be1719fa72279d1.webp",
+            "sha256": "7be1719fa72279d1d9050fcd6a51d9fd5a5f792d9cc1a4095e13b1ee94897a66",
+            "width": 1418,
+            "height": 1701,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Corinna Lewis Schmalohr; Yashna Paul; Nina Bundschuh; Andreas Beyer. Determinants of mutation susceptibility along the genome are largely invariant across human tissues.. DOI: 10.1186/s13059-026-04245-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "7be1719fa72279d1d9050fcd6a51d9fd5a5f792d9cc1a4095e13b1ee94897a66",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Integrating DNA sequence context with other genomic features to enhance the prediction of mutation rates. Evaluation of RF-based and sequence context-based predictions on WGS healthy tissue data in various bin sizes. Predictions of the RF-based (RF), sequence context-based (Context), and two combination approaches (Mult, Comb. Odds; see Methods for details) were averaged over bins of varying sizes and correlated (Spearman rank correlation) with observed mutation frequencies in the same bins. Bars filled with solid color indicate significant correlation with observed mutation rates (p < = 0.05), while striped bars represent insignificant correlation (p > 0.05)",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/13059_2026_4245_Fig7_HTML.webp?md5=a6dde430af5fc556ab14577b2be33650",
+            "articleURL": "https://doi.org/10.1186/s13059-026-04245-1",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Corinna Lewis Schmalohr; Yashna Paul; Nina Bundschuh; Andreas Beyer. Determinants of mutation susceptibility along the genome are largely invariant across human tissues.. DOI: 10.1186/s13059-026-04245-1. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/13059_2026_4245_MOESM1_ESM.xlsx?md5=a28d109ebf7536df8764b279614c5d06",
+            "license": "CC BY",
+            "sha256": "e1f08c3788353078af4141baa20aa3c2e2240cc6de7c1a754b08f38deea2e1c3",
+            "status": "downloaded_private",
+            "bytes": 5752109,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501610.1/13059_2026_4245_MOESM2_ESM.docx?md5=a947fc186e519e6a603f8abe63c54d4d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-25T08:27:05.149490+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Corinna Lewis Schmalohr; Yashna Paul; Nina Bundschuh; Andreas Beyer"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "9.2",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-25T08:27:09Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-25T08:27:10Z",
+        "url": "https://openalex.org/W7196958733",
+        "cited_by_count": 1,
+        "fwci": 1.2218,
+        "citation_normalized_percentile": 0.72388765,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-25T08:27:10Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-25T08:27:10Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-26T08:27:10Z"
+        }
+      },
+      "selectionScore": {
+        "total": 50.61943825,
+        "components": {
+          "topic": 12,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 3.61943825,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-25T08:27:29Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -363360,6 +363699,12 @@
           "observedFieldReferences": []
         }
       ]
+    },
+    "doi-f57cb3ed14f56cda": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -364978,7 +365323,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-25T08:24:58Z",
+  "generatedAt": "2026-12-25T08:27:30Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -365212,18 +365557,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-25T08:08:23Z",
-    "updatedAt": "2026-12-25T08:25:30Z",
+    "updatedAt": "2026-12-25T08:27:45Z",
     "batchCount": 4,
-    "requests": 104,
+    "requests": 129,
     "aiAttempts": 2,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 4,
+    "dailyNewCount": 5,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
