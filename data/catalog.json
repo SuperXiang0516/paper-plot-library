@@ -279950,6 +279950,282 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-8861598710014c6f",
+      "doi": "10.1038/s41598-026-65562-w",
+      "paper": "Scalable assembly of Ascaris mitogenomes from whole-genome data reveals a novel clade.",
+      "journal": "Scientific reports",
+      "date": "2026-09-11",
+      "year": "2026",
+      "pmcid": "PMC13569855",
+      "pmid": "42728251",
+      "paperURL": "https://doi.org/10.1038/s41598-026-65562-w",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2045-2322",
+      "eissn": "2045-2322",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "41b62f8fe5ca51c2c0a80d9805f905b184825bfd78c7ce84355381b137f4fcbf"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13569855.1/PMC13569855.1.xml?md5=8b91a9c3f0e9f88754991adc9cde305f",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "de novo assembly and analysis of mitochondrial genomes from raw sequencing data. Raw reads were downloaded and quality-controlled, followed by subsampling and secondary quality assessment. Reads were then processed using either host depletion (Bowtie2 or Deacon) or mitochondrial enrichment (Deacon) approaches prior to assembly with MitoZ. Resulting assemblies were manually curated, annotated, and aligned before downstream phylogenomic analyses. *Host reference genomes used for depletion were human (GCF_000001405.40) and pig (GCF_000003025.6). **The mitochondrial reference database used for enrichment comprised a range of ascarid mitogenomes (see Supplementary Material for full accession list). ***Reference genome used for alignment and orientation was GCA_013433145.1.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13569855.1/41598_2026_65562_Fig1_HTML.webp?md5=9d2d27a97b8f35db435055ea9d4e0c54",
+            "articleURL": "https://doi.org/10.1038/s41598-026-65562-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lauren Woolfe; Kezia Kozel; Poom Adisakwattana; Allen Jethro Alonte; Kennesa Klariz Llanes; Alexandra Juhász; et al.. Scalable assembly of Ascaris mitogenomes from whole-genome data reveals a novel clade.. DOI: 10.1038/s41598-026-65562-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Neighbour-joining tree of concatenated mitochondrial DNA sequences from Ascaris samples. The tree was constructed using concatenated nucleotide sequences from 12 mitochondrial protein-coding genes in the order: nad1–atp6–nad2–cob–cox3–nad4–cox1–cox2–nad3–nad5–nad6–nad4L. Bootstrap values (> 80%) from 1,000 replicates are shown at major nodes. Tip labels correspond to individual sample identifiers. The tree is drawn to scale, with branch lengths in the same units as those of the evolutionary distances to infer the phylogenomic tree. The evolutionary distances were computed using the Maximum Composite Likelihood Method and are in the units of the number of base substitutions per site. The analysis encompassed 168 sequences, representing 10,247 positions. Analysis was conducted using MEGA12. Clades A–D were defined based on phylogenetic clustering. Colour indicates clade assignment as follows: blue (A), orange (B), green (C), and pink (D). The tree is rooted using the outgroup Toxascaris leonina MN329693 (scale bar: 0.02, Optimal tree with the sum of branch length = 0.308). To the right of the tree, two annotation columns indicate the continent (inner bar) and host species (outer bar) associated with each sample. Continent (Africa (red), Asia (orange), Europe (green), Unknown (grey)) and host (Human (blue), Pig (cyan), Sheep (purple), Non-human Primate (navy), Unknown (dark grey)) are colour-coded as shown in the legend.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13569855.1/41598_2026_65562_Fig2_HTML.webp?md5=c767c76c9c253284742799eadad87015",
+            "articleURL": "https://doi.org/10.1038/s41598-026-65562-w",
+            "asset": "assets/pmc13569855-2d517b8ba1d8db98.webp",
+            "sha256": "2d517b8ba1d8db986a846d6af26cf9eb3ec9142c16388c8a869a7784504fbd12",
+            "width": 1133,
+            "height": 2363,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lauren Woolfe; Kezia Kozel; Poom Adisakwattana; Allen Jethro Alonte; Kennesa Klariz Llanes; Alexandra Juhász; et al.. Scalable assembly of Ascaris mitogenomes from whole-genome data reveals a novel clade.. DOI: 10.1038/s41598-026-65562-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "2d517b8ba1d8db986a846d6af26cf9eb3ec9142c16388c8a869a7784504fbd12",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Alluvial plot illustrating the flow of mitochondrial Ascaris samples across continent of origin, host species, and mitochondrial clade (collapsed to A–D). Stratum widths and flow thicknesses are proportional to the number of samples within each category. The majority of samples originated from humans in Africa and were assigned to clades A or D. Colour represents continent of origin. The plot highlights distinct geographical and host-specific structuring across clades.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13569855.1/41598_2026_65562_Fig3_HTML.webp?md5=fa291aef0d2eb6e52838e8bb5855852a",
+            "articleURL": "https://doi.org/10.1038/s41598-026-65562-w",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lauren Woolfe; Kezia Kozel; Poom Adisakwattana; Allen Jethro Alonte; Kennesa Klariz Llanes; Alexandra Juhász; et al.. Scalable assembly of Ascaris mitogenomes from whole-genome data reveals a novel clade.. DOI: 10.1038/s41598-026-65562-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Heatmap of clade assignment for each mitochondrial gene across all Ascaris samples. Each row represents a sample, and each column corresponds to a mitochondrial gene, including both individual protein-coding genes and the full concatenated sequence. Colours denote clade assignment per gene, as inferred from phylogenetic analysis. Blue, orange, pink, and green represent clades A, B, D, and C, respectively. This visualisation highlights the consistency (or discordance) of clade assignment across genes and samples. Most samples show concordant assignment across all genes, while a minority exhibit inter-gene variability, reflecting gene-specific phylogenetic signal or possible recombination.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13569855.1/41598_2026_65562_Fig4_HTML.webp?md5=077510eb897dddfbb10290d2e19076b6",
+            "articleURL": "https://doi.org/10.1038/s41598-026-65562-w",
+            "asset": "assets/pmc13569855-4f9de137985bd996.webp",
+            "sha256": "4f9de137985bd99616ad386bcd4de639559b6d5fc1a51bc8257ed893380289ab",
+            "width": 1328,
+            "height": 2363,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lauren Woolfe; Kezia Kozel; Poom Adisakwattana; Allen Jethro Alonte; Kennesa Klariz Llanes; Alexandra Juhász; et al.. Scalable assembly of Ascaris mitogenomes from whole-genome data reveals a novel clade.. DOI: 10.1038/s41598-026-65562-w. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "4f9de137985bd99616ad386bcd4de639559b6d5fc1a51bc8257ed893380289ab",
+            "checkpointAssetReused": true
+          }
+        ],
+        "supplements": [
+          {
+            "id": "MOESM1",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13569855.1/41598_2026_65562_MOESM1_ESM.xlsx?md5=5c5a5103ed17b65af648e891d0ec2a56",
+            "license": "CC BY",
+            "sha256": "91ee887621e3baaa3708434f9429914d3efe918d57293b6c42267a1f7b8ba372",
+            "status": "downloaded_private",
+            "bytes": 30792,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "MOESM2",
+            "label": "Supporting information",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13569855.1/41598_2026_65562_MOESM2_ESM.docx?md5=6e5ac061460a644275ef25fbc78a089d",
+            "license": "CC BY",
+            "sha256": "01de767856f666d958d8018bee883e11d7cf20734a16ac7a3e0f9e05796ee83b",
+            "status": "downloaded_private",
+            "bytes": 3743355,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/LWoolfe/Ascaris_Mitogenome_Project"
+        ],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-27T07:51:57.210016+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/LWoolfe/Ascaris_Mitogenome_Project",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13569855.1/PMC13569855.1.xml?md5=8b91a9c3f0e9f88754991adc9cde305f"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Lauren Woolfe; Kezia Kozel; Poom Adisakwattana; Allen Jethro Alonte; Kennesa Klariz Llanes; Alexandra Juhász; et al."
+      },
+      "repository": {
+        "status": "no_scripts_found",
+        "url": "https://github.com/LWoolfe/Ascaris_Mitogenome_Project",
+        "commit": "82aa6f5b98e4eef527d4d1c64b976f58a68dc943",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed.",
+          "Repository license unverified: link-only, no copied or redistributed annotated author code."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "4.9",
+        "jcr": "Q1",
+        "cas": "综合性期刊3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-27T07:52:04Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-27T07:52:05Z",
+        "url": "https://openalex.org/W7212324713",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "no_scripts_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-27T07:52:05Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-27T07:52:05Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-28T07:52:05Z"
+        }
+      },
+      "selectionScore": {
+        "total": 41,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 16,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-27T07:52:12Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -366592,6 +366868,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-8861598710014c6f": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -368210,7 +368492,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-27T07:50:17Z",
+  "generatedAt": "2026-12-27T07:52:13Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -368444,18 +368726,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-27T07:48:20Z",
-    "updatedAt": "2026-12-27T07:50:45Z",
+    "updatedAt": "2026-12-27T07:52:25Z",
     "batchCount": 2,
-    "requests": 34,
+    "requests": 61,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 2,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
