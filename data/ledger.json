@@ -9338,22 +9338,27 @@
     }
   },
   "dailyCollectionSession": {
-    "updatedAt": "2026-12-27T07:52:25Z",
+    "updatedAt": "2026-12-27T07:52:41Z",
     "date": "2026-12-27",
     "version": 1,
     "endReason": "",
-    "elapsedSeconds": 246,
+    "elapsedSeconds": 262,
     "startedAt": "2026-12-27T07:48:20Z",
     "maxRequests": 1800,
     "maxAiAttempts": 165,
     "uncertainRequests": 0,
     "status": "active",
     "requests": 61,
-    "batchCount": 2,
+    "batchCount": 3,
     "dailyNewCount": 3,
     "aiAttempts": 0,
     "maxSeconds": 2700,
     "uncertainAiAttempts": 0,
-    "maxBatches": 36
+    "maxBatches": 36,
+    "inFlight": {
+      "startedAt": "2026-12-27T07:52:41Z",
+      "reservedRequests": 150,
+      "reservedAiAttempts": 15
+    }
   }
 }
