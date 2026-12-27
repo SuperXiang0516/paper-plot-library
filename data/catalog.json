@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -279058,6 +279058,898 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-19b84084da93690e",
+      "doi": "10.1371/journal.pcbi.1014848",
+      "paper": "DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.",
+      "journal": "PLoS computational biology",
+      "date": "2026-10-05",
+      "year": "2026",
+      "pmcid": "PMC13652320",
+      "pmid": "42832579",
+      "paperURL": "https://doi.org/10.1371/journal.pcbi.1014848",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1553-734X",
+      "eissn": "1553-7358",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "5ccda6d04bcb14a05965a21033915c287d48dc78780b802a6bceaa11413168ba"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/PMC13652320.1.xml?md5=d2877b122979e268c5a78d2ffc86de06",
+        "figures": [
+          {
+            "id": "pcbi.1014848.g001",
+            "label": "Fig 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of the DeCTCF framework.(A) Data collection and processing pipeline. A comprehensive catalogue of 236,552 unique CBSs was constructed by aggregating and processing 118 human ChIP-seq datasets from ENCODE and GEO. (B) Graph-based clustering of CTCF binding sequences. CTCF binding sequences were partitioned into 20 clusters via a graph-based clustering pipeline (PCA, KNN, and Louvain community) leveraging epigenomic features predicted by the pretrained Sei model. (C) Annotation and module definition. The 20 clusters were characterized across four annotation dimensions and organized into four major modules.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g001.webp?md5=df278aef9bb981abddcc416487597aba",
+            "articleURL": "https://doi.org/10.1371/journal.pcbi.1014848",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lu Chai; Jie Gao; Tinghe Guo; Teer Ba; Zihan Li; Junjie Liu; et al.. DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.. DOI: 10.1371/journal.pcbi.1014848. Copyright holder: Chai et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pcbi.1014848.g002",
+            "label": "Fig 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Functional characterization of CTCF binding sequence clusters associated with chromatin architecture.(A) Three candidate modes associated with CTCF-mediated chromatin organization: a canonical Cohesin-associated mode (Cluster 2), an RFX5 motif-associated promoter-enhancer mode (Cluster 3), and a co-factor motif-associated mode involving Gmeb1 and YY1 (Cluster 16). (B) De novo motif enrichment for key TFs. Heatmaps display log2 enrichment scores of key TFs. (C) Heatmap of TAD boundary enrichment Z-scores for all 20 CTCF clusters. Cluster 2, 3, and 16 show the highest positive enrichment, indicating a strong association with TAD boundaries. (D) Stacked bar plot of genomic feature annotations for Cluster 2, 3, and 16. Different colors represent distinct functional genomic categories, and the y-axis indicates the percentage of each category within the clusters. (E) Heatmap showing the enrichment Z-score of clusters within different SCREEN candidate Cis-Regulatory Elements. (F) Profiles of RAD21, SMC3, and YY1 binding signals. The x-axis displays the distance from the motif center of CBSs, while the y-axis represents the ChIP-seq signal intensity for each transcription factor. Different colored curves indicate distinct cell lines. (G) Bubble plot showing Gene Ontology (GO) enrichment analysis for Cluster 3 and 16. The size of each dot represents the number of foreground genes associated with each cluster, while the color corresponds to the -log10(FDR q-value) with a threshold of q < 0.05.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g002.webp?md5=6665368335826cc0fad29b8fd992ace1",
+            "articleURL": "https://doi.org/10.1371/journal.pcbi.1014848",
+            "asset": "assets/pmc13652320-6264eccb3cb87f8f.webp",
+            "sha256": "6264eccb3cb87f8f1d7af8c283411390b91a67103731e5c848c02fa59f547ed1",
+            "width": 1600,
+            "height": 1530,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lu Chai; Jie Gao; Tinghe Guo; Teer Ba; Zihan Li; Junjie Liu; et al.. DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.. DOI: 10.1371/journal.pcbi.1014848. Copyright holder: Chai et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "6264eccb3cb87f8f1d7af8c283411390b91a67103731e5c848c02fa59f547ed1",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pcbi.1014848.g003",
+            "label": "Fig 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Neurodevelopment-related CTCF regulatory patterns in the stem cell-enriched module.(A) Heatmap of normalized enrichment Z-scores of cell type across all clusters. (B) Protein-protein interaction (PPI) network between CTCF and ZIC family transcription factors. The interacting factors shown (e.g., FOXD3, TMEM26) are predominantly associated with neural regulation. (C) Epigenomic profiles centered on CBSs (±800 bp). The x-axis displays the distance from the motif center of CBSs, while the y-axis represents the signal intensity of chromatin accessibility or epigenetic modifications. The top shows chromatin accessibility signals across the three stem cell lines; the middle displays ChIP-seq signals of CTCF, RAD21, and YY1; and the bottom presents ChIP-seq signals of six HMs. Distinct line styles correspond to different cell lines, and different colors indicate distinct epigenetic signals. (D) De novo motif enrichment for key transcription factors in each cluster. Heatmaps show log2 enrichment scores. ZIC-family motifs (e.g., ZIC1, ZIC2, ZIC3, ZIC5) are significantly enriched across all three clusters. (E) Bubble plot showing Gene Ontology (GO) enrichment analysis for Cluster 1, 12 and 17. The size of each dot represents the number of foreground genes associated with each cluster, while the color corresponds to the -log10(FDR q-value) with a threshold of q < 0.05.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g003.webp?md5=05db6ee6a3943b69c37f015776cb6845",
+            "articleURL": "https://doi.org/10.1371/journal.pcbi.1014848",
+            "asset": "assets/pmc13652320-3032873f111013b3.webp",
+            "sha256": "3032873f111013b3f219859696c9f732e79f8570068a2791e484dd6bc838bdac",
+            "width": 1600,
+            "height": 1838,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lu Chai; Jie Gao; Tinghe Guo; Teer Ba; Zihan Li; Junjie Liu; et al.. DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.. DOI: 10.1371/journal.pcbi.1014848. Copyright holder: Chai et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "3032873f111013b3f219859696c9f732e79f8570068a2791e484dd6bc838bdac",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "pcbi.1014848.g004",
+            "label": "Fig 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Divergent CTCF-associated regulatory programs in stem cell lines.(A) De novo motif enrichment for key transcription factors in each cluster. Heatmaps show log2 enrichment scores. (B) Epigenomic profiles centered on CBSs. The x-axis displays the distance from the motif center of CBSs, while the y-axis represents the signal intensity of chromatin accessibility or epigenetic modifications. The top shows chromatin accessibility signals across the three stem cell lines; the middle displays ChIP-seq signals of CTCF, RAD21, and YY1; and the bottom presents ChIP-seq signals of six HMs. Distinct line styles correspond to different cell lines, and different colors indicate distinct epigenetic signals. (C) Bubble plot showing Gene Ontology (GO) enrichment analysis for Clusters 6, 8 and 13. The size of each dot represents the number of foreground genes associated with each cluster, while the color corresponds to the -log10(FDR q-value) with a threshold of q < 0.05. (D) Protein-protein interaction (PPI) networks for the co-factors associated with each cluster: TP63 (Top, Cluster 6), GATA5 (Left bottom, Cluster 8), and MYCN/ZBTB33 (Right bottom, Cluster 13), showing reported interactions with CTCF and other partners. (E) Schematic illustrating two conceptual models for chromatin looping. Left: A conventional loop formed by a single cohesin complex. Right: A dimeric “handcuff” model where two cohesin rings are linked, consistent with the observed aggregate triple-peak profile of CTCF ChIP-seq signals.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g004.webp?md5=eba7f310df42802a217c82749a5f779d",
+            "articleURL": "https://doi.org/10.1371/journal.pcbi.1014848",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lu Chai; Jie Gao; Tinghe Guo; Teer Ba; Zihan Li; Junjie Liu; et al.. DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.. DOI: 10.1371/journal.pcbi.1014848. Copyright holder: Chai et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pcbi.1014848.g005",
+            "label": "Fig 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Functional characterization of Immune cell-enriched CTCF regulatory clusters.(A) De novo motif enrichment for key transcription factors in each cluster. Heatmaps show log2 enrichment scores. (B) PPI network for candidate co-factors associated with CTCF and IRF family TFs. (C) Epigenomic profiles centered on CBSs. The x-axis displays the distance from the motif center of CBSs, while the y-axis represents the signal intensity of chromatin accessibility or epigenetic modifications. The top shows chromatin accessibility signals across the profiled immune cell lines; the middle displays ChIP-seq signals of TFs; and the bottom presents ChIP-seq signals of six HMs. Distinct line styles correspond to different cell lines, and different colors indicate distinct epigenetic signals. (D) Chord diagram showing the top enriched immunologic gene sets from MSigDB C7. Cluster 5 is associated with acute interferon response and Th17 polarization; Cluster 15 with B cell vs. pDC and CD4 vs. B cell differentiation signatures; and Cluster 18 with memory CD4 + T cell and germinal-center B cell programs.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g005.webp?md5=6818cc2dbc9f689c58a01abfe0983e8b",
+            "articleURL": "https://doi.org/10.1371/journal.pcbi.1014848",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lu Chai; Jie Gao; Tinghe Guo; Teer Ba; Zihan Li; Junjie Liu; et al.. DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.. DOI: 10.1371/journal.pcbi.1014848. Copyright holder: Chai et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pcbi.1014848.g006",
+            "label": "Fig 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Co-binding factors associated with the functional diversity of CTCF cohorts.(A) De novo motif enrichment for key TFs in six clusters. Heatmaps show log2 enrichment scores. (B) Sankey diagram illustrating the dominant associations between cell types (left), CTCF clusters (center), and local epigenetic features (right), including H3K4me1/3, H3K27ac, and chromatin accessibility. (C) Profiles of CTCF, RAD21, SMC3, and YY1 ChIP-seq signals. The x-axis displays the distance from the motif center of CBSs, while the y-axis represents the ChIP-seq signal intensity for each transcription factor. Differently colored curves indicate distinct cell lines. (D) Gene Ontology (GO) analysis of biological processes for genes associated with each cluster.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g006.webp?md5=af06e61c2db8592c03321030b38fbf68",
+            "articleURL": "https://doi.org/10.1371/journal.pcbi.1014848",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lu Chai; Jie Gao; Tinghe Guo; Teer Ba; Zihan Li; Junjie Liu; et al.. DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.. DOI: 10.1371/journal.pcbi.1014848. Copyright holder: Chai et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "pcbi.1014848.g007",
+            "label": "Fig 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Peak patterns of CBSs correlate with chromatin loop pairing.(A) Average CTCF ChIP-seq signal profiles centered on CBSs, the x-axis displays the distance from the motif center of CBSs, while the y-axis represents the ChIP-seq signal intensity, categorized into three distinct profiles: Single-peak (left), Double-peak (middle), and Triple-peak (right). Representative clusters for each class are indicated in the legend. (B) Proportions of high-confidence chromatin loops classified by the combination of peak pattern at two anchors. (C) Observed-to-Expected (O/E) enrichment ratios for different combinations of anchor peak pattern. The dashed line indicates random expectation (O/E = 1). (D) Density distribution of loop interaction scores (Loop Score) for chromatin loops formed by different combinations (e.g., Single-Single, Single-Double).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.g007.webp?md5=8101e194827282e82a18d411ca684f24",
+            "articleURL": "https://doi.org/10.1371/journal.pcbi.1014848",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lu Chai; Jie Gao; Tinghe Guo; Teer Ba; Zihan Li; Junjie Liu; et al.. DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features.. DOI: 10.1371/journal.pcbi.1014848. Copyright holder: Chai et al. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "pcbi.1014848.s001",
+            "label": "S1 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s001.xlsx?md5=a99d85426b3f607bb3b7b8601202b89f",
+            "license": "CC BY",
+            "sha256": "340d3b0aafd04983ac22f19ac9b7ba6ea0e6a648a5e46d8973b9b745b7092c08",
+            "status": "downloaded_private",
+            "bytes": 20389,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s002",
+            "label": "S2 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s002.xlsx?md5=1922c61fa05ffeced6edd648a6fad361",
+            "license": "CC BY",
+            "sha256": "9604e09188c4ae007cdca644a2ec1e2e7c47af1347a72debb96f57ebc8c58413",
+            "status": "downloaded_private",
+            "bytes": 11534,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s003",
+            "label": "S3 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s003.xlsx?md5=795324c76addd87c85601b5aa031bd7a",
+            "license": "CC BY",
+            "sha256": "646be5228b95de46abf751f3bf86b2611be3e908f9a533b0c824d5ba9f70d60f",
+            "status": "downloaded_private",
+            "bytes": 33069,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s004",
+            "label": "S4 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s004.xlsx?md5=47d2341cc2b3b29415d210bf7b13cf4d",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s005",
+            "label": "S5 Table",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s005.xlsx?md5=34f4343e39ff4f647babab427f0e747a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s006",
+            "label": "S1 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s006.tif?md5=ae20a0d266ba4213c90c5d3c5f0b03d0",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s007",
+            "label": "S2 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s007.tif?md5=a8ee2550a09c4cfc43e9532dbb8e7f91",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s008",
+            "label": "S3 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s008.tif?md5=f1e2b5d960693181a69032ed26d76d3a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s009",
+            "label": "S4 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s009.tif?md5=a31856efbc1efc15d237e103e09e3a2a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s010",
+            "label": "S5 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s010.tif?md5=7c7e952560f142a2ccda127a63641b16",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s011",
+            "label": "S6 Fig",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s011.tif?md5=cc0fa9a0076f3d2460bd8c0824d10b72",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s013",
+            "label": "Attachment",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s013.docx?md5=91900be112d41706cac03b555e951d2b",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "pcbi.1014848.s014",
+            "label": "Attachment",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13652320.1/pcbi.1014848.s014.docx?md5=429147af594c13b530f2c067ec958380",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-27T07:50:00.647660+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Lu Chai; Jie Gao; Tinghe Guo; Teer Ba; Zihan Li; Junjie Liu; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "3.6",
+        "jcr": "Q1",
+        "cas": "生物学2区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-27T07:50:04Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-27T07:50:04Z",
+        "url": "https://openalex.org/W7172532262",
+        "cited_by_count": 1,
+        "fwci": 0.877,
+        "citation_normalized_percentile": 0.65005004,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-27T07:50:04Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-27T07:50:04Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-28T07:50:04Z"
+        }
+      },
+      "selectionScore": {
+        "total": 48.250250199999996,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 3.2502502,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-27T07:50:14Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-cb4a95861c44b946",
+      "paper": "When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.",
+      "doi": "10.1186/s13321-026-01337-9",
+      "journal": "Journal of cheminformatics",
+      "date": "2026-12-22",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1186/s13321-026-01337-9",
+      "pmcid": "PMC13898251",
+      "pmid": "43229342",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1758-2946",
+      "eissn": "1758-2946",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2026-12-27",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "8a87bf600222df1baaf1b48440090e509ca5c04d9346f7e6e21573df6776a5ba"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/PMC13898251.1.xml?md5=2af1ae4f8afaef9f0ac460eb9ec94163",
+        "figures": [
+          {
+            "id": "Fig1",
+            "label": "Fig. 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of the selective prediction framework for molecular structure retrieval from tandem mass spectra. a Fingerprint-based molecular retrieval. A tandem mass spectrum \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\boldsymbol{x}$$\\end{document}x is mapped by a model f to a vector of bitwise probabilities \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\boldsymbol{\\theta }\\in [0,1]^{4096}$$\\end{document}θ∈[0,1]4096. Each candidate fingerprint \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\boldsymbol{c}_j$$\\end{document}cj in the instance-specific candidate set \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\mathcal {C}_i$$\\end{document}Ci is scored by cosine similarity \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$s_j = \\mathrm{sim}(\\boldsymbol{\\theta }, \\textbf{c}_j)$$\\end{document}sj=sim(θ,cj), and candidates are ranked by descending score. b Sources of uncertainty in the learned representation space. Aleatoric uncertainty is due to inherent noise and ambiguity in the data, and can arise for structurally similar molecules. Epistemic uncertainty reflects a general lack of knowledge, and arises in regions of the representation space that are far from training data. c Selective prediction. Left: test spectra are sorted by confidence in descending order, and a threshold ττ partitions them into accepted and rejected predictions. Right: sweeping ττ over its full range traces the risk-coverage curve, where different points on the curve correspond to different risk-coverage trade-offs",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig1_HTML.webp?md5=213078924ec8f6371c01d679c1e41916",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "assets/pmc13898251-d6f4aa19753cdcd9.webp",
+            "sha256": "d6f4aa19753cdcd9f843458263a599796e37297c019734c51ad96b2bad765627",
+            "width": 1600,
+            "height": 1137,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "d6f4aa19753cdcd9f843458263a599796e37297c019734c51ad96b2bad765627",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig2",
+            "label": "Fig. 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Average \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\mathrm{Hit}@K$$\\end{document}Hit@K rate for \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$K\\in \\{1, 5, 20\\}$$\\end{document}K∈{1,5,20} for samples from the second-order distribution (grey) and their aggregate (blue, green, purple). Results are shown for a Deep Ensemble of S=5S=5 members and the experimental setup as described in Section Experimental setup, evaluated on the test set of MassSpecGym with candidates filtered by molecular formula. The aggregate is computed using the different aggregation strategies described in Section Experimental setup.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig2_HTML.webp?md5=ee07b22a7d40669f3314d6286afb7d31",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "assets/pmc13898251-4330cb660ebd5cde.webp",
+            "sha256": "4330cb660ebd5cde7b3a53fe424c0fc22349f34c4b666fdfd064077b5ddb1842",
+            "width": 1599,
+            "height": 445,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "4330cb660ebd5cde7b3a53fe424c0fc22349f34c4b666fdfd064077b5ddb1842",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "Fig3",
+            "label": "Fig. 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Risk-coverage analysis for different scoring functions κκ based on different uncertainty estimates as described in Section Scoring functions. The selective risk is calculated using \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\ell _K = 1 - \\mathrm {Hit@}K$$\\end{document}ℓK=1-Hit@K for \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$K \\in \\{1, 5, 20\\}$$\\end{document}K∈{1,5,20}. Results are shown for a Deep Ensemble of S=5S=5 members and the MLP model trained with ranking loss, as described in Section Experimental setup, which are evaluated on the test set of MassSpecGym with candidates filtered by molecular formula. Colors encode the uncertainty component: blue tones indicate total uncertainty, purple indicates aleatoric uncertainty, and red tones indicate epistemic uncertainty. Darker shades correspond to retrieval-level scores, lighter shades to fingerprint-level scores. Top: Risk-coverage curves. Bottom: AURC values.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig3_HTML.webp?md5=ad0dc25994ca9fcb8a288efa829adda6",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig4",
+            "label": "Fig. 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Effect of the candidate set size on the retrieval performance and selective prediction quality. Results are shown for a Deep Ensemble of S=5S=5 members and the experimental setup as described in Section Experimental setup, evaluated on the test set of MassSpecGym with candidates filtered by molecular formula. Left: Average hit rate on subsets with binned candidate set size \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$|\\mathcal {C}|$$\\end{document}|C|. Middle, Right: AURC values for \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\ell _1 = 1 - \\mathrm {Hit@}1$$\\end{document}ℓ1=1-Hit@1 and different scoring functions, on subsets of data with \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$|\\mathcal {C}| < 256$$\\end{document}|C|<256 vs. \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$|\\mathcal {C}| = 256$$\\end{document}|C|=256",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig4_HTML.webp?md5=dae20d92ac9bae99d25730e76cc527a0",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig5",
+            "label": "Fig. 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Risk-controlled annotation for the MLP and transformer Deep Ensembles with δ =0.001δ=0.001. Results are shown for the experimental setup as described in Section Risk control with statistical guarantees and Section Experimental setup, with candidates filtered by molecular formula. The threshold \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\tau ^*$$\\end{document}τ∗ is calibrated on the calibration set, coverage and empirical risk are evaluated on the evaluation set. Top: Total coverage attained at each target risk level. Dashed horizontal lines show the automatic acceptance of spectra with \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$|\\mathcal {C}|\\le K$$\\end{document}|C|≤K. Bottom: Empirical risk versus target risk",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig5_HTML.webp?md5=7a64ee946594497872f25977cf7b8bc7",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig6",
+            "label": "Fig. 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Pairwise scatter plots of precursor mass, average pairwise cosine similarity and number of candidates per spectrum in the candidate sets of the MassSpecGym test set. Spearman rank correlations are shown in each panel. Histograms on the top and right axes show the marginal distribution of each variable. Larger candidate sets arise for lower precursor masses and contain more structurally diverse candidates",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig6_HTML.webp?md5=7c40ca0112e6a75e4750596ca6b0346c",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig7",
+            "label": "Fig. 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Pairwise Spearman rank correlations among the main scoring functions for the MLP Deep Ensemble trained with ranking loss, evaluated on the official formula-filtered MassSpecGym test candidate sets at \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$T_{\\mathrm{eval}}=0.003$$\\end{document}Teval=0.003. All quantities are oriented so that higher values indicate greater confidence; the candidate-set-size criterion is therefore shown as \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$-\\log |\\mathcal {C}|$$\\end{document}-log|C|. Horizontal and vertical lines separate retrieval-level scores, fingerprint-level scores, and the candidate-set-size criterion",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig7_HTML.webp?md5=80a25b674ed703b753567337815ed5da",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig8",
+            "label": "Fig. 8",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "8",
+              "panel": ""
+            },
+            "caption": "Average \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\mathrm{Hit}@K$$\\end{document}Hit@K rate for \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$K\\in \\{1,5,20\\}$$\\end{document}K∈{1,5,20} for the individual transformer ensemble members (grey) and their aggregate (blue, green, purple), for a Deep Ensemble of S=5S=5 members on the MassSpecGym test set with candidates filtered by molecular formula",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig8_HTML.webp?md5=bcfce1ff81e4f8529aff8779ddde8ebd",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig9",
+            "label": "Fig. 9",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "9",
+              "panel": ""
+            },
+            "caption": "Risk–coverage analysis for the transformer spectrum encoder ensemble on the MassSpecGym test set, for \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\ell _K = 1 - \\mathrm {Hit@}K$$\\end{document}ℓK=1-Hit@K, \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$K\\in \\{1,5,20\\}$$\\end{document}K∈{1,5,20}",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig9_HTML.webp?md5=6f8140239886d96b53d45c214c3f0425",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig10",
+            "label": "Fig. 10",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "10",
+              "panel": ""
+            },
+            "caption": "Risk-controlled annotation for the transformer Deep Ensemble for different scoring functions, formula-filtered candidates, and δ =0.001δ=0.001. Calibration and evaluation sets use disjoint molecules with one spectrum per molecule. Top: Total coverage, including automatic acceptance of spectra with K or fewer candidates (horizontal dashed lines). Grey crosses indicate that no feasible threshold was found and only automatic cases are accepted. Bottom: Empirical risk on the selected spectra. Diagonal dashed line indicates the target risk",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig10_HTML.webp?md5=a4063118b9af600ebeb2237304e52fcc",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig11",
+            "label": "Fig. 11",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "11",
+              "panel": ""
+            },
+            "caption": "Sensitivity of the selective prediction quality (relAURC, lower is better) to the evaluation temperature \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$T_{\\mathrm{eval}}$$\\end{document}Teval of the candidate softmax, for the MLP model (top) and the transformer model (bottom) Deep Ensembles and \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\ell _K = 1 - \\mathrm {Hit@}K$$\\end{document}ℓK=1-Hit@K, \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$K\\in \\{1,5,20\\}$$\\end{document}K∈{1,5,20}, on the MassSpecGym test set. Dashed curves are the temperature-dependent uncertainty scores, solid lines are the temperature-independent scores. The dashed vertical line marks the training temperature \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$T_{\\mathrm{train}}=0.003$$\\end{document}Ttrain=0.003",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig11_HTML.webp?md5=e5ca59a20094ab62ef8efd25e1c7272d",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "Fig12",
+            "label": "Fig. 12",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "12",
+              "panel": ""
+            },
+            "caption": "Distribution of candidate-set sizes for the matched query pools used in the candidate-setting evaluation. Left: formula-filtered candidate sets. Uncapped PubChem pools extend beyond the MassSpecGym limit of 256 candidates; the horizontal axis is logarithmic. Right: comparison of capped candidate sets based on molecular formula (blue) and precursor mass (turquoise)",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13898251.1/13321_2026_1337_Fig12_HTML.webp?md5=bb7006b6161a3bc5542552c3c2ddaa0b",
+            "articleURL": "https://doi.org/10.1186/s13321-026-01337-9",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra.. DOI: 10.1186/s13321-026-01337-9. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-27T07:50:11.024148+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Mira Jürgens; Gaetan De Waele; Morteza Rakhshaninejad; Willem Waegeman"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "7.9",
+        "jcr": "Q1",
+        "cas": "化学2区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-27T07:50:13Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-27T07:50:14Z",
+        "url": "https://openalex.org/W7135040567",
+        "cited_by_count": 2,
+        "fwci": 1.7775,
+        "citation_normalized_percentile": 0.79801903,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-27T07:50:14Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-27T07:50:14Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-28T07:50:14Z"
+        }
+      },
+      "selectionScore": {
+        "total": 44.99009515,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 16,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 3.9900951499999997,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-27T07:50:16Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -365688,6 +366580,18 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-19b84084da93690e": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-cb4a95861c44b946": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -367306,7 +368210,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-26T07:54:15Z",
+  "generatedAt": "2026-12-27T07:50:17Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -367540,18 +368444,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-27T07:48:20Z",
-    "updatedAt": "2026-12-27T07:48:32Z",
+    "updatedAt": "2026-12-27T07:50:29Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 34,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 2,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
