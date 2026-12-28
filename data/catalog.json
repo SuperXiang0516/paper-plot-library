@@ -282944,6 +282944,205 @@
         "max_ai_attempts": 3,
         "retry_success_count": 0
       }
+    },
+    {
+      "id": "doi-ad1263ae5315b958",
+      "doi": "10.7759/cureus.113701",
+      "paper": "Receptor Contribution Reallocation After Removal of Literature-Derived Weights: A Secondary Sensitivity Analysis of the Integrated Ki-DDD-TWAS Pipeline for Antipsychotic Lipid-Trait Prioritization.",
+      "journal": "Cureus",
+      "date": "2026-07-30",
+      "year": "2026",
+      "pmcid": "PMC13426296",
+      "pmid": "42540671",
+      "paperURL": "https://doi.org/10.7759/cureus.113701",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2168-8184",
+      "eissn": "2168-8184",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "metabolic_disease"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "feb5b37c374ae9bebfd08aec6c6a4987333565b4a0e133094631cd145a855142"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13426296.1/PMC13426296.1.xml?md5=5ed60275e67f3fabc92f03f757f3d0d7",
+        "figures": [
+          {
+            "id": "FIG1",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Integrated Ki-DDD-TWAS pipeline for antipsychotic metabolic-risk modelingSchematic of the four-stage analytical workflow. (a) Harmonization of three independent data sources. (b) Fuzzy drug-ligand matching, receptor-to-gene mapping, and affinity-dose scoring. (c) Per-receptor transcriptome-wide scaling and drug-level score construction. (d) Dual literature-weighted versus uniform-weight scoring and the downstream sensitivity analyses applied to the saved outputs. The workflow is a secondary computational prioritization framework; no patient-level outcome prediction is performed.The pipeline consumes pre-computed TWAS summary statistics; no GWAS reanalysis or model retraining is performed.Credits: Ngo CheungATC, anatomical therapeutic chemical; DDD, defined daily dose; Ki, inhibition constant; TWAS, transcriptome-wide association study; GWAS, genome-wide association study; CPZ, chlorpromazine; LDL/HDL, low-/high-density lipoprotein cholesterol; logTG, log-transformed triglycerides; TC, total cholesterol",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13426296.1/cureus-0018-00000113701-i01.jpg?md5=44356f0b06ba2faa6eb71a9eb47fa103",
+            "articleURL": "https://doi.org/10.7759/cureus.113701",
+            "asset": "assets/pmc13426296-80a99c7e79003eb9.jpg",
+            "sha256": "80a99c7e79003eb9a5a127481349b00dd4cb94024e91edebb4d7d4ab4d0691b1",
+            "width": 750,
+            "height": 693,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY 4.0., which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+            "attribution": "Ngo Cheung; Hoi-Ki Cheung; Yee-Wah Yu; Yolanda Yuen-Ching Tsang. Receptor Contribution Reallocation After Removal of Literature-Derived Weights: A Secondary Sensitivity Analysis of the Integrated Ki-DDD-TWAS Pipeline for Antipsychotic Lipid-Trait Prioritization.. DOI: 10.7759/cureus.113701. Copyright holder: Cheung et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "80a99c7e79003eb9a5a127481349b00dd4cb94024e91edebb4d7d4ab4d0691b1",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "FIG2",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Conceptual structure of the discussionAll panels are schematic illustrations of the interpretive framework.a) Rank robustness is not mechanistic equivalence. Removing literature-derived receptor weights largely preserves drug ordering (left), but reallocates the systems underlying each score: the weighted model concentrates signal in metabolic-risk receptors (H1, 5-HT2A, 5-HT2C), whereas the uniform model shifts it toward dopaminergic systems (D2, D3, D4). Thus, prioritization can be robust while biological interpretation remains sensitive.b) Evidence ladder from candidate to mechanism. A gene-level transcriptome-wide association indicates a candidate pathway, not a confirmed mechanism. Promotion requires replication, colocalization or fine-mapping to distinguish shared from linkage-disequilibrium signals, tissue-context resolution, and functional validation. Adrenergic and other low-prior candidates occupy the lowest rung.c) Discordance as hypothesis triage. Mismatches between model-derived and comparator clinical ranks are screening devices, not tests of clinical truth. Each is partitioned into biological hypotheses (an under-weighted but testable pathway) or technical artifacts from receptor/metabolite coverage, the defined-daily-dose proxy, minimum-Ki aggregation, coarse subtype mapping, or transcriptomic tissue mismatch.d) Dual reporting under shared uncertainty. The weighted model is primary; the uniform model is a prespecified sensitivity analysis. Neither is inherently unbiased: uniform weighting imposes equal contribution, and both depend on shared choices - receptor panel, Ki database, dose proxy, TWAS source, imputation, and score transformation - shown as the shared uncertainty layer.Bar segments, ladder rungs and node sizes are illustrative, not measured quantities.Credits: Ngo CheungTWAS, transcriptome-wide association study; Ki, inhibition constant; DDD, defined daily dose; w, receptor weight; LD, linkage disequilibrium; H1, histamine-1; 5-HT, serotonin; D2/D3/D4, dopamine subtypes",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13426296.1/cureus-0018-00000113701-i02.jpg?md5=e52522e81b605bd852fbc8652529f66f",
+            "articleURL": "https://doi.org/10.7759/cureus.113701",
+            "asset": "assets/pmc13426296-9abc97b6db7e6c99.jpg",
+            "sha256": "9abc97b6db7e6c99530be786bf2e4ab5f64f9a79bbbfd63a3d7653932bbaf7d2",
+            "width": 750,
+            "height": 578,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY 4.0., which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+            "attribution": "Ngo Cheung; Hoi-Ki Cheung; Yee-Wah Yu; Yolanda Yuen-Ching Tsang. Receptor Contribution Reallocation After Removal of Literature-Derived Weights: A Secondary Sensitivity Analysis of the Integrated Ki-DDD-TWAS Pipeline for Antipsychotic Lipid-Trait Prioritization.. DOI: 10.7759/cureus.113701. Copyright holder: Cheung et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "9abc97b6db7e6c99530be786bf2e4ab5f64f9a79bbbfd63a3d7653932bbaf7d2",
+            "checkpointAssetReused": true
+          }
+        ],
+        "supplements": [],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-28T09:00:34.703696+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY 4.0., which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+        "authorCredit": "Ngo Cheung; Hoi-Ki Cheung; Yee-Wah Yu; Yolanda Yuen-Ching Tsang"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "",
+        "jcr": "",
+        "cas": "医学4区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-28T09:00:38Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-28T09:00:38Z",
+        "url": "https://openalex.org/W7172024439",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-28T09:00:38Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-28T09:00:38Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-29T09:00:38Z"
+        }
+      },
+      "selectionScore": {
+        "total": 41,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 16,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-28T09:01:21Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -370231,6 +370430,12 @@
           ]
         }
       ]
+    },
+    "doi-ad1263ae5315b958": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -371849,7 +372054,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-28T08:58:04Z",
+  "generatedAt": "2026-12-28T09:01:23Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -372083,18 +372288,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-28T08:52:52Z",
-    "updatedAt": "2026-12-28T08:58:44Z",
+    "updatedAt": "2026-12-28T09:01:41Z",
     "batchCount": 3,
-    "requests": 66,
+    "requests": 95,
     "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 2,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
