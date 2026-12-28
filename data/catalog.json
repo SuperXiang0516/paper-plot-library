@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -280958,6 +280958,308 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-64d69d02deac6478",
+      "doi": "10.1080/19490976.2026.2694811",
+      "paper": "Genome-scale metabolic models predict diet- and lifestyle-driven shifts of ecological interactions in the gut microbiome.",
+      "journal": "Gut microbes",
+      "date": "2026-07-03",
+      "year": "2026",
+      "pmcid": "PMC13336287",
+      "pmid": "42397708",
+      "paperURL": "https://doi.org/10.1080/19490976.2026.2694811",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1949-0976",
+      "eissn": "1949-0984",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "5f2ed1d8dfae35bba4b8a56ae1d8cd6fa2f2f530989aaa673a673f298e668996"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13336287.1/PMC13336287.1.xml?md5=d4128eb5205baa3bec37d59510b533ca",
+        "figures": [
+          {
+            "id": "f0001",
+            "label": "Figure 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Diagram representation of the EcoGS pipeline: red boxes represent metabolic model data, blue boxes represent predictions extracted from the models, purple diamond shapes represent operations and functions included in the package, continuous arrows represent the data flow between each step, and dashed arrows represent the feedback of candidate intervention data for predicting their influence.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13336287.1/KGMI_A_2694811_F0001_C.jpg?md5=3740053b772554ba41259c59913effa3",
+            "articleURL": "https://doi.org/10.1080/19490976.2026.2694811",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Marinos; Karlis Arturs Moors; Kristina Schlicht; Malte Rühlemann; Silvio Waschina; Wolfgang Lieb; et al.. Genome-scale metabolic models predict diet- and lifestyle-driven shifts of ecological interactions in the gut microbiome.. DOI: 10.1080/19490976.2026.2694811. Copyright holder: The Author(s). Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "f0002",
+            "label": "Figure 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Ecological interactions among microbial communities. (A) The frequencies of the six types of ecological interactions among the gut microbiome of the PopGen cohort; the x-axis is ordered by the median of the ecological interaction frequencies across all communities. (B) Similar to A. for the GmbC cohort microbial communities, the colors correspond to those in A. (C) A violin plot representing the distribution of the phylogenetic distances between pairs of microbes among the six different types of ecological interactions for microbes found in the GMbC cohort participants. The black line in the middle of each box represents the median value. The violins are sorted by the median on the x-axis. The colors correspond to those in A. and B. (D) Bar plots depicting the interaction outcome for the 18 most abundant genera in the PopGen cohort. The top part shows the outcome of interactions with species from different genera. The bottom part shows the outcome of interactions with species belonging to the same genus. The genera are ordered on the X-axis to correspond to the order in E. (E) Bar plots depicting the ecological interaction proportions for the 18 most abundant genera in the PopGen cohort. The top part shows the ecological interactions between microbes of the corresponding genus and different genera. The bottom part shows the ecological interactions between species belonging to the same genus. The genera are ordered on the X-axis in correspondence with their frequency of amensalistic interaction with other genera.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13336287.1/KGMI_A_2694811_F0002_C.jpg?md5=24528119e9ecf7ae7fdb5017edab9720",
+            "articleURL": "https://doi.org/10.1080/19490976.2026.2694811",
+            "asset": "assets/pmc13336287-ff0fa412c840a644.jpg",
+            "sha256": "ff0fa412c840a644f72e901d6939c3a0ab3bcf9d5a7ebc74c96cfe1601a0a56f",
+            "width": 750,
+            "height": 823,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Marinos; Karlis Arturs Moors; Kristina Schlicht; Malte Rühlemann; Silvio Waschina; Wolfgang Lieb; et al.. Genome-scale metabolic models predict diet- and lifestyle-driven shifts of ecological interactions in the gut microbiome.. DOI: 10.1080/19490976.2026.2694811. Copyright holder: The Author(s). Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "ff0fa412c840a644f72e901d6939c3a0ab3bcf9d5a7ebc74c96cfe1601a0a56f",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "f0003",
+            "label": "Figure 3.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "The number of metabolic exchanges between microbial pairs across phylogeny and genera. (A) The number of predicted exchanged metabolites between microbial pairs on the Y-axis across three binned categories of phylogenetic distance between the microbes in each pair on the X-axis. The phylogenetic distance binning was set based on the distribution of the bimodal phylogenetic distances (Figure S4) as follows: close: distance < = 0.8, intermediate: 0.8 < distance < = 1.3, and distant: distance > 1.3. (B) Same as A, but only counting the number of amino acid exchanges between the microbes in the pairs. (C) A bar plot of the normalized rates of predicted metabolic exchanges between microbes in pairs within the same genus in orange and those belonging to different genera in green. (D) Same as C., but only counting the normalized rates of amino acid exchanges between the microbes in the pairs.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13336287.1/KGMI_A_2694811_F0003_C.jpg?md5=f1adb094b3e29b3603199ccd47925bd0",
+            "articleURL": "https://doi.org/10.1080/19490976.2026.2694811",
+            "asset": "assets/pmc13336287-266beb577d9f6c43.jpg",
+            "sha256": "266beb577d9f6c4316b6851a7b84b9db9260077fd4d700a257a98d7b6f6aafe7",
+            "width": 750,
+            "height": 422,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Marinos; Karlis Arturs Moors; Kristina Schlicht; Malte Rühlemann; Silvio Waschina; Wolfgang Lieb; et al.. Genome-scale metabolic models predict diet- and lifestyle-driven shifts of ecological interactions in the gut microbiome.. DOI: 10.1080/19490976.2026.2694811. Copyright holder: The Author(s). Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "266beb577d9f6c4316b6851a7b84b9db9260077fd4d700a257a98d7b6f6aafe7",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "f0004",
+            "label": "Figure 4.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Associations between phenotypic and dietary data with ecological relation ratios. Interaction ratios are grouped by types of transitions between collaborative (C), exploitative (Ex), and neutral (N) interactions. (A) Associations between the metadata of the PopGen cohort participants and the ecological interaction ratios in their gut microbiomes. Each dot represents one significant association resulting from (LM) between four phenotypes (metadata) on the Y-axis and the ecological interaction ratios on the X-axis (log transformed). The color represents the directionality of the association, blue for positive and red for negative associations. The size of the dots depicts the LM estimate (coefficient of correlation). The interaction ratios are divided into three panels to distinguish between three types of interaction ratios: exploitative–exploitative, exploitative–collaborative, and collaborative–collaborative. To enhance readability, we grouped the compounds into categories (W for water, V for vitamin, SA for sugar alcohol, S for sugar, P for polyamines, N for nitrogen-containing compounds, I for ions, F for fatty acids, and AA for amino acids). (B) Associations between dietary elements from the diet of the PopGen cohort (y-axis) and the estimated ecological relation ratios of their gut microbiomes (x-axis). The color and size of the dots and the two panels are the same as those in A (there are only two panels because there are no significant associations with the collaborative–collaborative type of interaction ratios). (C) Associations between metadata of the GMbC cohort participants (x-axis) and the ecological interaction ratios in their gut microbiomes (y-axis). The color and size of the dots and the two panels are the same as those in A.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13336287.1/KGMI_A_2694811_F0004_C.jpg?md5=96614ecab9ec1c4de204f669e2921a73",
+            "articleURL": "https://doi.org/10.1080/19490976.2026.2694811",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Marinos; Karlis Arturs Moors; Kristina Schlicht; Malte Rühlemann; Silvio Waschina; Wolfgang Lieb; et al.. Genome-scale metabolic models predict diet- and lifestyle-driven shifts of ecological interactions in the gut microbiome.. DOI: 10.1080/19490976.2026.2694811. Copyright holder: The Author(s). Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "f0005",
+            "label": "Figure 5.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "The effect of dietary metabolic intervention (Y-axis) on the ecological relation ratios (X-axis). Interaction ratios are grouped by types of transitions between collaborative (C), exploitative (Ex), and neutral (N) interactions. The dots represent the significant difference between the interaction ratios with and without the intervention, as detected with the Wilcoxon signed-rank test. The color of the dots represents the direction of the change caused by the intervention, red for a decrease in the interaction ratio, and blue for an increase. The size of the dots shows the fold change caused by an intervention, depicted as the median of all relative changes among all communities. The two panels discriminate between exploitative-collaborative and exploitative-exploitative interaction ratios.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13336287.1/KGMI_A_2694811_F0005_C.jpg?md5=1bb3a9a1f9c584f7c9e5c277ab410737",
+            "articleURL": "https://doi.org/10.1080/19490976.2026.2694811",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Marinos; Karlis Arturs Moors; Kristina Schlicht; Malte Rühlemann; Silvio Waschina; Wolfgang Lieb; et al.. Genome-scale metabolic models predict diet- and lifestyle-driven shifts of ecological interactions in the gut microbiome.. DOI: 10.1080/19490976.2026.2694811. Copyright holder: The Author(s). Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "SM1456",
+            "label": "Supplementary Table S2.xlsxSupplementary Table S2.xlsx",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13336287.1/KGMI_A_2694811_SM1456.xlsx?md5=8b996c2362c14086ca1948e67dccc756",
+            "license": "CC BY",
+            "sha256": "3fdb0ffa19569aa77e6628371a6f7c86c9c0edf7ae6b61f237512d302e0d72c6",
+            "status": "downloaded_private",
+            "bytes": 136175,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "SM1455",
+            "label": "Supplementary Table S1.xlsxSupplementary Table S1.xlsx",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13336287.1/KGMI_A_2694811_SM1455.xlsx?md5=6cb209786aa75b4a8bd51f344b9f74f9",
+            "license": "CC BY",
+            "sha256": "0a1012f636f65defcc119a1679326afa177918c6659bf42474ec7b867bb0e16f",
+            "status": "downloaded_private",
+            "bytes": 3082706,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "SM9814",
+            "label": "Supplementary MaterialSupplementary Figures.docx",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13336287.1/KGMI_A_2694811_SM9814.docx?md5=4f8a2a7c987cdd503b9d3c4d28fa2bed",
+            "license": "CC BY",
+            "sha256": "ebd6d691c0c57f72b5a5a5bd459244a013a4e3851588da444f380f0915a90831",
+            "status": "downloaded_private",
+            "bytes": 236352,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-28T08:55:07.546583+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Georgios Marinos; Karlis Arturs Moors; Kristina Schlicht; Malte Rühlemann; Silvio Waschina; Wolfgang Lieb; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "15.3",
+        "jcr": "Q1",
+        "cas": "医学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-28T08:55:12Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-28T08:55:12Z",
+        "url": "https://openalex.org/W4414524508",
+        "cited_by_count": 1,
+        "fwci": 0.877,
+        "citation_normalized_percentile": 0.65005004,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-28T08:55:12Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-28T08:55:12Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-29T08:55:12Z"
+        }
+      },
+      "selectionScore": {
+        "total": 48.250250199999996,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 3.2502502,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-28T08:55:21Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -367618,6 +367920,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-64d69d02deac6478": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -369236,7 +369544,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-27T07:56:14Z",
+  "generatedAt": "2026-12-28T08:55:22Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -369470,18 +369778,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-28T08:52:52Z",
-    "updatedAt": "2026-12-28T08:53:09Z",
+    "updatedAt": "2026-12-28T08:55:40Z",
     "batchCount": 1,
-    "requests": 0,
+    "requests": 30,
     "aiAttempts": 0,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 1,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
