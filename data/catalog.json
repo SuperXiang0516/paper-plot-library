@@ -287663,6 +287663,287 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-1931e562f85709aa",
+      "doi": "10.34133/csbj.0219",
+      "paper": "Reference-Free Microsatellite Instability Detection from Tumor Sequencing Using Intrasample Variability Modeling.",
+      "journal": "Computational and structural biotechnology journal",
+      "date": "2026-09-09",
+      "year": "2026",
+      "pmcid": "PMC13554417",
+      "pmid": "42719316",
+      "paperURL": "https://doi.org/10.34133/csbj.0219",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2001-0370",
+      "eissn": "2001-0370",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "short_read",
+          "sequencing",
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "01004a74d208d31e8df414e9c281269a506056848c00b5d307d05f91ef26c192"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554417.1/PMC13554417.1.xml?md5=d1850f7350c1d634217a2f48b9b5d157",
+        "figures": [
+          {
+            "id": "F1",
+            "label": "Fig. 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Overview of the PROMIS pipeline for tumor-only microsatellite instability (MSI) detection from next-generation sequencing data. PROMIS (PROfiling of Microsatellite InStability) is a control-agnostic and sample-agnostic framework with assay-adaptable locus selection applicable to both tissue and liquid biopsy samples and compatible with genome-wide (whole-exome sequencing and whole-genome sequencing) or targeted sequencing panels. (A) Left: Schematic representation of MSI vs. microsatellite-stable (MSS) tumors, highlighting the immunogenic neoantigen landscape and tumor microenvironment. Right: The design principles support application across sample types and the evaluated Illumina-based assays; Ion Torrent applicability was not demonstrated. (B) PROMIS workflow steps. (1) Reads overlapping predefined microsatellite loci are extracted from tumor-only samples. (2) Reads undergo stringent quality filtering, where an “X” indicates a filtered-out read and a “✓” a retained read, followed by microsatellite length logging. (3) Allele frequency and length distributions are analyzed. The x-axis represents microsatellite length in base pairs (bp): bp = bp denotes equal lengths across alleles (stable), while bp ≠ bp denotes unequal lengths indicative of instability. Both monomorphic regions (normally uniform repeats) and polymorphic regions (with natural allelic variation) are modeled. A discrete mixture modeling approach distinguishes stable loci, exhibiting expected polymorphisms, from unstable loci with multiple distinct allele populations. (4) The proportion of unstable loci is calculated, enabling robust binary classification into MSS and MSI-high tumors. NK, natural killer; TAMS, tumor-associated macrophages.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554417.1/csbj.0219.fig.001.webp?md5=21cf7096e9f4cdcbd590ec77f9e21a86",
+            "articleURL": "https://doi.org/10.34133/csbj.0219",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Vlachos; Tina Moser; Mitesh Patel; James R. White; Carina Pischler; Lisa Glawitsch; et al.. Reference-Free Microsatellite Instability Detection from Tumor Sequencing Using Intrasample Variability Modeling.. DOI: 10.34133/csbj.0219. Copyright holder: Georgios Vlachos et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "F2",
+            "label": "Fig. 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Performance across the evaluated sequencing contexts of the PROMIS (PROfiling of Microsatellite InStability) pipeline. (A) PROMIS scores by microsatellite instability (MSI) status. Each point represents a tumor sample, stratified by consensus MSI status (microsatellite-stable [MSS] or MSI) defined by concordant MSIsensor and MANTIS calls. Points are colored by cancer type (colorectal cancer [CRC], uterine corpus endometrial carcinoma [UCEC], and stomach adenocarcinoma [STAD]). Only samples with classifier agreement and mean coverage >30× are included. Corresponding normal tissue scores are shown in the left. (B) Receiver operating characteristic (ROC) curves for PROMIS performance in different cancer cohorts. (C) Correlation of PROMIS scores with established MSI classifiers. Left: Scatterplot of PROMIS vs. MSIsensor score; right: PROMIS vs. MANTIS score. Points are colored by cancer type. Red dashed lines indicate the classification thresholds for each method. Pearson correlation coefficients (r) and P values are shown. ***P < 0.001; ns, not significant.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554417.1/csbj.0219.fig.002.webp?md5=ccf68f2a6a7d388d8b7b5bd0da18265e",
+            "articleURL": "https://doi.org/10.34133/csbj.0219",
+            "asset": "assets/pmc13554417-62038fd79cf1296f.webp",
+            "sha256": "62038fd79cf1296fbb4ad395e520175e45e624f3a871773829709c494496ade9",
+            "width": 1600,
+            "height": 1160,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Vlachos; Tina Moser; Mitesh Patel; James R. White; Carina Pischler; Lisa Glawitsch; et al.. Reference-Free Microsatellite Instability Detection from Tumor Sequencing Using Intrasample Variability Modeling.. DOI: 10.34133/csbj.0219. Copyright holder: Georgios Vlachos et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "62038fd79cf1296fbb4ad395e520175e45e624f3a871773829709c494496ade9",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "F3",
+            "label": "Fig. 3.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Pan-cancer distribution of PROMIS (PROfiling of Microsatellite InStability) scores across additional The Cancer Genome Atlas (TCGA) cohorts. PROMIS scores are shown for individual tumor samples stratified by cancer type and consensus microsatellite instability (MSI) status (microsatellite-stable [MSS] or MSI). Each point represents 1 tumor sample; boxes indicate the interquartile range, with the central line representing the median. Only samples with classifier agreement and mean coverage >30× are included. The analysis included all cancer types containing at least 1 concordant MSI case, together with cholangiocarcinoma (CHOL), diffuse large B-cell lymphoma (DLBC), pancreatic adenocarcinoma (PAAD) and prostate adenocarcinoma (PRAD), in which MSI has been reported but no concordant MSI cases were identified in the TCGA dataset. Horizontal dotted lines are visual guides for the PROMIS scores. BRCA, breast invasive carcinoma; CESC, cervical squamous cell carcinoma and endocervical adenocarcinoma; ESCA, esophageal carcinoma; HNSC, head and neck squamous cell carcinoma; KIRC; kidney renal clear cell carcinoma; LIHC, liver hepatocellular carcinoma; LUSC, lung squamous cell carcinoma; OV, ovarian serous cystadenocarcinoma; SARC, sarcoma; THYM, thymoma; UCS, uterine carcinosarcoma.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554417.1/csbj.0219.fig.003.webp?md5=339f2c2f3a06869db9e691da3a41ef94",
+            "articleURL": "https://doi.org/10.34133/csbj.0219",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Vlachos; Tina Moser; Mitesh Patel; James R. White; Carina Pischler; Lisa Glawitsch; et al.. Reference-Free Microsatellite Instability Detection from Tumor Sequencing Using Intrasample Variability Modeling.. DOI: 10.34133/csbj.0219. Copyright holder: Georgios Vlachos et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "F4",
+            "label": "Fig. 4.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Performance of PROMIS (PROfiling of Microsatellite InStability) across genomic subsets and tumor fractions. (A) Area under the receiver operating characteristic curve (AUC) for PROMIS classification according to the number of microsatellite regions analyzed. Region sets were progressively reduced from 702 to 10 loci. Gray shading denotes exploratory conditions with fewer than 50 evaluated regions. (B) Principal component analysis of instability profiles across recurrent microsatellite loci in consensus microsatellite instability (MSI) tumors. Each point represents 1 tumor, and the variance explained by each component is indicated on the corresponding axis. (C to E) PROMIS performance across in silico tumor fractions of 10%, 5%, 3%, and 1% in 513 tumors (233 MSI and 280 microsatellite-stable [MSS]). (C) AUC, reflecting threshold-independent separation of MSI and MSS scores. (D) Sensitivity and (E) specificity at a PROMIS cutoff of 5 for stomach adenocarcinoma (STAD) and uterine corpus endometrial carcinoma (UCEC) and 10 for colorectal cancer (CRC). (F) Instability-supporting reads across tumor fractions. Each point represents 1 sample at the indicated fraction; MSS and MSI samples are shown in the left and right subcolumn, respectively. Boxes indicate the median and interquartile range, and read counts are displayed on a log-transformed scale. Colors denote cancer type (CRC, UCEC, and STAD), whereas black denotes pooled estimates (ALL). Error bars in panels (A) and (C) to (E) indicate 95% confidence intervals (CIs) for the pooled estimates.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554417.1/csbj.0219.fig.004.webp?md5=71bc6094bd5e1602da4f192b6c4e746f",
+            "articleURL": "https://doi.org/10.34133/csbj.0219",
+            "asset": "assets/pmc13554417-2d84e59269780e62.webp",
+            "sha256": "2d84e59269780e62326c7c8fc5fbdd280716a4129b1f37c80961364c1ba36573",
+            "width": 1600,
+            "height": 1917,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Vlachos; Tina Moser; Mitesh Patel; James R. White; Carina Pischler; Lisa Glawitsch; et al.. Reference-Free Microsatellite Instability Detection from Tumor Sequencing Using Intrasample Variability Modeling.. DOI: 10.34133/csbj.0219. Copyright holder: Georgios Vlachos et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "2d84e59269780e62326c7c8fc5fbdd280716a4129b1f37c80961364c1ba36573",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "F5",
+            "label": "Fig. 5.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "PROMIS (PROfiling of Microsatellite InStability) performance in liquid biopsy assays. (A) Comparison of PROMIS scores with MSIsensor in prostate cancer cell-free DNA (whole-exome sequencing [WES] and 20× whole-genome sequencing [WGS]) and targeted panel (18 genes, QIAseq-HRD). Each point represents a patient sample, colored by consensus microsatellite instability (MSI) status (microsatellite-stable [MSS] or MSI). Lines connect scores across methods for the same sample. Gray dashed boxes highlight MSIsensor (left) and PROMIS (right) groups of methods. (B) PROMIS scores in TSO500 circulating tumor DNA samples stratified by reported MSI status. Each point represents a patient sample, and scores are expressed as the percentage of unstable microsatellite regions. Circles, triangles, and diamonds denote samples withtumor fraction (TF) >5%, TF of 1% to 5%, and TF <1%, respectively. Black outlines indicate samples with low Jensen–Shannon distance (JSD) values (0.1 to 0.6).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554417.1/csbj.0219.fig.005.webp?md5=c9c5ace105e1a33fe53903b50155905b",
+            "articleURL": "https://doi.org/10.34133/csbj.0219",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Georgios Vlachos; Tina Moser; Mitesh Patel; James R. White; Carina Pischler; Lisa Glawitsch; et al.. Reference-Free Microsatellite Instability Detection from Tumor Sequencing Using Intrasample Variability Modeling.. DOI: 10.34133/csbj.0219. Copyright holder: Georgios Vlachos et al.. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "supp-1",
+            "label": "Supplementary 1",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13554417.1/csbj.0219.f1.docx?md5=16ec2899f98a3201419d1b73f34a7cb2",
+            "license": "CC BY",
+            "sha256": "9305df1dcd591348fa0a9e9368a4a18348fc3f227918a1e82d51404d5f928af4",
+            "status": "downloaded_private",
+            "bytes": 4034168,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-29T08:57:07.029702+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Georgios Vlachos; Tina Moser; Mitesh Patel; James R. White; Carina Pischler; Lisa Glawitsch; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "4.8",
+        "jcr": "Q2",
+        "cas": "生物学3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-29T08:57:10Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-29T08:57:11Z",
+        "url": "https://openalex.org/W7124177063",
+        "cited_by_count": 1,
+        "fwci": 3.0988,
+        "citation_normalized_percentile": 0.84503762,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-29T08:57:11Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-29T08:57:11Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2026-12-30T08:57:11Z"
+        }
+      },
+      "selectionScore": {
+        "total": 49.2251881,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 4.2251881000000004,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-29T08:57:26Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -377251,6 +377532,12 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-1931e562f85709aa": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -378869,7 +379156,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-29T08:55:26Z",
+  "generatedAt": "2026-12-29T08:57:27Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -379103,18 +379390,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-29T08:51:21Z",
-    "updatedAt": "2026-12-29T08:55:56Z",
+    "updatedAt": "2026-12-29T08:57:40Z",
     "batchCount": 3,
-    "requests": 65,
+    "requests": 95,
     "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 2,
+    "dailyNewCount": 3,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
