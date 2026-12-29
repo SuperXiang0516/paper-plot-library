@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-28",
+  "checkedAt": "2026-12-29",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -283682,6 +283682,3476 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-d1698b5d369de4c1",
+      "doi": "10.1016/j.isci.2026.118472",
+      "paper": "Ouro-seq: Improved recovery of full-length circRNAs from samples with limited RNA content.",
+      "journal": "iScience",
+      "date": "2026-12-10",
+      "year": "2027",
+      "pmcid": "PMC13887262",
+      "pmid": "43217402",
+      "paperURL": "https://doi.org/10.1016/j.isci.2026.118472",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2589-0042",
+      "eissn": "2589-0042",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "long_read",
+          "sequencing",
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "f281ba6d630446b3a3609dfca5eec2e16331363409ecddc8895f36532db421a8"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887262.1/PMC13887262.1.xml?md5=c7a5de80e3c046cd3a8d945d89276517",
+        "figures": [
+          {
+            "id": "undfig1",
+            "label": "Unlabelled figure (JATS id: undfig1)",
+            "labelStatus": "unresolved",
+            "reference": null,
+            "caption": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887262.1/ga1.webp?md5=552e6a9a93c37140c3de0871b90d032b",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.118472",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Birgit M.M. Wever; Yara van den Burgt; Florent Mouliere; D. Michiel Pegtel; Maaike C.G. Bleeker; Renske D.M. Steenbergen; et al.. Ouro-seq: Improved recovery of full-length circRNAs from samples with limited RNA content.. DOI: 10.1016/j.isci.2026.118472. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig1",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "The Ouro-seq protocol(A) Schematic diagram of the Ouro-seq library preparation process.(B) Schematic view of experimental conditions. The gray line: linear RNA degradation only (LRDO) library preparation, blue line: Ouro-seq. (1) rRNA depletion, (2) linear RNA depletion, (3) rolling-circle reverse transcription, (4) short-amplicon suppression PCR, (5) amplicon size selection, and (6) multiplexing and Nanopore sequencing. Filled circles: library preparation steps. Empty circle: library preparation step not in LRDO.(C) Read length distribution of Ouro-seq and LRDO methods from the CVS, urine and plasma samples.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887262.1/gr1.webp?md5=dcdeb441b50494fe26675e4ee03c6d06",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.118472",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Birgit M.M. Wever; Yara van den Burgt; Florent Mouliere; D. Michiel Pegtel; Maaike C.G. Bleeker; Renske D.M. Steenbergen; et al.. Ouro-seq: Improved recovery of full-length circRNAs from samples with limited RNA content.. DOI: 10.1016/j.isci.2026.118472. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "fig2",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Ouro-seq improves full-length circRNA recovery(A) Proportion of full-length circRNAs.(B) Proportion of full-length circRNA spike-in. CVSs: n = 5, urine: n = 5, and plasma: n = 12.(C) The length of full-length circRNAs. circRNA counts weighted with read counts. Statistical significance assessed using two-sided paired t tests: ⁎⁎⁎⁎p < 0.0001, ⁎⁎p < 0.01, ⁎p < 0.05, ns, not significant.(D) Saturation curves of full-length circRNA detections. For each library preparation type and sample type reads were randomly sampled from real data in 100 replicates and the corresponding read count and full-length circRNA counts were calculated.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887262.1/gr2.webp?md5=cb867bf963c8ab3a73f454ed5732385e",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.118472",
+            "asset": "assets/pmc13887262-db51c9fc6d7d9c26.webp",
+            "sha256": "db51c9fc6d7d9c267f9291942e3aa87f3bf7b70b121a657e853fd41eafcfe34f",
+            "width": 1600,
+            "height": 1449,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Birgit M.M. Wever; Yara van den Burgt; Florent Mouliere; D. Michiel Pegtel; Maaike C.G. Bleeker; Renske D.M. Steenbergen; et al.. Ouro-seq: Improved recovery of full-length circRNAs from samples with limited RNA content.. DOI: 10.1016/j.isci.2026.118472. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "db51c9fc6d7d9c267f9291942e3aa87f3bf7b70b121a657e853fd41eafcfe34f",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "fig3",
+            "label": "Figure 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "The hidden complexity of circRNAs uncovered by Ouro-seq(A) The number of circRNAs detected by Ouro-seq in CVSs, urine, and plasma compared to the number of circRNAs detected by LRDO and present in the circAtlas 3 and exoRBase 2.0 databases.(B) The proportion of circRNA types in different sample types detected by Ouro-seq.(C) The length of full-length circRNA types detected by Ouro-seq. circRNA counts weighted with read counts.(D) The proportion of splice signals flanking the BSJ.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887262.1/gr3.webp?md5=08f57fd5891445cdf9d456484d3035cb",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.118472",
+            "asset": "assets/pmc13887262-fb5d670b1c6b69c3.webp",
+            "sha256": "fb5d670b1c6b69c3c1393e0883d18f6cb18b9004ba65753f2aaef5a18abd510b",
+            "width": 1600,
+            "height": 1571,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Birgit M.M. Wever; Yara van den Burgt; Florent Mouliere; D. Michiel Pegtel; Maaike C.G. Bleeker; Renske D.M. Steenbergen; et al.. Ouro-seq: Improved recovery of full-length circRNAs from samples with limited RNA content.. DOI: 10.1016/j.isci.2026.118472. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "fb5d670b1c6b69c3c1393e0883d18f6cb18b9004ba65753f2aaef5a18abd510b",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "fig4",
+            "label": "Figure 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Functional analysis of circRNAs(A) Proportion of miRNA seed types for circRNA categories.(B) Cumulative proportion of circRNA types per miRNA:circRNA interaction counts. miRNA:circRNA interaction counts were normalized per kbp and binned in 30 bins.(C) The proportion of potentially coding and non-coding circRNAs for each circRNA type.(D) The density of IRES or IRES-like elements upstream of an ORF start codon.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887262.1/gr4.webp?md5=00a0a5f584a33f5d84bf013fb52ccd16",
+            "articleURL": "https://doi.org/10.1016/j.isci.2026.118472",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+            "attribution": "Birgit M.M. Wever; Yara van den Burgt; Florent Mouliere; D. Michiel Pegtel; Maaike C.G. Bleeker; Renske D.M. Steenbergen; et al.. Ouro-seq: Improved recovery of full-length circRNAs from samples with limited RNA content.. DOI: 10.1016/j.isci.2026.118472. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "mmc1",
+            "label": "Document S1. Tables S1 and S2 and Data S1",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887262.1/mmc1.pdf?md5=e7bab7b57c77ce65f3405ff1a3cfe878",
+            "license": "CC BY",
+            "sha256": "5ae43072afe2b99421440915c06e2951fabf0b8b5731419e569e3694535fa44f",
+            "status": "downloaded_private",
+            "bytes": 80405,
+            "format": "pdf",
+            "privatePath": "",
+            "validation": {
+              "status": "verified",
+              "page_count": 4,
+              "identityEvidence": "论文题名片段出现在前3页"
+            }
+          },
+          {
+            "id": "mmc2",
+            "label": "Table S3. The detected circRNAs, related to Figure 3Isoforms are shown as intervals of exons separated by a comma. Splice signals represent the signal",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887262.1/mmc2.xlsx?md5=552e8579e79584fb590a9be3979abfbe",
+            "license": "CC BY",
+            "sha256": "fff58e832d59b8952af7f68dea1e08efa5e8452e6fb8055497f4ab18153fec9c",
+            "status": "downloaded_private",
+            "bytes": 249130,
+            "format": "xlsx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/moldovannorbert/Ouro-tools"
+        ],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2026-12-29T08:53:01.460782+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/moldovannorbert/Ouro-tools",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "p0205",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13887262.1/PMC13887262.1.xml?md5=c7a5de80e3c046cd3a8d945d89276517"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+        "authorCredit": "Birgit M.M. Wever; Yara van den Burgt; Florent Mouliere; D. Michiel Pegtel; Maaike C.G. Bleeker; Renske D.M. Steenbergen; et al."
+      },
+      "repository": {
+        "status": "inspected",
+        "url": "https://github.com/moldovannorbert/Ouro-tools",
+        "commit": "ce8b18ff86f0a898eb902c88b29490c58f77b6ea",
+        "license": "MIT",
+        "scripts": [
+          {
+            "path": "R/Create-master.Rmd",
+            "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Create-master.Rmd",
+            "sha256": "2c6feeab311fe3778ca77a3ec51a83ccc16f5b3a82e67fabc95471dd4a85b414",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "set",
+                "line": 9,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_id",
+                "line": 252,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "splice_site",
+                "line": 297,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "label",
+                "line": 400,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "putative_peptide",
+                "line": 415,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "R/Ouro-stat.Rmd",
+            "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-stat.Rmd",
+            "sha256": "907326be2a376d91ae84b6e103a4c26aac7a42adfb0a024d509e75dbaa14dcc3",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "~/Documents/Ouroseq/CircAtlas3/human_bed_v3.0.bed",
+                "reader": "read.table",
+                "line": 111,
+                "status": "literal_path",
+                "format": "bed",
+                "readerOptions": {
+                  "header": null
+                }
+              },
+              {
+                "path": "~/Documents/Ouroseq/exoRBase/circRNAs_anno.txt",
+                "reader": "read.delim",
+                "line": 116,
+                "status": "literal_path",
+                "format": "txt",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "set",
+                "line": 11,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chromosome",
+                "line": 98,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chr",
+                "line": 98,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 98,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 101,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 102,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circName",
+                "line": 105,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genomic position",
+                "line": 119,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circID",
+                "line": 124,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 125,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circAtlas_id",
+                "line": 134,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exoRBase_id",
+                "line": 135,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "match_source",
+                "line": 136,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "lib_prep",
+                "line": 190,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample_type",
+                "line": 194,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_ids",
+                "line": 203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "is_readthrough",
+                "line": 439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_count",
+                "line": 440,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "software_matche",
+                "line": 540,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 543,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 546,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_interaction_count",
+                "line": 621,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "interaction_count",
+                "line": 621,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_len",
+                "line": 621,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_id",
+                "line": 632,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_type",
+                "line": 646,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "label",
+                "line": 693,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "type",
+                "line": 725,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "avg_distance",
+                "line": 820,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sd_distance",
+                "line": 821,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_ires_count",
+                "line": 856,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ires_count",
+                "line": 856,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_cds_count",
+                "line": 907,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "cds_count",
+                "line": 907,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "specialization_score",
+                "line": 910,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 111,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-stat.Rmd#L111"
+              },
+              {
+                "type": "io_reference",
+                "line": 116,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-stat.Rmd#L116"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "R/Ouro-vis.Rmd",
+            "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-vis.Rmd",
+            "sha256": "39ea0a46086cafdc0703e1763177f342f68dc9fea13586b7d587dca1cc01050e",
+            "language": "R",
+            "inputs": [
+              {
+                "path": "~/Documents/Ouroseq/exoRBase/circRNAs_anno.txt",
+                "reader": "read.delim",
+                "line": 405,
+                "status": "literal_path",
+                "format": "txt",
+                "readerOptions": {}
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "set",
+                "line": 11,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_type",
+                "line": 49,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_id",
+                "line": 55,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Total_reads_no_spike",
+                "line": 225,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Total_reads",
+                "line": 225,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Spike_in",
+                "line": 225,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "count",
+                "line": 244,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file_name",
+                "line": 283,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample_type",
+                "line": 303,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "lib_prep",
+                "line": 304,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "total_reads",
+                "line": 305,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chromosome",
+                "line": 392,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chr",
+                "line": 392,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 392,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 395,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 396,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circName",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genomic position",
+                "line": 407,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circID",
+                "line": 412,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 413,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exoRBase_id",
+                "line": 417,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "combo",
+                "line": 473,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ymin",
+                "line": 541,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ymax",
+                "line": 541,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "match_source",
+                "line": 542,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "x",
+                "line": 543,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fill",
+                "line": 545,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "y",
+                "line": 566,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "splice_signal",
+                "line": 706,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "splice_site",
+                "line": 706,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "proportion",
+                "line": 711,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "bsj_region",
+                "line": 762,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "software_matche",
+                "line": 818,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 820,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 822,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_interaction_count",
+                "line": 837,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "interaction_count",
+                "line": 837,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_len",
+                "line": 837,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rpk",
+                "line": 1066,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "tpm",
+                "line": 1078,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "scaling_factor",
+                "line": 1078,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ouro_tpm",
+                "line": 1096,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sqk_tpm",
+                "line": 1097,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 405,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-vis.Rmd#L405"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "test/scripts/simulate_circrna_reads.py",
+            "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/test/scripts/simulate_circrna_reads.py",
+            "sha256": "b8b9f5eab664bcb43558d545e0f01bd1ae359520a005ac029bb93444f8ca91a2",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "strand",
+                "line": 422,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chrom",
+                "line": 369,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 362,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 362,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 405,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "workflow/scripts/Circr.py",
+            "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+            "sha256": "7361d110dbd2186c1eeea4db9b2794fa2fb64087cd3481e8d5dc38294af4c943",
+            "language": "Python",
+            "inputs": [
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 354,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {
+                  "sep": "\t"
+                }
+              },
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 684,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {
+                  "sep": "\t",
+                  "namesProvided": true
+                }
+              },
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 709,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {
+                  "sep": "\t",
+                  "namesProvided": true
+                }
+              },
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 1200,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {
+                  "sep": "\t",
+                  "namesProvided": true
+                }
+              },
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 1201,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {
+                  "sep": "\t",
+                  "namesProvided": true
+                }
+              },
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 429,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {}
+              },
+              {
+                "path": "",
+                "reader": "pd.read_csv",
+                "line": 1251,
+                "status": "dynamic_path",
+                "format": "unknown",
+                "readerOptions": {
+                  "sep": "\t",
+                  "header": null
+                }
+              }
+            ],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "miRNA Name",
+                "line": 367,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Chrom",
+                "line": 370,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 371,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ID",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chrom",
+                "line": 508,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 509,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 515,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 650,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_id",
+                "line": 651,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exon_number",
+                "line": 652,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_name",
+                "line": 653,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_biotype",
+                "line": 654,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_name",
+                "line": 655,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 656,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circs",
+                "line": 685,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Software Matched",
+                "line": 1025,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ToBeMatched",
+                "line": 1205,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circBase ID",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Circ Name",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "TAXA",
+                "line": 1455,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "acronym",
+                "line": 1460,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "name",
+                "line": 497,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 500,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "feature",
+                "line": 648,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 1150,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 1159,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 1203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GTF",
+                "line": 1425,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genome",
+                "line": 1427,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rRNA_Coords",
+                "line": 1429,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file",
+                "line": 1431,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "INT",
+                "line": 1439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_name",
+                "line": 662,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_name",
+                "line": 691,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sequence",
+                "line": 695,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "_merge",
+                "line": 1024,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_start",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_end",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_info",
+                "line": 649,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [
+              {
+                "type": "io_reference",
+                "line": 354,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py#L354"
+              },
+              {
+                "type": "io_reference",
+                "line": 684,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py#L684"
+              },
+              {
+                "type": "io_reference",
+                "line": 709,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py#L709"
+              },
+              {
+                "type": "io_reference",
+                "line": 1200,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py#L1200"
+              },
+              {
+                "type": "io_reference",
+                "line": 1201,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py#L1201"
+              },
+              {
+                "type": "io_reference",
+                "line": 429,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py#L429"
+              },
+              {
+                "type": "io_reference",
+                "line": 1251,
+                "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py#L1251"
+              }
+            ],
+            "lineScope": "source file"
+          },
+          {
+            "path": "workflow/scripts/convert_gtf.py",
+            "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/convert_gtf.py",
+            "sha256": "7fbfbba3735346207ffe8c1767537697220dceeca2c5de106c66bcb96c16a4ab",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          }
+        ],
+        "inputs": [
+          {
+            "name": "~/Documents/Ouroseq/CircAtlas3/human_bed_v3.0.bed",
+            "path": "",
+            "reader": "read.table",
+            "format": "bed",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "set",
+                "line": 11,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chromosome",
+                "line": 98,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chr",
+                "line": 98,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 98,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 101,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 102,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circName",
+                "line": 105,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genomic position",
+                "line": 119,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circID",
+                "line": 124,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 125,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circAtlas_id",
+                "line": 134,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exoRBase_id",
+                "line": 135,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "match_source",
+                "line": 136,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "lib_prep",
+                "line": 190,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample_type",
+                "line": 194,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_ids",
+                "line": 203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "is_readthrough",
+                "line": 439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_count",
+                "line": 440,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "software_matche",
+                "line": 540,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 543,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 546,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_interaction_count",
+                "line": 621,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "interaction_count",
+                "line": 621,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_len",
+                "line": 621,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_id",
+                "line": 632,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_type",
+                "line": 646,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "label",
+                "line": 693,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "type",
+                "line": 725,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "avg_distance",
+                "line": 820,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sd_distance",
+                "line": 821,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_ires_count",
+                "line": 856,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ires_count",
+                "line": 856,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_cds_count",
+                "line": 907,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "cds_count",
+                "line": 907,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "specialization_score",
+                "line": 910,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-stat.Rmd",
+            "line": 111,
+            "url": "",
+            "readerOptions": {
+              "header": null
+            }
+          },
+          {
+            "name": "~/Documents/Ouroseq/exoRBase/circRNAs_anno.txt",
+            "path": "",
+            "reader": "read.delim",
+            "format": "txt",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "set",
+                "line": 11,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chromosome",
+                "line": 98,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chr",
+                "line": 98,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 98,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 101,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 102,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circName",
+                "line": 105,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genomic position",
+                "line": 119,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circID",
+                "line": 124,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 125,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circAtlas_id",
+                "line": 134,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exoRBase_id",
+                "line": 135,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "match_source",
+                "line": 136,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "lib_prep",
+                "line": 190,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample_type",
+                "line": 194,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_ids",
+                "line": 203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "is_readthrough",
+                "line": 439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_count",
+                "line": 440,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "software_matche",
+                "line": 540,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 543,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 546,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_interaction_count",
+                "line": 621,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "interaction_count",
+                "line": 621,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_len",
+                "line": 621,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_id",
+                "line": 632,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_type",
+                "line": 646,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "label",
+                "line": 693,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "type",
+                "line": 725,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "avg_distance",
+                "line": 820,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sd_distance",
+                "line": 821,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_ires_count",
+                "line": 856,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ires_count",
+                "line": 856,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_cds_count",
+                "line": 907,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "cds_count",
+                "line": 907,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "specialization_score",
+                "line": 910,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-stat.Rmd",
+            "line": 116,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "~/Documents/Ouroseq/exoRBase/circRNAs_anno.txt",
+            "path": "",
+            "reader": "read.delim",
+            "format": "txt",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "set",
+                "line": 11,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_type",
+                "line": 49,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_id",
+                "line": 55,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Total_reads_no_spike",
+                "line": 225,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Total_reads",
+                "line": 225,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Spike_in",
+                "line": 225,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "count",
+                "line": 244,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file_name",
+                "line": 283,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample_type",
+                "line": 303,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "lib_prep",
+                "line": 304,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "total_reads",
+                "line": 305,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chromosome",
+                "line": 392,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chr",
+                "line": 392,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 392,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 395,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 396,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circName",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genomic position",
+                "line": 407,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circID",
+                "line": 412,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 413,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exoRBase_id",
+                "line": 417,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "combo",
+                "line": 473,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ymin",
+                "line": 541,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ymax",
+                "line": 541,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "match_source",
+                "line": 542,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "x",
+                "line": 543,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fill",
+                "line": 545,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "y",
+                "line": 566,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "splice_signal",
+                "line": 706,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "splice_site",
+                "line": 706,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "proportion",
+                "line": 711,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "bsj_region",
+                "line": 762,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "software_matche",
+                "line": 818,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 820,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 822,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "normalized_interaction_count",
+                "line": 837,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "interaction_count",
+                "line": 837,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_len",
+                "line": 837,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rpk",
+                "line": 1066,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "tpm",
+                "line": 1078,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "scaling_factor",
+                "line": 1078,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ouro_tpm",
+                "line": 1096,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sqk_tpm",
+                "line": 1097,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-vis.Rmd",
+            "line": 405,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "miRNA Name",
+                "line": 367,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Chrom",
+                "line": 370,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 371,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ID",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chrom",
+                "line": 508,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 509,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 515,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 650,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_id",
+                "line": 651,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exon_number",
+                "line": 652,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_name",
+                "line": 653,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_biotype",
+                "line": 654,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_name",
+                "line": 655,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 656,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circs",
+                "line": 685,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Software Matched",
+                "line": 1025,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ToBeMatched",
+                "line": 1205,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circBase ID",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Circ Name",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "TAXA",
+                "line": 1455,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "acronym",
+                "line": 1460,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "name",
+                "line": 497,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 500,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "feature",
+                "line": 648,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 1150,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 1159,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 1203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GTF",
+                "line": 1425,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genome",
+                "line": 1427,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rRNA_Coords",
+                "line": 1429,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file",
+                "line": 1431,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "INT",
+                "line": 1439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_name",
+                "line": 662,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_name",
+                "line": 691,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sequence",
+                "line": 695,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "_merge",
+                "line": 1024,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_start",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_end",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_info",
+                "line": 649,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+            "line": 354,
+            "url": "",
+            "readerOptions": {
+              "sep": "\t"
+            }
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "miRNA Name",
+                "line": 367,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Chrom",
+                "line": 370,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 371,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ID",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chrom",
+                "line": 508,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 509,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 515,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 650,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_id",
+                "line": 651,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exon_number",
+                "line": 652,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_name",
+                "line": 653,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_biotype",
+                "line": 654,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_name",
+                "line": 655,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 656,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circs",
+                "line": 685,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Software Matched",
+                "line": 1025,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ToBeMatched",
+                "line": 1205,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circBase ID",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Circ Name",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "TAXA",
+                "line": 1455,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "acronym",
+                "line": 1460,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "name",
+                "line": 497,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 500,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "feature",
+                "line": 648,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 1150,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 1159,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 1203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GTF",
+                "line": 1425,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genome",
+                "line": 1427,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rRNA_Coords",
+                "line": 1429,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file",
+                "line": 1431,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "INT",
+                "line": 1439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_name",
+                "line": 662,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_name",
+                "line": 691,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sequence",
+                "line": 695,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "_merge",
+                "line": 1024,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_start",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_end",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_info",
+                "line": 649,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+            "line": 684,
+            "url": "",
+            "readerOptions": {
+              "sep": "\t",
+              "namesProvided": true
+            }
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "miRNA Name",
+                "line": 367,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Chrom",
+                "line": 370,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 371,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ID",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chrom",
+                "line": 508,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 509,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 515,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 650,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_id",
+                "line": 651,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exon_number",
+                "line": 652,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_name",
+                "line": 653,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_biotype",
+                "line": 654,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_name",
+                "line": 655,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 656,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circs",
+                "line": 685,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Software Matched",
+                "line": 1025,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ToBeMatched",
+                "line": 1205,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circBase ID",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Circ Name",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "TAXA",
+                "line": 1455,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "acronym",
+                "line": 1460,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "name",
+                "line": 497,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 500,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "feature",
+                "line": 648,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 1150,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 1159,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 1203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GTF",
+                "line": 1425,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genome",
+                "line": 1427,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rRNA_Coords",
+                "line": 1429,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file",
+                "line": 1431,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "INT",
+                "line": 1439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_name",
+                "line": 662,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_name",
+                "line": 691,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sequence",
+                "line": 695,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "_merge",
+                "line": 1024,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_start",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_end",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_info",
+                "line": 649,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+            "line": 709,
+            "url": "",
+            "readerOptions": {
+              "sep": "\t",
+              "namesProvided": true
+            }
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "miRNA Name",
+                "line": 367,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Chrom",
+                "line": 370,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 371,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ID",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chrom",
+                "line": 508,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 509,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 515,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 650,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_id",
+                "line": 651,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exon_number",
+                "line": 652,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_name",
+                "line": 653,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_biotype",
+                "line": 654,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_name",
+                "line": 655,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 656,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circs",
+                "line": 685,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Software Matched",
+                "line": 1025,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ToBeMatched",
+                "line": 1205,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circBase ID",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Circ Name",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "TAXA",
+                "line": 1455,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "acronym",
+                "line": 1460,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "name",
+                "line": 497,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 500,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "feature",
+                "line": 648,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 1150,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 1159,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 1203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GTF",
+                "line": 1425,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genome",
+                "line": 1427,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rRNA_Coords",
+                "line": 1429,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file",
+                "line": 1431,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "INT",
+                "line": 1439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_name",
+                "line": 662,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_name",
+                "line": 691,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sequence",
+                "line": 695,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "_merge",
+                "line": 1024,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_start",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_end",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_info",
+                "line": 649,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+            "line": 1200,
+            "url": "",
+            "readerOptions": {
+              "sep": "\t",
+              "namesProvided": true
+            }
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "miRNA Name",
+                "line": 367,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Chrom",
+                "line": 370,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 371,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ID",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chrom",
+                "line": 508,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 509,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 515,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 650,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_id",
+                "line": 651,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exon_number",
+                "line": 652,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_name",
+                "line": 653,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_biotype",
+                "line": 654,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_name",
+                "line": 655,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 656,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circs",
+                "line": 685,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Software Matched",
+                "line": 1025,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ToBeMatched",
+                "line": 1205,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circBase ID",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Circ Name",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "TAXA",
+                "line": 1455,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "acronym",
+                "line": 1460,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "name",
+                "line": 497,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 500,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "feature",
+                "line": 648,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 1150,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 1159,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 1203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GTF",
+                "line": 1425,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genome",
+                "line": 1427,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rRNA_Coords",
+                "line": 1429,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file",
+                "line": 1431,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "INT",
+                "line": 1439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_name",
+                "line": 662,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_name",
+                "line": 691,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sequence",
+                "line": 695,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "_merge",
+                "line": 1024,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_start",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_end",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_info",
+                "line": 649,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+            "line": 1201,
+            "url": "",
+            "readerOptions": {
+              "sep": "\t",
+              "namesProvided": true
+            }
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "miRNA Name",
+                "line": 367,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Chrom",
+                "line": 370,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 371,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ID",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chrom",
+                "line": 508,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 509,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 515,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 650,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_id",
+                "line": 651,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exon_number",
+                "line": 652,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_name",
+                "line": 653,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_biotype",
+                "line": 654,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_name",
+                "line": 655,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 656,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circs",
+                "line": 685,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Software Matched",
+                "line": 1025,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ToBeMatched",
+                "line": 1205,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circBase ID",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Circ Name",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "TAXA",
+                "line": 1455,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "acronym",
+                "line": 1460,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "name",
+                "line": 497,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 500,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "feature",
+                "line": 648,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 1150,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 1159,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 1203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GTF",
+                "line": 1425,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genome",
+                "line": 1427,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rRNA_Coords",
+                "line": 1429,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file",
+                "line": 1431,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "INT",
+                "line": 1439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_name",
+                "line": 662,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_name",
+                "line": 691,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sequence",
+                "line": 695,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "_merge",
+                "line": 1024,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_start",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_end",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_info",
+                "line": 649,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+            "line": 429,
+            "url": "",
+            "readerOptions": {}
+          },
+          {
+            "name": "dynamic input path",
+            "path": "",
+            "reader": "pd.read_csv",
+            "format": "unknown",
+            "status": "path_not_resolved",
+            "orientation": "unknown",
+            "scale": "unknown",
+            "fields": [],
+            "observedFieldReferences": [
+              {
+                "name": "miRNA Name",
+                "line": 367,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Chrom",
+                "line": 370,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Strand",
+                "line": 371,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ID",
+                "line": 399,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_Start",
+                "line": 505,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "fac_End",
+                "line": 506,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "chrom",
+                "line": 508,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "strand",
+                "line": 509,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "score",
+                "line": 515,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_id",
+                "line": 650,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_id",
+                "line": 651,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "exon_number",
+                "line": 652,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_name",
+                "line": 653,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_biotype",
+                "line": 654,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "transcript_name",
+                "line": 655,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "start",
+                "line": 656,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circs",
+                "line": 685,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Software Matched",
+                "line": 1025,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ToBeMatched",
+                "line": 1205,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circBase ID",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Circ Name",
+                "line": 1224,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "TAXA",
+                "line": 1455,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "acronym",
+                "line": 1460,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "name",
+                "line": 497,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "end",
+                "line": 500,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "feature",
+                "line": 648,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Validated",
+                "line": 1150,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "AGO",
+                "line": 1159,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Organism",
+                "line": 1203,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "GTF",
+                "line": 1425,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "Genome",
+                "line": 1427,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rRNA_Coords",
+                "line": 1429,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "file",
+                "line": 1431,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "INT",
+                "line": 1439,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_name",
+                "line": 662,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "circ_name",
+                "line": 691,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sequence",
+                "line": 695,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "_merge",
+                "line": 1024,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_start",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "c_end",
+                "line": 668,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "gene_info",
+                "line": 649,
+                "kind": "code_field_reference"
+              }
+            ],
+            "scriptURL": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+            "line": 1251,
+            "url": "",
+            "readerOptions": {
+              "sep": "\t",
+              "header": null
+            }
+          }
+        ],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": true
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "4.5",
+        "jcr": "Q1",
+        "cas": "综合性期刊2区",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-29T08:53:07Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2026-12-29T08:53:07Z",
+        "url": "https://openalex.org/W7203537344",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "partial",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "inspected",
+          "metrics": "matched",
+          "ai": "generated"
+        },
+        "errors": [],
+        "lastCheckedAt": "2026-12-29T08:53:07Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-29T08:53:07Z",
+          "lastOutcome": "automatic_complete",
+          "nextAttemptAt": "2026-12-30T08:53:07Z"
+        }
+      },
+      "selectionScore": {
+        "total": 71,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 16,
+          "usability": 25,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2026-12-29T08:53:16Z",
+      "ai": {
+        "status": "generated",
+        "title_zh": "Ouro-seq:提升低RNA含量样本中全长circRNA的回收",
+        "summary_zh": "该研究提出Ouro-seq长读长测序方案,用于从尿液、宫颈阴道自采样和血浆等低RNA含量临床样本中回收全长circRNA。摘要称其回收的circRNA分子数量为常规方法的2至5倍且更长,并观察到血浆以exonic circRNA为主、尿液与宫颈阴道样本以intergenic circRNA为主,以及广泛的替代环化和剪接事件;功能分析提示exonic circRNA的miRNA海绵潜力更强,而未定位基因组scaffold来源的circRNA肽编码能力更强。图注显示方案包含rRNA去除、线性RNA去除、滚环逆转录、短扩增子抑制PCR、扩增子大小选择和Nanopore测序等步骤,并与仅线性RNA降解的LRDO方法比较。",
+        "learning_points": [
+          "Ouro-seq流程包含rRNA去除、线性RNA去除、滚环逆转录、短扩增子抑制PCR、扩增子大小选择及Nanopore测序等步骤(Figure 1)。",
+          "与LRDO对照相比,Ouro-seq在CVS、尿液和血浆样本中比较了全长circRNA比例、长度及检测饱和曲线(Figure 2)。",
+          "Figure 2标注样本量为CVS n=5、尿液n=5、血浆n=12,统计检验为双侧配对t检验。",
+          "Figure 3比较了Ouro-seq与LRDO及circAtlas 3、exoRBase 2.0数据库的circRNA检测数量,并展示circRNA类型比例、长度和BSJ侧翼剪接信号比例。",
+          "静态检查显示分析脚本读取circAtlas 3的human_bed_v3.0.bed和exoRBase的circRNAs_anno.txt文件(script-1、script-2)。"
+        ],
+        "limitations": [
+          "作者代码未运行,静态检查不构成复现验证,不能宣称已复现或结果一致。",
+          "输入数据尺度、图号与具体分析结果的对应关系未明示,保持未知。",
+          "存在一个无图注的未标注图(undfig1),其内容未知。",
+          "摘要中关于2至5倍回收提升、替代环化与剪接、功能特化等结论仅来自摘要文字,未在提供的图注或脚本中直接验证。",
+          "脚本中出现的本地路径(如~/Documents/Ouroseq/...)表明数据依赖本地文件,具体数据可用性未知。",
+          "期刊指标、许可及原图对应关系未在证据中提供,未知。",
+          "作者代码未运行；静态检查不等于图形复现或结果验证。"
+        ],
+        "evidence_ids": [
+          "publication",
+          "inspection-boundary",
+          "figure-0",
+          "figure-1",
+          "figure-2",
+          "figure-3",
+          "script-0",
+          "script-1",
+          "script-2",
+          "script-3"
+        ],
+        "review_required": true,
+        "author_code_executed": false,
+        "generated_at": "2026-12-29T08:53:22Z",
+        "model": "deepseek-flash",
+        "source_fingerprint": "4a860cbaf0f891ec3fd20f8aff020171de48da09e4003c715f8434b9b22033fc",
+        "summary_fingerprint": "ad499c32044178d398923193d82801b3054e66b7d864666d3e91ebc60dde0bfc",
+        "ai_attempts": 1,
+        "max_ai_attempts": 3,
+        "retry_success_count": 0
+      }
     }
   ],
   "inputSpecs": {
@@ -370987,6 +374457,2283 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-d1698b5d369de4c1": {
+      "tree": "~/Documents/Ouroseq/CircAtlas3/human_bed_v3.0.bed\n~/Documents/Ouroseq/exoRBase/circRNAs_anno.txt\n~/Documents/Ouroseq/exoRBase/circRNAs_anno.txt\ndynamic input path\ndynamic input path\ndynamic input path\ndynamic input path\ndynamic input path\ndynamic input path\ndynamic input path",
+      "shape": "方向/单位待核",
+      "status": "静态输入候选；未执行",
+      "files": [
+        {
+          "name": "~/Documents/Ouroseq/CircAtlas3/human_bed_v3.0.bed",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "bed",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-stat.Rmd；读取行 111；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-stat.Rmd",
+          "observedFieldReferences": [
+            {
+              "name": "set",
+              "line": 11,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chromosome",
+              "line": 98,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chr",
+              "line": 98,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 98,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 101,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 102,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circName",
+              "line": 105,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genomic position",
+              "line": 119,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circID",
+              "line": 124,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 125,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circAtlas_id",
+              "line": 134,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exoRBase_id",
+              "line": 135,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "match_source",
+              "line": 136,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "lib_prep",
+              "line": 190,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sample_type",
+              "line": 194,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_ids",
+              "line": 203,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "is_readthrough",
+              "line": 439,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_count",
+              "line": 440,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "software_matche",
+              "line": 540,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 543,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 546,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "normalized_interaction_count",
+              "line": 621,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "interaction_count",
+              "line": 621,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_len",
+              "line": 621,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_id",
+              "line": 632,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_type",
+              "line": 646,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "label",
+              "line": 693,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "type",
+              "line": 725,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "avg_distance",
+              "line": 820,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sd_distance",
+              "line": 821,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "normalized_ires_count",
+              "line": 856,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ires_count",
+              "line": 856,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "normalized_cds_count",
+              "line": 907,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "cds_count",
+              "line": 907,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "specialization_score",
+              "line": 910,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "~/Documents/Ouroseq/exoRBase/circRNAs_anno.txt",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "txt",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-stat.Rmd；读取行 116；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-stat.Rmd",
+          "observedFieldReferences": [
+            {
+              "name": "set",
+              "line": 11,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chromosome",
+              "line": 98,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chr",
+              "line": 98,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 98,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 101,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 102,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circName",
+              "line": 105,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genomic position",
+              "line": 119,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circID",
+              "line": 124,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 125,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circAtlas_id",
+              "line": 134,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exoRBase_id",
+              "line": 135,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "match_source",
+              "line": 136,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "lib_prep",
+              "line": 190,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sample_type",
+              "line": 194,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_ids",
+              "line": 203,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "is_readthrough",
+              "line": 439,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_count",
+              "line": 440,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "software_matche",
+              "line": 540,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 543,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 546,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "normalized_interaction_count",
+              "line": 621,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "interaction_count",
+              "line": 621,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_len",
+              "line": 621,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_id",
+              "line": 632,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_type",
+              "line": 646,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "label",
+              "line": 693,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "type",
+              "line": 725,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "avg_distance",
+              "line": 820,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sd_distance",
+              "line": 821,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "normalized_ires_count",
+              "line": 856,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ires_count",
+              "line": 856,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "normalized_cds_count",
+              "line": 907,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "cds_count",
+              "line": 907,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "specialization_score",
+              "line": 910,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "~/Documents/Ouroseq/exoRBase/circRNAs_anno.txt",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "txt",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-vis.Rmd；读取行 405；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/R/Ouro-vis.Rmd",
+          "observedFieldReferences": [
+            {
+              "name": "set",
+              "line": 11,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_type",
+              "line": 49,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_id",
+              "line": 55,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Total_reads_no_spike",
+              "line": 225,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Total_reads",
+              "line": 225,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Spike_in",
+              "line": 225,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "count",
+              "line": 244,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "file_name",
+              "line": 283,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sample_type",
+              "line": 303,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "lib_prep",
+              "line": 304,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "total_reads",
+              "line": 305,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chromosome",
+              "line": 392,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chr",
+              "line": 392,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 392,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 395,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 396,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circName",
+              "line": 399,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genomic position",
+              "line": 407,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circID",
+              "line": 412,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 413,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exoRBase_id",
+              "line": 417,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "combo",
+              "line": 473,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ymin",
+              "line": 541,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ymax",
+              "line": 541,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "match_source",
+              "line": 542,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "x",
+              "line": 543,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fill",
+              "line": 545,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "y",
+              "line": 566,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "splice_signal",
+              "line": 706,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "splice_site",
+              "line": 706,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "proportion",
+              "line": 711,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "bsj_region",
+              "line": 762,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "software_matche",
+              "line": 818,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 820,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 822,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "normalized_interaction_count",
+              "line": 837,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "interaction_count",
+              "line": 837,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_len",
+              "line": 837,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "rpk",
+              "line": 1066,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "tpm",
+              "line": 1078,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "scaling_factor",
+              "line": 1078,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ouro_tpm",
+              "line": 1096,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sqk_tpm",
+              "line": 1097,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py；读取行 354；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+          "observedFieldReferences": [
+            {
+              "name": "miRNA Name",
+              "line": 367,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Chrom",
+              "line": 370,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 371,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ID",
+              "line": 399,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chrom",
+              "line": 508,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 509,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "score",
+              "line": 515,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_id",
+              "line": 650,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_id",
+              "line": 651,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exon_number",
+              "line": 652,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_name",
+              "line": 653,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_biotype",
+              "line": 654,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_name",
+              "line": 655,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 656,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circs",
+              "line": 685,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Software Matched",
+              "line": 1025,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ToBeMatched",
+              "line": 1205,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circBase ID",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Circ Name",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "TAXA",
+              "line": 1455,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "acronym",
+              "line": 1460,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "name",
+              "line": 497,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 500,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "feature",
+              "line": 648,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 1150,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 1159,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Organism",
+              "line": 1203,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "GTF",
+              "line": 1425,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genome",
+              "line": 1427,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "rRNA_Coords",
+              "line": 1429,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "file",
+              "line": 1431,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "INT",
+              "line": 1439,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_name",
+              "line": 662,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_name",
+              "line": 691,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sequence",
+              "line": 695,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "_merge",
+              "line": 1024,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_start",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_end",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_info",
+              "line": 649,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py；读取行 684；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+          "observedFieldReferences": [
+            {
+              "name": "miRNA Name",
+              "line": 367,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Chrom",
+              "line": 370,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 371,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ID",
+              "line": 399,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chrom",
+              "line": 508,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 509,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "score",
+              "line": 515,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_id",
+              "line": 650,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_id",
+              "line": 651,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exon_number",
+              "line": 652,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_name",
+              "line": 653,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_biotype",
+              "line": 654,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_name",
+              "line": 655,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 656,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circs",
+              "line": 685,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Software Matched",
+              "line": 1025,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ToBeMatched",
+              "line": 1205,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circBase ID",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Circ Name",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "TAXA",
+              "line": 1455,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "acronym",
+              "line": 1460,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "name",
+              "line": 497,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 500,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "feature",
+              "line": 648,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 1150,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 1159,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Organism",
+              "line": 1203,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "GTF",
+              "line": 1425,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genome",
+              "line": 1427,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "rRNA_Coords",
+              "line": 1429,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "file",
+              "line": 1431,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "INT",
+              "line": 1439,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_name",
+              "line": 662,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_name",
+              "line": 691,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sequence",
+              "line": 695,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "_merge",
+              "line": 1024,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_start",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_end",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_info",
+              "line": 649,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py；读取行 709；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+          "observedFieldReferences": [
+            {
+              "name": "miRNA Name",
+              "line": 367,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Chrom",
+              "line": 370,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 371,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ID",
+              "line": 399,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chrom",
+              "line": 508,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 509,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "score",
+              "line": 515,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_id",
+              "line": 650,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_id",
+              "line": 651,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exon_number",
+              "line": 652,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_name",
+              "line": 653,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_biotype",
+              "line": 654,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_name",
+              "line": 655,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 656,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circs",
+              "line": 685,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Software Matched",
+              "line": 1025,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ToBeMatched",
+              "line": 1205,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circBase ID",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Circ Name",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "TAXA",
+              "line": 1455,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "acronym",
+              "line": 1460,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "name",
+              "line": 497,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 500,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "feature",
+              "line": 648,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 1150,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 1159,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Organism",
+              "line": 1203,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "GTF",
+              "line": 1425,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genome",
+              "line": 1427,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "rRNA_Coords",
+              "line": 1429,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "file",
+              "line": 1431,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "INT",
+              "line": 1439,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_name",
+              "line": 662,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_name",
+              "line": 691,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sequence",
+              "line": 695,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "_merge",
+              "line": 1024,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_start",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_end",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_info",
+              "line": 649,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py；读取行 1200；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+          "observedFieldReferences": [
+            {
+              "name": "miRNA Name",
+              "line": 367,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Chrom",
+              "line": 370,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 371,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ID",
+              "line": 399,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chrom",
+              "line": 508,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 509,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "score",
+              "line": 515,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_id",
+              "line": 650,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_id",
+              "line": 651,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exon_number",
+              "line": 652,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_name",
+              "line": 653,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_biotype",
+              "line": 654,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_name",
+              "line": 655,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 656,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circs",
+              "line": 685,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Software Matched",
+              "line": 1025,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ToBeMatched",
+              "line": 1205,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circBase ID",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Circ Name",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "TAXA",
+              "line": 1455,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "acronym",
+              "line": 1460,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "name",
+              "line": 497,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 500,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "feature",
+              "line": 648,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 1150,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 1159,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Organism",
+              "line": 1203,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "GTF",
+              "line": 1425,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genome",
+              "line": 1427,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "rRNA_Coords",
+              "line": 1429,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "file",
+              "line": 1431,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "INT",
+              "line": 1439,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_name",
+              "line": 662,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_name",
+              "line": 691,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sequence",
+              "line": 695,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "_merge",
+              "line": 1024,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_start",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_end",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_info",
+              "line": 649,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py；读取行 1201；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+          "observedFieldReferences": [
+            {
+              "name": "miRNA Name",
+              "line": 367,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Chrom",
+              "line": 370,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 371,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ID",
+              "line": 399,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chrom",
+              "line": 508,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 509,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "score",
+              "line": 515,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_id",
+              "line": 650,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_id",
+              "line": 651,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exon_number",
+              "line": 652,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_name",
+              "line": 653,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_biotype",
+              "line": 654,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_name",
+              "line": 655,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 656,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circs",
+              "line": 685,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Software Matched",
+              "line": 1025,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ToBeMatched",
+              "line": 1205,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circBase ID",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Circ Name",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "TAXA",
+              "line": 1455,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "acronym",
+              "line": 1460,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "name",
+              "line": 497,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 500,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "feature",
+              "line": 648,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 1150,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 1159,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Organism",
+              "line": 1203,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "GTF",
+              "line": 1425,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genome",
+              "line": 1427,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "rRNA_Coords",
+              "line": 1429,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "file",
+              "line": 1431,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "INT",
+              "line": 1439,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_name",
+              "line": 662,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_name",
+              "line": 691,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sequence",
+              "line": 695,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "_merge",
+              "line": 1024,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_start",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_end",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_info",
+              "line": 649,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py；读取行 429；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+          "observedFieldReferences": [
+            {
+              "name": "miRNA Name",
+              "line": 367,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Chrom",
+              "line": 370,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 371,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ID",
+              "line": 399,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chrom",
+              "line": 508,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 509,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "score",
+              "line": 515,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_id",
+              "line": 650,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_id",
+              "line": 651,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exon_number",
+              "line": 652,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_name",
+              "line": 653,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_biotype",
+              "line": 654,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_name",
+              "line": 655,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 656,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circs",
+              "line": 685,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Software Matched",
+              "line": 1025,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ToBeMatched",
+              "line": 1205,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circBase ID",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Circ Name",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "TAXA",
+              "line": 1455,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "acronym",
+              "line": 1460,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "name",
+              "line": 497,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 500,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "feature",
+              "line": 648,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 1150,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 1159,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Organism",
+              "line": 1203,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "GTF",
+              "line": 1425,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genome",
+              "line": 1427,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "rRNA_Coords",
+              "line": 1429,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "file",
+              "line": 1431,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "INT",
+              "line": 1439,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_name",
+              "line": 662,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_name",
+              "line": 691,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sequence",
+              "line": 695,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "_merge",
+              "line": 1024,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_start",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_end",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_info",
+              "line": 649,
+              "kind": "code_field_reference"
+            }
+          ]
+        },
+        {
+          "name": "dynamic input path",
+          "role": "脚本输入候选；不等于选图直接输入已核",
+          "format": "unknown",
+          "orientation": "未知",
+          "encoding": "仅表头 UTF-8 检查；全文件编码未核",
+          "scale": "未知；不推断归一化",
+          "note": "代码读取路径已观察；未读真实表头",
+          "fields": [],
+          "preview": "真实表头未知",
+          "csv": "# 未核实表头",
+          "mapping": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py；读取行 1251；图号对应仍待核",
+          "checks": [
+            "核对直接绘图对象与作者脚本版本",
+            "核对连接键、矩阵方向、单位、缺失值与变换"
+          ],
+          "url": "https://github.com/moldovannorbert/Ouro-tools/blob/ce8b18ff86f0a898eb902c88b29490c58f77b6ea/workflow/scripts/Circr.py",
+          "observedFieldReferences": [
+            {
+              "name": "miRNA Name",
+              "line": 367,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Chrom",
+              "line": 370,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Strand",
+              "line": 371,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ID",
+              "line": 399,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_Start",
+              "line": 505,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "fac_End",
+              "line": 506,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "chrom",
+              "line": 508,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "strand",
+              "line": 509,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "score",
+              "line": 515,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_id",
+              "line": 650,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_id",
+              "line": 651,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "exon_number",
+              "line": 652,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_name",
+              "line": 653,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_biotype",
+              "line": 654,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "transcript_name",
+              "line": 655,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "start",
+              "line": 656,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circs",
+              "line": 685,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Software Matched",
+              "line": 1025,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "ToBeMatched",
+              "line": 1205,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circBase ID",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Circ Name",
+              "line": 1224,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "TAXA",
+              "line": 1455,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "acronym",
+              "line": 1460,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "name",
+              "line": 497,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "end",
+              "line": 500,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "feature",
+              "line": 648,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Validated",
+              "line": 1150,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "AGO",
+              "line": 1159,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Organism",
+              "line": 1203,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "GTF",
+              "line": 1425,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "Genome",
+              "line": 1427,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "rRNA_Coords",
+              "line": 1429,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "file",
+              "line": 1431,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "INT",
+              "line": 1439,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_name",
+              "line": 662,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "circ_name",
+              "line": 691,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "sequence",
+              "line": 695,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "_merge",
+              "line": 1024,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_start",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "c_end",
+              "line": 668,
+              "kind": "code_field_reference"
+            },
+            {
+              "name": "gene_info",
+              "line": 649,
+              "kind": "code_field_reference"
+            }
+          ]
+        }
+      ]
     }
   },
   "taxonomy": {
@@ -372605,7 +378352,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-28T09:07:37Z",
+  "generatedAt": "2026-12-29T08:53:22Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -372839,18 +378586,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2026-12-29T08:51:21Z",
-    "updatedAt": "2026-12-29T08:51:34Z",
+    "updatedAt": "2026-12-29T08:53:35Z",
     "batchCount": 1,
-    "requests": 0,
-    "aiAttempts": 0,
+    "requests": 39,
+    "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 1,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
