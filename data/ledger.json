@@ -659,11 +659,92 @@
       "newDOIs": [
         "10.1002/advs.79419",
         "10.1002/advs.79427",
-        "10.1186/s12859-026-06764-x"
+        "10.1002/ece3.74949",
+        "10.1186/s12859-026-06764-x",
+        "10.3390/jof12120960"
       ]
     }
   },
   "candidates": {
+    "10.1002/ece3.74949": {
+      "checkedAt": "2026-12-30T08:46:54Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "作者代码声明和可读脚本已定位"
+    },
+    "10.3390/jof12120960": {
+      "checkedAt": "2026-12-30T08:46:44Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1038/s41467-026-80513-9": {
+      "checkedAt": "2026-12-30T08:46:39Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1126/sciadv.aeh2931": {
+      "checkedAt": "2026-12-30T08:46:36Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1093/bioadv/vbag267": {
+      "checkedAt": "2026-12-30T08:46:33Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "作者代码声明和可读脚本已定位",
+      "checkpoint": {
+        "version": 1,
+        "doi": "10.1093/bioadv/vbag267",
+        "metadataHash": "68431d4f812826a38dde298ff0d88a3dcbe4cadc95e2665eeb0d0483f2b6304b",
+        "article": {
+          "status": "inspected",
+          "version": "1",
+          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13614717.1/PMC13614717.1.xml?md5=a798d9308f3d7905cec79fa74fb6a1c3",
+          "license": "CC BY",
+          "figures": [
+            {
+              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13614717.1/vbag267f2.webp?md5=b1d2f3f53ef1f713926a43ad8ef70bf5",
+              "assetSHA256": "73f22053889399f7594401982c41ed835604db5dfe0ba9419303f011ff3824a5",
+              "label": "Figure 2",
+              "width": 1600,
+              "license": "CC BY",
+              "height": 1837,
+              "sha256": "73f22053889399f7594401982c41ed835604db5dfe0ba9419303f011ff3824a5",
+              "id": "vbag267-F2",
+              "asset": "assets/pmc13614717-73f22053889399f7.webp",
+              "captionHash": "378960842bd422afdbb20baa346ad7963e49f05da697a7f89db3176a406f8dff"
+            },
+            {
+              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13614717.1/vbag267f3.webp?md5=a5d87d5820092c1764ae836ac37ad328",
+              "assetSHA256": "3dfbaaa335169e70a43d9620ec5104e90bad006edbf2b3586c8d899083b27ad4",
+              "label": "Figure 3",
+              "width": 1600,
+              "license": "CC BY",
+              "height": 1614,
+              "sha256": "3dfbaaa335169e70a43d9620ec5104e90bad006edbf2b3586c8d899083b27ad4",
+              "id": "vbag267-F3",
+              "asset": "assets/pmc13614717-3dfbaaa335169e70.webp",
+              "captionHash": "bf70348c95e6bdad09d4ad5cf048c83de626ea5df0f045b2b2966d9679d3abf2"
+            }
+          ]
+        },
+        "seed": {
+          "id": "doi-47eb8c73dd79026c",
+          "doi": "10.1093/bioadv/vbag267",
+          "paper": "A little longer, a lot better: simulation-guided exploration of extended-length single-end barcoded reads for structural variant detection.",
+          "journal": "Bioinformatics advances",
+          "date": "2026-09-08",
+          "year": "2026",
+          "pmcid": "PMC13614717",
+          "pmid": "42799512",
+          "paperURL": "https://doi.org/10.1093/bioadv/vbag267"
+        },
+        "updatedAt": "2026-12-30T08:46:26Z"
+      }
+    },
     "10.1002/advs.79419": {
       "checkedAt": "2026-12-30T08:44:12Z",
       "status": "source_confirmed",
@@ -796,12 +877,6 @@
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
     },
-    "10.1038/s41467-026-80513-9": {
-      "checkedAt": "2026-12-29T08:55:10Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
     "10.1371/journal.pmed.1004802": {
       "checkedAt": "2026-12-29T08:55:08Z",
       "status": "source_confirmed",
@@ -810,12 +885,6 @@
     },
     "10.1126/sciadv.aek0631": {
       "checkedAt": "2026-12-29T08:53:16Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1126/sciadv.aeh2931": {
-      "checkedAt": "2026-12-29T08:53:11Z",
       "status": "pending",
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
@@ -1347,61 +1416,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.1093/bioadv/vbag267": {
-      "checkedAt": "2026-12-17T08:22:18Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1093/bioadv/vbag267",
-        "metadataHash": "68431d4f812826a38dde298ff0d88a3dcbe4cadc95e2665eeb0d0483f2b6304b",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13614717.1/PMC13614717.1.xml?md5=22e4e2ddb6b382f92755dc09144e7e3d",
-          "license": "CC BY",
-          "figures": [
-            {
-              "id": "vbag267-F2",
-              "sha256": "73f22053889399f7594401982c41ed835604db5dfe0ba9419303f011ff3824a5",
-              "height": 1837,
-              "assetSHA256": "73f22053889399f7594401982c41ed835604db5dfe0ba9419303f011ff3824a5",
-              "asset": "assets/pmc13614717-73f22053889399f7.webp",
-              "width": 1600,
-              "license": "CC BY",
-              "label": "Figure 2",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13614717.1/vbag267f2.webp?md5=b1d2f3f53ef1f713926a43ad8ef70bf5",
-              "captionHash": "378960842bd422afdbb20baa346ad7963e49f05da697a7f89db3176a406f8dff"
-            },
-            {
-              "id": "vbag267-F3",
-              "sha256": "3dfbaaa335169e70a43d9620ec5104e90bad006edbf2b3586c8d899083b27ad4",
-              "height": 1614,
-              "assetSHA256": "3dfbaaa335169e70a43d9620ec5104e90bad006edbf2b3586c8d899083b27ad4",
-              "asset": "assets/pmc13614717-3dfbaaa335169e70.webp",
-              "width": 1600,
-              "license": "CC BY",
-              "label": "Figure 3",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13614717.1/vbag267f3.webp?md5=a5d87d5820092c1764ae836ac37ad328",
-              "captionHash": "bf70348c95e6bdad09d4ad5cf048c83de626ea5df0f045b2b2966d9679d3abf2"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-47eb8c73dd79026c",
-          "doi": "10.1093/bioadv/vbag267",
-          "paper": "A little longer, a lot better: simulation-guided exploration of extended-length single-end barcoded reads for structural variant detection.",
-          "journal": "Bioinformatics advances",
-          "date": "2026-09-08",
-          "year": "2026",
-          "pmcid": "PMC13614717",
-          "pmid": "42799512",
-          "paperURL": "https://doi.org/10.1093/bioadv/vbag267"
-        },
-        "updatedAt": "2026-10-17T06:23:03Z"
-      }
     },
     "10.3390/cancers18152499": {
       "checkedAt": "2026-12-17T08:22:00Z",
@@ -8923,27 +8937,22 @@
     }
   },
   "dailyCollectionSession": {
-    "requests": 56,
+    "requests": 109,
     "startedAt": "2026-12-30T08:41:41Z",
-    "elapsedSeconds": 204,
+    "elapsedSeconds": 340,
     "uncertainRequests": 0,
-    "dailyNewCount": 3,
+    "dailyNewCount": 5,
     "date": "2026-12-30",
     "batchCount": 2,
-    "updatedAt": "2026-12-30T08:45:04Z",
+    "updatedAt": "2026-12-30T08:47:20Z",
     "maxAiAttempts": 165,
     "status": "active",
-    "aiAttempts": 2,
+    "aiAttempts": 3,
     "maxSeconds": 2700,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "endReason": "",
     "maxRequests": 1800,
-    "version": 1,
-    "inFlight": {
-      "startedAt": "2026-12-30T08:45:04Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "version": 1
   }
 }
