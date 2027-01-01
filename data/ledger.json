@@ -675,12 +675,44 @@
     },
     "2027-01-01": {
       "newDOIs": [
+        "10.1002/hpm.70160",
         "10.1093/ehjdh/ztag118",
-        "10.1111/1755-0998.70246"
+        "10.1111/1755-0998.70246",
+        "10.1212/nxg.0000000000200411"
       ]
     }
   },
   "candidates": {
+    "10.1002/hpm.70160": {
+      "checkedAt": "2027-01-01T09:01:47Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1002/jev2.70441": {
+      "checkedAt": "2027-01-01T09:01:42Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1126/sciadv.aei2799": {
+      "checkedAt": "2027-01-01T09:01:39Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1038/s41467-026-80513-9": {
+      "checkedAt": "2027-01-01T09:01:37Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1212/nxg.0000000000200411": {
+      "checkedAt": "2027-01-01T09:01:34Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
     "10.1111/1755-0998.70246": {
       "checkedAt": "2027-01-01T08:58:58Z",
       "status": "source_confirmed",
@@ -719,18 +751,6 @@
     },
     "10.1080/15476286.2026.2773814": {
       "checkedAt": "2026-12-31T08:41:56Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1126/sciadv.aei2799": {
-      "checkedAt": "2026-12-31T08:41:54Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1038/s41467-026-80513-9": {
-      "checkedAt": "2026-12-31T08:41:52Z",
       "status": "pending",
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
@@ -1424,61 +1444,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.1212/nxg.0000000000200411": {
-      "checkedAt": "2026-12-17T08:20:06Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1212/nxg.0000000000200411",
-        "metadataHash": "9fcb4dbb12e24fb0d4ded3305da7583b7182fc7561c54aec5ef02fbd0761ce24",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501453.1/PMC13501453.1.xml?md5=7c9e60b5b93efa4fdfcf94ddcf686d95",
-          "license": "CC BY",
-          "figures": [
-            {
-              "id": "F3",
-              "sha256": "c14807a32862eeee85074889c444592d52929f03f895360383982658381c21b0",
-              "height": 1434,
-              "assetSHA256": "c14807a32862eeee85074889c444592d52929f03f895360383982658381c21b0",
-              "asset": "assets/pmc13501453-c14807a32862eeee.webp",
-              "width": 1600,
-              "license": "CC BY",
-              "label": "Figure 3",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501453.1/NXG-2025-200363f3.webp?md5=1c6f87fa20ba67f524d233f7f6d4bb97",
-              "captionHash": "0dd5859bc1cf266e2ab5db567915e01641689f2cbfeff7524220af80c4f6031a"
-            },
-            {
-              "id": "F4",
-              "sha256": "7dd90848968898867aa3a47fae6cce29cf8e767fec88d2e3036217df775f6fe9",
-              "height": 781,
-              "assetSHA256": "7dd90848968898867aa3a47fae6cce29cf8e767fec88d2e3036217df775f6fe9",
-              "asset": "assets/pmc13501453-7dd9084896889886.webp",
-              "width": 1481,
-              "license": "CC BY",
-              "label": "Figure 4",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13501453.1/NXG-2025-200363f4.webp?md5=4d9c8af5d2671e42b088f48f2dd56c52",
-              "captionHash": "83bf2560f8670da8fddd69d272a4f671131b00381b50e80e9c0bf98af1ceb8e5"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-b28e55b11aa3b4f9",
-          "doi": "10.1212/nxg.0000000000200411",
-          "paper": "Identification of Nuclear Genetic Loci Linked to Clinical Features of the m.3243A&gt;G Mitochondrial DNA Variant.",
-          "journal": "Neurology. Genetics",
-          "date": "2026-07-16",
-          "year": "2026",
-          "pmcid": "PMC13501453",
-          "pmid": "42639396",
-          "paperURL": "https://doi.org/10.1212/nxg.0000000000200411"
-        },
-        "updatedAt": "2026-10-17T06:24:52Z"
-      }
     },
     "10.1038/s44184-026-00231-4": {
       "checkedAt": "2026-12-17T08:19:55Z",
@@ -8840,22 +8805,17 @@
     "uncertainRequests": 0,
     "status": "active",
     "maxAiAttempts": 165,
-    "elapsedSeconds": 216,
+    "elapsedSeconds": 358,
     "version": 1,
     "batchCount": 2,
     "maxRequests": 1800,
     "maxBatches": 36,
     "endReason": "",
     "date": "2027-01-01",
-    "updatedAt": "2027-01-01T08:59:49Z",
+    "updatedAt": "2027-01-01T09:02:11Z",
     "maxSeconds": 2700,
     "uncertainAiAttempts": 0,
-    "dailyNewCount": 2,
-    "requests": 43,
-    "inFlight": {
-      "startedAt": "2027-01-01T08:59:49Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "dailyNewCount": 4,
+    "requests": 69
   }
 }
