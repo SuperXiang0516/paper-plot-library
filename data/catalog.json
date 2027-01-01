@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -298543,6 +298543,836 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-31f97d775e4fbfb5",
+      "doi": "10.1093/ehjdh/ztag118",
+      "paper": "Artificial intelligence-enhanced electrocardiography for the prediction of future type 2 diabetes mellitus: a model-development and multicentre validation study.",
+      "journal": "European heart journal. Digital health",
+      "date": "2026-07-22",
+      "year": "2026",
+      "pmcid": "PMC13525370",
+      "pmid": "42668860",
+      "paperURL": "https://doi.org/10.1093/ehjdh/ztag118",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2634-3916",
+      "eissn": "2634-3916",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "5506d9b4a4346edcb91374121a1cf059e3444b2a7f500d51d2f4d57d049583e7"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/PMC13525370.1.xml?md5=1cc2d5fa9f02fea73e704147f6a2842c",
+        "figures": [
+          {
+            "id": "ztag118_ga",
+            "label": "Graphical Abstract",
+            "labelStatus": "source_declared",
+            "reference": null,
+            "caption": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/ztag118_ga.webp?md5=afdc288cb584362e6602c3b1728b5289",
+            "articleURL": "https://doi.org/10.1093/ehjdh/ztag118",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Libor Pastika; Konstantinos Patlatzoglou; Ewa Sieliwonczyk; Joseph Barker; Boroumand Zeidaabadi; Kathryn A McGurk; et al.. Artificial intelligence-enhanced electrocardiography for the prediction of future type 2 diabetes mellitus: a model-development and multicentre validation study.. DOI: 10.1093/ehjdh/ztag118. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ztag118-F1",
+            "label": "Figure 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Performance summary of AI-ECG Risk Estimator for Diabetes Mellitus (AIRE-DM) in detecting prevalent type 2 diabetes mellitus (T2DM) and predicting future incident T2DM. Panel (A) illustrates AIRE-DM’s performance in predicting incident T2DM in individuals without T2DM, quantified by Harrell’s concordance index (C-index). Panel (B) shows its performance in detecting prevalent T2DM, quantified by the area under the receiver operating characteristic curve (AUC). In both panels, results are shown for the 12-lead and single-lead AIRE-DM models. Panels (C)–(E) display Kaplan–Meier curves for Beth Israel Deaconess Medical Center (BIDMC), UK Biobank, and ELSA-Brasil participants without T2DM, respectively, stratified into quartiles of predicted risk. In all three cohorts, individuals in the highest risk quartile had a significantly higher cumulative incidence of T2DM compared with those in the lowest quartile. Hazard ratios were adjusted for age and sex. The log-rank test was used to derive the P value for the differences in cumulative incidence of future T2DM across the risk quartiles.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/ztag118f1.webp?md5=a6ac7d490e00f725395b652a07f2f21e",
+            "articleURL": "https://doi.org/10.1093/ehjdh/ztag118",
+            "asset": "assets/pmc13525370-096d71aa81882920.webp",
+            "sha256": "096d71aa81882920e7de6a774938df57166e3470a0a72134dea9b7a74d0bed83",
+            "width": 1599,
+            "height": 1017,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Libor Pastika; Konstantinos Patlatzoglou; Ewa Sieliwonczyk; Joseph Barker; Boroumand Zeidaabadi; Kathryn A McGurk; et al.. Artificial intelligence-enhanced electrocardiography for the prediction of future type 2 diabetes mellitus: a model-development and multicentre validation study.. DOI: 10.1093/ehjdh/ztag118. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "096d71aa81882920e7de6a774938df57166e3470a0a72134dea9b7a74d0bed83",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "ztag118-F2",
+            "label": "Figure 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Comparison of predictive performance for incident type 2 diabetes mellitus (T2DM): AI-ECG Risk Estimator for Diabetes Mellitus (AIRE-DM) vs. American Diabetes Association Diabetes Risk Test (ADA DRT) across demographic and ethnic subgroups. Panels (A)–(C) display Harrell’s concordance index (C-index) (95% confidence interval) for incident T2DM prediction by AIRE-DM (green), ADA DRT (blue), and the combined AIRE-DM and ADA DRT (red) across different demographic and ethnic subgroups in the Beth Israel Deaconess Medical Center (BIDMC) cohort, UK Biobank, and ELSA-Brasil, respectively.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/ztag118f2.webp?md5=a5545c5019e91f99806733539ef42439",
+            "articleURL": "https://doi.org/10.1093/ehjdh/ztag118",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Libor Pastika; Konstantinos Patlatzoglou; Ewa Sieliwonczyk; Joseph Barker; Boroumand Zeidaabadi; Kathryn A McGurk; et al.. Artificial intelligence-enhanced electrocardiography for the prediction of future type 2 diabetes mellitus: a model-development and multicentre validation study.. DOI: 10.1093/ehjdh/ztag118. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ztag118-F3",
+            "label": "Figure 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Comparison of predictive performance of AI-ECG Risk Estimator for Diabetes Mellitus (AIRE-DM) and glycated haemoglobin (HbA1c) for incident type 2 diabetes mellitus (T2DM) across glycaemic strata and cumulative incidence by risk quartile. Panels (A) and (C) display Harrell’s concordance index (C-index) (95% confidence interval) for incident T2DM prediction by AIRE-DM alone (green), HbA1c alone (blue), and the combined model (red) across standard HbA1c categories in the Beth Israel Deaconess Medical Center (BIDMC) test set (A) and the ELSA-Brasil cohort (C). Nested Cox models were compared by likelihood-ratio test, and non-nested models by partial likelihood-ratio test. Panels (B) and (D) show Kaplan–Meier curves for participants with baseline HbA1c < 5.7%, stratified by AIRE-DM risk quartile in BIDMC (B) and ELSA-Brasil (D), adjusted for continuous HbA1c, age, and sex. Differences between risk quartiles were evaluated by the log-rank test.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/ztag118f3.webp?md5=7c2ace8f0b359f7a3060efc7b93c49bc",
+            "articleURL": "https://doi.org/10.1093/ehjdh/ztag118",
+            "asset": "assets/pmc13525370-b6725089e03fd5c7.webp",
+            "sha256": "b6725089e03fd5c7729fe942bc0180e823767a864cc69ab53c21880a753e1b26",
+            "width": 1600,
+            "height": 1513,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Libor Pastika; Konstantinos Patlatzoglou; Ewa Sieliwonczyk; Joseph Barker; Boroumand Zeidaabadi; Kathryn A McGurk; et al.. Artificial intelligence-enhanced electrocardiography for the prediction of future type 2 diabetes mellitus: a model-development and multicentre validation study.. DOI: 10.1093/ehjdh/ztag118. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "b6725089e03fd5c7729fe942bc0180e823767a864cc69ab53c21880a753e1b26",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "ztag118-F4",
+            "label": "Figure 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "AI-ECG Risk Estimator for Diabetes Mellitus (AIRE-DM) is independently associated with type 2 diabetes mellitus (T2DM)-related adverse outcomes. In adjusted Cox models, the AIRE-DM score independently predicts T2DM-related adverse outcomes in subjects from the Beth Israel Deaconess Medical Center (BIDMC) cohort (A), regardless of whether they have prevalent T2DM. For the UK Biobank (UKB) cohort (B), the score is predictive for individuals without prevalent T2DM, but not significant for those with prevalent T2DM. Covariates for BIDMC analysis included age, sex, systolic and diastolic blood pressures, smoking status, prevalent hypertension, hyperlipidaemia, and ethnicity. UKB analyses additionally included body mass index as a covariate. Hazard ratio refers to one standard deviation of AIRE-DM score.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/ztag118f4.webp?md5=2bf76305bf8d39868973cf54ce2cdfa0",
+            "articleURL": "https://doi.org/10.1093/ehjdh/ztag118",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Libor Pastika; Konstantinos Patlatzoglou; Ewa Sieliwonczyk; Joseph Barker; Boroumand Zeidaabadi; Kathryn A McGurk; et al.. Artificial intelligence-enhanced electrocardiography for the prediction of future type 2 diabetes mellitus: a model-development and multicentre validation study.. DOI: 10.1093/ehjdh/ztag118. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ztag118-F5",
+            "label": "Figure 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Explainability analysis. Two explainability approaches were applied to explore the electrocardiogram (ECG) morphologies associated with AI-ECG Risk Estimator for Diabetes Mellitus (AIRE-DM) predictions. Variational autoencoder-derived latent features were analysed using linear regression to predict AIRE-DM outputs, with the three most significant features shown, highlighting abnormalities in QRS morphology and T wave morphology, including T wave inversion and biphasic T waves, as being most associated with high diabetes mellitus risk. Additionally, median ECG waveforms (mean ± SD, shaded region) were generated for the 10 000 highest and lowest predicted survival ECGs from the Beth Israel Deaconess Medical Center test set, identifying poor precordial R wave progression as the feature most strongly associated with a high risk of future type 2 diabetes mellitus (T2DM).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/ztag118f5.webp?md5=aefbf1c20a0dd6314e1bc2b9b5f2a806",
+            "articleURL": "https://doi.org/10.1093/ehjdh/ztag118",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Libor Pastika; Konstantinos Patlatzoglou; Ewa Sieliwonczyk; Joseph Barker; Boroumand Zeidaabadi; Kathryn A McGurk; et al.. Artificial intelligence-enhanced electrocardiography for the prediction of future type 2 diabetes mellitus: a model-development and multicentre validation study.. DOI: 10.1093/ehjdh/ztag118. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ztag118-F6",
+            "label": "Figure 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Phenotypic associations of AI-ECG Risk Estimator for Diabetes Mellitus (AIRE-DM) predictions. Panel (A) illustrates the associations between AIRE-DM risk predictions and echocardiographic parameters in Beth Israel Deaconess Medical Center test set and panel (B) depicts the associations with cardiovascular magnetic imaging parameters in the UK Biobank. LA, left atrium; LV, left ventricle; LVEDD, LV end-diastolic diameter; LVEF, LV ejection fraction; LVESD, LV end-systolic diameter; LVOT, LV outflow tract; MV, mitral valve; TR, tricuspid regurgitation.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/ztag118f6.webp?md5=79f95c64d15f4a8dd2ddbd4fcee807b4",
+            "articleURL": "https://doi.org/10.1093/ehjdh/ztag118",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Libor Pastika; Konstantinos Patlatzoglou; Ewa Sieliwonczyk; Joseph Barker; Boroumand Zeidaabadi; Kathryn A McGurk; et al.. Artificial intelligence-enhanced electrocardiography for the prediction of future type 2 diabetes mellitus: a model-development and multicentre validation study.. DOI: 10.1093/ehjdh/ztag118. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "ztag118-F7",
+            "label": "Figure 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Genotypic associations of AI-ECG Risk Estimator for Diabetes Mellitus (AIRE-DM) predictions. A Manhattan plot of genomic loci associated with AIRE-DM scores. Nearest genes to significant single nucleotide polymorphisms are shown. The red line depicts the genome-wide significant threshold (P value < 5e-8).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/ztag118f7.webp?md5=fb37662193cef58201a4aafe7434ac9e",
+            "articleURL": "https://doi.org/10.1093/ehjdh/ztag118",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Libor Pastika; Konstantinos Patlatzoglou; Ewa Sieliwonczyk; Joseph Barker; Boroumand Zeidaabadi; Kathryn A McGurk; et al.. Artificial intelligence-enhanced electrocardiography for the prediction of future type 2 diabetes mellitus: a model-development and multicentre validation study.. DOI: 10.1093/ehjdh/ztag118. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "sup1",
+            "label": "ztag118_Supplementary_Data",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/ztag118_supplementary_data.docx?md5=89c9366e142a71c702afe0a8ed89cd76",
+            "license": "CC BY",
+            "sha256": "77abf876e46d06a7e16dd794fef0b7ff6c8fcf7b981a731a113b44e3620a27b1",
+            "status": "downloaded_private",
+            "bytes": 686330,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/MGensheimer/nnet-survival",
+          "https://github.com/antonior92/automatic-ecg-diagnosis"
+        ],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2027-01-01T08:58:39.018711+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/antonior92/automatic-ecg-diagnosis",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/PMC13525370.1.xml?md5=1cc2d5fa9f02fea73e704147f6a2842c"
+          },
+          {
+            "url": "https://github.com/MGensheimer/nnet-survival",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525370.1/PMC13525370.1.xml?md5=1cc2d5fa9f02fea73e704147f6a2842c"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Libor Pastika; Konstantinos Patlatzoglou; Ewa Sieliwonczyk; Joseph Barker; Boroumand Zeidaabadi; Kathryn A McGurk; et al."
+      },
+      "repository": {
+        "status": "inspected",
+        "url": "https://github.com/MGensheimer/nnet-survival",
+        "commit": "51aa215af13a4e930a44c8b48e27e8f70de22617",
+        "license": "MIT",
+        "scripts": [
+          {
+            "path": "nnet_survival.py",
+            "url": "https://github.com/MGensheimer/nnet-survival/blob/51aa215af13a4e930a44c8b48e27e8f70de22617/nnet_survival.py",
+            "sha256": "149a3bd248ee87170d7a0bee3ce20b89f1249cc95335fed7121315ce4c2ed6db",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "nnet_survival_examples.py",
+            "url": "https://github.com/MGensheimer/nnet-survival/blob/51aa215af13a4e930a44c8b48e27e8f70de22617/nnet_survival_examples.py",
+            "sha256": "99ac5bd259ca07ccab7f59a9472e79e2da4c9b94c6fddda1fdfe1e540e97f5e9",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "nnet_survival_pytorch.py",
+            "url": "https://github.com/MGensheimer/nnet-survival/blob/51aa215af13a4e930a44c8b48e27e8f70de22617/nnet_survival_pytorch.py",
+            "sha256": "ce8d46467aba99e0b7584b52dd2e2bd487e78b557fe53da2b8a4f1334d2250cb",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "nnet_survival_pytorch_example.ipynb",
+            "url": "https://github.com/MGensheimer/nnet-survival/blob/51aa215af13a4e930a44c8b48e27e8f70de22617/nnet_survival_pytorch_example.ipynb",
+            "sha256": "14d25d75168fadfea4189c65ce1db17b1c1dd68e6ab64e26bcc574f1d048b2f9",
+            "language": "Python notebook",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "notebook code-cell concatenation"
+          },
+          {
+            "path": "other_code/__init__.py",
+            "url": "https://github.com/MGensheimer/nnet-survival/blob/51aa215af13a4e930a44c8b48e27e8f70de22617/other_code/__init__.py",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [],
+            "evidence": [],
+            "lineScope": "source file"
+          },
+          {
+            "path": "other_code/cox_nnet.py",
+            "url": "https://github.com/MGensheimer/nnet-survival/blob/51aa215af13a4e930a44c8b48e27e8f70de22617/other_code/cox_nnet.py",
+            "sha256": "b5253cfe15b49cc0a944a9a6e1aa52315a1d817d5febc38aa44629f58c216f37",
+            "language": "Python",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "L2_reg",
+                "line": 477,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "node_map",
+                "line": 227,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "input_split",
+                "line": 228,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "method",
+                "line": 232,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "lr_decay",
+                "line": 235,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "lr_growth",
+                "line": 236,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "eval_step",
+                "line": 237,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "max_iter",
+                "line": 238,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "stop_threshold",
+                "line": 239,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "patience",
+                "line": 240,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "patience_incr",
+                "line": 241,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "rand_seed",
+                "line": 242,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "cv_seed",
+                "line": 247,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_folds",
+                "line": 248,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "cv_metric",
+                "line": 249,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "search_iters",
+                "line": 250,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "L2_range",
+                "line": 251,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "learning_rate",
+                "line": 233,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "momentum",
+                "line": 234,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          }
+        ],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": true
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "5.3",
+        "jcr": "",
+        "cas": "医学3区",
+        "source": "EasyScholar",
+        "retrieved_at": "2027-01-01T08:58:45Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2027-01-01T08:58:45Z",
+        "url": "https://openalex.org/W7170037084",
+        "cited_by_count": 3,
+        "fwci": 5.6741,
+        "citation_normalized_percentile": 0.9509626,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "partial",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "inspected",
+          "metrics": "matched",
+          "ai": "generated"
+        },
+        "errors": [],
+        "lastCheckedAt": "2027-01-01T08:58:45Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2027-01-01T08:58:45Z",
+          "lastOutcome": "automatic_complete",
+          "nextAttemptAt": "2027-01-02T08:58:45Z"
+        }
+      },
+      "selectionScore": {
+        "total": 55.754813,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 16,
+          "usability": 25,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 4.754813,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2027-01-01T08:58:59Z",
+      "ai": {
+        "status": "generated",
+        "title_zh": "人工智能增强心电图预测未来2型糖尿病:模型开发与多中心验证研究",
+        "summary_zh": "该研究开发了AI-ECG风险估计器AIRE-DM(带离散时间生存损失的卷积神经网络),用于诊断现患2型糖尿病并预测新发2型糖尿病。模型在BIDMC数据(189 537人、1 163 401份心电图)上训练,并在UK Biobank(n=65 606)和ELSA-Brasil(n=13 739)外部验证。现患T2DM的AUC为BIDMC 0.724、UKB 0.733、ELSA-Brasil 0.706;新发T2DM的C-index为0.667、0.688、0.625。最高风险四分位的新发风险显著高于最低四分位(HR分别为4.75、7.52、3.96)。AIRE-DM在BIDMC不劣于ADA糖尿病风险测试,联合使用可提高预测准确性;在血糖正常人群中优于HbA1c(BIDMC)或不劣于HbA1c(ELSA-Brasil)。全表型与全基因组关联分析提示其与糖调节、心脏形态、舒张功能障碍、动脉僵硬度和脂质代谢存在生物学上合理的关联。",
+        "learning_points": [
+          "AI-ECG模型可同时用于现患T2DM检测(AUC)与新发T2DM预测(C-index),两类任务需分别报告指标。",
+          "多中心外部验证设计:BIDMC训练,UK Biobank与ELSA-Brasil外部验证,并报告各队列的区分度与风险分层结果。",
+          "按预测风险四分位分层绘制Kaplan–Meier曲线,并用log-rank检验比较累积发病率,可直观展示风险分层能力。",
+          "在人口学与族裔亚组中比较AIRE-DM、ADA DRT及二者联合的C-index(含95%置信区间),用于评估亚组表现与联合增益。",
+          "在HbA1c分层(如<5.7%)内比较AIRE-DM、HbA1c及联合模型的C-index,并展示血糖正常人群中的风险分层。",
+          "嵌套Cox模型用似然比检验、非嵌套模型用偏似然比检验进行比较,是模型比较的统计方法示例。",
+          "图注明确区分12导联与单导联模型的表现,提示需说明输入导联设置对结果的影响。",
+          "全表型与全基因组关联分析可用于为模型预测提供生物学合理性解释。"
+        ],
+        "limitations": [
+          "作者代码未执行,静态检查不构成复现验证,不能宣称已复现或结果一致。",
+          "输入数据尺度、图号与具体数据的对应关系在证据中未明示,相关细节未知。",
+          "证据仅提供图注与摘要信息,未提供各图的具体数值、置信区间与样本量细节。",
+          "图形摘要(Graphical Abstract)图注为空,其内容未知。",
+          "静态观察的脚本条目未给出具体观察内容,无法据此判断代码实现细节。",
+          "未观察到模型校准、决策曲线或临床效用评估的相关证据。",
+          "未观察到模型在不同心电图设备或采集条件下的稳健性证据。",
+          "未观察到前瞻性干预或临床结局改善的证据,摘要仅报告风险分层与预测性能。",
+          "作者代码未运行；静态检查不等于图形复现或结果验证。"
+        ],
+        "evidence_ids": [
+          "publication",
+          "inspection-boundary",
+          "figure-0",
+          "figure-1",
+          "figure-2",
+          "figure-3",
+          "script-0",
+          "script-1",
+          "script-2",
+          "script-3"
+        ],
+        "review_required": true,
+        "author_code_executed": false,
+        "generated_at": "2027-01-01T08:59:04Z",
+        "model": "deepseek-flash",
+        "source_fingerprint": "a10f83c18de87595aaa2fa892e08237481173734d01a69a2ce43e61e0e784b57",
+        "summary_fingerprint": "07d0e54871f64e25df05c358c94b39a85f874d3c6302a09f7bd1b5f7321e996b",
+        "ai_attempts": 1,
+        "max_ai_attempts": 3,
+        "retry_success_count": 0
+      }
+    },
+    {
+      "id": "doi-b2bef8549c71102a",
+      "paper": "KLinterSel: Assessing Spatial Concordance Among Selective Sweep Detection Methods, With an Application to the Common Cockle (Cerastoderma edule).",
+      "doi": "10.1111/1755-0998.70246",
+      "journal": "Molecular ecology resources",
+      "date": "2027-01-01",
+      "year": "2027",
+      "paperURL": "https://doi.org/10.1111/1755-0998.70246",
+      "pmcid": "PMC13842251",
+      "pmid": "43145648",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1755-0998",
+      "eissn": "1755-0998",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2027-01-01",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "74a21a72d82ecf8405b05dd699bbc0749f6f548307de5dab2e8d361a601b1733"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13842251.1/PMC13842251.1.xml?md5=a66d2da06f6333ac5c41c3e221759779",
+        "figures": [
+          {
+            "id": "men70246-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Selection signals along the simulated chromosome under the constant‐population‐size scenario without background selection, detected by XP‐EHH (blue stars), XP‐nSL (red stars) and J HAC (black circles; fixed‐size windows centered on outlier sites). The upper and lower panels show the scenario with positive selection and the corresponding neutral control, respectively. For the selscan methods (XP‐EHH and XP‐nSL), reference‐based normalization followed by window‐based SNP collapse was applied. The collapse procedure retains the highest‐scoring SNP from each of the top 20% of eligible windows within each SNP‐density class. Arrows indicate the six simulated selection targets at 1, 5, 10, 15, 20 and 30 Mb. The dashed horizontal line indicates the one‐tailed selscan significance threshold (−log10(0.0228), corresponding to Z > 2 and crit = 1 in selscan .norm files).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13842251.1/MEN-27-e70246-g002.webp?md5=711c15445ee6355d796cdafd8bf3aaeb",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70246",
+            "asset": "assets/pmc13842251-c637272009a0ab58.webp",
+            "sha256": "c637272009a0ab58ab477f15f9f3c0a3de58efe18380c7c68047285dc2472143",
+            "width": 1064,
+            "height": 1050,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Antonio Carvajal‐Rodríguez; Sara Rocha; Marina Pampín; Paulino Martínez; Armando Caballero. KLinterSel: Assessing Spatial Concordance Among Selective Sweep Detection Methods, With an Application to the Common Cockle (Cerastoderma edule).. DOI: 10.1111/1755-0998.70246. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "c637272009a0ab58ab477f15f9f3c0a3de58efe18380c7c68047285dc2472143",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "men70246-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Selection signals in the MCM6/LCT region (130–140 Mb) of human chromosome 2, using 1000 Genomes Project data, detected by XP‐EHH (blue squares), XP‐nSL (red crosses) and J HAC (black circles; fixed‐size windows centered on outlier sites). Left and right panels show the YRI‐CEU and GBR‐CEU comparisons, respectively. Upper panels show reference‐based normalization, whereas lower panels show the same normalization followed by window‐based SNP collapse. Applied only to the selscan methods, this procedure retains one top‐scoring SNP from each of the top 20% of eligible windows within each SNP‐density class, indicated by blue (XP‐EHH) and red (XP‐nSL) stars. The dashed horizontal line indicates the one‐tailed selscan significance threshold (−log10(0.0228)); Z > 2; crit = 1 in selscan norm.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13842251.1/MEN-27-e70246-g003.webp?md5=2a4d7ab71aa6343259536496f9ae3e02",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70246",
+            "asset": "assets/pmc13842251-0e629baec01afa66.webp",
+            "sha256": "0e629baec01afa6626cbd619a54d6beac00f17d10ae5a85a6953fbc54c52eeb8",
+            "width": 1064,
+            "height": 561,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Antonio Carvajal‐Rodríguez; Sara Rocha; Marina Pampín; Paulino Martínez; Armando Caballero. KLinterSel: Assessing Spatial Concordance Among Selective Sweep Detection Methods, With an Application to the Common Cockle (Cerastoderma edule).. DOI: 10.1111/1755-0998.70246. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "0e629baec01afa6626cbd619a54d6beac00f17d10ae5a85a6953fbc54c52eeb8",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "men70246-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Selection signals along chromosome 18 of Cerastoderma edule , detected by XP‐EHH (blue squares), XP‐nSL (red crosses) and J HAC (black circles; fixed‐size windows centered on outlier sites). Black stars indicate significant SNPs previously reported by Pampín et al. (2023). Left and right panels show the RAD‐seq and DEG datasets, respectively. Upper and lower panels show within‐dataset and reference‐based normalization of selscan statistics, respectively. The dotted horizontal line indicates the one‐tailed selscan significance threshold (−log10(0.0228); Z > 2; crit = 1 in selscan norm), and the long‐dashed line indicates the J HAC significance threshold (−log10(0.05)).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13842251.1/MEN-27-e70246-g001.webp?md5=70710d9f24871e870a1ba1184e73159f",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70246",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Antonio Carvajal‐Rodríguez; Sara Rocha; Marina Pampín; Paulino Martínez; Armando Caballero. KLinterSel: Assessing Spatial Concordance Among Selective Sweep Detection Methods, With an Application to the Common Cockle (Cerastoderma edule).. DOI: 10.1111/1755-0998.70246. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "men70246-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Histogram of observed (left) and expected by chance (right) distances between candidate sites for chromosome 18, obtained using four different selection detection methods. M, median measured in Mb units.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13842251.1/MEN-27-e70246-g004.webp?md5=6c40b3a85b7ca85e7b0bd4a7885eaa4c",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70246",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Antonio Carvajal‐Rodríguez; Sara Rocha; Marina Pampín; Paulino Martínez; Armando Caballero. KLinterSel: Assessing Spatial Concordance Among Selective Sweep Detection Methods, With an Application to the Common Cockle (Cerastoderma edule).. DOI: 10.1111/1755-0998.70246. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "men70246-supitem-0001",
+            "label": "Appendix S1: men70246‐sup‐0001‐AppendixS1.pdf.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13842251.1/MEN-27-e70246-s001.pdf?md5=a674e1ecebe1cdf7fab1397c70a701b2",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2027-01-01T08:58:54.495631+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Antonio Carvajal‐Rodríguez; Sara Rocha; Marina Pampín; Paulino Martínez; Armando Caballero"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "5.9",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2027-01-01T08:58:58Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2027-01-01T08:58:58Z",
+        "url": "https://openalex.org/W4413496285",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2027-01-01T08:58:58Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2027-01-01T08:58:58Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2027-01-02T08:58:58Z"
+        }
+      },
+      "selectionScore": {
+        "total": 25,
+        "components": {
+          "topic": 0,
+          "method": 15,
+          "composite": 0,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2027-01-01T08:59:04Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
     }
   ],
   "inputSpecs": {
@@ -392508,6 +393338,18 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-31f97d775e4fbfb5": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-b2bef8549c71102a": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -394126,7 +394968,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2026-12-31T08:42:04Z",
+  "generatedAt": "2027-01-01T08:59:06Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -394360,18 +395202,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2027-01-01T08:56:14Z",
-    "updatedAt": "2027-01-01T08:56:31Z",
+    "updatedAt": "2027-01-01T08:59:26Z",
     "batchCount": 1,
-    "requests": 0,
-    "aiAttempts": 0,
+    "requests": 43,
+    "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 2,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"
