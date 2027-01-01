@@ -676,6 +676,7 @@
     "2027-01-01": {
       "newDOIs": [
         "10.1002/hpm.70160",
+        "10.1038/s44184-026-00231-4",
         "10.1093/ehjdh/ztag118",
         "10.1111/1755-0998.70246",
         "10.1212/nxg.0000000000200411"
@@ -683,6 +684,36 @@
     }
   },
   "candidates": {
+    "10.1093/jamia/ocag171": {
+      "checkedAt": "2027-01-01T09:04:33Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.2337/db26-0360": {
+      "checkedAt": "2027-01-01T09:04:30Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1038/s43856-026-02006-6": {
+      "checkedAt": "2027-01-01T09:04:25Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1186/s13619-026-00307-8": {
+      "checkedAt": "2027-01-01T09:04:22Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1038/s44184-026-00231-4": {
+      "checkedAt": "2027-01-01T09:04:20Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
     "10.1002/hpm.70160": {
       "checkedAt": "2027-01-01T09:01:47Z",
       "status": "source_confirmed",
@@ -851,12 +882,6 @@
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
     },
-    "10.1038/s43856-026-02006-6": {
-      "checkedAt": "2026-12-29T08:59:13Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
     "10.1002/psp4.70329": {
       "checkedAt": "2026-12-29T08:59:11Z",
       "status": "source_confirmed",
@@ -877,12 +902,6 @@
     },
     "10.1016/j.psj.2026.108137": {
       "checkedAt": "2026-12-29T08:57:15Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1186/s13619-026-00307-8": {
-      "checkedAt": "2026-12-29T08:57:13Z",
       "status": "pending",
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
@@ -1444,61 +1463,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.1038/s44184-026-00231-4": {
-      "checkedAt": "2026-12-17T08:19:55Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1038/s44184-026-00231-4",
-        "metadataHash": "a2ccbcd10de560d8939efc53978bbb03d463de95fce646cf6321ab36d0e74e0c",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13376395.1/PMC13376395.1.xml?md5=8d757f7c9ae1653bac0c0bf09d34ab4c",
-          "license": "CC BY",
-          "figures": [
-            {
-              "id": "Fig1",
-              "sha256": "27db0e19cf12b870c505e62545054de9fbbbdc2adf44724e31f8fe919012ff7c",
-              "height": 567,
-              "assetSHA256": "27db0e19cf12b870c505e62545054de9fbbbdc2adf44724e31f8fe919012ff7c",
-              "asset": "assets/pmc13376395-27db0e19cf12b870.jpg",
-              "width": 800,
-              "license": "CC BY",
-              "label": "Fig. 1",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13376395.1/44184_2026_231_Fig1_HTML.jpg?md5=8cad24397ecfd378c3cab55327e3c725",
-              "captionHash": "ab26c6ee439db79ba1cc39f1102f893c4a94a7d8ff8d9bb530b37cb770d34f7f"
-            },
-            {
-              "id": "Fig2",
-              "sha256": "9d5c9060388aaf56641954bc6e904b3b697084f8afd16dcf5ab3f51d22d55893",
-              "height": 189,
-              "assetSHA256": "9d5c9060388aaf56641954bc6e904b3b697084f8afd16dcf5ab3f51d22d55893",
-              "asset": "assets/pmc13376395-9d5c9060388aaf56.jpg",
-              "width": 675,
-              "license": "CC BY",
-              "label": "Fig. 2",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13376395.1/44184_2026_231_Fig2_HTML.jpg?md5=96a3ff9993cefa9eab3e173b9d7de9d5",
-              "captionHash": "e435182b94f79e0bb0774b05a5d70aaa79ec88efa652d4a6a0a90615109ca162"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-6484d3c09db2576d",
-          "doi": "10.1038/s44184-026-00231-4",
-          "paper": "Mendelian randomization of risk factors for premenstrual disorders.",
-          "journal": "Npj mental health research",
-          "date": "2026-07-16",
-          "year": "2026",
-          "pmcid": "PMC13376395",
-          "pmid": "42463960",
-          "paperURL": "https://doi.org/10.1038/s44184-026-00231-4"
-        },
-        "updatedAt": "2026-10-17T06:24:57Z"
-      }
     },
     "10.1161/circgen.125.005736": {
       "checkedAt": "2026-12-17T08:19:37Z",
@@ -8805,22 +8769,17 @@
     "uncertainRequests": 0,
     "status": "active",
     "maxAiAttempts": 165,
-    "elapsedSeconds": 380,
+    "elapsedSeconds": 521,
     "version": 1,
     "batchCount": 3,
     "maxRequests": 1800,
     "maxBatches": 36,
     "endReason": "",
     "date": "2027-01-01",
-    "updatedAt": "2027-01-01T09:02:33Z",
+    "updatedAt": "2027-01-01T09:04:54Z",
     "maxSeconds": 2700,
     "uncertainAiAttempts": 0,
-    "dailyNewCount": 4,
-    "requests": 69,
-    "inFlight": {
-      "startedAt": "2027-01-01T09:02:33Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "dailyNewCount": 5,
+    "requests": 93
   }
 }
