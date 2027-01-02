@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "method": "static-source-review",
   "authorCodeExecuted": false,
   "originalCount": 10,
@@ -300066,6 +300066,1458 @@
         "status": "missing_evidence",
         "error_reason": "missing_evidence"
       }
+    },
+    {
+      "id": "doi-e07c5aa2a8fdf946",
+      "paper": "Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics.",
+      "doi": "10.1002/advs.79576",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-31",
+      "year": "2026",
+      "paperURL": "https://doi.org/10.1002/advs.79576",
+      "pmcid": "PMC13930742",
+      "pmid": "43259498",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2198-3844",
+      "eissn": "2198-3844",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2027-01-02",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "primary",
+        "reason": "eligible",
+        "methodMatches": [
+          "sequencing",
+          "multiomics"
+        ],
+        "topicMatches": [
+          "aging"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "344d74f3e040fed8a0c14099c6eb5b5765773afe9927cd4a29c106815a3a0ae7"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/PMC13930742.1.xml?md5=6270fd0c4b0da272820cdcbdb29a472f",
+        "figures": [
+          {
+            "id": "advs79576-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "A single‐cell circadian atlas of human PBMCs. (A) Study design. (B) UMAP plot illustrating the peripheral immune cell subsets identified within PBMCs from 100 samples. (C) Dot plot showing markers genes of each annotated cell type, colors indicate expression level and dot size indicate percentages of cells expressing pertinent gene. (D) Line plot showing z‐score of expression level of PER2 and NR1D2 among 16 individuals, shaded area indicate night. (E) Boxplot showing tauFisher predictions for each individual, as each individual can have up to seven predictions, individuals are sorted by median shifted time, color indicates root mean square error of predictions. n = 5–7 for each individual, n represents samples. (F) Line plot showing rhythmic expression of core circadian genes in CD14 Mono, shaded area indicates night. The dots represent the mean expression at each relative adjusted time point, and the colored lines show the individual‐level expression of the corresponding genes. Only individuals whose corresponding gene was identified as rhythmic by the metacell strategy are retained in the figure.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-g003.webp?md5=0d51a46e3eda510dea6f7e934e4a3119",
+            "articleURL": "https://doi.org/10.1002/advs.79576",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lin Lyu; Xia Wang; Da Ke; Renyang Tong; Wenyan Yang; Guyu Xie; et al.. Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics.. DOI: 10.1002/advs.79576. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79576-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Circadian transcription at single cell level. (A) (left) Bar plot showing number of oscillating genes identified in each cell type. (right) Dot plot showing significance of top 3 significant oscillating genes for different cell types. Dot size indicates significance of rhythmicity tests, color indicates amplitude calculated by MetaCycle algorithm. (B) Sharing of oscillating genes identified in unspliced, spliced and holistic RNA datasets. Shared ratio is indicated by color. (C) Boxplot showing phase shift between unspliced and spliced versions of the same genes, paired Wilcoxon rank‐sum test, ****: p < 0.0001. n = 2532 spliced and unspliced, n represents genes. (D) Stacking plot showing distribution of peaking time of oscillating genes by cell subsets. (E) Bar plot showing prevalence of oscillating genes, ordered by occurrences of cell subsets in which the genes are identified as oscillating. Color of bar indicates peaking time. Dot sizes indicate median percentile of significance of relative gene in different cell types. (F) Dot plot showing gene enrichment analysis of biological process for top 100 prevalent oscillating genes. (G) Comparison of expression level of DDIT4 and TSC22D3 in qPCR between AT11 and AT23. Paired Wilcoxon rank‐sum test, **: p < 0.01. n = 3 for each time point, n represents individuals. (H) Representative line plot showing rhythmic expression of CXCR4 RNA and protein, shaded area indicates night. The dots represent the mean expression at each relative adjusted time point, and the colored lines show the individual‐level expression of the corresponding genes. For gene expression, only individuals whose corresponding gene was identified as rhythmic by the metacell strategy are retained in the figure. (I) Heatmap showing proteins with circadian rhythm, black dots indicate mRNA circadian rhythm of related protein. The color and dot size indicates number of individuals identified with circadian rhythm at protein and mRNA level respectively.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-g007.webp?md5=c8f955ce33e0f42fa644bc9ae312ff2e",
+            "articleURL": "https://doi.org/10.1002/advs.79576",
+            "asset": "assets/pmc13930742-cd4a3b87cd044e27.webp",
+            "sha256": "cd4a3b87cd044e27f3e5ca09aae89f3888d0265f907ae779bcf9a980ab46ab1c",
+            "width": 822,
+            "height": 845,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lin Lyu; Xia Wang; Da Ke; Renyang Tong; Wenyan Yang; Guyu Xie; et al.. Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics.. DOI: 10.1002/advs.79576. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "cd4a3b87cd044e27f3e5ca09aae89f3888d0265f907ae779bcf9a980ab46ab1c",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79576-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Intrinsic and hormonal regulation of PBMC circadian rhythm. (A) Dot plot showing prevalence of oscillating genes, sizes of dots indicate number of individuals with circadian rhythm in corresponding genes and heights of dots indicate its rank of significance among individuals in related cell type. (B) Dot plot showing peaking times for DDIT4, TSC22D3, FKBP5 and CXCR4, in different individuals as indicated by different colors. Bars on top shows the distribution. (C) Line plot showing superposition plasma cortisol level and expression of DDIT4, through the day. The dots represent the mean expression at each relative adjusted time point, and the colored lines show the individual‐level expression of the corresponding genes. For gene expression, only individuals whose corresponding gene was identified as rhythmic by the metacell strategy are retained in the figure. All values are z‐score normalized. (right bottom) Line plot showing correlation of DDIT4 and cortisol level. (D) Volcano plot showing differentially expressed genes under cortisol treatment versus placebo, data from GSE148639. Red outline: top five prevalent oscillating genes in this study. Blue outline: core circadian genes. (E) Design of in vitro hormone stimulation experiment. (F) Principal component analysis (PCA) of hormone stimulation experiment. Colors of dots indicate treatment groups (control, cortisol and melatonin). (G) Volcano plot showing differentially expressed genes in cortisol treatment group vs control group. (H) Bar plot showing proportion of peaking genes that responsive to cortisol at each time. (I) Design of sequential cell collection experiment. (J) Line plot showing in vitro expression of core circadian genes (bottom) and cortisol responsive genes (top). n = 3 for each time point, n represents samples. (K) Bar plot showing regulon activity of CLOCK, NR3C1 and NR3C2.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-g005.webp?md5=b40e7bd82c99e919813282bd4ed1e3a7",
+            "articleURL": "https://doi.org/10.1002/advs.79576",
+            "asset": "assets/pmc13930742-41c755047d5b8db2.webp",
+            "sha256": "41c755047d5b8db25b02493871818e6b91c7d809eeaa3ad04f13965dc0ea106d",
+            "width": 822,
+            "height": 914,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lin Lyu; Xia Wang; Da Ke; Renyang Tong; Wenyan Yang; Guyu Xie; et al.. Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics.. DOI: 10.1002/advs.79576. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "41c755047d5b8db25b02493871818e6b91c7d809eeaa3ad04f13965dc0ea106d",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "advs79576-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Cell type specific rhythmic genes of myeloid cells. (A) Bar plot showing ratio of genes shared between cell types and number of cell‐type specific genes. (B) Heatmap showing oscillating gene expression across adjusted time of day for CD14 Mono. (C) Dot plot showing result of gene enrichment analysis of biological process for CD14 Mono. (D) Heatmap displaying the statistical significance of circadian clock gene rhythmicity of various PBMC subtypes with pseudo‐bulk approach. (E) Dot plot showing significance of circadian genes among individuals with metacell approach. (F) Boxplot comparing expression level of BMAL1, DBP, NR1D2 and PER1 among four immune cell subsets. n = 77 for each cell type, n represent samples. (G) Boxplot comparing amplitude of core circadian genes between myeloid cell subsets, versus T cell subsets. Two‐sided Wilcoxon rank‐sum test, ns: not significant, *: p < 0.05, **: p < 0.01, ***: p < 0.001. n = 49 CD14 Mono, n = 17 CD16 Mono, n = 10 CD4 Naive, n = 15 CD4 TCM, n = 3 CD8 Naive, n = 12 CD8 TEM and n = 3 cDC2, n represents core circadian genes that have significant rhythm under MetaCycle test. (H) Dot plot showing time‐of‐day dependent expression of KLF4. (I) Dot plot showing correlation between KLF4, BMAL1 and CLOCK. (J) Dot plot showing correlation between KLF4 and age. (K) Dot plot showing correlation between KLF4 and BMAL1 by age group.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-g006.webp?md5=f610bdf050367832d27bdf995716355d",
+            "articleURL": "https://doi.org/10.1002/advs.79576",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lin Lyu; Xia Wang; Da Ke; Renyang Tong; Wenyan Yang; Guyu Xie; et al.. Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics.. DOI: 10.1002/advs.79576. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79576-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Time‐of‐day dependent regulation of cDC2 and T cell subsets. (A) Heatmap showing oscillating gene expression across adjusted time of day for cDC2. (B) Dot plot showing result of gene enrichment analysis of biological process for cDC2. (C) Line plot showing rhythmic expression of representative genes in cDC2, shaded area indicates night. The dots represent the mean expression at each relative adjusted time point, and the colored lines show the individual‐level expression of the corresponding genes. Only individuals whose corresponding gene was identified as rhythmic by the metacell strategy are retained in the figure. (D) Dot plot showing correlation between CD86, BMAL1 and PER2. (E) Dot plot showing correlation between CD86 and age. (F) Line plot showing co‐stimulatory score calculated by AUCell across times. (G) Heatmap showing oscillating gene expression across adjusted time of day for CD4 T cell subsets. (H) Dot plot showing result of gene enrichment analysis of biological process for CD4 T cell subsets. (I) Line plot showing rhythmic expression of genes involved in regulation of cytokine production for CD4 Naive and CD4 TCM, shaded area indicates night. The dots represent the mean expression at each relative adjusted time point, and the colored lines show the individual‐level expression of the corresponding genes. Only individuals whose corresponding gene was identified as rhythmic by the metacell strategy are retained in the figure. (J) Boxplot comparing expression level of four representative oscillating genes in T cell subsets involved in regulation of cytokine production under cortisol stimulation. n = 3 for cortisol (CO) and control (CTL), n represents samples. (K) Heatmap showing correlation of in vitro expression between core circadian genes and cytokine production regulating genes. n = 34 for each gene. (L) (top) Bar plot showing distribution of peaking time for CD4 T cell subsets. (bottom) Bar plot showing proportion of peaking cortisol responsive genes across a day.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-g001.webp?md5=58aac1dddea9661cd0204c79e4fd5b72",
+            "articleURL": "https://doi.org/10.1002/advs.79576",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lin Lyu; Xia Wang; Da Ke; Renyang Tong; Wenyan Yang; Guyu Xie; et al.. Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics.. DOI: 10.1002/advs.79576. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79576-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Cell type specific rhythmic genes of CD8 T cell subsets and NK cell. (A) Heatmap showing oscillating gene expression across adjusted time of day for CD8 T cell subsets. (B) Dot plot showing result of gene enrichment analysis of biological process for CD8 Naive. (C) Line plot showing rhythmic expression of genes involved in regulation of immune response, shaded area indicates night. The dots represent the mean expression at each relative adjusted time point, and the colored lines show the individual‐level expression of the corresponding genes. Only individuals whose corresponding gene was identified as rhythmic by the metacell strategy are retained in the figure. (D) Boxplot comparing expression level of four representative oscillating genes in CD8 Naive involved in regulation of immune response under cortisol stimulation. n = 3 for cortisol (CO) and control (CTL), n represents samples. (E) Heatmap showing correlation of in vitro expression between core circadian genes and genes for regulation of immune response. n = 34 for each gene, n represents samples. (F) Dot plot showing result of gene enrichment analysis of biological process for CD8 TEM. (G) Line plot showing rhythmic expression of genes involved in interferon gamma production, shaded area indicates night. The dots represent the mean expression at each relative adjusted time point, and the colored lines show the individual‐level expression of the corresponding genes. Only individuals whose corresponding gene was identified as rhythmic by the metacell strategy are retained in the figure. (H) Boxplot comparing expression level of four representative oscillating genes in CD8 TEM involved in interferon gamma production under cortisol stimulation. n = 3 for cortisol (CO) and control (CTL). (I) Heatmap showing correlation of in vitro expression between core circadian genes and genes for interferon gamma production. n = 34 for each gene, n represents samples. (J) Heatmap showing oscillating gene expression across adjusted time of day for NK cell. (K) Dot plot showing result of gene enrichment analysis of biological process for oscillating transcripts in NK cell. (L) Line plot showing rhythmic expression of genes involved in regulation of response to virus and cell killing for NK cell, shaded area indicates night. The dots represent the mean expression at each relative adjusted time point, and the colored lines show the individual‐level expression of the corresponding genes. Only individuals whose corresponding gene was identified as rhythmic by the metacell strategy are retained in the figure. (M) Dot plot showing correlation between expression of PRF1 and BMAL1, IFNG and RORA. N. Dot plot showing correlation between expression of CD160, KIR2DL4 and RORA.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-g008.webp?md5=77c7b7b1e72d3c474b6e818a6548c7f9",
+            "articleURL": "https://doi.org/10.1002/advs.79576",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lin Lyu; Xia Wang; Da Ke; Renyang Tong; Wenyan Yang; Guyu Xie; et al.. Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics.. DOI: 10.1002/advs.79576. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "advs79576-fig-0007",
+            "label": "FIGURE 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "Cell‐type‐specific oscillation genes of B cell and putative circadian disorder. (A) Heatmap showing oscillating gene expression across adjusted time of day for B cell subsets, B inter for B intermediate, Bm for B memory, P for plasmablast. (B) Dot plot showing time‐of‐day dependent expression of S1PR4. (C) Bar plot showing variance partition of phase (top) and amplitude (bottom) of the rhythmic genes. n = 50 for each category, n represents genes. (D) Schematics demonstrating circadian disorder. (E) Volcano plot showing differentially expressed genes between normal and putative circadian disordered individuals, within CD14 Mono. (F) Correlation analysis of ADM expression and RMSE of circadian time prediction, n = 16, n represents individuals. (G) Boxplot comparing ADM expression in CD14 Mono between normal, phase shifted and putative circadian disordered individuals. Two‐sided Wilcoxon rank‐sum test, *: p < 0.05, ns: not significant; n = 9 normal, n = 3 shifted and n = 4 disordered, n represents individuals. (H) Boxplot comparing ADM expression in CD14 Mono between normal, putative circadian disordered and patients after AMI; Two‐sided Wilcoxon rank‐sum test; n = 9 normal, n = 4 disordered, n = 3 1D‐post‐AMI and n = 3 7D‐post‐AMI, n represents individuals.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-g004.webp?md5=8c5fd8c7e0dc09a7a90483a1b8c50aa4",
+            "articleURL": "https://doi.org/10.1002/advs.79576",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Lin Lyu; Xia Wang; Da Ke; Renyang Tong; Wenyan Yang; Guyu Xie; et al.. Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics.. DOI: 10.1002/advs.79576. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "advs79576-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79576-supitem-0001",
+            "label": "Supporting File 1: advs79576‐sup‐0001‐SuppMat.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-s003.docx?md5=bc1e8b341900a60e9cbac2cbd918a293",
+            "license": "CC BY",
+            "sha256": "dc0a7971e05f808219d18a43348e21fe170075a7fc614bf14b0dfef73f311b25",
+            "status": "downloaded_private",
+            "bytes": 20820,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79576-supitem-0002",
+            "label": "Supporting File 2: advs79576‐sup‐0002‐SuppMat.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-s001.docx?md5=3cc158517ce458d817690b587d0042a3",
+            "license": "CC BY",
+            "sha256": "6fc7fa4bd34bcbf4debe5c1ff2ce059af52c3db68b29d7337ff651aebff289cd",
+            "status": "downloaded_private",
+            "bytes": 18099,
+            "format": "docx",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79576-supitem-0003",
+            "label": "Supporting File 3: advs79576‐sup‐0003‐SuppMat.docx.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-s004.docx?md5=5eb1dde758673ae3e4b94b0c12674225",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "advs79576-supitem-0004",
+            "label": "Supporting File 4: advs79576‐sup‐0004‐SuppMat.csv.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930742.1/ADVS-9999-e79576-s002.csv?md5=d4d61a66882cdcb5f4509100a22d80be",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "deferred_count_limit",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2027-01-02T08:34:19.117636+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Lin Lyu; Xia Wang; Da Ke; Renyang Tong; Wenyan Yang; Guyu Xie; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "14.1",
+        "jcr": "Q1",
+        "cas": "综合性期刊1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2027-01-02T08:34:23Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2027-01-02T08:34:23Z",
+        "url": "https://openalex.org/W7255419640",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "differential"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2027-01-02T08:34:23Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2027-01-02T08:34:23Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2027-01-03T08:34:23Z"
+        }
+      },
+      "selectionScore": {
+        "total": 62,
+        "components": {
+          "topic": 12,
+          "method": 15,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 5,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2027-01-02T08:34:39Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-e1cdd0a69b2b8d98",
+      "doi": "10.1161/circgen.125.005736",
+      "paper": "Metabolomic and Proteomic Signatures of Cardiorespiratory Fitness for Predicting All-Cause Mortality and Non-Communicable Disease Risk: A Prospective Study in the UK Biobank.",
+      "journal": "Circulation. Genomic and precision medicine",
+      "date": "2026-07-03",
+      "year": "2026",
+      "pmcid": "PMC13489766",
+      "pmid": "42394615",
+      "paperURL": "https://doi.org/10.1161/circgen.125.005736",
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "2574-8300",
+      "eissn": "2574-8300",
+      "metadataSource": "Europe PMC",
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "569517a7e379dc89dad28b5c604a6f7a5fb9301c9895ad7e434bbab33a938998"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13489766.1/PMC13489766.1.xml?md5=0b95f7449c54ade7a9357c6cdb624517",
+        "figures": [
+          {
+            "id": "F1",
+            "label": "Figure 1.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Multivariable associations between metabolomic molecules and cardiorespiratory fitness (CRF) levels in the discovery cohort. A, Circular bar plot showing individual metabolites significantly associated with CRF (false discovery rate [FDR] <0.05) in the discovery cohort. Bars indicate the direction (positive or negative) and magnitude of association. Metabolites are grouped by biochemical class. B, Top 30 metabolites selected via elastic net regularization as part of the metabolomic signature of CRF. Bars represent the standardized beta coefficients from the final penalized regression model. C, Scatter plots showing predicted scaled CRF based on metabolomic signatures on the x axis and scaled CRF on the y axis. The solid black line represents the line of good agreement between CRF and CRF prediction using metabolomic data. Values indicate the mean predictive performance across 10-fold cross-validation (k=10). D, Metabolite set enrichment analysis of CRF-associated metabolites ranked according to beta coefficients from the multivariable linear regression models (A). The most significantly enriched metabolic pathways are highlighted. Circle size indicates pathway size, and color denotes FDR-corrected significance. All analyses were performed in the discovery cohort (n=54 321). Metabolite associations were adjusted for age, sex, and ethnicity. The metabolomic signature of CRF shown in B was derived using elastic net models and 10-fold cross-validation to select the hyperparameters that optimized predictive performance. Multiple testing correction was performed using FDR via the Benjamini–Hochberg procedure. RMSE indicates root mean square error; and MAE, mean absolute error.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13489766.1/hcg-19-e005736-g002.webp?md5=bb8e550a94411239b83544efec4ea811",
+            "articleURL": "https://doi.org/10.1161/circgen.125.005736",
+            "asset": "assets/pmc13489766-9c0facf64298746f.webp",
+            "sha256": "9c0facf64298746f9e936f8f2aebaee69dcd9f165f78915f90209889699385cb",
+            "width": 1600,
+            "height": 1252,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sergio Miras-Moreno; Álvaro Torres-Martos; Jonatan R. Ruiz; Jennifer Carter; Carolina Abreu de Carvalho; Concepción M. Aguilera; et al.. Metabolomic and Proteomic Signatures of Cardiorespiratory Fitness for Predicting All-Cause Mortality and Non-Communicable Disease Risk: A Prospective Study in the UK Biobank.. DOI: 10.1161/circgen.125.005736. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "9c0facf64298746f9e936f8f2aebaee69dcd9f165f78915f90209889699385cb",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "F2",
+            "label": "Figure 2.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Multivariable associations between proteomics molecules and cardiorespiratory fitness (CRF) levels. A, Volcano plot displaying the associations between individual plasma proteins and CRF in the discovery cohort. The x-axis shows the β-coefficients from linear models, and the y axis shows the –log10 false discovery rate (FDR)-adjusted P values. Proteins significantly positively associated with CRF are highlighted in red, and those negatively associated are shown in blue (FDR <0.05). B and D, Over-representation analysis (ORA) was conducted on proteins significantly associated with CRF. B, Enriched KEGG pathways among proteins negatively associated with CRF (downregulated), while D displays enriched pathways among proteins positively associated with CRF (upregulated). Dot size reflects the number of proteins involved in each pathway (Count), color indicates the adjusted P value, and the x axis represents the GeneRatio—defined here as the number of significant proteins in the pathway divided by the total number of proteins analyzed that belong to that pathway. C, Gene set enrichment analysis (GSEA) based on proteins associated with CRF using standardized coefficients was conducted. Enriched KEGG pathways are represented as colored clusters, and proteins are shown as nodes. Node size indicates the number of proteins of these clusters, while node color intensity reflects the beta coefficient. E, Top 30 proteins included in the proteomic signature of CRF, selected using elastic net regression with 10-fold cross-validation. Bars represent standardized beta coefficients from the final penalized regression model. F, Scatter plots showing predicted scaled CRF based on proteomic signatures on the x axis and scaled CRF on the y axis. The solid black line represents the line of good agreement between CRF and CRF prediction using proteomic data. Values indicate the mean predictive performance across 10-fold cross-validation (k=10). All analyses were performed in the discovery cohort (n=4235). Protein levels were standardized and adjusted for age, sex, and ethnicity. Multiple testing correction was performed using FDR via the Benjamini–Hochberg procedure. RMSE indicates root mean square error; and MAE, mean absolute error.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13489766.1/hcg-19-e005736-g003.webp?md5=c0cab1beade3e78e3e76ae85cc27e736",
+            "articleURL": "https://doi.org/10.1161/circgen.125.005736",
+            "asset": "assets/pmc13489766-6251116232013edc.webp",
+            "sha256": "6251116232013edc2b05b7f3d890d4098c376cbfb37d7e16ac9ee441f34923ac",
+            "width": 1600,
+            "height": 1751,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sergio Miras-Moreno; Álvaro Torres-Martos; Jonatan R. Ruiz; Jennifer Carter; Carolina Abreu de Carvalho; Concepción M. Aguilera; et al.. Metabolomic and Proteomic Signatures of Cardiorespiratory Fitness for Predicting All-Cause Mortality and Non-Communicable Disease Risk: A Prospective Study in the UK Biobank.. DOI: 10.1161/circgen.125.005736. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "6251116232013edc2b05b7f3d890d4098c376cbfb37d7e16ac9ee441f34923ac",
+            "checkpointAssetReused": true
+          },
+          {
+            "id": "F3",
+            "label": "Figure 3.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Associations between cardiorespiratory fitness (CRF) and the metabolomic signature of CRF with all-cause mortality, type 2 diabetes (T2D), cardiovascular disease (CVD), and colorectal cancer in the UK biobank population. Hazard ratios (HR) and 95% CIs are presented across quintiles of estimated CRF and the metabolomic signature of CRF. Results are shown separately for the CRF cohort (left), the discovery cohort (middle), and the validation cohort (right). CRF was categorized into quintiles as follows (n=55,882): Q1 (n=11,177), Q2 (n=11,177), Q3 (n=11,176), Q4 (n=11,176), and Q5 (n=11,176). The number of events (%) for each disease is shown in Table S8. These analyses were performed in all participants with available CRF data, regardless of whether metabolomic or proteomic data were available. For the metabolomic signature of CRF in the discovery cohort (n=54 321), quintiles were: Q1 (n=10 865), Q2 (n=10 864), Q3 (n=10 864), Q4 (n=10 864), and Q5 (n=10,864). The number of events (%) for each disease is shown in Table S9. In the validation cohort (n=353 908), the metabolomic signature of CRF was similarly divided: Q1 (n=70 782), Q2 (n=70 782), Q3 (n=70 782), Q4 (n=70 781), and Q5 (n=70 781). The number of events (%) for each disease is shown in Table S10. All Cox proportional hazards models were adjusted for sex, ethnicity, socio-economic status (Townsend index and education), country, lifestyle behaviors (smoking, alcohol intake, physical activity, fruit and vegetable and saturated fat consumption), body mass index category, family history of chronic diseases (diabetes, cardiovascular diseases or cancer), medication use (cholesterol, blood pressure and others) and menopausal status where applicable. Age was used as the underlying time scale. P values indicate the significance of associations compared with the reference group.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13489766.1/hcg-19-e005736-g004.webp?md5=06aac95c8fd9b7a04767a123429d0226",
+            "articleURL": "https://doi.org/10.1161/circgen.125.005736",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sergio Miras-Moreno; Álvaro Torres-Martos; Jonatan R. Ruiz; Jennifer Carter; Carolina Abreu de Carvalho; Concepción M. Aguilera; et al.. Metabolomic and Proteomic Signatures of Cardiorespiratory Fitness for Predicting All-Cause Mortality and Non-Communicable Disease Risk: A Prospective Study in the UK Biobank.. DOI: 10.1161/circgen.125.005736. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "F4",
+            "label": "Figure 4.",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Associations between the proteomic signature of cardiorespiratory fitness (CRF) with all-cause mortality, type 2 diabetes (T2D), cardiovascular disease (CVD), and colorectal cancer in the UK biobank population. Hazard ratios (HR) and 95% CIs are presented across quintiles of the proteomic signature of CRF. Results are shown separately for the discovery cohort (left) and the validation cohort (right). For the proteomic signature of CRF in the discovery cohort (n=4235), quintiles were: Q1 (n=847), Q2 (n=847), Q3 (n=847), Q4 (n=847), and Q5 (n=847). The number of events (%) for each disease is shown in Table S11. In the validation cohort (n=29 961), the proteomic signature of CRF was similarly divided: Q1 (n=5993), Q2 (n=5992), Q3 (n=5992), Q4 (n=5992), and Q5 (n=5992). The number of events (%) for each disease is shown in Table S12. All Cox proportional hazards models were adjusted for sex, ethnicity, socio-economic status (Townsend index and education), country, lifestyle behaviors (smoking, alcohol intake, physical activity, fruit and vegetable and saturated fat consumption), bosy mass index category, family history of chronic diseases (diabetes, cardiovascular diseases or cancer), medication use (cholesterol, blood pressure and others) and menopausal status where applicable. Age was used as the underlying time scale. P values indicate the significance of associations compared with the reference group.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13489766.1/hcg-19-e005736-g005.webp?md5=b1085f18fa4755fbed2eaccd9a5b387c",
+            "articleURL": "https://doi.org/10.1161/circgen.125.005736",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sergio Miras-Moreno; Álvaro Torres-Martos; Jonatan R. Ruiz; Jennifer Carter; Carolina Abreu de Carvalho; Concepción M. Aguilera; et al.. Metabolomic and Proteomic Signatures of Cardiorespiratory Fitness for Predicting All-Cause Mortality and Non-Communicable Disease Risk: A Prospective Study in the UK Biobank.. DOI: 10.1161/circgen.125.005736. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "s001",
+            "label": "Unlabelled figure (JATS id: s001)",
+            "labelStatus": "unresolved",
+            "reference": null,
+            "sourceURL": "",
+            "articleURL": "https://doi.org/10.1161/circgen.125.005736",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sergio Miras-Moreno; Álvaro Torres-Martos; Jonatan R. Ruiz; Jennifer Carter; Carolina Abreu de Carvalho; Concepción M. Aguilera; et al.. Metabolomic and Proteomic Signatures of Cardiorespiratory Fitness for Predicting All-Cause Mortality and Non-Communicable Disease Risk: A Prospective Study in the UK Biobank.. DOI: 10.1161/circgen.125.005736. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "link_only",
+            "downloadStatus": "not_permitted_or_unresolved",
+            "limitations": []
+          },
+          {
+            "id": "s002",
+            "label": "Unlabelled figure (JATS id: s002)",
+            "labelStatus": "unresolved",
+            "reference": null,
+            "sourceURL": "",
+            "articleURL": "https://doi.org/10.1161/circgen.125.005736",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Sergio Miras-Moreno; Álvaro Torres-Martos; Jonatan R. Ruiz; Jennifer Carter; Carolina Abreu de Carvalho; Concepción M. Aguilera; et al.. Metabolomic and Proteomic Signatures of Cardiorespiratory Fitness for Predicting All-Cause Mortality and Non-Communicable Disease Risk: A Prospective Study in the UK Biobank.. DOI: 10.1161/circgen.125.005736. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "link_only",
+            "downloadStatus": "not_permitted_or_unresolved",
+            "limitations": []
+          }
+        ],
+        "supplements": [],
+        "codeURLs": [],
+        "limitations": [
+          "No verified reusable image downloaded; figure links remain available.",
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2027-01-02T08:34:12.960420+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Sergio Miras-Moreno; Álvaro Torres-Martos; Jonatan R. Ruiz; Jennifer Carter; Carolina Abreu de Carvalho; Concepción M. Aguilera; et al."
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "6.1",
+        "jcr": "Q1",
+        "cas": "医学2区",
+        "source": "EasyScholar",
+        "retrieved_at": "2027-01-02T08:34:17Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2027-01-02T08:34:17Z",
+        "url": "https://openalex.org/W4413174693",
+        "cited_by_count": 4,
+        "fwci": 7.2369,
+        "citation_normalized_percentile": 0.96512507,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [
+        "association",
+        "prediction"
+      ],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "matched",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2027-01-02T08:34:17Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2027-01-02T08:34:17Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2027-01-03T08:34:17Z"
+        }
+      },
+      "selectionScore": {
+        "total": 34.82562535,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 4.82562535,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2027-01-02T08:34:40Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-2b3551137ded0190",
+      "paper": "LC-HR-MS/MS-based Untargeted Metabolomic Profiling, HPTLC Quantification of Berberine and Anti-diabetic Enzymatic Screening of Alkaloid-rich Extract from Rhizomes of Coptis teeta Wall.",
+      "doi": "10.1002/cbdv.72085",
+      "journal": "Chemistry & biodiversity",
+      "date": "2027-01-01",
+      "year": "2027",
+      "paperURL": "https://doi.org/10.1002/cbdv.72085",
+      "pmcid": "PMC13926486",
+      "pmid": "43257648",
+      "publicationTypes": [
+        "research-article",
+        "Journal Article"
+      ],
+      "issn": "1612-1872",
+      "eissn": "1612-1880",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2027-01-02",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "expansion",
+        "reason": "eligible",
+        "methodMatches": [
+          "omics"
+        ],
+        "topicMatches": [
+          "diabetes"
+        ],
+        "source": "verified-metadata",
+        "titleDOIHash": "2da66090f6c2f033e01e79da8a9788f1ab042ec30c58c32283e0824ce0cd934d"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13926486.1/PMC13926486.1.xml?md5=484105b0098375a0692d4a7e386ed726",
+        "figures": [
+          {
+            "id": "cbdv72085-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Chemical structures of primary protoberberine alkaloids identified in C. teeta rhizomes.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13926486.1/CBDV-24-e72085-g003.webp?md5=6e99a5d8923a601165c664db375f9142",
+            "articleURL": "https://doi.org/10.1002/cbdv.72085",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vaidehi Vadhvana; P Anjumol; Kokkuvayil Vasu Radhakrishnan; Pankajkumar Nariya; Mukeshkumar Nariya; Ravi S. Lankalapalli. LC-HR-MS/MS-based Untargeted Metabolomic Profiling, HPTLC Quantification of Berberine and Anti-diabetic Enzymatic Screening of Alkaloid-rich Extract from Rhizomes of Coptis teeta Wall.. DOI: 10.1002/cbdv.72085. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "cbdv72085-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Putative assignments of the protoberberine alkaloids: Oxycoptisine, Oxypalmatine, Berlambine, Tetrahydroscoulerine, Berberastine, Berberrubine, Groenlandicine, Tetradehydroprotoberberine and Capaurine, with observed m/z values, and retention times (RTs), alongside key annotated MS2 fragments.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13926486.1/CBDV-24-e72085-g008.webp?md5=5a9f876490fd1041e9c848024d709a6c",
+            "articleURL": "https://doi.org/10.1002/cbdv.72085",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vaidehi Vadhvana; P Anjumol; Kokkuvayil Vasu Radhakrishnan; Pankajkumar Nariya; Mukeshkumar Nariya; Ravi S. Lankalapalli. LC-HR-MS/MS-based Untargeted Metabolomic Profiling, HPTLC Quantification of Berberine and Anti-diabetic Enzymatic Screening of Alkaloid-rich Extract from Rhizomes of Coptis teeta Wall.. DOI: 10.1002/cbdv.72085. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "cbdv72085-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Putative assignments of the aporphine alkaloids: Dicentrinone, Oxoglaucine, Oxopurpureine, Neolitsine, Magnoflorine and other alkaloids: Evoeuropine, Alangiside and Papaverine, with observed m/z values, retention times (RTs), alongside key annotated MS2 fragments.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13926486.1/CBDV-24-e72085-g005.webp?md5=7edb23bb5ded77ab6a4526d7f5ef38ca",
+            "articleURL": "https://doi.org/10.1002/cbdv.72085",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vaidehi Vadhvana; P Anjumol; Kokkuvayil Vasu Radhakrishnan; Pankajkumar Nariya; Mukeshkumar Nariya; Ravi S. Lankalapalli. LC-HR-MS/MS-based Untargeted Metabolomic Profiling, HPTLC Quantification of Berberine and Anti-diabetic Enzymatic Screening of Alkaloid-rich Extract from Rhizomes of Coptis teeta Wall.. DOI: 10.1002/cbdv.72085. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "cbdv72085-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "HPTLC profiles of C. teeta rhizome methanol extract and the berberine standard under (a) white light, (b) UV 254 nm, and (c) fluorescence at 366 nm, alongside 3D densitograms at (d) 366 nm and (e) 352 nm, and 2D chromatograms of (f) the berberine standard and (g) C. teeta rhizome sample.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13926486.1/CBDV-24-e72085-g002.webp?md5=ddce093f5a28c7780d22bb059dd55f96",
+            "articleURL": "https://doi.org/10.1002/cbdv.72085",
+            "asset": "assets/pmc13926486-5656188e8b7a6d8f.webp",
+            "sha256": "5656188e8b7a6d8f2961201d75d14b0e5de6c8bb1a7b879bd9428ee94f54c005",
+            "width": 830,
+            "height": 414,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vaidehi Vadhvana; P Anjumol; Kokkuvayil Vasu Radhakrishnan; Pankajkumar Nariya; Mukeshkumar Nariya; Ravi S. Lankalapalli. LC-HR-MS/MS-based Untargeted Metabolomic Profiling, HPTLC Quantification of Berberine and Anti-diabetic Enzymatic Screening of Alkaloid-rich Extract from Rhizomes of Coptis teeta Wall.. DOI: 10.1002/cbdv.72085. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "5656188e8b7a6d8f2961201d75d14b0e5de6c8bb1a7b879bd9428ee94f54c005",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "cbdv72085-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Comparative HPTLC fingerprint profiles confirming the identification of the berberine standard (top) alongside C. teeta rhizomes methanol extract (bottom), scanned under (a) UV 254 nm and (b) fluorescence at 366 nm.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13926486.1/CBDV-24-e72085-g004.webp?md5=b910bcb3aecc8695b97da29398a4d4f7",
+            "articleURL": "https://doi.org/10.1002/cbdv.72085",
+            "asset": "assets/pmc13926486-ef591ce112a51d24.webp",
+            "sha256": "ef591ce112a51d24ed7f0810142c28b561fe9958fc6e587b1c34c12f0fdbf594",
+            "width": 830,
+            "height": 382,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vaidehi Vadhvana; P Anjumol; Kokkuvayil Vasu Radhakrishnan; Pankajkumar Nariya; Mukeshkumar Nariya; Ravi S. Lankalapalli. LC-HR-MS/MS-based Untargeted Metabolomic Profiling, HPTLC Quantification of Berberine and Anti-diabetic Enzymatic Screening of Alkaloid-rich Extract from Rhizomes of Coptis teeta Wall.. DOI: 10.1002/cbdv.72085. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "ef591ce112a51d24ed7f0810142c28b561fe9958fc6e587b1c34c12f0fdbf594",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "cbdv72085-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Overlaid absorption spectra (190‐450 nm) of the berberine standard and C. teeta rhizomes methanol extract sample.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13926486.1/CBDV-24-e72085-g001.webp?md5=19c916a43b5850382c4b34547d76fe8e",
+            "articleURL": "https://doi.org/10.1002/cbdv.72085",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vaidehi Vadhvana; P Anjumol; Kokkuvayil Vasu Radhakrishnan; Pankajkumar Nariya; Mukeshkumar Nariya; Ravi S. Lankalapalli. LC-HR-MS/MS-based Untargeted Metabolomic Profiling, HPTLC Quantification of Berberine and Anti-diabetic Enzymatic Screening of Alkaloid-rich Extract from Rhizomes of Coptis teeta Wall.. DOI: 10.1002/cbdv.72085. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "cbdv72085-fig-0007",
+            "label": "FIGURE 7",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "7",
+              "panel": ""
+            },
+            "caption": "(a) α‐amylase inhibitory assay and (b). α‐glucosidase inhibitory assay results of CRAE, CRME, and the acarbose standard.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13926486.1/CBDV-24-e72085-g006.webp?md5=088ef0e26d6f9678215ba631bea2a25d",
+            "articleURL": "https://doi.org/10.1002/cbdv.72085",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vaidehi Vadhvana; P Anjumol; Kokkuvayil Vasu Radhakrishnan; Pankajkumar Nariya; Mukeshkumar Nariya; Ravi S. Lankalapalli. LC-HR-MS/MS-based Untargeted Metabolomic Profiling, HPTLC Quantification of Berberine and Anti-diabetic Enzymatic Screening of Alkaloid-rich Extract from Rhizomes of Coptis teeta Wall.. DOI: 10.1002/cbdv.72085. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "cbdv72085-supinfo-0001",
+            "label": "Supporting information",
+            "sourceURL": "",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "unresolved_link",
+            "bytes": 0,
+            "format": "",
+            "privatePath": ""
+          },
+          {
+            "id": "cbdv72085-supitem-0001",
+            "label": "The Supporting Information provides detailed MS2 fragmentation profiles and extracted ion chromatograms (EICs) for all major and putatively identified",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13926486.1/CBDV-24-e72085-s001.docx?md5=c7da427358cd149f51ede3c7084daf0c",
+            "license": "CC BY",
+            "sha256": "29aa3dc657a31b87cacb8af387652ebd044f1620832927dbba60c3ab196a33b1",
+            "status": "downloaded_private",
+            "bytes": 672490,
+            "format": "docx",
+            "privatePath": ""
+          }
+        ],
+        "codeURLs": [],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2027-01-02T08:34:27.725956+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Vaidehi Vadhvana; P Anjumol; Kokkuvayil Vasu Radhakrishnan; Pankajkumar Nariya; Mukeshkumar Nariya; Ravi S. Lankalapalli"
+      },
+      "repository": {
+        "status": "not_found",
+        "url": "",
+        "commit": "",
+        "license": "unknown",
+        "scripts": [],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "No exact public GitHub repository URL found in supplied evidence."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "missing_journal",
+        "if": "",
+        "jcr": "",
+        "cas": "",
+        "source": "EasyScholar",
+        "retrieved_at": "",
+        "metric_year": "unknown",
+        "error_reason": "missing_journal"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2027-01-02T08:34:30Z",
+        "url": "https://openalex.org/W7255268728",
+        "cited_by_count": 0,
+        "fwci": 0.0,
+        "citation_normalized_percentile": 0.0,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "pending",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "not_found",
+          "metrics": "missing_journal",
+          "ai": "missing_evidence"
+        },
+        "errors": [],
+        "lastCheckedAt": "2027-01-02T08:34:30Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2027-01-02T08:34:30Z",
+          "lastOutcome": "incomplete",
+          "nextAttemptAt": "2027-01-03T08:34:30Z"
+        }
+      },
+      "selectionScore": {
+        "total": 30,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 20,
+          "usability": 0,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 0,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2027-01-02T08:34:42Z",
+      "ai": {
+        "status": "missing_evidence",
+        "error_reason": "missing_evidence"
+      }
+    },
+    {
+      "id": "doi-243dcfcc9bed4c12",
+      "paper": "Nanopore Sequencing Reaches Amplicon Sequence Variant Resolution.",
+      "doi": "10.1111/1755-0998.70254",
+      "journal": "Molecular ecology resources",
+      "date": "2027-01-01",
+      "year": "2027",
+      "paperURL": "https://doi.org/10.1111/1755-0998.70254",
+      "pmcid": "PMC13930971",
+      "pmid": "43261635",
+      "publicationTypes": [
+        "research-article",
+        "Evaluation Study",
+        "Journal Article"
+      ],
+      "issn": "1755-0998",
+      "eissn": "1755-0998",
+      "metadataSource": "Europe PMC",
+      "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "citedByCount": 0,
+      "citationSource": "Europe PMC",
+      "citationRetrievedAt": "2027-01-02",
+      "codeURLs": [],
+      "isPreprint": false,
+      "isRetracted": false,
+      "name": "自动发现 · 选图待核",
+      "figure": "",
+      "codeURL": "",
+      "scriptURL": "",
+      "lang": "待核",
+      "langs": [],
+      "topic": "自动发现",
+      "description": "选图、脚本对应及输入结构正在检查",
+      "graphForms": [],
+      "analysisFunctions": [],
+      "formClassificationStatus": "pending",
+      "functionClassificationStatus": "pending",
+      "runPerformed": false,
+      "collectionBatch": "automatic",
+      "limitations": [
+        "静态检查不等于复现；自动建议标签需核验"
+      ],
+      "researchScope": {
+        "version": 3,
+        "policy": "aging-sequencing-metabolic",
+        "status": "included",
+        "tier": "tools",
+        "reason": "eligible",
+        "methodMatches": [
+          "long_read",
+          "sequencing",
+          "method_tool"
+        ],
+        "topicMatches": [],
+        "source": "verified-metadata",
+        "titleDOIHash": "55f89622142e1eae12cc43563e8dbb79055122620628ae6d805197620ef6a073"
+      },
+      "maxFigureDownloads": 2,
+      "maxSupplementDownloads": 3,
+      "maxFileBytes": 6000000,
+      "article": {
+        "status": "inspected",
+        "license": "CC BY",
+        "version": "1",
+        "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/PMC13930971.1.xml?md5=b26b681c9af5838d59a24a7b18f72d48",
+        "figures": [
+          {
+            "id": "men70254-fig-0001",
+            "label": "FIGURE 1",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "1",
+              "panel": ""
+            },
+            "caption": "Study design and bioinformatic workflow for benchmarking ASV resolution across sequencing platforms. (A) Samples of increasing microbial community complexity: ZymoBIOMICS mock (Zmock), ZymoBIOMICS fecal (Fecal), anaerobic digester (AD), activated sludge (WWTP), and soil communities. For each sample, amplicon libraries were created targeting regions of increasing length: The V4, V1–V3, and V1–V8 regions of the 16S rRNA gene, and the full rRNA operon (OPR). Each sample‐primer combination was amplified in four technical replicates. The same pool of PCR‐barcoded amplicons was sequenced on both Oxford Nanopore Technologies (ONT) and PacBio platforms. (B) ASVs were generated separately for each platform and primer‐sample pair using a standardized bioinformatic workflow.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/MEN-27-e70254-g006.webp?md5=b4b6c8c9d14f05aaa2226eee010c56ae",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70254",
+            "asset": "assets/pmc13930971-429841d586479119.webp",
+            "sha256": "429841d5864791190a0f96106d39ed29e62d2b4fcc0f4b7715fecfab63c461d9",
+            "width": 1064,
+            "height": 288,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Marie Riisgaard‐Jensen; Stefania Andrea Rosso Villanelo; Kasper Skytte Andersen; Rasmus Kirkegaard; Susan Hove Hansen; Chenjing Jiang; et al.. Nanopore Sequencing Reaches Amplicon Sequence Variant Resolution.. DOI: 10.1111/1755-0998.70254. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "429841d5864791190a0f96106d39ed29e62d2b4fcc0f4b7715fecfab63c461d9",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "men70254-fig-0002",
+            "label": "FIGURE 2",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "2",
+              "panel": ""
+            },
+            "caption": "Relationship between sequencing depth and the number of called ASVs in the Zmock community for each primer set. For each sequencing platform, filled points indicate the number of ASVs with an exact match to a theoretical ASV, while open points represent the total number of ASVs. For each primer set, the dotted line marks the number of theoretical ASVs based on the curated Zmock reference sequences trimmed to match the amplified regions. Identical subsampling depths were applied across all datasets, and the final point represents the maximum number of available reads.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/MEN-27-e70254-g002.webp?md5=fb2621cb6a58cb3ea0c9f83812fa8c3b",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70254",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Marie Riisgaard‐Jensen; Stefania Andrea Rosso Villanelo; Kasper Skytte Andersen; Rasmus Kirkegaard; Susan Hove Hansen; Chenjing Jiang; et al.. Nanopore Sequencing Reaches Amplicon Sequence Variant Resolution.. DOI: 10.1111/1755-0998.70254. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "men70254-fig-0003",
+            "label": "FIGURE 3",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "3",
+              "panel": ""
+            },
+            "caption": "Alpha‐ and beta‐diversity of the Zmock sample using the V1–V8 primer pair. All samples were rarefied to 228,951 reads, corresponding to the sample with the fewest reads. (A) The mean relative abundance of each unique ASV across the four technical replicates. ‘n’ indicates the copy number of the 16S rRNA gene fragment. (B) Alpha‐diversity indices. (C) Beta‐diversity analysis using Bray–Curtis distances. Shapes represent the technical replicates, and points are coloured by sequencing platform. (D) Bray–Curtis dissimilarities across technical replicates within and between sequencing platforms. For all comparisons in (B) and (D) Welch's t‐tests were performed to compare means (ns, not significant; *p < 0.05).",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/MEN-27-e70254-g003.webp?md5=02fb6cf5c2e23aa3f14698ef7165379e",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70254",
+            "asset": "assets/pmc13930971-d12e0d74099fd456.webp",
+            "sha256": "d12e0d74099fd45630f6849b1bb64895dfb9941d43a750f00dc3c304212f783a",
+            "width": 1064,
+            "height": 666,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Marie Riisgaard‐Jensen; Stefania Andrea Rosso Villanelo; Kasper Skytte Andersen; Rasmus Kirkegaard; Susan Hove Hansen; Chenjing Jiang; et al.. Nanopore Sequencing Reaches Amplicon Sequence Variant Resolution.. DOI: 10.1111/1755-0998.70254. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "downloaded",
+            "limitations": [],
+            "assetSHA256": "d12e0d74099fd45630f6849b1bb64895dfb9941d43a750f00dc3c304212f783a",
+            "modification": "Original source bytes; no crop",
+            "resolutionStatus": "Original PMC cloud source dimensions; maximum publisher resolution not verified"
+          },
+          {
+            "id": "men70254-fig-0004",
+            "label": "FIGURE 4",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "4",
+              "panel": ""
+            },
+            "caption": "Relationship between sequencing depth and the number of called ASVs in four different complex communities for each primer set. For each sequencing platform, open points represent the total number of ASVs. Blue filled points indicate the number of ASVs from the ONT data with an exact match to an ASV recovered from the PacBio data. Identical subsampling depths were applied across all datasets, and the final point represents the maximum number of available reads. Due to low sequencing depth for PacBio V4 and V1–V3 only a few subsets could be tested and a corresponding low number of ASVs were generated.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/MEN-27-e70254-g001.webp?md5=aa7acc459aa37b464cd5754cd976954c",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70254",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Marie Riisgaard‐Jensen; Stefania Andrea Rosso Villanelo; Kasper Skytte Andersen; Rasmus Kirkegaard; Susan Hove Hansen; Chenjing Jiang; et al.. Nanopore Sequencing Reaches Amplicon Sequence Variant Resolution.. DOI: 10.1111/1755-0998.70254. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "men70254-fig-0005",
+            "label": "FIGURE 5",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "5",
+              "panel": ""
+            },
+            "caption": "Alpha‐diversity and top 30 most abundant ASVs in the complex communities (V1–V8 data). (A) Alpha‐diversity indices. Welch's t‐tests were performed to compare mean values between sequencing platforms: ONT (blue) and PacBio (magenta) (ns, not significant; *p < 0.05, **p < 0.01, ***p < 0.001). (B) Relative abundance of the top 30 most abundant ASVs in each sample type. Each number is the mean across the four technical replicates with the relative abundance shown in percent. All analyses were performed on amplicon data rarefied to 88,500 reads, corresponding to the sample with the fewest reads.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/MEN-27-e70254-g005.webp?md5=d59833ecebb4025cd7265d3035550e2f",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70254",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Marie Riisgaard‐Jensen; Stefania Andrea Rosso Villanelo; Kasper Skytte Andersen; Rasmus Kirkegaard; Susan Hove Hansen; Chenjing Jiang; et al.. Nanopore Sequencing Reaches Amplicon Sequence Variant Resolution.. DOI: 10.1111/1755-0998.70254. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          },
+          {
+            "id": "men70254-fig-0006",
+            "label": "FIGURE 6",
+            "labelStatus": "source_declared",
+            "reference": {
+              "scope": "main",
+              "number": "6",
+              "panel": ""
+            },
+            "caption": "Taxonomic diversity across primer sets and sample types. All analyses were performed on rarefied datasets, with read counts normalized to the sample with the fewest reads (5126 reads). (A) Top 15 most abundant genera across each sample type. (B) Beta diversity of samples at the genus level for each sample type based on Bray–Curtis distance matrices, including only ASVs classified to the genus level and with a relative abundance ≥ 0.1%. PERMANOVA results were assessed for the effects of sequencing platform and primer set.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/MEN-27-e70254-g004.webp?md5=a14b9863ed7bbe2777fa7e3a3c4cc173",
+            "articleURL": "https://doi.org/10.1111/1755-0998.70254",
+            "asset": "",
+            "sha256": "",
+            "width": null,
+            "height": null,
+            "license": "CC BY",
+            "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Marie Riisgaard‐Jensen; Stefania Andrea Rosso Villanelo; Kasper Skytte Andersen; Rasmus Kirkegaard; Susan Hove Hansen; Chenjing Jiang; et al.. Nanopore Sequencing Reaches Amplicon Sequence Variant Resolution.. DOI: 10.1111/1755-0998.70254. Source: NLM PMC OA Cloud. License: CC BY.",
+            "reuseStatus": "allowed",
+            "downloadStatus": "pending",
+            "limitations": []
+          }
+        ],
+        "supplements": [
+          {
+            "id": "men70254-supitem-0001",
+            "label": "Data S1: Curated amplicon reference sequences for the ZymoBIOMICS Microbial Community DNA Standard. The full‐length reference sequences were trimmed a",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/MEN-27-e70254-s001.xlsx?md5=dfbca04f5b4404c2d5feeb4267b45a60",
+            "license": "CC BY",
+            "sha256": "e9147278ab993dcfb1c8fac1b52b206d6f9575a296d7e7f5c31f69d6861eed0a",
+            "status": "downloaded_private",
+            "bytes": 56841,
+            "format": "xlsx",
+            "privatePath": ""
+          },
+          {
+            "id": "men70254-supitem-0002",
+            "label": "Data S2: men70254‐sup‐0002‐Supinfo.pdf.",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/MEN-27-e70254-s002.pdf?md5=8c3c02898d9674910254db394bed802a",
+            "license": "CC BY",
+            "sha256": "",
+            "status": "failed",
+            "bytes": 0,
+            "format": "",
+            "privatePath": "",
+            "error": "FetchError"
+          }
+        ],
+        "codeURLs": [
+          "https://github.com/MarieRiisgaard/ont-asv-microbial-profiling"
+        ],
+        "limitations": [
+          "Image captions, script output names and category tags do not prove exact panel-to-code correspondence."
+        ],
+        "retrievedAt": "2027-01-02T08:34:32.126083+00:00",
+        "source": "PMC OA Cloud",
+        "codeURLEvidence": [
+          {
+            "url": "https://github.com/MarieRiisgaard/ont-asv-microbial-profiling",
+            "scope": "author_code_availability",
+            "status": "source_declared",
+            "sectionID": "",
+            "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13930971.1/PMC13930971.1.xml?md5=b26b681c9af5838d59a24a7b18f72d48"
+          }
+        ],
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "authorCredit": "Marie Riisgaard‐Jensen; Stefania Andrea Rosso Villanelo; Kasper Skytte Andersen; Rasmus Kirkegaard; Susan Hove Hansen; Chenjing Jiang; et al."
+      },
+      "repository": {
+        "status": "inspected",
+        "url": "https://github.com/MarieRiisgaard/ont-asv-microbial-profiling",
+        "commit": "c507ce76bd2b575c8315c3275d017b5a52ed4ed7",
+        "license": "unknown",
+        "scripts": [
+          {
+            "path": "postprocessing/scripts/R/min_size_test.R",
+            "url": "https://github.com/MarieRiisgaard/ont-asv-microbial-profiling/blob/c507ce76bd2b575c8315c3275d017b5a52ed4ed7/postprocessing/scripts/R/min_size_test.R",
+            "sha256": "87c55e6cc69059bb57f7bf692c94a3c2f8fb25d701751afa0ea56ab50f352e1c",
+            "language": "R",
+            "inputs": [],
+            "outputs": [],
+            "fields": [
+              {
+                "name": "global_asv",
+                "line": 213,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "asvs",
+                "line": 520,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_asvs",
+                "line": 521,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "actual_depth",
+                "line": 523,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "is_all",
+                "line": 524,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "dataset",
+                "line": 528,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "primer",
+                "line": 849,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "primer_value",
+                "line": 849,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample_type",
+                "line": 850,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample_value",
+                "line": 850,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "capped",
+                "line": 931,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "n_ASV",
+                "line": 1270,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "sample_content",
+                "line": 1271,
+                "kind": "code_field_reference"
+              },
+              {
+                "name": "ont_minsize",
+                "line": 1272,
+                "kind": "code_field_reference"
+              }
+            ],
+            "evidence": [],
+            "lineScope": "source file"
+          }
+        ],
+        "inputs": [],
+        "figureMappings": [],
+        "limitations": [
+          "Static inspection only. No code, installer, notebook, pickle or RDS was executed.",
+          "Repository license unverified: link-only, no copied or redistributed annotated author code."
+        ],
+        "authorCodeExecuted": false,
+        "sourceScanLimited": false
+      },
+      "metrics": {
+        "status": "matched",
+        "if": "5.9",
+        "jcr": "Q1",
+        "cas": "生物学1区",
+        "source": "EasyScholar",
+        "retrieved_at": "2027-01-02T08:34:37Z",
+        "metric_year": "unknown"
+      },
+      "citations": {
+        "status": "matched",
+        "source": "OpenAlex",
+        "retrievedAt": "2027-01-02T08:34:37Z",
+        "url": "https://openalex.org/W7132832737",
+        "cited_by_count": 4,
+        "fwci": 3.4094,
+        "citation_normalized_percentile": 0.91492168,
+        "normalization": "FWCI/其百分位按类型、年份、领域归一；缺失值不按0解释"
+      },
+      "suggestedGraphForms": [],
+      "suggestedAnalysisFunctions": [],
+      "dimensionLinkScope": "selected-case",
+      "dimensionLinkEvidence": "标签共现不证明逐分面图形—功能—代码对应；自动建议待核",
+      "automation": {
+        "status": "partial",
+        "stages": {
+          "metadata": "matched",
+          "article": "inspected",
+          "repository": "inspected",
+          "metrics": "matched",
+          "ai": "generated"
+        },
+        "errors": [],
+        "lastCheckedAt": "2027-01-02T08:34:37Z",
+        "repairSchedule": {
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2027-01-02T08:34:37Z",
+          "lastOutcome": "automatic_complete",
+          "nextAttemptAt": "2027-01-03T08:34:37Z"
+        }
+      },
+      "selectionScore": {
+        "total": 55.5746084,
+        "components": {
+          "topic": 0,
+          "method": 0,
+          "composite": 16,
+          "usability": 25,
+          "image": 10,
+          "journalPreference": 0,
+          "normalizedCitationPreference": 4.5746084,
+          "categoryGap": 0
+        },
+        "meaning": "采集优先级；期刊/引用仅为编辑偏好，不是研究质量评判"
+      },
+      "admittedAt": "2027-01-02T08:34:44Z",
+      "ai": {
+        "status": "generated",
+        "title_zh": "纳米孔测序达到扩增子序列变体分辨率",
+        "summary_zh": "该研究评估了牛津纳米孔技术(ONT)测序准确度提升后能否直接从原始读段生成扩增子序列变体(ASV)。研究从复杂度递增的微生物群落中扩增约250至4200 bp的片段,并将同一批PCR条形码扩增子池分别在ONT和PacBio平台上测序。结果显示,对于模拟群落,标准去噪算法可从ONT读段以单核苷酸分辨率解析基因组内rRNA基因变体;对于复杂群落,ONT推断的ASV谱与PacBio结果高度一致。但为达到相当的ASV回收率,ONT在V1–V8(约1400 bp)及以下片段需要约2至6倍于PacBio的读段数,全长rRNA操纵子(约4200 bp)估计需要25至42倍读段数,使全长rRNA操纵子的复杂群落ASV分析成本过高。作者认为ONT目前可支持约1400 bp以内扩增子的无参考、ASV分辨率微生物群落分析,并提供了用户友好的分析流程。",
+        "learning_points": [
+          "研究设计将同一批PCR条形码扩增子池在ONT与PacBio双平台测序,便于跨平台比较ASV推断结果。",
+          "扩增子长度覆盖V4、V1–V3、V1–V8及全长rRNA操纵子,样本复杂度从模拟群落递增至粪便、厌氧消化器、活性污泥和土壤群落。",
+          "在模拟群落中,标准去噪算法可从ONT读段以单核苷酸分辨率解析基因组内rRNA基因变体。",
+          "复杂群落的ONT ASV谱与PacBio结果高度一致,但达到相当ASV回收率所需的ONT读段数显著更高。",
+          "测序深度与ASV数量的关系图可用于评估不同引物组合和平台下的ASV饱和情况。",
+          "研究提供了支持ONT ASV分析实施的用户友好流程,但作者代码未运行,静态检查不构成复现验证。"
+        ],
+        "limitations": [
+          "全长rRNA操纵子(约4200 bp)在ONT上达到相当ASV回收率估计需要25至42倍于PacBio的读段数,复杂群落分析成本过高。",
+          "PacBio V4和V1–V3的测序深度较低,仅能测试少量子集并生成较少ASV,可能限制这些组合的比较。",
+          "作者代码未执行,输入尺度、图号对应关系等未明示信息保持未知,静态检查不是复现验证。",
+          "研究结论基于所测试的ONT工作流程和读段准确度,其他流程或条件的结果未知。",
+          "作者代码未运行；静态检查不等于图形复现或结果验证。"
+        ],
+        "evidence_ids": [
+          "publication",
+          "inspection-boundary",
+          "figure-0",
+          "figure-1",
+          "figure-2",
+          "figure-3",
+          "script-0"
+        ],
+        "review_required": true,
+        "author_code_executed": false,
+        "generated_at": "2027-01-02T08:34:50Z",
+        "model": "deepseek-flash",
+        "source_fingerprint": "535e4ec1e95f419b45ae0cbcff9fd22cdf4dc3728eefa39230dc0c66266a0826",
+        "summary_fingerprint": "351f37afda08af70b95b5a199d7479341fd254d0c63b2d3a057e5a2743f75ee2",
+        "ai_attempts": 1,
+        "max_ai_attempts": 3,
+        "retry_success_count": 0
+      }
     }
   ],
   "inputSpecs": {
@@ -394061,6 +395513,30 @@
       "shape": "未知",
       "status": "未核",
       "files": []
+    },
+    "doi-e07c5aa2a8fdf946": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-e1cdd0a69b2b8d98": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-2b3551137ded0190": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
+    },
+    "doi-243dcfcc9bed4c12": {
+      "tree": "输入待定位",
+      "shape": "未知",
+      "status": "未核",
+      "files": []
     }
   },
   "taxonomy": {
@@ -395679,7 +397155,7 @@
   },
   "siteId": "paper-plot-library",
   "siteName": "论文绘图案例库",
-  "generatedAt": "2027-01-01T09:04:36Z",
+  "generatedAt": "2027-01-02T08:34:51Z",
   "bootstrap": {
     "status": "needs_attention",
     "totalCount": 55,
@@ -395913,18 +397389,18 @@
     "status": "active",
     "endReason": "",
     "startedAt": "2027-01-02T08:32:03Z",
-    "updatedAt": "2027-01-02T08:32:21Z",
+    "updatedAt": "2027-01-02T08:35:10Z",
     "batchCount": 1,
-    "requests": 0,
-    "aiAttempts": 0,
+    "requests": 48,
+    "aiAttempts": 1,
     "uncertainRequests": 0,
     "uncertainAiAttempts": 0,
     "maxBatches": 36,
     "maxRequests": 1800,
     "maxAiAttempts": 165,
-    "dailyNewCount": 0,
+    "dailyNewCount": 4,
     "targetCount": 5,
-    "inFlightCount": 1,
+    "inFlightCount": 0,
     "localCheckpointSaved": true
   },
   "researchScopePolicy": "aging-sequencing-metabolic"

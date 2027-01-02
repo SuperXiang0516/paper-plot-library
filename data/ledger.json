@@ -681,9 +681,47 @@
         "10.1111/1755-0998.70246",
         "10.1212/nxg.0000000000200411"
       ]
+    },
+    "2027-01-02": {
+      "newDOIs": [
+        "10.1002/advs.79576",
+        "10.1002/cbdv.72085",
+        "10.1111/1755-0998.70254",
+        "10.1161/circgen.125.005736"
+      ]
     }
   },
   "candidates": {
+    "10.1111/1755-0998.70254": {
+      "checkedAt": "2027-01-02T08:34:37Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "作者代码声明和可读脚本已定位"
+    },
+    "10.1002/cbdv.72085": {
+      "checkedAt": "2027-01-02T08:34:30Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1186/s13619-026-00315-8": {
+      "checkedAt": "2027-01-02T08:34:26Z",
+      "status": "pending",
+      "retryClass": "materials",
+      "reason": "正式文献/作者代码/脚本依据尚不齐全"
+    },
+    "10.1002/advs.79576": {
+      "checkedAt": "2027-01-02T08:34:24Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
+    "10.1161/circgen.125.005736": {
+      "checkedAt": "2027-01-02T08:34:17Z",
+      "status": "source_confirmed",
+      "retryClass": "transient",
+      "reason": "正文图已验证；代码、输入或注释待补齐"
+    },
     "10.1093/jamia/ocag171": {
       "checkedAt": "2027-01-01T09:04:33Z",
       "status": "pending",
@@ -758,12 +796,6 @@
     },
     "10.1126/sciadv.aeh2931": {
       "checkedAt": "2027-01-01T08:58:50Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全"
-    },
-    "10.1186/s13619-026-00315-8": {
-      "checkedAt": "2027-01-01T08:58:48Z",
       "status": "pending",
       "retryClass": "materials",
       "reason": "正式文献/作者代码/脚本依据尚不齐全"
@@ -1463,61 +1495,6 @@
       "status": "source_confirmed",
       "retryClass": "transient",
       "reason": "正文图已验证；代码、输入或注释待补齐"
-    },
-    "10.1161/circgen.125.005736": {
-      "checkedAt": "2026-12-17T08:19:37Z",
-      "status": "pending",
-      "retryClass": "materials",
-      "reason": "正式文献/作者代码/脚本依据尚不齐全",
-      "checkpoint": {
-        "version": 1,
-        "doi": "10.1161/circgen.125.005736",
-        "metadataHash": "2de91e820967b9271f759a89bc43cc6b7dd5b396c961111bc3ae2a16f0132e4e",
-        "article": {
-          "status": "inspected",
-          "version": "1",
-          "xmlURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13489766.1/PMC13489766.1.xml?md5=0b95f7449c54ade7a9357c6cdb624517",
-          "license": "CC BY",
-          "figures": [
-            {
-              "id": "F1",
-              "sha256": "9c0facf64298746f9e936f8f2aebaee69dcd9f165f78915f90209889699385cb",
-              "height": 1252,
-              "assetSHA256": "9c0facf64298746f9e936f8f2aebaee69dcd9f165f78915f90209889699385cb",
-              "asset": "assets/pmc13489766-9c0facf64298746f.webp",
-              "width": 1600,
-              "license": "CC BY",
-              "label": "Figure 1.",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13489766.1/hcg-19-e005736-g002.webp?md5=bb8e550a94411239b83544efec4ea811",
-              "captionHash": "0c29b357a2b73171ccf7d1ca68495298adb4f9a96b203984ce2ba3376e1ed0aa"
-            },
-            {
-              "id": "F2",
-              "sha256": "6251116232013edc2b05b7f3d890d4098c376cbfb37d7e16ac9ee441f34923ac",
-              "height": 1751,
-              "assetSHA256": "6251116232013edc2b05b7f3d890d4098c376cbfb37d7e16ac9ee441f34923ac",
-              "asset": "assets/pmc13489766-6251116232013edc.webp",
-              "width": 1600,
-              "license": "CC BY",
-              "label": "Figure 2.",
-              "sourceURL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13489766.1/hcg-19-e005736-g003.webp?md5=c0cab1beade3e78e3e76ae85cc27e736",
-              "captionHash": "c243f3530de48b872aa60362e687747bb93e68d53e4ce1838af6897f7af0d2ba"
-            }
-          ]
-        },
-        "seed": {
-          "id": "doi-e1cdd0a69b2b8d98",
-          "doi": "10.1161/circgen.125.005736",
-          "paper": "Metabolomic and Proteomic Signatures of Cardiorespiratory Fitness for Predicting All-Cause Mortality and Non-Communicable Disease Risk: A Prospective Study in the UK Biobank.",
-          "journal": "Circulation. Genomic and precision medicine",
-          "date": "2026-07-03",
-          "year": "2026",
-          "pmcid": "PMC13489766",
-          "pmid": "42394615",
-          "paperURL": "https://doi.org/10.1161/circgen.125.005736"
-        },
-        "updatedAt": "2026-10-17T06:25:46Z"
-      }
     },
     "10.1371/journal.pbio.3003821": {
       "checkedAt": "2026-12-17T08:19:26Z",
@@ -8766,25 +8743,20 @@
   "dailyCollectionSession": {
     "batchCount": 1,
     "uncertainAiAttempts": 0,
-    "updatedAt": "2027-01-02T08:32:21Z",
+    "updatedAt": "2027-01-02T08:35:10Z",
     "uncertainRequests": 0,
     "date": "2027-01-02",
     "status": "active",
     "maxBatches": 36,
     "endReason": "",
     "maxAiAttempts": 165,
-    "requests": 0,
+    "requests": 48,
     "maxSeconds": 2700,
     "version": 1,
-    "aiAttempts": 0,
-    "elapsedSeconds": 19,
+    "aiAttempts": 1,
+    "elapsedSeconds": 188,
     "maxRequests": 1800,
-    "dailyNewCount": 0,
-    "startedAt": "2027-01-02T08:32:03Z",
-    "inFlight": {
-      "startedAt": "2027-01-02T08:32:21Z",
-      "reservedRequests": 150,
-      "reservedAiAttempts": 15
-    }
+    "dailyNewCount": 4,
+    "startedAt": "2027-01-02T08:32:03Z"
   }
 }
